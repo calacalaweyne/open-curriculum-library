@@ -4,6 +4,8 @@ Researcher's file for the chapter writers. Checked 25 December 2026. First round
 
 > **Update 2 (25 Dec 2026, 22 more web calls, limit reached).** Opened and moved from section 3 to section 2: postpartum haemorrhage threshold (S9), every WHO haemoglobin cut-off (S7), adult urine output and GFR (S16, S17, OpenStax 25.5), heart sounds (S11), ORS composition (S19), menstrual cycle (S20). New sources S25 to S30: donor blood, pre-transfusion tests, plasma groups, shock, teenage cycles, breathing trouble, heat stroke. Also new: clotting, bile and pancreatic juice (OpenStax 18.5, 23.6). Corrected: heat stroke is "typically, not always" above 40 C; filtrate is 180 L/day in men and 150 in women (C5). **Still open:** platelet range (settled in Update 3), a guideline value for children's urine output, whether WHO 2024 keeps the old fast-breathing and dehydration cut-offs (the chapter opened does not print them), why infants dehydrate faster.
 
+> **Update 4 (25 Dec 2026, chapter 1, about 21 more web calls by the coordinator and two readers).** New S35 to S41. They settle: main cause of wrong-blood accidents, bedside labelling, the bag check, O negative before crossmatch, blood from relatives, pallor, haemoglobin early in a bleed.
+
 > **Update 3 (25 Dec 2026, 18 more web calls, limit reached; chapter 1 only).** Six calls opened a page; nine failed or were blocked; three were searches that returned only titles and links, so there are no new [X] facts. New sources S31 to S34. Now settled: usual platelet range (S31). Added: haemoglobin structure, erythropoietin, white cell jobs, wrong-blood reaction, colour of blood in veins, first aid pressure, unit conversion. The pages were read through a fetch tool that returns quoted passages, not the whole page, so "not on the page" means "not in what the tool returned". **Still open for chapter 1 (3B):** wrong identification as the main cause, one-person or two-person bedside check, labelling the tube at the bedside, graft-versus-host disease and relatives, emergency O negative before the crossmatch and women of childbearing age, haemoglobin early after a bleed, places to look for pallor. The UK transfusion handbook and the StatPearls anaemia page could not be opened.
 
 ## How to read this file
@@ -39,6 +41,13 @@ No medicine doses are given here, on purpose. Facts are in our own words; do not
 | S32 | Hemolytic transfusion reaction | MedlinePlus Medical Encyclopedia (as S31), reviewed 3 Feb 2025 | https://medlineplus.gov/ency/article/001303.htm | © A.D.A.M., no copying without written consent; facts only | 1 |
 | S33 | Is blood blue? | Ask A Biologist, Arizona State University, S. Manivasagam, 12 Oct 2022 | https://askabiologist.asu.edu/questions/is-blood-blue | Licence terms not seen; facts only | 1 |
 | S34 | 2024 Guidelines for First Aid | American Heart Association and American Red Cross, 2024. About the first half of the page read | https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines | Licence not seen; facts only | 1 |
+| S35 | Safe Transfusion Practice: use a bedside checklist, alert CEM/CMO/2017/005 | Department of Health, England, 9 Nov 2017 | https://www.shotuk.org/wp-content/uploads/2024/11/DoH-CAS-Alert-Safe-Transfusion-Practice_Use-a-bedside-checklist.pdf | Licence not seen; facts only | 1 |
+| S36 | "This is the wrong patient's blood!" (WebM&M case) | S. Barnhard, AHRQ PSNet, 29 Jan 2020 | https://psnet.ahrq.gov/web-mm/wrong-patients-blood-evaluating-near-miss-wrong-transfusion-event | Licence not seen; facts only | 1 |
+| S37 | Appropriate use of group O D negative red cells, version 2 | National Blood Transfusion Committee (UK), Sept 2024 | https://nationalbloodtransfusion.co.uk/sites/default/files/documents/2024-09/NBTC%20Appropriate%20use%20of%20group%20O%20D%20negative%20red%20cells%20Version%202%202024.pdf | Licence not seen; facts only | 1 |
+| S38 | Emergency provision of red cells | Australian Red Cross Lifeblood, updated April 2026 | https://www.lifeblood.com.au/health-professionals/inventory-management/emergency-provision-of-red-cells | Licence not seen; facts only | 1 |
+| S39 | Directed Donation: Special Considerations and Review for Contemporary Clinical Practices | Wadge G and others, 2021, DOI 10.31486/toj.20.0068 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8442217/ | Licence not seen; facts only | 1 |
+| S40 | Accuracy and Reliability of Pallor for Detecting Anaemia | Kalantri A and others, PLoS ONE 2010; 5(1): e8545 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2797134/ | Licence not checked; facts only | 1 |
+| S41 | European guideline on management of major bleeding and coagulopathy following trauma, sixth edition | Rossaint R and others, Critical Care 2023; DOI 10.1186/s13054-023-04327-7 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/ | Licence not checked; facts only (found through PubMed) | 1, 3 |
 
 S7, S9, S11, S16, S17, S19, S20 and S24 were opened in Update 2 as well; their rows are in 1.2.
 
@@ -94,7 +103,7 @@ Chapter numbers follow the numbers of the sections opened; for sections not open
 
 | Our chapter | OpenStax 2e | Other key source |
 |---|---|---|
-| 1 Blood | Ch 18 | S7, S8, S25, S26, S31, S32, S33, S34 |
+| 1 Blood | Ch 18 | S7, S8, S25, S26, S31 to S41 |
 | 2 The heart | Ch 19 | S11 |
 | 3 Vessels and blood pressure | Ch 20 | S2, S3, S10, S27 |
 | 4 Lymph and immunity | Ch 21 | S6 |
@@ -149,6 +158,14 @@ Chapter numbers follow the numbers of the sections opened; for sections not open
 - **Stopping bleeding, three steps:** vessel spasm, platelet plug (helped by von Willebrand factor), clotting. [O] S1-18.5
 - Clotting: the extrinsic pathway starts with tissue damage (tissue factor) and takes seconds; the intrinsic pathway takes a few minutes. Both activate factor X. Prothrombin becomes thrombin, and thrombin turns fibrinogen into fibrin threads. [O] S1-18.5
 - Calcium is needed throughout. The liver makes most clotting factors and needs vitamin K for several (among them VII, IX and X). Lack of factor VIII gives haemophilia A, of factor IX haemophilia B. [O] S1-18.5
+- **Update 4. Why the wrong blood is given:** two main causes, both human: the sample is taken from (or labelled for) the wrong person, or the bag is given to the wrong patient. Poor practice named: not identifying the patient correctly, and labelling tubes away from the bed. [O] S35, 2017. The most frequent error is in identifying the patient at the bedside. [O] S36, 2020. It can kill: 20 deaths among 302 ABO-incompatible transfusions reported to the UK scheme. [O] S35
+- **Label the sample tube before leaving the bedside.** [O] S36 (US standard); S35 agrees.
+- **How many people check the bag:** differs. US standards ask for two people, with the patient present [O] S36. England's 2017 alert asks for a bedside checklist signed by the person who does it, and names one person [O] S35. Teach: always at the bedside, against the patient's own identity; two people where local policy says so. The plan's "two-person check" is a class exercise, not a world rule.
+- **Emergency:** if testing cannot be finished in time and life is in danger, uncrossmatched group O red cells may be given. Take the patient's sample first. [O] S38, 2026. **O Rh D negative is kept first for girls and women who may become pregnant (up to about 50) and for children** when the group is unknown; men and older women may be given O Rh D positive by policy. [O] S37 2024, S38 2026.
+- **Blood from relatives is not safer.** Directed donations showed more infection markers than volunteer donations: HIV 7.2 against 2.9, hepatitis B 40.1 against 12.4, hepatitis C 93 against 32.2 for each 100,000 donations (one study quoted in S39). A second danger: rare graft-versus-host disease, in which white cells in the bag attack the patient. It is commonest with a related donor, more than 90% die, and blood from relatives is irradiated to prevent it. [O] S39, 2021
+- **Pallor:** looked for in conjunctiva, tongue, palms and nail beds. No pallor makes severe anaemia unlikely, but pallor cannot confirm or exclude moderate anaemia; observers often disagree. Measure haemoglobin. [O] S40, 2010 (390 adults, one hospital)
+- **Haemoglobin early in a bleed:** a first value in the normal range may hide bleeding; repeat it. [O] S41, 2023
+- **Open wound that bleeds:** press on it (by hand or with a pressure bandage). [O] S41, 2023, S34
 - **First aid for a bleed: direct pressure first.** The 2024 AHA and Red Cross guideline puts direct pressure first, followed by a tourniquet or wound packing. [O] S34. Only its summary message was read, so the exact kind of bleed and the method (how firm, how long) are not confirmed. In class teach only: press on the wound and call for help.
 - As the vessel heals, plasminogen becomes plasmin, which breaks the fibrin down. [O] S1-18.5
 - Few platelets (thrombocytopenia) bring bleeding; too many (thrombocytosis) bring a risk of clots. [O] S1-18.5. The section gives no normal count.
@@ -378,13 +395,8 @@ These come from strong sources and are probably right, but the page was not open
 | Ch | Item | Where to look first |
 |---|---|---|
 | 1 | Platelets: 450 as upper limit; level at which bleeding starts without injury (150 to 400 is settled, S31) | NHLBI; StatPearls |
-| 1 | Wrong identification or labelling as the main cause of ABO-mismatched transfusion; death named as an outcome | UK Transfusion Handbook (JPAC, https://www.jpac.org.uk/; the old address now only leads to the home page); SHOT reports |
-| 1 | Bedside identity check: one person or two; labelling the sample tube at the bedside. **Plan says "two-person bag check": no source yet** | BSH guideline on giving blood components; JPAC; WHO clinical transfusion material |
-| 1 | Blood from relatives: graft-versus-host disease; chance that a brother or sister has the same ABO group | JPAC; https://pmc.ncbi.nlm.nih.gov/articles/PMC9128360 (found by search, not opened, content unknown) |
-| 1 | O Rh D negative red cells before the crossmatch is finished; priority for girls and women who may become pregnant | JPAC; NHS Blood and Transplant |
-| 1 | Haemoglobin can be normal early after a bleed | StatPearls "Anemia", https://www.ncbi.nlm.nih.gov/books/NBK499994/ (fetch limit reached, not read) |
-| 1 | Places to look for pallor in every skin colour (inner eyelids, gums, tongue, palms) | the same StatPearls page; WHO IMCI (palms); S2 |
-| 1 | WHO, IFRC or full AHA text on how to press on a bleed | WHO Basic Emergency Care; IFRC first aid guidelines; second half of S34 |
+| 1 | Published chance that a brother or sister has the same ABO group. Use inheritance (BIO101 chapter 9) and give no percentage | none needed |
+| 1 | How firm and how long to press on a bleed. "Press on the open wound" itself is settled: S41 recommends local compression of open wounds, S34 | WHO Basic Emergency Care |
 | 2 | Firing rates of AV node and Purkinje fibres | OpenStax 19.2 |
 | 3 | WHO 2021 hypertension treatment guideline itself (only the fact sheet was opened); full measuring steps such as rest time, cuff size, number of readings | WHO 2021 guideline; WHO HEARTS |
 | 3 | Capillary refill limit in adults | none given; use the child value for children only |
