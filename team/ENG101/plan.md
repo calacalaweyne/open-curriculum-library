@@ -11,7 +11,7 @@ Prepared by the Curriculum designer, 25 December 2026. For chapter writers, the 
 | 3.2 | Chapter outcome 2 of chapter 3 |
 | S1 to S21 | Sources in `team/ENG101/sources.md` |
 | P1 to P9 | Proposals to the chair (section 1.3) |
-| R1 to R5 | Requests to the Researcher (section 7.3) |
+| R1 to R6 | Requests to the Researcher (section 7.3) |
 | Text 2A, Talk 6A | Original reading text or listening script. The number is the chapter |
 
 ## 1. Outline check
@@ -36,7 +36,7 @@ Prepared by the Curriculum designer, 25 December 2026. For chapter writers, the 
 | 1 | O2 and the `W:` lines | O2 asks for simple, compound **and complex** sentences. No chapter line names these three types | Simple and compound in C3. First complex sentences with *when, before, after* in C4. Complex with *because, when, although* in C11. Errors in all three in C12. See P1 |
 | 2 | `X:` line, week 14 | Speaking is taught for the first time in week 14, the same week as the graded talk. A student would be marked on something not taught | A short speaking step in every chapter, a trial of two minutes in C11 and a full rehearsal in C12. Week 14 only repeats the four points. See section 3.4 and P2 |
 | 3 | C6 only | Listening and notes appear in one chapter, but O4 is examined in the final | One short talk is read in C3, C5 and C9, and a second ten-minute talk in C11. See section 3.5 |
-| 4 | C2 only | Reading for the main idea is one chapter, but O1 is first in the list and is the evidence for PLO8 | Each chapter has an original text with one main idea question and two detail questions |
+| 4 | C2 only | Reading for the main idea is one chapter, but O1 is first in the list and is the evidence for PLO8 | Each chapter has an original text with one main idea question and two detail questions. Every text has a class row, also after the midterm. See section 3.6 |
 | 5 | C8 | Charts, medicine labels and imperatives are not named in any outcome | Tied to O1 (find details in a table, chart or label) and O2 (write sentences about quantity and instructions). See P3 |
 | 6 | C10 | Question forms, polite requests and the interview are not named in any outcome | Tied to O2 (correct question forms) and O6 (speaking and answering on a health topic) |
 | 7 | C1 | Dictionaries, notebooks and classroom language are not named in any outcome | Dictionaries and notebooks serve O5. Classroom language serves O4 and O6. Parts of speech serve O2 and O5 |
@@ -46,10 +46,10 @@ Prepared by the Curriculum designer, 25 December 2026. For chapter writers, the 
 | 11 | O2 | "Correct" sentences. No descriptor in this range expects writing without errors (S5) | The marking guide accepts small errors that do not hide the meaning. The wording stays. See P4 |
 | 12 | `D:` line | "Students are placed in groups by an entry test." It is not clear if this means different classes or groups inside one class | Working meaning: support groups inside one course. All students have the same outcomes, hours and examinations. See P5 |
 | 13 | `D:` line and C4, C5, C9 | The course is shared by 19 programs in the library: nursing and 18 others. All texts are about health, and O5 is about medical word parts. Computing or law students may ask why | Texts use health topics for every person, not hospital nursing. A swap guide is in section 6.7. O5 stays for all. See P6 |
-| 14 | C5 | Very full for three hours: prefixes, roots, suffixes, plurals and four body systems | A fixed core list of 40 parts. Other parts go in a "for later" table at home |
+| 14 | C5 and C9 | Both are very full for three hours. C5 has prefixes, roots, suffixes, plurals and four body systems. C9 has five body systems and two kinds of abbreviations | Fixed core lists: 40 parts in C5 and 24 in C9. Other parts go in a "for later" table at home and are not tested |
 | 15 | C6 and C9 | C6 teaches short forms for notes. C9 warns about some of the same signs in medicine orders (S15) | Both chapters carry the same two-line warning: your notebook is one place, a patient record is another |
 | 16 | C12 | "Errors linked with the students' first language" can lead to a list of errors by nationality. There is no source for such a list | Each student finds his or her own pattern in an error log. No language or people is named |
-| 17 | Week 14 | 180 minutes is enough for 29 talks of three minutes in one room, not for a larger class | See section 3.3 and P7 |
+| 17 | Week 14 | 180 minutes is enough for 29 talks of three minutes with one marker, not for a larger class | A plan by class size, for one marker and for more. See section 3.3 and P7 |
 | 18 | `R:` lines | Three of the four are link-only or paid. Only Open RN (S1) may be reused. The entry for Open RN has no edition | Link and cite only. See P8 |
 | 19 | Policy, part 8 | Year 1 papers are 50% remember and explain, 35% apply, 15% analyse. A language course has few facts to remember | We keep the balance. Section 5.6 says what each level means in a language course |
 
@@ -67,9 +67,9 @@ The outline is **not** changed until the chair decides.
 | P4 | Keep the words "correct" (O2) and "useful" (O4), and define them in the marking guides | They are clear to students. The guides can carry the exact meaning | Keep the words | Definitions in sections 5.3 and 5.7 |
 | P5 | Say in the description that the entry test forms **support groups** and is not graded | Two readings are possible now | Support groups inside one course. A university with enough lecturers may teach the groups at separate times, with the same content and papers | Section 5.1 |
 | P6 | Keep one course for all programs. Do not write a second version now | One course is easier to keep correct. All students need to read about health, but only some need clinical words | Keep one course. Ask again after the first group of students gives feedback | Swap guide in section 6.7 |
-| P7 | For more than 29 students in one room, allow a second marker in a second room, with the same marking guide | 30 talks need 150 minutes, and 145 are available | Yes | Section 3.3 |
+| P7 | For more than 29 students, allow a second marker in a second room, with the same marking guide. For more than 53 students, require one | Week 14 has 145 minutes for talks, and 30 talks need 150. One marker who also uses independent work time in week 15 reaches 53 talks and no more | Yes | Section 3.3 |
 | P8 | Update the reading list: "Open RN, *Medical Terminology 2e*, 2024", and mark the others "link only" or "paid" | Correct edition and clear rights (S1 to S4) | Yes | Writers use the full entries from `sources.md` |
-| P9 | Decide where the real papers, the real entry test and the question bank are kept | This package is public. `HOW-TO-BUILD.md` says the bank is not in the public package, and the folder `source/src/bank` is not here | A private place that only lecturers can open. The public files hold practice papers and a sample entry test | Nobody commits a bank or a real paper |
+| P9 | Decide where the real papers, the real entry test, the question bank and the talk scripts are kept | This package is public. `HOW-TO-BUILD.md` says the bank is not in the public package, and the folder `source/src/bank` is not here | A private place that only lecturers can open. The public files hold practice papers, a sample entry test and practice scripts | Nobody commits a bank or a real paper |
 
 ## 2. Alignment table
 
@@ -79,38 +79,61 @@ The CEFR column uses the Researcher's paraphrases (S5). Page numbers are in `sou
 
 | Outcome | CEFR reference (S5) | Introduced | Practised | Assessed | In-class activities | Graded evidence | PLO |
 |---|---|---|---|---|---|---|---|
-| **O1.** Main idea and supporting details in a one-page health text | Reading for information and argument, B1 (p. 56). Overall reading, B1 (p. 54). Reading for orientation, B1 and B1+ (p. 55). For labels: Reading instructions, A2 (p. 58) | C2 | Text in C3, C4, C5, C7, C9, C10, C11. Tables, charts and labels in C8 | Midterm, final | Information race (C2); one-page text ladder (C2); chart and label stations (C8) | Midterm 6 marks of 40. Final 22 marks of 100 (text 14, charts and labels 8) | PLO8 |
-| **O2.** Correct simple, compound and complex sentences | Grammatical accuracy, B1 (p. 132) | C1 (word classes), C3 (simple, compound), C4 (complex with time words) | C7, C8, C10, C11, C12 | Paragraphs, midterm, final | Agreement repair (C3); verb relay (C4); question match (C10); three editing passes (C12) | Language line of each paragraph. Midterm 10 of 40. Final 30 of 100 | PLO4 |
-| **O3.** Organised paragraph | Coherence and cohesion, B1 (p. 140). Overall written production, B1 (p. 66) | C7 | C8 (chart paragraph), C11 (cause and effect), C12 (editing) | Three paragraphs, midterm, final | Build a paragraph from strips (C7); peer reading with three questions (C7, C9) | Organisation, content and drafting lines of each paragraph. Midterm 8 of 40. Final 20 of 100 | PLO4 |
+| **O1.** Main idea and supporting details in a one-page health text | Reading for information and argument, B1 (p. 56). Overall reading, B1 (p. 54). Reading for orientation, B1 and B1+ (p. 55). For labels: Reading instructions, A2 (p. 58) | C2 | Texts in C3 to C7 and in C8 to C12, with set class minutes after the midterm (section 3.6). Tables, charts and labels in C8 | Quizzes (words of the texts), midterm, final | Information race (C2); one-page text ladder (C2); chart and label stations (C8); one-page text on causes (C11) | Quizzes 24 of 80. Midterm 6 marks of 40. Final 20 marks of 100 (text 14, charts and labels 6) | PLO8 |
+| **O2.** Correct simple, compound and complex sentences | Grammatical accuracy, B1 (p. 132) | C1 (word classes), C3 (simple, compound), C4 (complex with time words) | C7, C8, C10, C11, C12 | Quizzes, paragraphs, midterm, final | Agreement repair (C3); verb relay (C4); question match (C10); three editing passes (C12) | Quizzes 16 of 80. Language line of each paragraph. Midterm 12 of 40. Final 37 of 100 | PLO4 |
+| **O3.** Organised paragraph | Coherence and cohesion, B1 (p. 140). Overall written production, B1 (p. 66) | C7 | C8 (chart paragraph), C11 (cause and effect), C12 (editing) | Three paragraphs, midterm, final | Build a paragraph from strips (C7); six error codes (C7); peer reading with three questions (C7, C9) | Organisation, content and drafting lines of each paragraph. Midterm 6 of 40. Final 15 of 100 | PLO4 |
 | **O4.** Notes from a ten-minute talk | Note-taking, B1 (p. 105) | C6 | Short talks in C3 and C5 before it. C9 (five minutes), C11 (ten minutes) | Midterm, final | Think-aloud notes (C6); compare and repair (C6); second talk (C11) | Midterm 8 of 40 (five-minute talk). Final 12 of 100 (**ten-minute talk**) | PLO8 |
-| **O5.** Medical word parts | Identifying cues and inferring, B1 (p. 60) | C5 | C9. Words come back in C6, C7, C10 and C11 | Four quizzes, midterm, final | Word builder (C5); unknown word clinic (C5, C9) | Quizzes. Midterm 8 of 40. Final 16 of 100 | PLO8 (reading sources) |
+| **O5.** Medical word parts | Identifying cues and inferring, B1 (p. 60) | C5 | C9. Words come back in C6, C7, C10 and C11 | Four quizzes, midterm, final | Word builder (C5); unknown word clinic (C5, C9) | Quizzes 40 of 80. Midterm 8 of 40. Final 16 of 100 | PLO8 (reading sources) |
 | **O6.** Three-minute talk on a familiar health topic | Addressing audiences, A2+ and B1 (p. 65). Sustained monologue: giving information, B1 (p. 63) | C1 (30 seconds) | Every chapter. Two-minute trial in C11, full rehearsal in C12 | Three-minute talk, week 14 | Interview (C10); rehearsal in threes (C12) | Talk, 20 raw marks | PLO4 |
 
-Every outcome is taught before it is graded. Every outcome is graded at least once. O6 cannot be tested on paper, so its only graded evidence is the talk.
+Every outcome is taught before it is graded. Every outcome is graded at least once. O6 cannot be tested on paper, so the talk is the only task that measures it.
 
 The assessment map names this evidence: PLO4, "Three-minute talk; three paragraphs"; PLO8, "Reading and note-taking questions in the midterm and final". The blueprints in section 5 hold both kinds of PLO8 question in both papers. **If someone changes the blueprint, these questions must stay.** ENG101 introduces PLO4 and PLO8. It does not prove that a student has mastered them.
 
 ### 2.2 Where the course marks go
 
-| Outcome | Quizzes | Paragraphs | Talk | Midterm | Final | Total |
-|---|---|---|---|---|---|---|
-| O1 | – | – | – | 3.0 | 8.8 | 11.8 |
-| O2 | – | 4.5 | – | 5.0 | 12.0 | 21.5 |
-| O3 | – | 10.5 | – | 4.0 | 8.0 | 22.5 |
-| O4 | – | – | – | 4.0 | 4.8 | 8.8 |
-| O5 | 10.0 | – | – | 4.0 | 6.4 | 20.4 |
-| O6 | – | – | 10.0 | – | – | 10.0 |
-| Participation (O2 to O6, not divided) | | | | | | 5.0 |
-| **Total** | **10.0** | **15.0** | **10.0** | **20.0** | **40.0** | **100.0** |
+| Outcome | Quizzes | Participation | Paragraphs | Talk | Midterm | Final | Total |
+|---|---|---|---|---|---|---|---|
+| O1 | 3.0 | – | – | – | 3.0 | 8.0 | 14.0 |
+| O2 | 2.0 | – | 4.5 | – | 6.0 | 14.8 | 27.3 |
+| O3 | – | – | 10.5 | – | 3.0 | 6.0 | 19.5 |
+| O4 | – | 1.0 | – | – | 4.0 | 4.8 | 9.8 |
+| O5 | 5.0 | 2.0 | – | – | 4.0 | 6.4 | 17.4 |
+| O6 | – | 2.0 | – | 10.0 | – | – | 12.0 |
+| **Total** | **10.0** | **5.0** | **15.0** | **10.0** | **20.0** | **40.0** | **100.0** |
 
-The five participation marks are only in the last column. The paper sections are counted by their main outcome. A few quiz items test general health words and not word parts. The word class questions of the midterm (2 marks) are under O2.
+How the marks were counted:
+
+- **Quizzes.** Only word parts, medical terms and abbreviations count as O5. General words from the texts count as O1, because students need them to understand a text. Verb forms, linking words, question words and quantity words count as O2. The number of items is in section 5.2.
+- **Participation.** Notebook checks O5, repaired notes O4, interview record and peer form O6. These five marks show that the work was done. They do not measure the level that was reached.
+- **Paragraphs.** Each has 14 marks for O3 and 6 for O2 (section 5.3).
+- **Midterm, raw marks.** O1: topic A 6. O2: topics B 2 and C 8, and the language of question 20 (b) 2. O3: the other 6 marks of question 20. O4: topic E 8. O5: topic D 8. Total 40.
+- **Final, raw marks.** See the table.
+
+| Final, part of the paper | O1 | O2 | O3 | O4 | O5 | Marks |
+|---|---|---|---|---|---|---|
+| Topic A | 14 | – | – | – | – | 14 |
+| Topic B, questions 11 to 14 and two facts in question 42 | 6 | – | – | – | – | 6 |
+| Topic B, the two sentences in question 42 | – | 2 | – | – | – | 2 |
+| Topic C | – | 18 | – | – | – | 18 |
+| Topic D | – | – | – | – | 16 | 16 |
+| Topic E | – | – | – | 12 | – | 12 |
+| Topic F, multiple choice | – | 6 | – | – | – | 6 |
+| Question 47 | – | 3 | 3 | – | – | 6 |
+| Question 48 (a) | – | 3 | – | – | – | 3 |
+| Question 48 (b) | – | – | 4 | – | – | 4 |
+| Question 48 (c) | – | 4 | 6 | – | – | 10 |
+| Question 48 (d) | – | 1 | 2 | – | – | 3 |
+| **Total** | **20** | **37** | **15** | **12** | **16** | **100** |
+
+Question 48 (b) and (d) ask which facts can support a point. This is the choice of support for a paragraph, so they count as O3.
 
 ### 2.3 Content without its own outcome
 
 | Content | Tied to | How it is tested |
 |---|---|---|
 | Entry test, goals | Supports all | Not graded |
-| Dictionary, notebook, word cards | O5 | Notebook checks (participation), quizzes |
+| Dictionary, notebook, word cards | O5 | Notebook checks (participation) |
 | Classroom language, polite requests | O4, O6 | Not tested alone. Used in the interview |
 | Tables, charts, labels | O1 | Final, topic B |
 | Imperatives, language of quantity | O2 | Paragraph 2; final, topic B |
@@ -166,13 +189,13 @@ Chapters: 12 × 3 = 36 hours. Weeks 8, 14 and 15: 3 × 3 = 9 hours. 36 + 9 = 45.
 
 | Class | Min | Part | What happens |
 |---|---|---|---|
-| 1 | 10 | Feedback on Paragraph 1 draft | Lecturer returns drafts with comments. Students read them and ask one question |
-| 1 | 20 | Reading round | New text of 250 words: main idea, then details |
-| 1 | 20 | Sentences and word parts | Teams correct ten sentences and build ten words |
-| 1 | 15 | Notes | Three-minute talk, then compare in pairs |
+| 1 | 15 | Feedback on Paragraph 1 draft | Lecturer returns drafts with comments and codes. Students read the codes with the table of C7, repair two errors with a partner and start the error log |
+| 1 | 20 | Reading round | Week 8 review text, 250 words: main idea, then details |
+| 1 | 15 | Sentences and word parts | Teams correct ten sentences and build ten words |
+| 1 | 15 | Notes | Week 8 review talk, three minutes. Then compare in pairs |
 | 1 | 15 | Paragraph repair | Remove one sentence that does not belong. Add a topic sentence |
 | 1 | 10 | Rules of the examination | Show the blueprint. Answer questions |
-| 2 | 90 | Midterm examination | Section 5.6 |
+| 2 | 90 | Midterm examination | Section 5.7 |
 
 **Week 14**
 
@@ -181,22 +204,42 @@ Chapters: 12 × 3 = 36 hours. Weeks 8, 14 and 15: 3 × 3 = 9 hours. 36 + 9 = 45.
 | 1 | 10 | Short presentation: the four points again | Planning, opening, pronunciation, eye contact. One example each. Not new |
 | 1 | 75 | Talks 1 to 15 | 15 slots of 5 minutes |
 | 1 | 5 | Close | Collect Paragraph 3. Each listener gives one thank-you note |
-| 2 | 10 | Quiz 4 | Chapters after the midterm |
+| 2 | 15 | Quiz 4 | Chapters after the midterm |
 | 2 | 70 | Talks 16 to 29 | 14 slots of 5 minutes |
-| 2 | 10 | Feedback | General points for the class. No student is named |
+| 2 | 5 | Feedback | General points for the class. No student is named |
 
-One slot is 5 minutes: 3 for the talk, 1 for the peer form, 1 to change speaker. Places: 15 + 14 = **29**. With 30 to 58 students, use two rooms and two markers (P7). Both markers first mark one trial talk together. If there are fewer than 29 students, give each speaker one question from the class.
+**One slot is 5 minutes, or 300 seconds:** talk 180 to 210 seconds, one question from a listener and a short answer 45 seconds, change of speaker 45 seconds. The lecturer shows a card at 3:00 and stops the talk at 3:30. Even the longest talk then fits: 210 + 45 + 45 = 300. Three named listeners fill in the peer form for each talk, and finish it while the next speaker gets ready. The question has no marks. A speaker may say, "I don't know" or "I would rather not answer that".
+
+**Places by class size**
+
+| Students | Markers | Plan | Places |
+|---|---|---|---|
+| 1 to 29 | 1 | Week 14 only | 15 + 14 = 29 |
+| 30 to 53 | 1 | Week 14, then talk places during independent work in week 15 | 29 + 11 + 13 = 53 |
+| 30 to 58 | 2 | Week 14 only, two rooms | 2 × 29 = 58 |
+| 59 to 106 | 2 | Two rooms in week 14, then two talk places in week 15 | 2 × 53 = 106 |
+| More than 106 | Students ÷ 53, rounded up | As above. Example: 120 ÷ 53 = 2.3, so 3 markers | 53 for each marker |
+
+- **Talk place in week 15.** It is a quiet corner, or better a second room next door. The lecturer marks one speaker with three listeners. The other students work alone or in pairs on written tasks that need no lecturer: the text, the writing task, the error log, the practice paper and its guide. In class 1 this is 15 + 20 + 20 = 55 minutes, which gives 11 places. In class 2 it is 45 + 20 = 65 minutes, which gives 13 places. A speaker or listener misses about 5 minutes for each talk and finishes the written task at home.
+- **The price of this plan.** The lecturer cannot help the class during those 120 minutes. This is why a second marker is better from 30 students.
+- **One marker and more than 53 students.** This does not fit in the 45 hours. The coordinator decides before week 1: a second marker, or two classes. If neither is possible, the remaining students get talk appointments of 5 minutes outside class time, with three listeners, before the final examination. Example: 60 students, 60 − 53 = 7 appointments, 7 × 5 = 35 minutes. This is extra work for the lecturer. It must be agreed and announced in week 1.
+- The talk is never shortened, and it is not replaced by a group talk. O6 asks for three minutes from each student.
+- The order of speakers is drawn by lot in week 13. Talks in week 14 and week 15 have the same marking guide.
+- Two markers first mark one trial talk together.
+- With fewer than 29 students, use the free time for more questions.
 
 **Week 15**
 
 | Class | Min | Part | What happens |
 |---|---|---|---|
-| 1 | 10 | Work returned | Paragraph 3 and talk marks, given privately |
-| 1 | 50 | Integrated review case | One invented story in three parts: read, listen, write |
-| 1 | 20 | Repair my own errors | Students use the error log from C12 |
+| 1 | 10 | Work returned | Paragraph 3 and the talk marks of week 14, given privately |
+| 1 | 15 | Integrated review case: listen | Week 15 review talk, five minutes, read once. Complete the notes |
+| 1 | 15 | Integrated review case: read | Week 15 review text, one page, on the same invented story: main idea and three details. Answers on paper |
+| 1 | 20 | Integrated review case: write | A paragraph from the notes and the text |
+| 1 | 20 | Repair my own errors | Students use the error log that they began in week 8 |
 | 1 | 10 | Check and close | Each student lists three points to study |
-| 2 | 45 | Practice paper | Selected questions from the practice final |
-| 2 | 20 | Correct together | Students mark with the guide |
+| 2 | 45 | Practice paper | Selected questions from the practice final, always with the one-page text (questions 1 to 10 and 41) |
+| 2 | 20 | Correct together | Pairs mark with the printed guide |
 | 2 | 10 | Rules of the final | Time plan and blueprint |
 | 2 | 10 | Course evaluation | Without names |
 | 2 | 5 | Close | Link to ENG102 |
@@ -219,7 +262,7 @@ The outline puts the short presentation in week 14. The four points of the `X:` 
 | 11 | C10 | 2 minutes | Choose a topic, make a plan card, speak from it | Planning card. The marking guide is given now |
 | 12 | C11 | 2 minutes | Trial of the opening and one main point | Opening, linking words |
 | 13 | C12 | 3 minutes | Full rehearsal in threes with the peer form | All four points |
-| 14 | – | 3 minutes | **Graded talk** | – |
+| 14 | – | 3 minutes | **Graded talk** (week 15 also, in a large class with one marker) | – |
 
 ### 3.5 Listening ladder (O4): no audio equipment needed
 
@@ -234,10 +277,11 @@ The lecturer reads every talk aloud from a script. No recording, speaker or inte
 | Talk 5A | C5 | 3 min | 330 words | 3 × 110 |
 | Talk 6A | C6, class 1 | 3 min | 330 words | 3 × 110 |
 | Talk 6B | C6, class 2 | **10 min** | about 1,000 words | 9 min of reading (9 × 110 = 990) and 1 min of marked pauses (4 × 15 seconds) |
-| Midterm review talk | Week 8 | 3 min | 330 words | 3 × 110 |
+| Week 8 review talk | Week 8, class 1 | 3 min | 330 words | 3 × 110 |
 | Midterm talk | Midterm | 5 min | 550 words | 5 × 110 |
 | Talk 9A | C9 | 5 min | 550 words | 5 × 110 |
 | Talk 11A | C11 | **10 min** | about 1,000 words | As Talk 6B |
+| Week 15 review talk | Week 15, class 1 | 5 min | 550 words | 5 × 110 |
 | Final talk | Final | **10 min** | about 1,000 words | As Talk 6B |
 
 Rules for scripts:
@@ -246,9 +290,29 @@ Rules for scripts:
 - A ten-minute script has an opening that names the parts, three main points, and a closing summary. Each main point is said twice in different words.
 - Mark the pauses: `[pause 15 seconds]`. Mark the words to stress in **bold**.
 - Write 12 key points for the marking guide of each ten-minute script, and 8 for the five-minute scripts.
-- Put the words of a script in `assignments.md`, part "Talk scripts for the lecturer". Do **not** put a script in the chapter notes. Students would read it before class, and numbered sections become slides.
+- **Place of the scripts.** The scripts of Talks 3A to 11A and of the two review talks stand together at the end of `assignments.md`, in the part "Talk scripts for the lecturer". Each begins with the line "For the reader. Listen first, read later." Do **not** put a script in the chapter notes. Students would read it before class, and numbered sections become slides. The lesson plan names the script and does not print it.
+- `assignments.md` is a public file, so a student can find a practice script. This is acceptable, because no practice talk has marks for right answers. Say in class that reading first takes away the practice. A lecturer who wants a fresh talk changes the names, the numbers and the order of the points.
+- The scripts of the practice midterm and practice final are in their marking guides (section 5.10). The scripts of the real papers and of the real entry test are private (P9).
 - A student who cannot hear well receives the script on paper, one paragraph at a time, or sits near the reader. This follows part 10 of the policy.
 - Teachers with speakers and internet may add listening pages from S3, by link only.
+
+### 3.6 Reading ladder (O1) after the midterm
+
+Reading for the main idea is taught in C2 and practised in every chapter. The final examination has 20 marks for O1, so reading keeps its own class minutes after week 8.
+
+| Week | Chapter | Text | Class minutes | What students do |
+|---|---|---|---|---|
+| 9 | C8 | Text 8C | 15 | Main idea, two details, and one thing that the chart does not show |
+| 10 | C9 | Text 9A | 20 | Main idea, topic sentences, two details, five words from their parts |
+| 11 | C10 | Text 10A | 15 | Main idea of a dialogue, two details, two questions to repair |
+| 12 | C11 | Text 11A, **one page** | 15 | Main idea, three details, cause or coincidence |
+| 13 | C12 | Text 12B | 10 | Main idea, two details, the place of one comma |
+| 15 | – | Week 15 review text, **one page** | 15 | Main idea and three details, as in the final |
+| **Total** | | | **90** | |
+
+The tables, charts and labels of C8 are extra: 15 + 20 + 25 = 60 minutes. The practice paper in week 15 has another one-page text.
+
+At home, students read each of these texts a second time and answer the questions that were not used in class.
 
 ## 4. Chapter plan
 
@@ -262,6 +326,7 @@ Rules for scripts:
 - A timed task (entry test, quiz, listening) is a row with the exact name `Check`. Only then does the slide show the full minutes. The slide title is "Quick check", so the student text must say what it is, for example "Do Quiz 1 alone". Do not start a class with a `Check` row.
 - Every class ends with a row named `Check and close`.
 - The tables below give the minutes. Writers may move 5 minutes between two rows. The sum stays 90.
+- Nobody has to stand, run or cross the room to take part. Each activity with movement (repair line, line on the floor, four corners, stations) also has a seated form: a raised card, or papers that move while people stay. See section 5.14.
 - Self-test: 5 to 8 questions. At least one question is from an earlier chapter.
 - Key terms: about 10 words. The slide shows only 10. The table adds words to the nursing glossary, so write "(grammar)" in the meaning of a language word such as *subject* or *root*.
 - Figures: `source/figures_eng.py`, names `eng01-...` to `eng12-...`. Every figure has a title and a text description. Text in the figure is at least as large as in BIO101.
@@ -284,7 +349,7 @@ Rules for scripts:
 3. *Your entry test and your goals.* What the test shows and what it does not. A self-check in our own words, with a link to the CEFR grid (S19). Goal pattern: skill + how much + by when. Two good goals and two weak goals.
 4. *Dictionaries.* One invented sample entry with labels. Choose the right meaning from three. English–English and two-language dictionaries: when each helps. Limits of translation tools.
 5. *Vocabulary notebook and word cards.* Five parts of an entry: word, word class, sound or stress, meaning in your own language, own sentence. How to use cards: look, say, turn, sort. Review plan: same day, 2 days, 1 week, 1 month. This is a **suggested** plan, because no single best timetable is known (S6). Give 20 ready-made card words first (S8), then show how to make cards.
-6. *Parts of speech.* Eight classes in a table: noun, pronoun, verb, adjective, adverb, preposition, conjunction, article. Test questions for each. Word families: *care, careful, carefully*.
+6. *Parts of speech.* Eight classes in a table: noun, pronoun, verb, adjective, adverb, preposition, conjunction, **determiner**. A determiner stands before a noun and says which one, whose or how many: *a, an, the* (the articles), *my, this, some, two*. An article is one kind of determiner and not a ninth class. Contrast: in *this book*, *this* is a determiner. In *This is my book*, *this* is a pronoun. Some dictionaries use other names, such as "article", "possessive adjective" or "number". A student who shows the entry gets the mark. Test questions for each class. Word families: *care, careful, carefully*.
 
 **Text 1A**, 120 words, A2: "My first week". A student writes about names, rooms, new words and one mistake.
 
@@ -302,11 +367,11 @@ Rules for scripts:
 | 2 | 5 | Speak | 30 seconds each: name, program, one goal. Lecturer listens for entry test part E |
 | 2 | 10 | Check and close | Self-test questions 2 and 4 |
 
-- **Main activity, class 1:** the entry test. **Class 2:** word class sort. Groups place 24 word cards under eight headings and find three words that fit two classes.
+- **Main activity, class 1:** the entry test. **Class 2:** word class sort. Groups place 24 word cards, three for each class, under eight headings and find three words that fit two classes. The determiner cards are *the, my, some*.
 - **Case idea:** Sami understands every lecture in the first language, but in English writes nothing because "I was still translating the first sentence". *Discuss:* What would you tell Sami to do tomorrow?
 - **Figure:** `eng01-wordcard`: both sides of a word card and the five parts of a notebook entry.
-- **Key terms:** noun, verb, adjective, adverb, preposition, conjunction, entry, meaning, goal, stress.
-- **Common errors:** translating word by word; taking the first meaning in the dictionary; writing lists that are never tested; staying silent when lost.
+- **Key terms:** noun, verb, adjective, adverb, preposition, conjunction, determiner, entry, goal, stress.
+- **Common errors:** translating word by word; taking the first meaning in the dictionary; writing lists that are never tested; calling *my* or *this* before a noun an adjective only because it stands before a noun; staying silent when lost.
 - **Self-test focus:** word classes in a new sentence; the right meaning from a sample entry; a phrase for a situation; one weak goal to repair.
 - **Recycled:** nothing yet. Start the course word list here.
 - **Sources:** S2, S3, S5, S6, S7, S8, S18, S19.
@@ -338,9 +403,9 @@ Rules for scripts:
 | 1 | 10 | Read with a purpose | Match six real tasks with a way of reading |
 | 1 | 15 | Preview | One minute with Text 2A closed under the title. Write three guesses |
 | 1 | 20 | Skim for the main idea | Three minutes, then choose the best of four main ideas and say why the others fail |
-| 1 | 25 | Scan for facts | **Main activity:** information race in teams, eight questions |
+| 1 | 25 | Scan for facts | **Main activity:** information race in teams with Text 2A, eight questions |
 | 1 | 10 | Check and close | Self-test question on wrong main ideas |
-| 2 | 35 | Topic sentences and supporting details | Words from C1 again (5 min). Then underline topic sentences and fill in the ladder |
+| 2 | 35 | Topic sentences and supporting details | Words from C1 again (5 min). Then underline topic sentences in Text 2A and fill in the ladder |
 | 2 | 10 | When you meet an unknown word | Five words from Text 2B: skip, guess or check? |
 | 2 | 30 | One-page text ladder | **Main activity** with Text 2B, alone, then in pairs. Fifth item: section 6 |
 | 2 | 5 | Speak | 45 seconds: tell a partner the main idea without looking |
@@ -412,7 +477,7 @@ Rules for scripts:
 
 1. *Past simple: finished time.* *-ed*, spelling, three sounds of *-ed*. *Was/were.* Time words: *yesterday, last night, two days ago, in 2020*.
 2. *Irregular verbs.* Table of 25 in groups by pattern: same form (*put, cut, hurt*), vowel change (*drink, begin, give*), *-t/-ght* (*sleep, feel, bring, think*), others (*go, see, take, fall, tell*). Three columns: base, past, past participle.
-3. *Negatives and questions in the past.* *Did* + base verb. *Did not* + base verb.
+3. *Negatives and questions in the past.* *Did* + base verb. *Did not* + base verb. The verb *be* does not take *did*: *Was she late? She was not late. Were they at home?* Two small tables side by side: *be*, and all other verbs.
 4. *Past simple or present perfect?* Finished time or link with now. *For* and *since*. *Already, yet, ever, never*. Table: "She fell yesterday" and "She has fallen twice this year".
 5. *Put events in order.* *First, then, after that, finally.* Complex sentence with a time word. Comma when the time part comes first.
 6. *Report what happened.* Who, when, where, what, what next. Words of the person inside quotation marks. Facts first, no blame. Reporting what happened to a patient, as the outline says; the swap guide gives "a person at work". Privacy: no real names.
@@ -423,11 +488,11 @@ Rules for scripts:
 |---|---|---|---|
 | 1 | 10 | Opening case | Read and discuss |
 | 1 | 15 | Past simple: finished time | Sort verbs by the sound of *-ed* |
-| 1 | 10 | Check | **Quiz 1** (C1 to C3) |
-| 1 | 25 | Irregular verbs | **Main activity:** verb relay |
-| 1 | 20 | Negatives and questions in the past | Ask five questions about Text 4A |
+| 1 | 15 | Check | **Quiz 1** (C1 to C3): 12 minutes, then answers |
+| 1 | 20 | Irregular verbs | **Main activity:** verb relay |
+| 1 | 20 | Negatives and questions in the past | Read Text 4A. Ask three questions with *did* and two with *was* or *were* |
 | 1 | 10 | Check and close | Self-test questions |
-| 2 | 25 | Past simple or present perfect? | Line on the floor: finished time, or link with now |
+| 2 | 25 | Past simple or present perfect? | Line on the floor, or two cards to raise: finished time, or link with now |
 | 2 | 20 | Put events in order | Make complex sentences with *when, before, after* |
 | 2 | 25 | Report what happened | **Main activity:** event report from six pictures or notes |
 | 2 | 10 | Speak | One minute: retell the event to a partner |
@@ -437,8 +502,8 @@ Rules for scripts:
 - **Case idea:** two people saw the same bicycle accident. One says, "He falls and he is going home." The other says, "He fell at eight, and he has gone home." *Discuss:* Which report helps you to know what to do now? Why?
 - **Figure:** `eng04-timeline`: one time line with a closed point for the past simple and a line that reaches "now" for the present perfect.
 - **Key terms:** past simple, present perfect, irregular verb, past participle, event, report, order, since, ago, quotation.
-- **Common errors:** *did went*; *I have seen him yesterday*; *since three days*; missing *-ed*; changing tense in the middle of a report.
-- **Self-test focus:** ten verbs; four choices of tense; put five events in order; one complex sentence.
+- **Common errors:** *did went*; *did she be late?*; *I have seen him yesterday*; *since three days*; missing *-ed*; changing tense in the middle of a report.
+- **Self-test focus:** ten verbs; one question with *did* and one with *was*; four choices of tense; put five events in order; one complex sentence.
 - **Recycled:** agreement (C3) with *was/were*; topic and details (C2); word cards for verbs (C1).
 - **Sources:** S2, S3, S5, S12, S20 (link only).
 
@@ -446,7 +511,7 @@ Rules for scripts:
 
 **Outcomes**
 
-- 5.1 split a medical term into prefix, root, linking vowel and suffix (O5)
+- 5.1 split a medical term into prefix, root, linking vowel and suffix, and keep or drop the linking vowel by the rule (O5)
 - 5.2 give the meaning of 40 core word parts (O5)
 - 5.3 work out the probable meaning of a new term and check it in a dictionary (O5)
 - 5.4 write the plural of common medical nouns (O5, O2)
@@ -454,38 +519,43 @@ Rules for scripts:
 
 **Sections**
 
-1. *How a medical word is built.* Three blocks and a linking vowel. Read from the end: suffix, then the beginning. Not every term has all three. Parts give a **probable** meaning (S5).
-2. *Prefixes.* Core list of 10, for example *hypo-, hyper-, brady-, tachy-, anti-, endo-*. Pairs with opposite meanings side by side.
-3. *Suffixes.* Core list of 12, for example *-itis, -ology, -gram, -scope, -ectomy, -pathy*.
-4. *Roots for the heart, lungs, blood and digestion.* Core list of 18 in four small tables, for example *cardi/o, pulmon/o, hem/o* or *haem/o, gastr/o*. Say that both spellings exist. Use one spelling in our own text and show the other once.
+1. *How a medical word is built.* Three blocks and a linking vowel, usually *o*. Some books call it the "combining vowel". Read from the end: suffix, then the beginning. Not every term has all three. Parts give a **probable** meaning (S5). The rule for the linking vowel, with one example of each:
+   - **Keep** it before a suffix that starts with a consonant: *cardi/o* + *-logy* = *cardiology*.
+   - **Drop** it before a suffix that starts with a vowel: *gastr/o* + *-itis* = *gastritis*.
+   - **Normally keep** it between two roots, also when the second root starts with a vowel: *gastr/o* + *enter/o* + *-logy* = *gastroenterology*.
+   - A prefix is joined without a linking vowel: *tachy-* + *-pnea* = *tachypnea*.
+   - A few words do not follow the rule, so check the dictionary.
+2. *Prefixes.* Core list of 10: *hypo-, hyper-, brady-, tachy-, pre-, post-, endo-, peri-, anti-, a-/an-*. Pairs with opposite meanings side by side.
+3. *Suffixes.* Core list of 12: *-itis, -logy, -gram, -graphy, -scope, -scopy, -ectomy, -pathy, -emia, -algia, -megaly, -pnea*. Write *-logy* and never the form with *o* in front, because the *o* is the linking vowel of the root. Sort the 12 by first letter: vowel (*-itis, -ectomy, -emia, -algia*) or consonant (the other eight). One spelling is used here, and *-aemia* and *-pnoea* are shown once.
+4. *Roots for the heart, lungs, blood and digestion.* Core list of 18 in four small tables. Heart and vessels, 4: *cardi/o, angi/o, arteri/o, phleb/o*. Lungs and airways, 5: *pulmon/o, pneumon/o, bronch/o, trache/o, laryng/o*. Blood, 4: *hem/o* (also *hemat/o*), *erythr/o, leuk/o, thromb/o*. Digestion, 5: *gastr/o, enter/o, hepat/o, col/o, esophag/o*. Two spellings exist, for example *hem/o* and *haem/o*. Use one spelling in our own text and show the other once.
 5. *Plural forms.* Regular *-s*. Five patterns: *-a → -ae, -us → -i, -um → -a, -is → -es, -on → -a*. One example of each. Warn that a pattern does not fit every word, so check the dictionary.
-6. *Work out a new word.* Five steps: mark the end, mark the beginning, find the root, join the meanings, check. One term where the parts are not enough.
+6. *Work out a new word.* Five steps: mark the end, mark the beginning, find the root, join the meanings, check. One term where the parts are not enough. **Terms for the word clinic, all built from the core list:** *phlebitis, bronchoscopy, hepatomegaly, angiography, laryngoscope, colectomy, gastroenteritis, arteriogram*. In *gastroenteritis* students see both rules: the vowel is kept between the two roots and dropped before *-itis*.
 7. *Say the word.* Syllables and stress. Families where the stress moves: *biology, biological*.
 
-Adapt from Open RN with the credit line in `sources.md` (S1). Start from its word component sections. Nobody has opened those chapters yet (R2). **Total core list: 10 + 12 + 18 = 40.**
+Adapt from Open RN with the credit line in `sources.md` (S1). Start from its word component sections. Nobody has opened those chapters yet (R2). The core list is the designer's choice, so the writer compares it with S1 and with a dictionary before it is printed. **Total core list: 10 + 12 + 18 = 40.**
 
 **Text 5A**, 250 words, B1: "The open day". Visitors walk through four rooms of a health centre and read the signs on the doors. Ten terms from the core list, all explained by the story. **Talk 5A**, 330 words: a guide explains the four rooms.
 
 | Class | Min | Part | What happens |
 |---|---|---|---|
 | 1 | 10 | Opening case | Read and discuss |
-| 1 | 20 | How a medical word is built | Cut six words into blocks |
+| 1 | 20 | How a medical word is built | Cut six words into blocks. Join four pairs of parts: keep the linking vowel, or drop it? |
 | 1 | 20 | Prefixes | Cards in pairs of opposites. Close the book and recall |
 | 1 | 30 | Suffixes | **Main activity:** word builder |
 | 1 | 10 | Check and close | Ten parts from memory |
-| 2 | 25 | Roots for the heart, lungs, blood and digestion | Four corners of the room, four systems |
+| 2 | 25 | Roots for the heart, lungs, blood and digestion | Four corners of the room, or four tables, for four systems |
 | 2 | 15 | Plural forms | Change ten words, check in the dictionary |
 | 2 | 20 | Work out a new word | **Main activity:** unknown word clinic with Text 5A |
 | 2 | 15 | Say the word | Clap syllables. Five words each. Listen to Talk 5A (3 min) and tick the words heard |
-| 2 | 5 | Notebook check | Participation check 1. Fifth item: section 7 |
+| 2 | 5 | Notebook check | Participation check 1: partner counts, lecturer samples (section 5.2). Fifth item: section 7 |
 | 2 | 10 | Check and close | Self-test questions |
 
-- **Main activity, class 1:** groups build real words from blocks, then prove each one in a dictionary. An invented word earns nothing, even if it looks good. **Class 2:** groups receive eight terms that were not taught. They write parts, probable meaning, dictionary meaning, and "same / near / different".
-- **Case idea:** Leo sees three signs in a building: *Cardiology, Hematology, Gastroenterology*. He must take his aunt to the "heart doctor". *Discuss:* Which part of each word helps him? What would you do if none did?
-- **Figure:** `eng05-blocks`: a term shown as coloured blocks (prefix, root, vowel, suffix), with a second term below.
+- **Main activity, class 1:** groups build real words from blocks, then prove each one in a dictionary. An invented word earns nothing, even if it looks good. **Class 2:** groups receive the eight clinic terms of section 6, which were not taught before. The writer does not use them in Text 5A, in Talk 5A or as an example in sections 1 to 5. Groups write parts, probable meaning, dictionary meaning, and "same / near / different".
+- **Case idea:** Leo sees three signs in a building: *Cardiology, Hematology, Gastroenterology*. He must take his aunt to the "heart doctor". (*Hematology* comes from *hemat/o*, the second form of *hem/o*.) *Discuss:* Which part of each word helps him? What would you do if none did?
+- **Figure:** `eng05-blocks`: a term shown as coloured blocks (prefix, root, vowel, suffix). Below it, *cardiology* with the linking vowel kept and *gastritis* with the linking vowel dropped.
 - **Key terms:** prefix, root, suffix, linking vowel, term, plural, syllable, stress, probable, inflammation.
-- **Common errors:** treating the probable meaning as certain; joining parts to make a word that does not exist; mixing *hypo-* and *hyper-*; *-s* on a plural that is already plural.
-- **Self-test focus:** split four terms; choose between *hypo-* and *hyper-*; four plurals; one new term.
+- **Common errors:** treating the probable meaning as certain; joining parts to make a word that does not exist; keeping the linking vowel before a vowel (*gastroitis*); mixing *hypo-* and *hyper-*; *-s* on a plural that is already plural.
+- **Self-test focus:** split four terms; join two pairs of parts, one with the linking vowel and one without; choose between *hypo-* and *hyper-*; four plurals; one new term.
 - **Recycled:** word cards and dictionary steps (C1); context clues (C2). These parts return in C6, C9, Quiz 2, Quiz 3 and Quiz 4.
 - **Sources:** S1, S4, S5, S6, S7, S8.
 
@@ -503,7 +573,7 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 
 1. *Before you listen.* Three questions: topic, what I know, words I may hear. Good place in the room. Date and title on the page.
 2. *Signal words.* Table by job: start, next point, example, contrast, cause, important, end. The speaker's voice and pauses are signals too.
-3. *Short forms for your own notes.* Cut small words. Arrows, numbers, first letters. Own list of 15. Two-line warning: in your own notebook you may use any sign that you understand. In a patient record or a medicine order some signs are unsafe (S15).
+3. *Short forms for your own notes.* Cut small words. Arrows, numbers, first letters. Own list of 15. Two-line warning: in your own notebook you may use any sign that you understand. In a patient record or a medicine order some signs are unsafe (S15). The writer checks the 15 signs against S15 and marks each one that must stay in the notebook.
 4. *The Cornell page.* Three areas: notes, cue questions, summary. The abstract of one later paper names Walter Pauk as its author. Say: "Taking notes helps. Cornell is one clear way to do it." One study found that teaching it helped listening (S10). Another found no advantage over normal notes (S11).
 5. *Listen for the main points.* What to write and what to leave. If you lose the thread: leave a space, listen for the next signal, fill it later.
 6. *Compare and repair.* Three questions for a partner: What do you have that I do not? Where do we disagree? What will we ask?
@@ -515,9 +585,9 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 |---|---|---|---|
 | 1 | 10 | Opening case | Read and discuss |
 | 1 | 10 | Before you listen | Prepare a page for Talk 6A |
-| 1 | 20 | Signal words | Stand up when you hear a signal. Lecturer reads short parts |
+| 1 | 20 | Signal words | Raise a card when you hear a signal. Lecturer reads short parts |
 | 1 | 20 | Short forms for your own notes | Shorten eight sentences. Read a partner's notes back |
-| 1 | 20 | The Cornell page | **Main activity:** lecturer reads Talk 6A (3 min) and builds the notes aloud on the board |
+| 1 | 20 | The Cornell page | **Main activity:** look at the model page, Text 6A (3 min). Then the lecturer reads Talk 6A (3 min) and builds the notes aloud on the board |
 | 1 | 10 | Check and close | Self-test questions |
 | 2 | 10 | Listen for the main points | Set up the page. Predict from the title |
 | 2 | 12 | Check | **Talk 6B**, ten minutes, read once. Two minutes to complete the page |
@@ -544,7 +614,7 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 - 7.2 add at least three supporting sentences with a reason, example or fact (O3)
 - 7.3 find and remove a sentence that breaks unity (O3)
 - 7.4 use at least four linking words with the right meaning (O3, O2)
-- 7.5 write a first draft of 100 to 120 words with a topic sentence, support and conclusion (O3)
+- 7.5 write a first draft of 100 to 120 words with a topic sentence, support and conclusion, and use six error codes to correct it (O3, O2)
 
 **Sections**
 
@@ -555,24 +625,26 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 5. *Linking words.* By job: add, order, example, contrast, result. One is enough for each sentence. Links do not repair a bad order. Table with place in the sentence and comma.
 6. *Conclusion.* Say the point again in new words, or say what follows. No new idea.
 7. *Write your paragraph.* Five steps: think, plan, write, check, copy. Plan box.
+8. *Six error codes.* The lecturer writes a code beside an error, and the student makes the repair. Table with code, meaning, one wrong sentence and its repair: SV subject and verb do not agree (C3); VT wrong verb tense (C4); WO wrong word order (C3); WW wrong word (C1); SP spelling; P punctuation, also two sentences joined only by a comma (C3). Empty error log with four columns: code, my sentence, my repair, how many times. The other two codes come in C12.
 
 **Text 7A**: three model paragraphs of 90 to 110 words each, A2+/B1. One is good, one has poor unity and one has no topic sentence. Topics: walking to class, a shared kitchen, a quiet hour before sleep. The writer avoids health claims that need a source.
 
 | Class | Min | Part | What happens |
 |---|---|---|---|
 | 1 | 10 | Opening case | Read and discuss |
-| 1 | 15 | What a paragraph is | Label model paragraph 1 |
-| 1 | 10 | Check | **Quiz 2** (C1 to C6, most from C5) |
+| 1 | 15 | What a paragraph is | Label model paragraph 1 (Text 7A) |
+| 1 | 15 | Check | **Quiz 2** (C1 to C6, most from C5): 12 minutes, then answers |
 | 1 | 20 | The topic sentence | Choose, repair, write |
-| 1 | 25 | Support | **Main activity:** build a paragraph from strips |
+| 1 | 20 | Support | **Main activity:** build a paragraph from strips |
 | 1 | 10 | Check and close | Self-test questions |
-| 2 | 10 | Unity | Remove one sentence from model paragraph 2 |
+| 2 | 10 | Unity | Remove one sentence from model paragraph 2 (Text 7A) |
 | 2 | 15 | Linking words | Add four links to a text without links |
 | 2 | 5 | Conclusion | Choose the best of three endings |
-| 2 | 10 | Speak | 90 seconds: tell your plan to a partner as a spoken paragraph. Fifth item: section 7 |
+| 2 | 5 | Speak | 90 seconds each: tell your plan to a partner as a spoken paragraph. Fifth item: section 7 |
 | 2 | 30 | Write your paragraph | **Main activity:** plan and draft Paragraph 1 by hand |
 | 2 | 10 | Exchange | A partner answers three questions about ideas and order. Fifth item: section 7 |
-| 2 | 10 | Check and close | Hand in the draft |
+| 2 | 10 | Six error codes | Match six wrong sentences with six codes. Then find one coded error in your own draft |
+| 2 | 5 | Check and close | Hand in the draft |
 
 - **Main activity, class 1:** groups order nine strips. Two strips do not belong. **Class 2:** the draft of Paragraph 1 (section 5.3).
 - **Peer questions:** What is the one point? Which support is strongest? Where did I get lost? Peer comments helped content and organisation in one review (S13).
@@ -580,7 +652,7 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 - **Figure:** `eng07-paragraph`: a paragraph drawn as a building: roof (topic sentence), three walls (support), floor (conclusion), with links as doors.
 - **Key terms:** paragraph, topic sentence, support, unity, linking word, conclusion, draft, plan, example, reason.
 - **Common errors:** each sentence on a new line; topic sentence "I will write about..."; two topics in one paragraph; *and* in every sentence; a new idea in the last line.
-- **Self-test focus:** repair a topic sentence; find the sentence that does not belong; choose four links; put five sentences in order.
+- **Self-test focus:** repair a topic sentence; find the sentence that does not belong; choose four links; put five sentences in order; name the code for two errors.
 - **Recycled:** topic sentence as readers (C2) becomes topic sentence as writers; compound sentences (C3); order words (C4); signal words (C6).
 - **Sources:** S2, S3, S5, S12, S13, S20 and S21 (link only).
 
@@ -589,7 +661,7 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 **Outcomes**
 
 - 8.1 find the title, units and one exact value in a table and a bar chart (O1)
-- 8.2 write five sentences about quantity with *most, half, few, less, fewer* and exact numbers (O2)
+- 8.2 write five sentences about quantity with *most, most of, few, a few, less, fewer* and exact numbers (O2)
 - 8.3 write six instructions with imperatives in a safe order (O2)
 - 8.4 find six pieces of information on an invented label and name one question to ask a health worker (O1)
 - 8.5 write a first draft of 100 to 120 words about one chart (O3, O2)
@@ -598,10 +670,10 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 
 1. *Reading a table.* Title, rows, columns, unit, source, date. Three questions before the numbers.
 2. *Reading a bar chart.* Axes, scale, tallest, shortest, about the same. Does the scale start at zero? Say only what the chart shows.
-3. *Language of quantity.* Countable and uncountable. *Many/much, few/little, fewer/less.* *Most of, half of, about a third of, none of.* *A total of.* Percentages only for reading. ENG102 teaches trends.
+3. *Language of quantity.* Countable and uncountable. *Many/much, few/little, fewer/less.* Three points need their own small table. (a) *Most students* means students in general. *Most of the students* and *most of my friends* mean a known group, so *of* needs *the, my* or *these* after it. (b) After *most of* and *half of*, the verb follows the noun: *most of the water is*, *most of the students are*. (c) *Few* means "not many, fewer than we want". *A few* means "some". *Little* and *a little* work in the same way with uncountable nouns. Also *about a third of, none of* and *a total of*. Percentages only for reading. ENG102 teaches trends.
 4. *Describe a chart.* Four sentence frames: what it shows, the largest, a comparison, what we cannot know from it.
 5. *Instructions and imperatives.* Base verb. *Do not.* Order words. One action in one step. Warning before the step, not after it.
-6. *Reading a medicine label.* Parts of a label: name, what it is for, how to take, warnings, store, use-before date. Words: *tablet, twice a day, with food, keep away from children, do not use after*. If a word is not clear, do not guess: ask a pharmacist, nurse or doctor. S17 is a link for safe use of medicines. It is not a source on reading labels.
+6. *Reading a medicine label.* Six parts on the practice label: name, what it is for, how and when to take it, warnings, how to store it, use-before date. A real label can also show the active ingredient, the strength, the maker, a batch number and the name of the patient. The chapter names these parts in one line, because students will see them. The practice label prints "Strength: left out on this practice label", so nobody learns that a real label has none. For a cleaning product the six parts are: name, use, how to use, warnings, what to do after contact with skin or eyes, how to store. Words: *tablet, twice a day, with food, keep away from children, do not use after*. If a word is not clear, do not guess: ask a pharmacist, nurse or doctor. S17 is a link for safe use of medicines. It is not a source on reading labels.
 7. *Write about a chart.* Model of 100 words. Plan box for Paragraph 2.
 
 **Text 8A**: an invented label, marked "PRACTICE LABEL. NOT A REAL MEDICINE", about 60 words, A2 to B1, with **no strength in mg** and no real product name. **Text 8B**: a label for a floor cleaner, 60 words. **Text 8C**: 150 words, B1, on how one class counted how students travel to class, with a table and a bar chart of the invented numbers.
@@ -610,30 +682,30 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 |---|---|---|---|
 | 1 | 10 | Opening case | Final copy of Paragraph 1 handed in. Read and discuss |
 | 1 | 15 | Reading a table | Eight questions, one with no answer in the table |
-| 1 | 20 | Reading a bar chart | **Main activity:** make the chart from a class survey on the board |
+| 1 | 20 | Reading a bar chart | **Main activity:** make the chart from a class survey on the board. Survey: the time of day when you study best |
 | 1 | 20 | Language of quantity | True or false sentences about the class chart, then correct them |
-| 1 | 15 | Describe a chart | Four sentence frames with Text 8C |
+| 1 | 15 | Describe a chart | Read Text 8C: main idea and two details. Then four sentence frames |
 | 1 | 10 | Check and close | Self-test questions |
 | 2 | 15 | Instructions and imperatives | Put steps in a safe order. Write two warnings |
-| 2 | 25 | Reading a medicine label | **Main activity:** label stations |
+| 2 | 25 | Reading a medicine label | **Main activity:** label stations with Text 8A, Text 8B and a label with a missing warning |
 | 2 | 30 | Write about a chart | Plan and draft Paragraph 2 by hand |
 | 2 | 10 | Speak | 90 seconds: describe one chart to three people. Look at each listener once. Fifth item: section 7 |
-| 2 | 10 | Check and close | Self-test questions |
+| 2 | 10 | Check and close | Self-test questions. Give out the 24 word cards for C9 |
 
-- **Main activity, class 1:** hands-up survey on travel or breakfast time. No question about illness, weight, money or religion. **Class 2:** three stations: Text 8A, Text 8B and one with a missing warning. At each, find six facts and write one question to ask.
+- **Main activity, class 1:** hands-up survey with one question, "When do you study best: early morning, afternoon, evening or late night?" The topic is safe for everybody, and it differs from the travel survey in Text 8C. A student may leave the hand down, and the chart then shows "no answer". No question about illness, weight, food, money or religion. **Class 2:** three stations: Text 8A, Text 8B and one with a missing warning. At each, find six facts and write one question to ask.
 - **Case idea:** a grandfather reads "Take with food" on a box and asks, "Which food? How much?" His grandson says, "It means take it after dinner." *Discuss:* What does the label say? What did the grandson add?
 - **Figure:** `eng08-chart`: a bar chart with its five parts named, and beside it a practice label with its parts named.
 - **Key terms:** table, chart, axis, unit, label, instruction, warning, tablet, quantity, store.
-- **Common errors:** *less students*; *much people*; reading a bar without the unit; giving a reason that the chart does not show; adding words that are not on the label.
+- **Common errors:** *most of students*; *few* for *a few*; *less students*; *much people*; reading a bar without the unit; giving a reason that the chart does not show; adding words that are not on the label.
 - **Self-test focus:** read three values; correct four sentences of quantity; order five steps; two label questions.
-- **Recycled:** scanning (C2); agreement with *most of* (C3); topic sentence (C7); two terms from C5 on the label page.
+- **Recycled:** scanning (C2); agreement (C3), now with *most of*; topic sentence (C7); two terms from C5 on the label page.
 - **Sources:** S3, S5, S15, S17. Real labels differ from country to country. Say this in the chapter.
 
 ### C9. Medical word parts II (week 10)
 
 **Outcomes**
 
-- 9.1 give the meaning of 30 new word parts for nerves, bones, kidneys, hormones and skin (O5)
+- 9.1 give the meaning of 24 new word parts for nerves, bones, kidneys, hormones and skin (O5)
 - 9.2 combine them with parts from C5 to work out new terms (O5)
 - 9.3 expand 12 common abbreviations in a sentence (O5)
 - 9.4 find unsafe short forms and write the full words (O5)
@@ -642,13 +714,13 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 **Sections**
 
 1. *Word parts again.* Recall of the 40 parts of C5, with the book closed. Mixed cards.
-2. *Nerves, bones and skin.* 18 parts in three tables, for example *neur/o, oste/o, arthr/o, derm/o*.
-3. *Kidneys and hormones.* 12 parts in two tables, for example *nephr/o, ren/o, aden/o*, *-uria*. Two roots for one organ: *nephr/o* and *ren/o*.
-4. *Common abbreviations.* 12 that students meet in their books, each with the full words. Some have more than one meaning, so the first use in a text is always written in full.
-5. *Abbreviations to avoid.* Why a short form can harm: it is read as something else. Write **daily**, **every other day** and **units** in full. Put a zero before a decimal point, and no zero after a whole number. Name the two lists (S15, S16), say that they come from the United States, and say that students follow the rules of their own hospital. A few examples in our own words only. The ISMP table is not copied.
+2. *Nerves, bones and skin.* 14 parts in three tables. Nerves, 5: *neur/o, encephal/o, mening/o, myel/o, -plegia*. Bones, joints and muscles, 5: *oste/o, arthr/o, chondr/o, my/o, -malacia*. Skin, 4: *derm/o* (also *dermat/o*), *cutane/o, scler/o, -osis*. Say that *myel/o* can mean the spinal cord or the bone marrow, so the sentence decides.
+3. *Kidneys and hormones.* 10 parts in two tables. Kidneys, 6: *nephr/o, ren/o, cyst/o, ureter/o, -uria, poly-*. Hormones, 4: *aden/o, thyroid/o, glyc/o, -crine*. Two roots for one organ: *nephr/o* and *ren/o*. The linking vowel rule of C5 again: *nephr/o* + *-logy* = *nephrology*, *neur/o* + *-algia* = *neuralgia*. Other parts for these systems go in a "for later" table that is not tested.
+4. *Common abbreviations.* 12 that students meet in their books, each with the full words. Proposed list: BP, HR, RR, BMI, ICU, ECG, CT, MRI, CNS, UTI, ENT, WHO. Before the chapter is written, the writer checks each one against S15 and against the items of S16 that `sources.md` names. An abbreviation that is on a list moves to section 5, and another one takes its place (R6). Some have more than one meaning, so the first use in a text is always written in full.
+5. *Abbreviations to avoid.* Why a short form can harm: it is read as something else. Write **daily**, **every other day** and **units** in full. Numbers, with examples: write **0.5 mg**, not .5 mg, because the point can be missed and the number read as 5. After a whole number write no decimal point and no zero: write **1 mg**, not 1.0 mg, because 1.0 can be read as 10. This is only about a zero after a decimal point. **10 stays 10, and 100 stays 100.** The examples show how to write a number. They are not doses. Name the two lists (S15, S16), say that they come from the United States, and say that students follow the rules of their own hospital. A few examples in our own words only. The ISMP table is not copied.
 6. *Explain it in plain English.* Pattern: "This word means... You see it when...". Short sentence, no second hard word.
 
-**Total new parts: 18 + 12 = 30. With C5: 70.**
+**Total new parts: 14 + 10 = 24. With C5: 64.** Students receive the 24 cards ready-made at the end of C8 and learn the first ten at home before week 10. The list has the same status as the list in C5: compare it with S1 and a dictionary (R2).
 
 **Text 9A**, 280 words, B1: "Five doors on the second floor". A new receptionist learns what each clinic does. **Talk 9A**, 550 words: "How one hospital word travelled into daily language". The writer uses only facts with a source, or an invented story.
 
@@ -656,23 +728,25 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 |---|---|---|---|
 | 1 | 10 | Opening case | Read and discuss |
 | 1 | 10 | Word parts again | 20 parts from memory. Check with cards |
-| 1 | 25 | Nerves, bones and skin | Three expert groups teach each other |
-| 1 | 25 | Kidneys and hormones | **Main activity:** unknown word clinic, eight new terms |
-| 1 | 10 | Exchange Paragraph 2 | Partner answers the three questions of C7. Fifth item: section 3 |
+| 1 | 20 | Nerves, bones and skin | Three expert groups teach each other |
+| 1 | 20 | Kidneys and hormones | **Main activity:** unknown word clinic, eight new terms, four for each group |
+| 1 | 20 | Text 9A | Read alone (5 min). Main idea, topic sentences, two details. Then work out five words from their parts. Fifth item: section 3 |
 | 1 | 10 | Check and close | Self-test questions |
 | 2 | 15 | Common abbreviations | Replace 12 short forms in sentences |
 | 2 | 20 | Abbreviations to avoid | **Main activity:** rewrite an unsafe note |
-| 2 | 15 | Explain it in plain English | One minute each: one word, one listener |
+| 2 | 10 | Explain it in plain English | One minute each: one word, one listener |
 | 2 | 10 | Check | **Talk 9A**, five minutes, read once, and five minutes to complete the notes |
-| 2 | 15 | Compare notes | Repair with a partner. Participation check 3: notebook. Fifth item: section 6 |
-| 2 | 15 | Check and close | Self-test questions. Questions about Paragraph 2 |
+| 2 | 10 | Compare notes | Repair with a partner. Fifth item: section 6 |
+| 2 | 10 | Exchange Paragraph 2 | Partner answers the three questions of C7. The writer checks the draft with the six codes. Fifth item: section 6 |
+| 2 | 15 | Check and close | Self-test questions. Participation check 3: notebooks (section 5.2). Questions about Paragraph 2 |
 
+- **Main activity, class 1:** the C5 clinic with new terms: *neuralgia, arthroscopy, osteomalacia, dermatitis, nephrectomy, cystoscopy, hematuria, hypoglycemia*. All are built from the parts of C5 and C9.
 - **Main activity, class 2:** a practice note about an invented person has five unsafe forms. Groups find them, say how each could be misread, and write the full words. The note names no real medicine and no dose to follow.
 - **Case idea:** two students read the same letters in a note. One thinks of a place in the body, the other of an illness. *Discuss:* What should the writer have done? What should the reader do now?
 - **Figure:** `eng09-body`: an outline of the body with five labels (nerves, bones, skin, kidneys, hormones) and the root for each.
 - **Key terms:** nerve, bone, joint, kidney, gland, hormone, skin, abbreviation, dose, unit.
-- **Common errors:** mixing *neur/o* and *nephr/o*; thinking that all abbreviations have one meaning; explaining a hard word with a harder word; writing note signs in formal work.
-- **Self-test focus:** five new terms; four abbreviations in full; three unsafe forms to rewrite; two parts from C5.
+- **Common errors:** mixing *neur/o* and *nephr/o*; writing 1.0 mg or .5 mg; taking the zero away from 10; thinking that all abbreviations have one meaning; explaining a hard word with a harder word; writing note signs in formal work.
+- **Self-test focus:** five new terms; four abbreviations in full; three unsafe forms to rewrite, one of them a number; two parts from C5.
 - **Recycled:** all C5 parts; short forms (C6); label words (C8).
 - **Sources:** S1, S4, S6, S7, S15, S16.
 
@@ -688,11 +762,11 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 
 **Sections**
 
-1. *Yes or no questions.* *Do, does, did, be, have.* Order: helping verb, subject, main verb. Short answers.
+1. *Yes or no questions.* *Do, does, did, have.* Order: helping verb, subject, main verb. *Be* as a main verb goes before the subject and takes no *do* or *did*: *Is she ready? Were you at home?* Short answers.
 2. *Questions with who, what, when, where, why and how.* Table with place of the subject. *Who called?* and *Who did you call?* *How often, how long, how many.*
-3. *Polite requests.* Direct, polite and very polite. *Would you mind* + *-ing*. Tone of voice. What to say when the answer is no.
+3. *Polite requests.* Direct, polite and very polite. *Would you mind* + *-ing* asks the other person to do something: *Would you mind repeating that?* The word *mind* means "is it a problem for you?" So "No, not at all" means "Yes, I will do it", and "Yes" alone sounds like a refusal. To ask permission for yourself, use *May I* or *Do you mind if I ...?* Tone of voice. What to say when the answer is no.
 4. *Open, closed and follow-up questions.* When each one helps. Avoid two questions in one. Avoid questions that push for an answer.
-5. *Interview a classmate.* Five steps: ask permission, explain the use, ask, check, thank. The partner may refuse any question. Topics: sleep time, walking, water, breakfast, free time. Not allowed: illness, weight, medicines, pregnancy, religion, money.
+5. *Interview a classmate.* Five steps: ask permission, explain the use, ask, check, thank. **A student may decline any personal question, or the whole interview, and does not have to give a reason.** Words for it: "I would rather not answer that." The interviewer says, "That is fine", writes "preferred not to answer" and goes to the next question. A student who does not want to talk about himself or herself answers from a card about an invented person. Nobody loses a mark. Topics: sleep time, walking, drinking water, breaks from the screen, free time. Not allowed: illness, weight, food at home, medicines, pregnancy, religion, money.
 6. *Report the answers.* From "I" to "he, she or they". Agreement of the verb. No name without permission.
 7. *Plan your three-minute talk.* Choose a topic from the list in section 5.4. Plan card: opening, three points, ending, at most 30 words. The marking guide is explained line by line.
 
@@ -702,22 +776,22 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 |---|---|---|---|
 | 1 | 10 | Opening case | Final copy of Paragraph 2 handed in. Read and discuss |
 | 1 | 15 | Yes or no questions | Turn ten statements into questions |
-| 1 | 10 | Check | **Quiz 3** (C5, C8 and C9) |
-| 1 | 25 | Questions with who, what, when, where, why and how | **Main activity:** answer first |
+| 1 | 15 | Check | **Quiz 3** (C5, C8 and C9): 12 minutes, then answers |
+| 1 | 20 | Questions with who, what, when, where, why and how | **Main activity:** answer first |
 | 1 | 20 | Polite requests | Six situations in pairs. Change the tone |
 | 1 | 10 | Check and close | Self-test questions |
-| 2 | 10 | Open, closed and follow-up questions | Repair two questions in Text 10A |
+| 2 | 15 | Open, closed and follow-up questions | Read Text 10A: main idea and two details. Then repair two questions in it |
 | 2 | 30 | Interview a classmate | **Main activity**, participation check 4: interview record |
 | 2 | 15 | Report the answers | Six sentences, no name |
-| 2 | 25 | Plan your three-minute talk | Topic, plan card, then two minutes in pairs |
+| 2 | 20 | Plan your three-minute talk | Topic, plan card, then two minutes in pairs |
 | 2 | 10 | Check and close | Lecturer checks each topic |
 
 - **Main activity, class 1:** "answer first". The lecturer gives an answer ("At six in the morning"). Groups write three questions that fit it. **Class 2:** ten minutes for each interview and ten for writing the record.
 - **Case idea:** a volunteer asks an old man, "You don't smoke and you sleep well, right?" He says, "Yes." *Discuss:* What do we know now? How would you ask?
-- **Figure:** `eng10-questions`: four steps of word order in a question (question word, helping verb, subject, main verb), with three examples.
+- **Figure:** `eng10-questions`: four steps of word order in a question (question word, helping verb, subject, main verb), with three examples, and one example with *be*, which has no helping verb.
 - **Key terms:** question word, helping verb, request, polite, open question, closed question, follow-up, interview, permission, privacy.
-- **Common errors:** *Where you live?*; *Did you went?*; *How long time?*; two questions in one; writing a classmate's private story without permission.
-- **Self-test focus:** repair five questions; make two requests polite; open or closed; report two answers.
+- **Common errors:** *Where you live?*; *Did you went?*; *How long time?*; *Did you be at home?*; "Yes" to *Would you mind ...?* when the meaning is "I will do it"; two questions in one; writing a classmate's private story without permission.
+- **Self-test focus:** repair five questions; make two requests polite; open or closed; report two answers; choose the kind reply to "I would rather not answer that".
 - **Recycled:** *did* + base verb (C4); agreement (C3); quantity (C8); paragraph plan (C7) for the talk card.
 - **Sources:** S3, S5, S14, S17 (link only).
 
@@ -739,7 +813,7 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 4. *Complex sentences.* Main part and dependent part. Comma when the dependent part comes first. The part with *because* cannot stand alone. *Although* and *but* are not used together.
 5. *A paragraph of cause and effect.* Two shapes: one cause with several effects, or several causes with one effect. Plan box and model of 130 words.
 
-**Text 11A**, 320 words, B1: "Why the bus was full at eight". An invented small study by students, with one real cause, one coincidence and one table. **Talk 11A**, about 1,000 words, ten minutes: "Why do we feel tired in the afternoon?" Its health facts need sources (R3). If no source is ready, use the topic "Why did fewer people use the stairs?", an invented story.
+**Text 11A**, 350 words, one page, B1: "Why the bus was full at eight". An invented small study by students, with one real cause, one coincidence and one table. **Talk 11A**, about 1,000 words, ten minutes: "Why do we feel tired in the afternoon?" Its health facts need sources (R3). If no source is ready, use the topic "Why did fewer people use the stairs?", an invented story.
 
 | Class | Min | Part | What happens |
 |---|---|---|---|
@@ -749,10 +823,11 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 | 1 | 13 | Compare notes | Pairs, then the 12 key points. Fifth item: section 1 |
 | 1 | 20 | Words for cause and result | Join eight pairs in two ways |
 | 1 | 10 | Check and close | Self-test questions |
-| 2 | 15 | Cause, or only together? | Five short stories: cause, coincidence, or not enough information |
+| 2 | 10 | Cause, or only together? | The three questions with three short stories: cause, coincidence, or not enough information. Two more stories are for home |
+| 2 | 15 | Text 11A | Read alone (5 min). Main idea and three details. Then mark one cause and one coincidence in the text. Fifth item: section 3 |
 | 2 | 15 | Complex sentences | Turn six pairs into complex sentences. Change the order |
-| 2 | 40 | A paragraph of cause and effect | **Main activity:** plan and draft Paragraph 3 by hand |
-| 2 | 10 | Speak | Two-minute trial of the talk: opening and one main point. Fifth item: section 5 |
+| 2 | 35 | A paragraph of cause and effect | **Main activity:** plan and draft Paragraph 3 by hand |
+| 2 | 5 | Speak | Two-minute trial of the talk in pairs: opening and one main point. Fifth item: section 5 |
 | 2 | 10 | Check and close | Self-test questions. Students keep the draft for C12 |
 
 - **Main activity, class 1:** groups compare two walking routes from a table: length, time, shade, steps. They write six sentences and delete any that is not fair. **Class 2:** the draft of Paragraph 3.
@@ -779,7 +854,7 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 1. *Punctuation.* Table of five marks with one main rule each. Capitals. Apostrophe for owning and for short forms. No contractions in formal work.
 2. *Whole sentences.* Fragment, run-on, comma only. Three repairs: full stop, joining word, dependent part. Read aloud and listen for the stop.
 3. *Spelling.* Five habits: look, cover, write, check; word parts help (C5); own list of 15; British and American forms both exist, so choose one; the spelling tool does not see *form* for *from*.
-4. *Your own error log.* Codes: SV agreement, VT verb tense, WO word order, WW wrong word, P punctuation, SP spelling, ART article, FR fragment. Count codes in Paragraphs 1 and 2. Choose three. **Your first language can shape your errors.** Compare one sentence in both languages: order, articles, tense, plural. Students do the comparison. The chapter names no language and no people.
+4. *Your own error log.* The six codes of C7 again: SV agreement, VT verb tense, WO word order, WW wrong word, SP spelling, P punctuation. Two new codes: ART article (*a, an, the*, or none) and FR not a whole sentence, or two sentences run together. The total is eight. Count the codes in three marked pieces: the draft and the final copy of Paragraph 1, and the final copy of Paragraph 2. Each piece has codes for up to three kinds of error, so three frequent kinds can appear. Choose the three with the highest count. A student with fewer than three kinds in the log adds a kind that he or she finds in the Paragraph 3 draft. **Your first language can shape your errors.** Compare one sentence in both languages: order, articles, tense, plural. Students do the comparison. The chapter names no language and no people.
 5. *Edit in three passes.* Ideas and order first, sentences second, words last. A break between writing and editing. What a peer may say and may not do.
 6. *Rehearse your talk.* The four points of the outline: planning, opening, pronunciation, eye contact. Peer form with two strengths and one next step. What to do when you forget a word.
 
@@ -788,18 +863,18 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 | Class | Min | Part | What happens |
 |---|---|---|---|
 | 1 | 10 | Opening case | Read and discuss |
-| 1 | 20 | Punctuation | Put marks into a text that has none |
-| 1 | 25 | Whole sentences | **Main activity:** sentence hospital |
+| 1 | 25 | Punctuation | Read Text 12B: main idea, two details, and the place of the comma (10 min). Then put marks into a text that has none |
+| 1 | 20 | Whole sentences | **Main activity:** sentence hospital |
 | 1 | 10 | Spelling | Test a partner on own words |
-| 1 | 15 | Your own error log | Count codes in Paragraphs 1 and 2. Compare one sentence in two languages |
+| 1 | 15 | Your own error log | Count codes in the three marked pieces of Paragraphs 1 and 2. Compare one sentence in two languages |
 | 1 | 10 | Check and close | Name my three errors |
-| 2 | 35 | Edit in three passes | **Main activity:** Text 12A together (10 min), then the student's own Paragraph 3 draft |
+| 2 | 35 | Edit in three passes | **Main activity:** Text 12A together (10 min), then the student's own Paragraph 3 draft with all eight codes |
 | 2 | 10 | Rehearse your talk | Lecturer shows a weak opening and a good opening |
 | 2 | 30 | Full rehearsal in threes | Participation check 5: peer form. Fifth item: section 6 |
 | 2 | 15 | Check and close | Self-test questions. Final questions on Paragraph 3 and the talk |
 
 - **Main activity, class 1:** "sentence hospital". Each sick sentence gets a name for its problem and one repair. **Class 2:** three passes on the student's own draft. Time in a group of three: 3 × (3 minutes talk + 5 minutes form and feedback) = 24 minutes, and 6 minutes to begin and end.
-- **Case idea:** a message on a door says, "No food please wait for the nurse". Some visitors eat. Some wait outside. *Discuss:* Where can you put a full stop? What changes?
+- **Case idea:** a paper on the front door of a clinic says, "No entry today use the side door". The next morning one visitor pulls at the front door, and another walks to the side door. *Discuss:* Where can you put the full stop? What does each version tell people to do tomorrow? (*No entry today. Use the side door.* The front door is closed for one day. *No entry. Today use the side door.* The front door is always closed, and the side door is for today only.)
 - **Figure:** `eng12-passes`: three sieves, one under another: ideas, sentences, words.
 - **Key terms:** edit, punctuation, comma, apostrophe, fragment, run-on, error log, article, rehearsal, feedback.
 - **Common errors:** editing spelling first; editing at once after writing; correcting another student's text for them; learning the talk word by word.
@@ -809,24 +884,34 @@ Adapt from Open RN with the credit line in `sources.md` (S1). Start from its wor
 
 ### 4.13 Text list and level
 
-| Text | Words | Level |
-|---|---|---|
-| 1A | 120 | A2 |
-| 2A, 2B | 300, 350 | A2+, A2+/B1 |
-| 3A | 200 | A2+ |
-| 4A | 250 | A2+ |
-| 5A | 250 | B1 |
-| 6A | 150 | A2+ |
-| 7A | 3 × 90 to 110 | A2+/B1 |
-| 8A, 8B, 8C | 60, 60, 150 | A2 to B1 |
-| 9A | 280 | B1 |
-| 10A | 250 | B1 |
-| 11A | 320 | B1 |
-| 12A, 12B | 120, 150 | A2+, B1 |
-| Midterm text | 250 | A2+/B1 |
-| Final text | 350 to 400 | B1 |
+| Text | Words | Level | Where it is used |
+|---|---|---|---|
+| Entry test text | 150 | A2+ | Week 1, class 1, entry test part A |
+| 1A | 120 | A2 | C1, class 2: notebook and word class sort |
+| 2A | 300 | A2+ | C2, class 1: preview, skim, scan. Class 2: topic sentences |
+| 2B | 350 | A2+/B1 | C2, class 2: unknown words and text ladder |
+| 3A | 200 | A2+ | C3, class 2: usual or today |
+| 4A | 250 | A2+ | C4, class 1: questions in the past |
+| 5A | 250 | B1 | C5, class 2: word clinic |
+| 6A | 150 | A2+ | C6, class 1: model page of notes |
+| 7A | 3 × 90 to 110 | A2+/B1 | C7, both classes: model paragraphs |
+| 8A, 8B | 60, 60 | A2 to B1 | C8, class 2: label stations |
+| 8C | 150 | B1 | C8, class 1: describe a chart |
+| Week 8 review text | 250 | A2+/B1 | Week 8, class 1: reading round |
+| 9A | 280 | B1 | C9, class 1: reading row |
+| 10A | 250 | B1 | C10, class 2: main idea and question repair |
+| 11A | 350 | B1 | C11, class 2: reading row |
+| 12A | 120 | A2+ | C12, class 2: editing together |
+| 12B | 150 | B1 | C12, class 1: punctuation |
+| Week 15 review text | 350 | B1 | Week 15, class 1: integrated review case |
+| Midterm text | 250 | A2+/B1 | Midterm |
+| Final text | 350 to 400 | B1 | Final |
 
-In this course "one page" means 350 to 400 words. This is our choice. The CEFR gives no number (S5). The levels are the designer's targets. A teacher of English must judge the finished texts.
+In this course "one page" means 350 to 400 words. This is our choice. The CEFR gives no number (S5). Three practice texts have this length: 2B, 11A and the week 15 review text. The other texts are shorter, because the class minutes also hold other skills.
+
+**Short route.** A student who needs a shorter text does not get a second text, because nobody has time to write two versions. In Texts 2A, 2B, 4A and 5A the writer marks a short route of about half the words. It includes the first paragraph, each topic sentence and the end. It must be enough for the main idea question. The student reads the short route first and the rest when there is time. From week 8, everybody reads the full text, because the examinations have no short route.
+
+ The levels are the designer's targets. A teacher of English must judge the finished texts.
 
 ## 5. Assessment plan
 
@@ -837,7 +922,7 @@ It is our own test. No question comes from S18 or another test. S18 may be used 
 | Part | Content | Marks | Minutes |
 |---|---|---|---|
 | A. Reading | Text of 150 words, 10 short questions: 4 easy facts, 3 details, 2 main idea, 1 guess | 10 | 12 |
-| B. Language | 10 items: word class, agreement, tense, word order | 10 | 10 |
+| B. Language | 10 items: word class (noun, verb or adjective only), agreement, tense, word order | 10 | 10 |
 | C. Listening | Entry talk of 2 minutes, read twice. Five facts, 2 marks each | 10 | 8 |
 | D. Writing | 60 to 80 words: "My day and my plan for this year" | 10 | 15 |
 | **Total** | | **40** | **45** |
@@ -849,7 +934,7 @@ Part D has four lines: answers the task 3, sentences 3, words 2, can be read 2.
 
 | Total | Group | Support in the same course |
 |---|---|---|
-| 0 to 15 | First steps | Words before the lesson; shorter text with the same questions on the main idea; sentence frames; weekly support class if the university has one |
+| 0 to 15 | First steps | Words before the lesson; the short route through the same text (section 4.13), with the same main idea question; sentence frames; weekly support class if the university has one |
 | 16 to 28 | Main group | The chapter as written |
 | 29 to 40 | Going further | Extra text; writes without frames; helps in pair work, but not as an unpaid teacher |
 
@@ -866,11 +951,38 @@ Part D has four lines: answers the task 3, sentences 3, words 2, can be read 2.
 | Quiz | Week | Class | Covers | Raw marks |
 |---|---|---|---|---|
 | 1 | 4 | 1 | Words of C1 to C3 | 20 |
-| 2 | 7 | 1 | C1 to C6. At least 12 marks from C5 | 20 |
-| 3 | 11 | 1 | C8 and C9. At least 6 marks from C5 | 20 |
-| 4 | 14 | 2 | C8 to C12. At least 4 marks from C5 | 20 |
+| 2 | 7 | 1 | C1 to C6. 14 marks from C5 | 20 |
+| 3 | 11 | 1 | C8 and C9, with 6 marks from C5 | 20 |
+| 4 | 14 | 2 | C8 to C12, with 4 marks from C5 | 20 |
 
-Each quiz takes 10 minutes and has 20 short items of one mark: 8 matching, 6 write the word or part from memory, 6 complete a sentence. Small spelling errors are accepted in Quizzes 1 and 2 if the word can be recognised. In Quizzes 3 and 4 the spelling of core word parts counts. Old words come back in every quiz because spaced recall helps (S6). Answers are given in the same class.
+**What the items test.** Only some items test medical word parts, so the marks are counted under three outcomes.
+
+| Quiz | Word parts, medical terms, abbreviations (O5) | General words of the texts (O1) | Verb forms, linking, question and quantity words (O2) | Raw marks |
+|---|---|---|---|---|
+| 1 | 0 | 14 | 6 | 20 |
+| 2 | 14 | 3 | 3 | 20 |
+| 3 | 16 | 4 | 0 | 20 |
+| 4 | 10 | 3 | 7 | 20 |
+| **Total** | **40** | **24** | **16** | **80** |
+| **Course marks (÷ 8)** | **5.0** | **3.0** | **2.0** | **10.0** |
+
+The O5 items of Quiz 3 are 10 from C9 and 6 from C5. Those of Quiz 4 are 6 from C9 and 4 from C5.
+
+**Items.** Each quiz has 20 short items of one mark: 8 matching, 6 write the word or part from memory, 6 complete a sentence.
+
+**Time.** The row in the lesson plan is 15 minutes: 12 minutes to write (36 seconds for each item) and 3 minutes to give out the paper and show the answers. A student with an adjustment starts first or finishes in the break (section 5.14).
+
+**Spelling.** An item is right or wrong. There are no half marks.
+
+| Case | Quizzes 1 and 2 | Quizzes 3 and 4 |
+|---|---|---|
+| A general word with one or two wrong letters that can still be recognised | Accept | Accept |
+| A core word part with one or two wrong letters that can still be recognised | Accept, and show the right spelling | Do not accept |
+| A spelling that makes another word or part, for example *hypo-* for *hyper-* | Do not accept | Do not accept |
+| British or American spelling | Accept both | Accept both |
+| A part without its hyphen or its linking vowel | Accept | Accept |
+
+Students hear this rule before Quiz 1. Old words come back in every quiz because spaced recall helps (S6). Answers are given in the same class.
 
 **Quizzes** = total raw ÷ 80 × 10. Example: 16 + 14 + 15 + 17 = 62. 62 ÷ 80 × 10 = 7.75, written as **7.8**.
 
@@ -884,6 +996,10 @@ Each quiz takes 10 minutes and has 20 short items of one mark: 8 matching, 6 wri
 | 4 | 11 | Interview record, with permission noted |
 | 5 | 13 | Peer form for one rehearsal: two strengths and one next step |
 
+**How to check notebooks in a few minutes.** Partners exchange notebooks, count the entries and write the number and their initials on the last page. During the self-test the lecturer goes round and looks at three entries in each notebook, opened by chance: do they have all five parts? If there are more than 30 students, the lecturer keeps the notebooks after class and returns them in the next class. Word cards in a box count like a notebook. "Proof of self-testing" in Check 3 means a tick and a date beside at least 20 entries. The meaning in the student's own language is private work and is not corrected. The lecturer does not read other pages.
+
+Check 4 is complete when each question has an answer or the words "preferred not to answer". A student who works with the card of an invented person gets the same mark.
+
 A student who was absent for an accepted reason does the task later. Shy students, and students who speak softly, lose nothing.
 
 ### 5.3 Three paragraphs: 15 course marks
@@ -893,7 +1009,7 @@ A student who was absent for an accepted reason does the task later. Shy student
 | Topic | A routine that helps me or my family to live well | What one table or chart shows | Causes or effects of one daily problem |
 | Length | 100 to 120 words | 100 to 120 words | 120 to 140 words |
 | Set, and drafted by hand in class | Week 7, class 2 | Week 9, class 2 | Week 12, class 2 |
-| Comments on the draft | Lecturer, week 8, class 1 | Partner, week 10, class 1 | Student and partner, week 13, class 2 |
+| Comments on the draft | Lecturer with codes, week 8, class 1 | Partner on ideas, and the student with the six codes, week 10, class 2 | Student and partner with the eight codes, week 13, class 2 |
 | Final copy due | Week 9, class 1 | Week 11, class 1 | Week 14, class 1 |
 | Returned with mark | Week 10, class 1 | Week 12, class 1 | Week 15, class 1 |
 | Raw marks | 20 | 20 | 20 |
@@ -904,42 +1020,54 @@ The mark for one paragraph comes back before the next final copy is due. The lon
 
 | Line | Full marks | Half marks | Low marks | Outcome |
 |---|---|---|---|---|
-| Task and content (4) | Answers the task; true and clear support; right length | Partly answers, or support is thin | Another topic, or almost no support | O3 |
-| Organisation (7) | Clear topic sentence; at least three supports in good order; unity; links; conclusion | One or two of these are weak | Reads as a list, or has several topics | O3 |
-| Sentences and words (6) | Simple and compound sentences, and in Paragraph 3 also complex sentences. Small errors do not hide the meaning | Errors are frequent, but the reader understands | The reader often cannot understand | O2 |
-| Drafting and editing (3) | Draft attached; clear changes after comments; error codes used | Draft attached; few changes | No draft, or no change | O3 |
+| Task and content (4) | **4:** answers the task; true and clear support; right length | **2–3:** partly answers, or support is thin | **0–1:** another topic, or almost no support | O3 |
+| Organisation (7) | **6–7:** clear topic sentence; at least three supports in good order; unity; links; conclusion | **3–5:** one or two of these are weak | **0–2:** reads as a list, or has several topics | O3 |
+| Sentences and words (6) | **5–6:** simple and compound sentences, and in Paragraph 3 also complex sentences. Small errors do not hide the meaning | **3–4:** errors are frequent, but the reader understands | **0–2:** the reader often cannot understand | O2 |
+| Drafting and editing (3) | **3:** draft attached; clear changes after comments; coded errors repaired | **1–2:** draft attached; few changes | **0:** no draft, or no change | O3 |
+
+Inside a band, give the higher mark when every point of the band is there. "Coded errors" means: in Paragraph 1, the errors that the lecturer marked in week 8. In Paragraphs 2 and 3, the errors that the student marked in the draft with the codes. The six codes are taught in C7 before the first draft goes to the lecturer, and all eight are known in C12 before Paragraph 3 is due. No mark depends on a code that was not taught.
 
 "Correct" in O2 means: the taught pattern is right most of the time, and the errors do not hide the meaning (S5). **Paragraphs** = total raw ÷ 60 × 15, which is raw ÷ 4. Example: 12 + 14 + 16 = 42. 42 ÷ 4 = **10.5**.
 
 **Feedback**
 
-- First one comment on ideas and one on order. Then codes for at most two kinds of error. S13 supports both kinds of comment together. S12 found similar results for direct correction and for hints.
+- First one comment on ideas and one on order. Then codes for at most three kinds of error, the most frequent ones in that text. Mark every case of these kinds, so that the student can count them. Use only the six codes of C7 on Paragraphs 1 and 2, and all eight on Paragraph 3.
+- Three marked pieces (Paragraph 1 draft and final copy, Paragraph 2 final copy) give each student enough codes to find three frequent errors in C12.
+- S13 supports both kinds of comment together. S12 found similar results for direct correction and for hints.
 - The student corrects. The lecturer does not rewrite the text.
 - One redraft after the mark is allowed for a paragraph below 10 of 20. The highest mark after the redraft is 10. This is a course rule for the lecturer to announce in week 1. It is not in the policy.
 - Late work follows the policy: 5% of the task marks for each day, which is 1 raw mark of 20.
 - Work for the lecturer: 30 students × 3 paragraphs = 90 final texts, and 30 drafts in week 8.
 
+**A student who was absent on the draft day**
+
+- The student writes the draft by hand, with the same topic and the same 30 to 35 minutes, in the lecturer's office hour or in a supervised room, within one week. This works for every reason. The drafting line can then have full marks.
+- If the lecturer cannot give comments before the final copy is due, the date for this student moves by one week. This is an agreed extension, so no marks are lost (policy, part 5).
+- A student who missed the comments (week 8, 10 or 13) gets them in writing, or asks a partner the three questions of C7 before the next class.
+- If a final copy arrives without any draft, the drafting line gets 0. The student first talks with the lecturer about the text for a few minutes, so that both know it is the student's own work.
+
 ### 5.4 Three-minute talk: 10 course marks
 
 Topic: a familiar health topic for a general listener. Examples: my sleep before examinations; walking to class; a healthy breakfast that costs little; how my family stores water; a break from the screen; noise where I live; one safety rule at home. No diagnosis, no medicine advice, no private story about another person.
 
-| Line | Marks | Full marks | Half marks |
-|---|---|---|---|
-| Content and organisation | 6 | Opening says the topic; three clear points; ending | Points are there, but the order is hard to follow |
-| Clear speech | 5 | Easy to hear and follow; key words have the right stress | The listener sometimes has to guess |
-| Language | 4 | Taught patterns mostly right; linking words | Errors sometimes hide the meaning |
-| Contact with listeners | 3 | Looks at listeners; speaks from a card | Reads several parts |
-| Time and preparation | 2 | 2:30 to 3:30 minutes; plan card of 30 words or fewer | Between 2:00 and 2:29, or between 3:31 and 4:00, or a card that is too full |
-| **Total** | **20** | | |
+| Line | Marks | Full marks | Half marks | Low marks |
+|---|---|---|---|---|
+| Content and organisation | 6 | **5–6:** opening says the topic; three clear points; ending | **3–4:** points are there, but the order is hard to follow | **0–2:** one point or none; no opening |
+| Clear speech | 5 | **4–5:** easy to hear and follow; key words have the right stress | **2–3:** the listener sometimes has to guess | **0–1:** the listener understands only single words |
+| Language | 4 | **3–4:** taught patterns mostly right; linking words | **2:** errors sometimes hide the meaning | **0–1:** errors often hide the meaning |
+| Contact with listeners | 3 | **3:** turns to the listeners; speaks from a card | **2:** reads several parts | **0–1:** reads the full text |
+| Time and preparation | 2 | **2:** 2:30 to 3:30 minutes with an ending; plan card of 30 words or fewer | **1:** between 2:00 and 2:29, or stopped at 3:30 before the ending, or a card that is too full | **0:** under 2:00 minutes, or no card |
+| **Total** | **20** | | | |
 
 - **Talk** = raw ÷ 20 × 10. Example: 15 of 20 gives **7.5**.
+- The lecturer shows a card at 3:00 and stops the talk at 3:30 (section 3.3). One question follows. It has no marks.
 - An accent is not an error. The question is whether listeners can follow.
 - Fluent reading of a full text gets at most 1 mark for contact and 1 for time and preparation.
 - Peer feedback is for learning and carries no marks.
 - Planning size: about 100 words a minute gives about 300 words. This is an assumption, as in section 3.5.
-- A student who has a disability, a stutter or severe fear may speak to the lecturer and two students, sit down, have extra time, or use another form agreed in the first two weeks. This follows part 10 of the policy.
+- A student who has a disability, a stutter or severe fear may speak to the lecturer and two students, sit down, have extra time, or use another form agreed in the first two weeks. This follows part 10 of the policy. More adjustments are in section 5.14.
 - No student is filmed or recorded without agreement.
-- A student who is absent for an accepted reason gives the talk in week 15 or at another agreed time.
+- A student who is absent for an accepted reason gives the talk in a talk place in week 15 (section 3.3) or at another agreed time.
 
 ### 5.5 Course total
 
@@ -989,11 +1117,11 @@ Levels of the multiple-choice questions in the `.txt` file: A 6 R; B 2 R; C 4 R;
 | Question | Task | Marks |
 |---|---|---|
 | 1–6 | Text of 250 words: main idea, topic sentence, three details, one word in context | 6 |
-| 7–16 | Word classes, agreement, tenses, word parts | 10 |
+| 7–16 | Word classes (the eight of C1, with determiners), agreement, tenses, word parts | 10 |
 | 17 | Write four sentences from notes: one present simple, one past simple, one compound, one complex with a time word | 4 |
-| 18 | Four terms that were not taught, made of taught parts: split and give the probable meaning. One mark each | 4 |
+| 18 | Four terms that were not taught, made of taught parts: split and give the probable meaning. One mark each: half for the split, half for the meaning | 4 |
 | 19 | Five-minute talk, read once. Six key points (6), and a summary of two sentences (2). The guide lists 8 key points, and any six are accepted | 8 |
-| 20 | Case: eight facts about an invented person's week. (a) Name one fact that does not belong and say why, 2 marks (N 2). (b) Write an organised paragraph of 70 to 90 words with the other facts, 6 marks (A 2, N 4) | 8 |
+| 20 | Case: eight facts about an invented person's week. (a) Name one fact that does not belong and say why, 2 marks (N 2). (b) Write an organised paragraph of 70 to 90 words with the other facts, 6 marks (A 2 for language, N 4 for organisation) | 8 |
 
 Time: instructions 5, reading 15, other multiple choice 12, question 17 8, question 18 7, talk and notes 13, paragraph 20, check 10. Total 90.
 
@@ -1034,12 +1162,14 @@ Levels of the multiple-choice questions: A 10 R; B 4 R; C 10 R; D 6 R and 4 A; F
 | 47 | A paragraph with errors. Repair three (A 3). For three marked places, choose the better version and say why (N 3) | 6 |
 | 48 | Case, below | 20 |
 
-**Question 48**, an invented place with a small table and six facts, for example why a clinic or office has long queues on one day:
+**Question 48**, an invented place with a small table and six facts, for example why an office has a long queue on one day of the week. The writer builds the six facts in this way: two facts support one of three suggested causes, one fact speaks against each of the other two causes, and two facts give effects of the queue (2 + 2 + 2 = 6). So the paper has exactly one best answer to (b), and enough material for (c).
 
 - (a) Write two sentences that compare numbers in the table. (3 marks: A 3)
-- (b) Three causes are suggested. Decide which one the facts support, and explain why the other two are not supported. (4 marks: N 4)
-- (c) Write an organised paragraph of 120 to 150 words that explains the causes and effects. (10 marks: A 4 for sentences and words; N 6 for topic sentence, support, unity, links and conclusion)
-- (d) A visitor writes, "The queue is long because the workers are lazy." Say if the facts support this, and write a fair sentence in its place. (3 marks: A 1, N 2)
+- (b) Three possible causes are given. Choose the one cause that the facts support. For each of the other two, name the fact that speaks against it. (4 marks: N 4)
+- (c) Write an organised paragraph of 120 to 150 words. Explain the cause that you chose in (b) and two effects of the long queue. (10 marks: A 4 for sentences and words; N 6 for topic sentence, support, unity, links and conclusion)
+- (d) A visitor writes, "The queue is long because the workers are lazy." Do the facts support this sentence? Give one reason. Then write a fair sentence that says only what the facts show. (3 marks: A 1, N 2)
+
+A wrong choice in (b) is punished only in (b). In (c) the paragraph is marked for its organisation and language.
 
 Time: instructions 5, text and question 41 30, other multiple choice 25, question 42 8, questions 43 and 44 14, question 45 8, talk and notes 20, question 47 10, question 48 45, check 15. Total 180.
 
@@ -1070,10 +1200,12 @@ Both JSON blocks above were run through the function `paper` of `source/build.py
 
 ### 5.11 Marking
 
+- Question 48 (a): right numbers 2, correct comparing form 1 (A 3). (b): the supported cause 2, one fact against each other cause 1 + 1 (N 4). (d): "no" with a reason 2 (N 2), a fair sentence 1 (A 1).
 - Mark question 48 (c) with a short form of the paragraph guide: topic sentence 1, support 2, unity 1, links and conclusion 2 (N 6); sentences 2, words and spelling 2 (A 4).
 - For midterm question 20 (b): topic sentence 1, support in order 2, unity and conclusion 1 (N 4); sentences 1, words and links 1 (A 2).
 - Notes: accept any language, short form or drawing in the notes if the point is clear. Write the summary in English. Students whose notes are not in English are not punished. In one study, notes in English went with better scores (S10), so we encourage English.
-- Word parts: accept any answer with the right meaning in simple words.
+- Word parts: accept any answer with the right meaning in simple words. In a split, the linking vowel may stand with the root or alone. For a term where it is dropped, accept *gastr + itis* and *gastr/o + -itis*.
+- Word classes: accept "article" for *a, an, the*, and "determiner" for these and for *my, this, some, two* before a noun.
 - A second person marks a sample, as in part 11 of the policy. For paragraphs and talks, the markers first mark three pieces together.
 
 ### 5.12 Honest work and artificial intelligence
@@ -1087,8 +1219,8 @@ These rules follow parts 5 and 13 of the policy. Students receive them in week 1
 | Use a dictionary and a spelling tool on the final copy | Copy from a website, a book or a friend | Hand in the draft with the final copy |
 | Ask a friend, "Where did you get lost?" | Ask a friend to correct everything | Ask the lecturer when you are not sure |
 
-- The first draft of each paragraph is written **by hand in class**. The final copy must grow from it. This makes honest work normal and visible, and needs no software.
-- The talk is given from a card. One question after the talk shows that the speaker knows the topic.
+- The first draft of each paragraph is written **by hand in class**, or in the way agreed under section 5.14. The final copy must grow from it. This makes honest work normal and visible, and needs no software.
+- The talk is given from a card. The question after the talk helps to show that the speaker knows the topic. It has a place in every slot (section 3.3).
 - Software that claims to find machine text can be wrong. It is never the only evidence (policy, part 13). Good English is not evidence. First comes a calm talk about the work, with the draft on the table.
 - A student without internet or a device loses nothing. No task needs a tool.
 - ENG102 teaches citing sources. In ENG101 it is enough to name the source.
@@ -1102,17 +1234,31 @@ These rules follow parts 5 and 13 of the policy. Students receive them in week 1
 | 5 | | Check 1 | | | |
 | 6 | | Check 2 | | | |
 | 7 | Quiz 2 | | 1 set and drafted | | |
-| 8 | | | 1 draft returned | | Midterm |
+| 8 | | | 1 draft returned with codes | | Midterm |
 | 9 | | | 1 due; 2 set and drafted | | |
 | 10 | | Check 3 | 1 returned; 2 peer comments | | |
 | 11 | Quiz 3 | Check 4 | 2 due | Topic and plan card | |
 | 12 | | | 2 returned; 3 set and drafted | Two-minute trial | |
-| 13 | | Check 5 | 3 edited in class | Full rehearsal | |
+| 13 | | Check 5 | 3 edited in class | Full rehearsal. Order of speakers drawn | |
 | 14 | Quiz 4 | | 3 due | **Graded** | |
-| 15 | | | 3 returned | Marks returned | Review |
+| 15 | | | 3 returned | Talk places for a large class. Marks returned before the final | Review |
 | After 15 | | | | | Final |
 
 Midterm papers are returned within one week, in week 9.
+
+### 5.14 Adjustments for students who need them
+
+This follows part 10 of the policy: an adjustment changes **how** a skill is shown, and the office tells the lecturer only what must be done. Agree it in the first two weeks if possible. The student decides what the class may know. No activity and no mark in this course depends on standing, running, good eyesight or fast handwriting.
+
+| Need | In class | Quizzes, paragraphs and examinations | Talk |
+|---|---|---|---|
+| **Sight** | Notes, texts and cards in large print, or as a file that a screen reader can read. Each figure has a text description. The lecturer says aloud what is on the board. Picture description (C3) from the text description, or from sounds and objects on a table | Large print, or a reader for the questions. The reader reads the text and does not explain it. A chart or table is given in large print, or as a list of its rows. A label is given in large print. Extra time | The card may be in large print or braille, or the student speaks without one. "Contact" means turning the face and voice to the listeners. Eye contact is not required |
+| **Writing by hand** | Types the notebook and the notes, or records short notes by voice. A partner may write on the group paper | Types the draft in the same room on a computer without internet, translation or a correcting tool, or speaks to a writer. The writer writes exactly what is said, and the student says the punctuation and spells the core word parts. Extra time and a rest break. The saved first file counts as the hand-written draft | The plan card may be typed or dictated |
+| **Movement** | A place that is easy to reach, near the door if wanted. Papers, strips and stations come to the student. A raised card or a word takes the place of standing or walking | A suitable table, a room without stairs, rest breaks, extra time | Speaks sitting, from his or her own place if wanted. Gesture and posture carry no marks |
+| **Hearing** | Script on paper, one paragraph at a time, or a seat near the reader (sections 3.5 and 5.10) | As in section 5.10 | Questions may be written |
+| **Speech, or severe fear** | Speaking steps with one partner | – | As in section 5.4 |
+
+The marking guides stay the same. A line that an adjustment makes impossible is not marked down, and the lecturer writes on the mark sheet what was used in its place. If a skill cannot be shown in any other way, the coordinator decides together with the student and the office.
 
 ## 6. Rules for chapter writers
 
@@ -1151,7 +1297,7 @@ These numbers are planning targets of this team. They do not come from the CEFR.
 - Every health fact in a text or talk needs a source with a year. `sources.md` holds language sources, not health facts. Use facts already checked in a finished course of this library, ask the Researcher (R3), or write an invented story that makes no health claim.
 - No text calls a person "a diabetic" or "a victim". Write "a person with ...".
 - No story of violence, death or loss of a child in this course. Some students carry such memories.
-- Interviews and surveys follow the privacy rules of C10.
+- Interviews and surveys follow the privacy rules of C10. A student may always decline a personal question without a reason and without losing a mark. Surveys never ask about food at home, money, illness, weight or religion.
 
 ### 6.4 Abbreviations
 
@@ -1160,6 +1306,8 @@ These numbers are planning targets of this team. They do not come from the CEFR.
 - S15 may not be copied. Do not take over its table, its order or its wording. Give at most six examples in our own words, name the list and link to it.
 - S16 can be cited and linked. Its own list was not opened, so do not say "the Joint Commission list says..." beyond what is in `sources.md`.
 - Both lists are from the United States. Say so, and tell students to follow local rules.
+- Check the 12 abbreviations of C9, the 15 signs of C6 and every short form in a text, label or paper against S15 and the known items of S16. Write the date of the check in the review file. Keep a form that is on a list only as an example of what to avoid.
+- Numbers: 0.5 and never .5; 1 and never 1.0; 10 stays 10. The same rule holds in texts, tables, labels and papers when a number stands with a unit of medicine.
 
 ### 6.5 Rights
 
@@ -1209,10 +1357,14 @@ The files hold the main version only. A swapped text belongs to the local lectur
 - [ ] The title is the same as in the outline, and all coverage words of the `W:` line are taught
 - [ ] 5 outcomes, each with a verb that can be measured, and each tested in the self-test or an activity
 - [ ] Text and talk have the planned word count, and the count was made by a script
+- [ ] The short route is marked in Texts 2A, 2B, 4A and 5A, and it is enough for the main idea question
 - [ ] Average and longest sentence are within the table in 6.1
 - [ ] All answers were worked out again by a second reader, also in grammar items with more than one right answer
 - [ ] No part is named "Reading ..." except the last part, "Reading"
 - [ ] Every class adds up to 90 minutes, and class 2 starts with a new section
+- [ ] Every text and talk has a row in the lesson plan, and every activity has a seated form
+- [ ] Word parts are written in one way: *-logy*, *cardi/o*, and the linking vowel rule of C5
+- [ ] Every abbreviation was checked against S15 and S16
 - [ ] The speaking step and the recycled words are there
 - [ ] Every fact has a source ID or a request to the Researcher
 - [ ] No country, nationality, real medicine, dose or copied text
@@ -1225,7 +1377,7 @@ The files hold the main version only. A swapped text belongs to the local lectur
 | `source/src/notes/ENG101/01.md` to `12.md` | Chapter writers | In order |
 | `source/figures_eng.py` | Figure maker | With each chapter |
 | `source/src/slides/ENG101.txt`, `source/src/materials/ENG101/lessons.txt` | Chapter writers | With each chapter |
-| `source/src/materials/ENG101/assignments.md` | Assessment expert | After C7. Holds the paragraphs, the talk, both marking guides, the peer form, the sample entry test, quiz samples and the talk scripts |
+| `source/src/materials/ENG101/assignments.md` | Assessment expert | After C7. Holds the paragraphs, the talk, both marking guides, the peer form, the sample entry test, quiz samples and, as its last part, the talk scripts for the lecturer |
 | `source/src/notes/ENG101/07-midterm.md` and three exam files | Assessment expert | After C7 |
 | `source/src/notes/ENG101/12-final.md` and three exam files | Assessment expert | After C12 |
 | `source/src/materials/ENG101/course.json` | Website team | **Last** |
@@ -1237,11 +1389,12 @@ The files hold the main version only. A swapped text belongs to the local lectur
 | Risk | What we do |
 |---|---|
 | One class holds very different levels | Support groups, same outcomes, tasks with a first step and a further step |
-| C5 is too full | Core list of 40. Extra parts are for home |
+| C5 and C9 are too full | Core lists of 40 and 24. Extra parts are for home. Cards for C9 are given one week before |
 | Lecturer reads too fast or too slowly | Time one page first. Pauses are marked. The key points matter, not the exact minutes |
 | The lecturer is not sure about grammar or pronunciation | Full answers and stress marks in the notes; links to S2 and S3 |
-| Marking load in weeks 8 to 10 | Two error kinds only, short comments, peer reading |
-| Large classes in week 14 | Second marker and room (P7) |
+| Marking load in weeks 8 to 10 | At most three kinds of error in each text, short comments, peer reading |
+| Large classes in week 14 | Plan by class size, talk places in week 15, second marker and room (section 3.3, P7) |
+| Students leave reading behind after the midterm | Set class minutes for a text in every week from 9 to 13, and in week 15 (section 3.6) |
 | Texts written by machine | Drafts by hand in class, talk from a card, no detector as the only evidence |
 | Students of other programs see little use in medical words | Everyday health topics, swap guide, feedback after the first group (P6) |
 | Wrong facts in reading texts | Invented stories, or checked facts only |
@@ -1259,6 +1412,11 @@ The files hold the main version only. A swapped text belongs to the local lectur
 - Full texts of S6 to S14. Only abstracts were read.
 - Content of the linked pages of S2 and S3, and the licence and text of S17.
 - The "Do Not Use" list itself (S16).
+- The 12 abbreviations proposed for C9 and the 15 signs of C6. They have not yet been compared with S15 and S16.
+- The core word parts of C5 and C9, the clinic terms, and the wording of the linking vowel rule. They come from the designer's general knowledge and were not compared with S1 or a dictionary.
+- The grammar notes on determiners, *most of*, *few* and *a few*, *would you mind*, and *be* without *did*. They are standard teaching points, but no page of S2 or S3 was opened to check them.
+- The time for a quiz (12 minutes) and for a talk slot (5 minutes), and the talk places in week 15. They have not been tried.
+- The adjustments in section 5.14, beyond the examples in part 10 of the policy. No specialist has read them.
 - Whether 45 hours are enough to move from A2+ to B1. No source supports a promise.
 - Time for each class row. It is a plan and has not been tried with students.
 - The build of a full course without a laboratory. The parts for papers and slide timing were tested with dummy text only.
@@ -1269,9 +1427,10 @@ The files hold the main version only. A swapped text belongs to the local lectur
 | No. | Need | For |
 |---|---|---|
 | R1 | A source on slow, clear speaking rate for learners, if one can be opened | Section 3.5 |
-| R2 | Open the matching Open RN chapters. Confirm the core parts, plural forms and abbreviations | C5, C9 |
+| R2 | Open the matching Open RN chapters. Confirm the core parts, the linking vowel rule, plural forms and abbreviations | C5, C9 |
 | R3 | Two or three open sources with dates for the health facts in Talks 6A, 9A and 11A, and in Text 5A if it states facts | C5, C6, C9, C11 |
 | R4 | A source for plural patterns if S1 does not have them | C5 |
 | R5 | Check the page numbers of S5 in the PDF, and the DOIs of the papers that we cite | All |
+| R6 | Compare the 12 abbreviations of C9 and the 15 signs of C6 with S15 and, if it can be opened, with the list of S16 | C6, C9 |
 
-C1, C2, C3, C4 and C7 can be written now. C5 and C9 wait for R2. C11 can start with the invented topic if R3 is late.
+C1, C2, C3, C4 and C7 can be written now. C5 and C9 wait for R2, and C9 also for R6. C11 can start with the invented topic if R3 is late.

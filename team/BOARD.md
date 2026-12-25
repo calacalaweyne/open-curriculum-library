@@ -10,7 +10,7 @@ ENG101, English for Academic Study I, 3 credits (3-0-0), Nursing semester 1. Sha
 
 | Task | Responsible role | Status | Review round |
 |---|---|---|---|
-| (a) Check the outline, alignment table and chapter plan | Curriculum designer | Returned after round 1, being corrected | 1 |
+| (a) Check the outline, alignment table and chapter plan | Curriculum designer | Corrected, in review | 2 |
 
 The chapter tasks are added after task (a) fixes the number of chapters.
 
@@ -27,4 +27,4 @@ None yet.
 | Run | Started | Last sign of life | Finished | Result |
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:17 | 2026-12-25 15:38 | stopped early | Task (a): sources, plan and round 1 faculty review saved; findings not yet corrected |
-| 2 | 2026-12-25 17:26 | 2026-12-25 17:26 | not finished | Task (a) continued |
+| 2 | 2026-12-25 17:26 | 2026-12-25 17:34 | not finished | Task (a) continued |
