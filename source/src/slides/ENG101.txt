@@ -17,11 +17,11 @@ N: Say each phrase clearly two times. The class says it with you. Then ask for a
 - Example :: I will learn 20 new words by Friday of week 2
 N: Return the results privately before this slide. Never show a list of names or groups. Repair "I will improve my English" together.
 = One dictionary entry answers many questions
-- record /ˈrek.ɔːd/ noun [C] :: REC-ord. You can count it
-- Meaning 1 (MUSIC) :: a flat, round piece of plastic that plays songs
-- Meaning 2 (WRITTEN FACTS) :: facts that somebody writes down and keeps for later
-- Meaning 3 (BEST RESULT) :: a result that is better than all results before it
-- record /rɪˈkɔːd/ verb :: re-CORD. To write facts down and keep them
+- Noun, meaning 1 (MUSIC) :: a flat, round piece of plastic that plays songs
+- Noun, meaning 2 (WRITTEN FACTS) :: facts that somebody writes down and keeps for later
+- Noun, meaning 3 (BEST RESULT) :: a result that is better than all results before it
+- The noun: /ˈrek.ɔːd/ [C] :: REC-ord. You can count it
+- The verb: /rɪˈkɔːd/ :: re-CORD. To write facts down and keep them
 N: Point to the word class, the stress mark, the guide words and the meanings. Ask which meaning fits "The clinic has a record of every visit". The answer is meaning 2. The full entry with examples is in section 4 of the notes.
 = A good entry has five parts @eng01-wordcard
 - Word, class and stress
