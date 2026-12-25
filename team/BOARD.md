@@ -11,7 +11,7 @@ ENG101, English for Academic Study I, 3 credits (3-0-0), Nursing semester 1. Sha
 | Task | Responsible role | Status | Review round |
 |---|---|---|---|
 | (a) Check the outline, alignment table and chapter plan | Curriculum designer | Approved | 2 |
-| (b) Chapter 1: Learning in a second language (notes, figure, key slides, lesson plan, self-test) | Content writer, teaching designer | In progress | 0 |
+| (b) Chapter 1: Learning in a second language (notes, figure, key slides, lesson plan, self-test) | Content writer, teaching designer | In progress | 1 |
 | (b) Chapter 2: Reading for the main idea (notes, figure, key slides, lesson plan, self-test) | Content writer, teaching designer | Open | 0 |
 | (b) Chapter 3: Sentences that work (notes, figure, key slides, lesson plan, self-test) | Content writer, teaching designer | Open | 0 |
 | (b) Chapter 4: Talking about the past (notes, figure, key slides, lesson plan, self-test) | Content writer, teaching designer | Open | 0 |
@@ -62,4 +62,5 @@ The full list is in the plan, section 7.2. The main ones:
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:17 | 2026-12-25 15:38 | stopped early | Task (a): sources, plan and round 1 faculty review saved; findings not yet corrected |
 | 2 | 2026-12-25 17:26 | 2026-12-25 17:48 | 2026-12-25 17:48 | Task (a) approved in round 2. Next: chapter 1. About 25 web calls |
-| 3 | 2026-12-25 17:49| 2026-12-25 18:10 | not finished | Chapter 1: written; round 1 faculty review: Return; being corrected |
+| 3 | 2026-12-25 17:49| 2026-12-25 18:14 | stopped early | Chapter 1: written; round 1 faculty review: Return; corrections saved, not yet rechecked |
+| 4 | 2026-12-25 21:43 | 2026-12-25 21:43 | not finished | Chapter 1: continues with the check of the round 1 corrections |
