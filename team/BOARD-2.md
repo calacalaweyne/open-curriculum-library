@@ -11,7 +11,7 @@ ANA102, Anatomy and Physiology II, 4 credits (3-1-0), Nursing semester 2. Claime
 | Task | Responsible role | Status | Review round |
 |---|---|---|---|
 | (a) Check the outline, alignment table and chapter plan | Curriculum designer | **Approved** 2026-12-25 | 3 |
-| (b) Chapter 1. Blood: notes, figures, key slides, lesson plan, self-test | Content writer, teaching designer | Open | 0 |
+| (b) Chapter 1. Blood: notes, figures, key slides, lesson plan, self-test | Content writer, teaching designer | In progress | 0 |
 | (b) Chapter 2. The heart: notes, figures, key slides, lesson plan, self-test | Content writer, teaching designer | Open | 0 |
 | (b) Chapter 3. Vessels and blood pressure: notes, figures, key slides, lesson plan, self-test | Content writer, teaching designer | Open | 0 |
 | (b) Chapter 4. Lymph and immunity: notes, figures, key slides, lesson plan, self-test | Content writer, teaching designer | Open | 0 |
@@ -62,3 +62,4 @@ Full list by chapter: section 7 of `team/ANA102/plan.md` and section 3 of `team/
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:35 | 2026-12-25 15:35 | stopped early | Task (a) started, nothing saved |
 | 2 | 2026-12-25 17:11 | 2026-12-25 17:50 | 2026-12-25 17:50 | Task (a) approved after 3 review rounds. 78 web calls. Next: chapter 1 |
+| 3 | 2026-12-25 18:11 | 2026-12-25 18:11 | running | Task (b) chapter 1, Blood |
