@@ -378,3 +378,81 @@ Found in PubMed and read as abstracts. Cite only.
 - R5 for S9 to S14 and S28 to S31, and the page numbers of S5.
 
 **Web calls, third round: 18 of 18.** 12 page fetches (Firecrawl scrape) and 6 PubMed calls. No call failed. **Total for this file: 70 calls.**
+
+## 10. Checks for chapter 2
+
+Fourth round, 25 December 2026 (2026-12-25). "Opened" and "Abstract" mean the same as at the top of this file. In this round pages were opened through a tool that reads the page and answers questions, so its answers are paraphrases. Do not print them as quotations.
+
+### 10.1 Sources already in use
+
+| ID | Result | You may write | Do not write |
+|---|---|---|---|
+| S9 | **Citation not completed.** The page opened for the DOI came back empty. Use only the short citation in section 3 (Uchihara T et al., 2019, *Language Learning*). Abstract read in the first round, not again | "In a review of 26 studies, learners who met a word more often in reading tended to learn it better." | That meeting a word a fixed number of times is enough. That meeting words again *causes* learning: S9 shows a link (r = .34). **S9 says nothing about main ideas, skimming or guessing.** Use it only for meeting words again |
+| S3 | **Not opened.** The page Reading A2 was refused in this round (permission not given in time). The title and link were seen in the menu in the first round | "British Council LearnEnglish has free reading practice, sorted by level." | Anything about the lessons or tasks on the Reading A2 page |
+| S5 | Not opened again. Section 2 still holds: scanning longer texts for wanted information is B1+ (Reading for orientation, 55); finding the significant points in clear news articles on familiar subjects is B1 (56) | "This chapter gives practice towards B1." | That guessing from context has a certain level: our notes on "Identifying cues and inferring" (60) cover word parts only. That three minutes for one page comes from the CEFR |
+
+### 10.2 Teaching reading strategies
+
+| ID | What it supports, and its limits | Source | Terms | Checked |
+|---|---|---|---|---|
+| S39 | **Main source.** Meta-analysis of 46 studies with second-language readers and ten reading strategies. Overall mean effect 0.91, in favour of teaching several strategies. *Limit:* some strategies worked better than others, and the result changed with the way of teaching. The abstract does not name the ten strategies | Yapp DJ, de Graaff R, van den Bergh H (2021). Improving second language reading comprehension through reading strategies: a meta-analysis of L2 reading strategy interventions. *Journal of Second Language Studies*, 4(1), 154-192. https://doi.org/10.1075/jsls.19013.yap | Licence not stated on the page. Cite and link | Publisher's page opened; abstract only |
+| S40 | **Second source, newer.** Meta-analysis of 27 articles on learners of English. It says that earlier meta-analyses consistently found a positive effect on comprehension. *Limit:* the abstract gives no numbers for its own result | Ueno S et al. (2025). Impact of reading strategy instruction on improvement of strategy use and reading comprehension: a meta-analysis. *Reading in a Foreign Language*. https://consensus.app/papers/details/w:0d5a9ccd-9c26-47a0-82ff-bc8a1872c14d/ | Not checked. Cite only | Abstract |
+
+**You may write:** "Reading strategies can be learned. In a review of 46 studies, teaching them helped second-language readers to understand more (S39)."
+
+**Do not write** that previewing, skimming or scanning is proved to work alone, that one of them is the best, or that every student will improve. The abstracts do not show this. Do not print 0.91 in the student text: students cannot use it.
+
+### 10.3 Guessing the meaning from context
+
+| ID | What it supports, and its limits | Source | Terms | Checked |
+|---|---|---|---|---|
+| S41 | **Main source.** 21 intermediate learners of English guessed new words in a text and spoke their thoughts. The rate of success was low overall. Success went more with the quality of the strategies than with their number. *Limit:* small and one study; the abstract gives no percentage | Nassaji H (2003). L2 vocabulary learning from context: strategies, knowledge sources, and their relationship with success in L2 lexical inferencing. *TESOL Quarterly*. https://consensus.app/papers/details/w:2a5101d4-cefe-487d-b7b1-819d51ab31c7/ | Cite only | Abstract |
+| S42 | Learners who knew words more deeply guessed more successfully. One text with 10 unknown words. *Limit:* a link, not a cause; the abstract does not give the number of learners | Nassaji H (2006). The relationship between depth of vocabulary knowledge and L2 learners' lexical inferencing strategy use and success. *Modern Language Journal*. https://consensus.app/papers/details/w:be150b6b-93ef-49bd-9551-aa9803eed33e/ | Cite only | Abstract |
+| S43 | A sentence that gives more information helps: 66 learners of Chinese guessed better in informative contexts. The abstract also says that many studies seem to show low success. *Limit:* Chinese, not English | Zhu W et al. (2026). Lexical inference in L2 Chinese: does contextual information always work? *Journal of Psycholinguistic Research*. https://consensus.app/papers/details/w:1e6de80a-bde2-4c01-b2c6-73c98e2f9da7/ | Cite only | Abstract |
+
+No review or meta-analysis on guessing was found in one search.
+
+**You may write:** "A guess is useful, but it is often wrong. In one small study, intermediate learners often did not find the right meaning (S41). It is easier when the text gives clear clues (S43) and when you already know many words well (S42). If the word is important, check it."
+
+**Do not write** a percentage of right guesses, or a number or percentage of words that a reader must know: no source for guessing was checked. Do not write that S41 proves that guessing is a bad strategy, or that guessing is the best way to learn words. The three clues of the plan (example, opposite, explanation after a comma) and "no more than five new words on a page" are teaching advice, not research results.
+
+For words on medicine labels and in patient care the rule of plan 6.3 stays: do not guess, ask.
+
+### 10.4 Where the topic sentence comes
+
+**Yes, there is evidence, and it does not agree with the plan's words "often first, sometimes last" as a general fact.**
+
+| ID | What it supports, and its limits | Source | Terms | Checked |
+|---|---|---|---|---|
+| S44 | Reports a study by Braddock (1974) of 25 essays by professional writers. Fewer than half of the paragraphs had a clear topic sentence. About 13% began with one and about 3% ended with one. S44 also reports several studies in which a topic sentence, above all in first place, helped readers to understand or remember. *Limit:* old; essays by professional writers may differ from textbooks; **Braddock's own paper was not opened** | D'Angelo FJ (1986). The topic sentence revisited. *College Composition and Communication*, 37(4), 431-441. JSTOR address printed in it: https://www.jstor.org/stable/357913 (not opened) | Copyright not checked. Cite only. Do not link students to the copy on a university server that we read | Opened: PDF, read through the tool |
+
+**You may write:** "In this book, the topic sentence is often first. In other texts it may be in the middle or at the end, or there may be none. An older study of essays by professional writers found that only about 13 in 100 paragraphs began with a topic sentence (Braddock 1974, reported in S44). So look for the main idea in the whole paragraph." Also: "A topic sentence at the start can help the reader (S44)."
+
+**Do not write** "most paragraphs begin with a topic sentence", or that 13% is true for textbooks or health texts. S46 says that first place is the most common in academic essays, but it is a textbook statement without a count.
+
+**Two results for the writer**
+
+- Section 5: change "often first, sometimes last" to a statement about *our* texts, or about paragraphs that students write (C7).
+- Section 3: "read the first and last sentences" is a fast first look, not a sure way. Tell students to check it with the whole text.
+
+### 10.5 Free links for the part "Reading"
+
+| ID | Page | Licence | Checked |
+|---|---|---|---|
+| S45 | **Best link for previewing.** *Chapter 3: Previewing the Text*, in *Integrated Reading and Writing Level 1*, by pherringtonmoriarty and Tomasson J (2018). https://pressbooks.pub/irwlevel1/chapter/previewing-the-text/ Title, thesis, headings, pictures, introduction, author, date and purpose. *Limit:* no level is stated; it seems made for college students, so it may be hard at A2+ | CC BY 4.0, "except where otherwise noted". Until the chair adds it to plan 6.5, link only | Opened |
+| S46 | **Topic sentences, for stronger students.** *Placement of Topic Sentences*, in *College Writing*, by Oaks S, SUNY Empire State College (Lumen), adapted from Crowther K et al. Year not seen. https://courses.lumenlearning.com/suny-esc-wm-englishcomposition1/chapter/placement-of-topic-sentences/ Beginning, middle, end, or not stated. *Limit:* not made for learners of English | CC BY-NC-SA 4.0. **Link only** | Opened |
+| S3 | LearnEnglish, Reading A2: https://learnenglish.britishcouncil.org/free-resources/reading/a2 The best level for our students, but someone must open it before printing | Link only | **NOT VERIFIED** in this round |
+
+### 10.6 NOT VERIFIED after this round
+
+- S9: names of the co-authors, volume, pages and DOI. R5 stays open for S9.
+- Content and exact title of the LearnEnglish Reading A2 page.
+- Full texts of S39 to S43. Volume, pages and DOI of S40 to S43, and co-authors of S40 and S43.
+- Braddock (1974): the paper itself. The numbers come only from S44.
+- Purdue OWL pages on paragraphs: not opened.
+- Research on skimming, scanning or previewing one by one: not checked.
+- How many words a reader must know before guessing works.
+- Any count of topic sentences in textbooks or health texts.
+- Reading level of S45 and S46.
+
+**Web calls, fourth round: 18 of 18.** 4 Consensus searches, 2 Firecrawl fetches, 7 WebFetch calls and 5 WebSearch calls. Failed calls are counted: 2 Consensus searches were refused by a rate limit (1 was repeated and worked), 2 Firecrawl fetches had no credits, 2 WebFetch calls were refused (LearnEnglish and Crossref) and 1 page came back empty. **Total for this file: 88 calls.**

@@ -75,4 +75,4 @@ Tested in run 4: a course without a laboratory passes the full build (0 warnings
 | 2 | 2026-12-25 17:26 | 2026-12-25 17:48 | 2026-12-25 17:48 | Task (a) approved in round 2. Next: chapter 1. About 25 web calls |
 | 3 | 2026-12-25 17:49| 2026-12-25 18:14 | stopped early | Chapter 1: written; round 1 faculty review: Return; corrections saved, not yet rechecked |
 | 4 | 2026-12-25 21:43 | 2026-12-25 22:06 | 2026-12-25 22:06 | Chapter 1 approved in round 2. Next: chapter 2. About 16 web calls |
-| 5 | 2026-12-25 22:08 | 2026-12-25 22:08 | running | Task (b) chapter 2, Reading for the main idea |
+| 5 | 2026-12-25 22:08 | 2026-12-25 22:14 | running | Task (b) chapter 2, Reading for the main idea |
