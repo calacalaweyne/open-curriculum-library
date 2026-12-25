@@ -1,0 +1,29 @@
+# Team board
+
+This folder is for the committee only. It must never go to main.
+
+## Current course
+
+ENG101, English for Academic Study I, 3 credits (3-0-0), Nursing semester 1. Shared with other programs.
+
+## Task list
+
+| Task | Responsible role | Status | Review round |
+|---|---|---|---|
+| (a) Check the outline, alignment table and chapter plan | Curriculum designer | In progress | 0 |
+
+The chapter tasks are added after task (a) fixes the number of chapters.
+
+## Decisions waiting for the chair
+
+None yet.
+
+## Items NOT VERIFIED
+
+None yet.
+
+## Run log (time in Africa/Mogadishu)
+
+| Run | Started | Last sign of life | Finished | Result |
+|---|---|---|---|---|
+| 1 | 2026-12-25 15:17 | 2026-12-25 15:17 | not finished | Task (a) started |
