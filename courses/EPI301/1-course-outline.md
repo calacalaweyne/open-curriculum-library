@@ -1,0 +1,78 @@
+# EPI301. Epidemiology and Communicable Disease Control
+
+| Item | Detail |
+|---|---|
+| Program | Bachelor of Science in Nursing |
+| Year and semester | Year 3, semester 5 |
+| Credits | 3 (3-0-0) |
+| Contact hours | 45: 45 theory |
+| Category | Basic medical sciences |
+| Courses needed first | MIC201 |
+| Lecturer and contact | To be completed by the university |
+
+## Course description
+
+Studies patterns of disease and the control of priority infections. Students practise surveillance, outbreak investigation and program planning.
+
+## Learning outcomes
+
+By the end of the course the student will be able to:
+
+1. calculate and interpret measures of disease frequency;
+2. compare study designs and explain bias and confounding;
+3. describe national surveillance and mandatory reporting;
+4. investigate an outbreak in ten steps;
+5. plan prevention and control of priority infections;
+6. interpret surveillance data for local action.
+
+**Contribution to program outcomes:** PLO3 (developed), PLO6 (developed), PLO10 (introduced).
+
+## Chapters and weekly schedule
+
+The course has 13 chapters. The schedule fits a 15-week semester, with a midterm in week 8, time for presentations and quizzes, and a review in week 15. Keep the order of topics, and change the weeks to suit your own calendar.
+
+| Week | Chapter | Topic | Content |
+|---|---|---|---|
+| 1 | 1 | Epidemiology | History; person, place and time; causes of disease |
+| 2 | 2 | Measuring disease | Incidence, prevalence, attack rate and case fatality |
+| 3 | 3 | Study designs | Cross-sectional, case-control, cohort and trial; bias and confounding |
+| 4 | 4 | Screening and surveillance | Case definitions; reporting; early warning; confidentiality |
+| 5 | 5 | Outbreak investigation | Ten steps; epidemic curve; line list; communication |
+| 6 | 6 | Cholera and other diarrhoeal disease | Transmission; treatment centre; water; vaccine |
+| 7 | 7 | Measles, polio and other vaccine-preventable disease | Reporting; campaigns; vitamin A; paralysis surveillance |
+| 8 | – | Midterm | Review and midterm examination; feedback on progress |
+| 9 | 8 | Tuberculosis | Case finding; contact tracing; treatment support; resistance |
+| 10 | 9 | Malaria and mosquito-borne disease | Nets; testing; treatment; dengue and chikungunya |
+| 11 | 10 and 11 | 10. HIV, hepatitis and sexually transmitted infections; 11. Neglected and animal-related diseases | 10. Testing; treatment; mother to child transmission; stigma. 11. Schistosomiasis, leishmaniasis, brucellosis and rabies |
+| 12 | 12 | Epidemic preparedness | Triage; isolation; risk communication; border health |
+| 13 | 13 | Non-communicable disease epidemiology | Hypertension, diabetes, injury and cancer; prevention |
+| 14 | – | Presentations and quizzes | Student presentations; quiz on the chapters after the midterm; work returned with feedback |
+| 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
+
+In a week with two chapters, teach the case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.
+
+## Assessment
+
+| Component | Weight |
+|---|---|
+| Quizzes and participation | 15% |
+| Assignments and case studies | 25% |
+| Midterm examination | 20% |
+| Final examination | 40% |
+| **Total** | **100%** |
+
+**Main tasks:** Outbreak simulation report; surveillance data exercise; quizzes.
+
+The pass mark is 60%. See the [assessment policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md).
+
+## Learning resources
+
+- CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov
+- Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int
+- Current Ministry of Health surveillance guidelines
+
+Use the current edition or guideline, and check that free resources allow the use you plan.
+
+---
+
+First edition, December 2026. CC BY 4.0.

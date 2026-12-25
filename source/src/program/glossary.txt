@@ -1,0 +1,136 @@
+Abscess|A collection of pus in a tissue
+Absorption|Movement of a medicine or nutrient into the blood
+Acute|Beginning quickly and usually lasting a short time
+Adherence|Following a treatment plan that the person has agreed to
+Admission|Entry of a patient into a health facility for care
+Adverse event|Harm that happens during health care
+Airborne precautions|Extra steps against organisms that stay in the air
+Allergy|A harmful immune response to a substance that most people tolerate
+Anaemia|Too little haemoglobin to carry the oxygen the body needs
+Anaphylaxis|A sudden allergic reaction that threatens life
+Antenatal|During pregnancy, before birth
+Antibiotic|A medicine that kills bacteria or stops their growth
+Antibody|A protein made by the immune system that recognises a specific target
+Antimicrobial resistance|Ability of organisms to survive a medicine that once worked
+Apnoea|A pause or stop in breathing
+Artery|A vessel that carries blood away from the heart
+Asepsis|Keeping harmful organisms away from a person or place
+Aspiration|Entry of food, fluid or vomit into the airway
+Audit|Comparing real practice with an agreed standard
+Autonomy|A person's right to make decisions about their own life and body
+Bacteria|Very small single-cell organisms, some of which cause disease
+Bias|A tendency that moves a judgement or result away from the truth
+Blood glucose|Amount of sugar in the blood
+Body mass index|Weight in kilograms divided by height in metres squared
+Bradycardia|A slower heartbeat than expected, below 60 a minute in most adults
+Cannula|A thin tube placed in a vein or other passage
+Cardiac arrest|Sudden stop of effective heartbeat
+Carer|A person who gives regular unpaid help, often a relative
+Catheter|A tube used to drain or give fluid
+Chronic|Lasting for a long time
+Clinical reasoning|Thinking process used to understand a patient and choose care
+Cold chain|System that keeps vaccines at the correct temperature
+Colonisation|Presence of organisms without illness
+Community diagnosis|A statement of the main health problems and strengths of a community
+Competency|Ability to use knowledge, skill and attitude safely in real work
+Complication|A further problem that follows a disease or treatment
+Compression|Pressure on a body part, for example the chest during resuscitation
+Contagious|Able to pass easily from person to person
+Contraindication|A reason why a treatment should not be used
+Culture|Shared ways of living, believing and communicating; also growth of organisms in a laboratory
+Cyanosis|Blue or grey colour of tongue, lips or skin when oxygen is low
+Deterioration|Change to a worse condition
+Diagnosis|Identification of a health problem
+Diastolic pressure|Pressure in arteries when the heart relaxes
+Discharge|Leaving a facility; also fluid coming from a wound or body opening
+Disinfection|Killing most organisms on an object, though not always spores
+Dose|Amount of a medicine taken at one time
+Dysphagia|Difficulty in swallowing
+Dyspnoea|Difficult or uncomfortable breathing
+Early warning sign|A change that suggests danger before collapse
+Electrolyte|A charged mineral in body fluid, such as sodium or potassium
+Epidemic|More cases of a disease than expected in a place and time
+Epidemiology|Study of how disease is distributed and what influences it
+Equity|Fair opportunity for health according to need
+Evidence-based practice|Using best research, clinical skill and patient preference together
+Exclusive breastfeeding|Giving only breast milk, with no water or other food, except needed medicines
+Fistula|An abnormal passage between two body parts
+Fracture|A break in a bone
+Gastric|Relating to the stomach
+Haemoglobin|Protein in red cells that carries oxygen
+Haemorrhage|Heavy bleeding
+Hazard|Something that may cause harm
+Herd protection|Protection of a group when many members are immune
+Holistic care|Care for body, mind, social life and spirit
+Homeostasis|Keeping the internal environment within healthy limits
+Hormone|A chemical message carried in the blood
+Hyperglycaemia|Blood glucose that is too high
+Hypertension|Blood pressure that stays too high
+Hypoglycaemia|Blood glucose that is too low
+Hypotension|Blood pressure that is too low
+Hypothermia|Core body temperature below 35 °C
+Hypoxia|Too little oxygen in the tissues
+Immunisation|Making a person immune, usually with a vaccine
+Incidence|Number of new cases in a population during a period
+Incontinence|Loss of control of urine or stool
+Incubation period|Time between infection and first symptoms
+Inflammation|Body response to injury, with redness, heat, swelling and pain
+Informed consent|Permission given freely by a person who understands
+Infusion|Fluid given slowly, usually into a vein
+Intramuscular|Into a muscle
+Intravenous|Into a vein
+Isolation|Separating a person or organism to prevent spread
+Jaundice|Yellow colour of eyes or skin from raised bilirubin
+Malnutrition|Too little, too much or unbalanced nutrition
+Maternal death|Death during pregnancy or within 42 days after it ends, from causes related to pregnancy or its care
+Metabolism|Chemical processes that keep the body alive
+Morbidity|Illness in a population
+Mortality|Death in a population
+Necrosis|Death of tissue
+Neonatal|During the first 28 days of life
+Nursing diagnosis|A person's response to a health problem that nurses can treat
+Nutrient|A substance in food that the body uses
+Oedema|Swelling caused by fluid in the tissues
+Outbreak|A sudden rise in cases, often in one place
+Palliative care|Care that relieves suffering in serious illness, at any stage
+Pallor|Pale colour, seen in the eyelids, tongue or palms
+Pathogen|An organism that can cause disease
+Placenta|Organ that joins mother and baby during pregnancy
+Placebo|An inactive treatment used for comparison
+Postpartum|After birth
+Preceptor|A qualified worker who guides students in practice
+Prevalence|Number or share of people with a condition at a given time
+Primary health care|First, continuing and community-based care for all
+Prognosis|Expected course and result of a disease
+Protocol|An agreed set of steps for a clinical situation
+Quarantine|Separation of people who were exposed but are not ill
+Rehabilitation|Helping a person to regain function and take part in life
+Respiration|Breathing; also the release of energy inside cells
+Resuscitation|Emergency action to restore breathing or circulation
+Sepsis|Life-threatening organ failure caused by the body's response to infection
+Side effect|An unwanted effect of a medicine
+Sign|A finding that others can see or measure
+Stigma|Shame or rejection attached to a person because of a condition
+Stunting|Low height for age, caused by long-term poor nutrition
+Subcutaneous|Into the fatty tissue under the skin
+Surveillance|Continuous collection and use of health data for action
+Symptom|A change that the person feels and reports
+Syndrome|A group of signs and symptoms that occur together
+Systolic pressure|Pressure in arteries when the heart contracts
+Tachycardia|A faster heartbeat than expected, above 100 a minute in most adults
+Tachypnoea|Fast breathing
+Therapeutic|Relating to treatment or healing
+Thrombosis|Formation of a clot inside a vessel
+Tourniquet|A tight band used to stop severe bleeding from a limb
+Trauma|Serious injury, or lasting distress after a terrible event
+Triage|Sorting patients by urgency
+Ulcer|An open sore on skin or inside the body
+Vaccine|A product that trains the immune system against a disease
+Vector|A living carrier of disease, such as a mosquito
+Vein|A vessel that carries blood toward the heart
+Ventilation|Movement of air into and out of the lungs or a room
+Virus|A very small particle that multiplies only inside living cells
+Vital signs|Measurements that show essential body functions
+Wasting|Low weight for height, usually caused by recent severe weight loss or illness
+Wound dehiscence|Opening of a wound after it was closed
+Zoonosis|A disease that can pass between animals and people

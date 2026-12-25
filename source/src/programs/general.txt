@@ -1,0 +1,15 @@
+ICT100|Computer Skills|2-1-0||Files, internet, word processing, spreadsheets, presentations and online safety
+LAN100|Communication in the Local Language|2-0-0||Clear writing, letters, reports and public speaking in your national or regional language
+ETH100|Faith, Ethics and Society|2-0-0||Moral reasoning, religious and social values, honesty and respect; replace with your required course
+MAT100|Algebra and Trigonometry|3-0-0||Equations, functions, exponents, logarithms and trigonometry
+MAT101|Calculus I|3-0-0||Limits, derivatives, applications and first integrals
+MAT102|Calculus II|3-0-0|MAT101|Techniques of integration, series and functions of several variables
+MAT201|Linear Algebra|3-0-0|MAT101|Systems of equations, matrices, vector spaces and eigenvalues
+MAT202|Differential Equations|3-0-0|MAT102|First and second order equations, Laplace transforms and models
+STA101|Introduction to Statistics|3-0-0||Describing data, probability, estimation, testing and simple regression
+PHY101|Physics I|3-1-0||Motion, forces, energy, fluids and heat
+PHY102|Physics II|3-1-0|PHY101|Electricity, magnetism, waves and light
+CHM110|General Chemistry|3-1-0||Atoms, bonding, reactions, solutions and introduction to organic chemistry
+BIO110|General Biology|3-1-0||Cells, genetics, diversity, plants, animals and ecology
+ENT301|Entrepreneurship and Innovation|3-0-0||Finding problems, testing ideas, business models, money and pitching
+RES300|Research Methods|3-0-0|STA101|Questions, literature, design, sampling, data, ethics and proposal writing

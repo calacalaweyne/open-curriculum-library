@@ -1,0 +1,16 @@
+A|R|Which organ lies in the thoracic cavity?|Heart|Spleen|Bladder|Kidney|The heart and lungs lie in the chest.
+A|A|A wound is described as "3 cm proximal to the right wrist, on the anterior side". Where is it?|On the palm side of the forearm, near the wrist|On the back of the hand, near the fingers|On the palm, near the little finger|On the front of the upper arm, near the shoulder|Proximal means toward the elbow, and anterior is the palm side.
+A|R|A response that brings a condition back toward normal is called:|negative feedback|positive feedback|a stimulus|an effector|It reverses the change.
+B|R|Which tissue has much material between its cells?|Connective tissue|Epithelial tissue|Skeletal muscle|Cardiac muscle|Fibres and ground substance fill the space between the cells.
+B|A|A runner tears a ligament. Healing is slow mainly because the ligament has:|a poor blood supply|too many nerve endings|a thick epithelium|a high fat content|Cells and food for repair come with the blood.
+C|R|Sweat glands and hair roots lie mainly in the:|dermis|epidermis|muscle layer|keratin layer|The dermis holds glands, vessels, nerves and hair roots.
+C|A|A burn on the arm has blisters, is wet and very painful. How deep is it?|Partial thickness|Superficial|Full thickness|Down to the bone|Blisters show that the dermis is partly injured, and nerve endings still work.
+D|R|Which cells break down bone?|Osteoclasts|Osteoblasts|Osteocytes|Platelets|They free calcium into the blood.
+D|R|The bone that protects the brain at the back of the head is the:|occipital bone|frontal bone|mandible|maxilla|The spinal cord passes through its large opening.
+E|R|The hip is which type of joint?|Ball and socket|Hinge|Pivot|Saddle|The round head of the femur sits in a deep socket.
+E|R|Which bone is known as the heel bone?|Calcaneus|Patella|Fibula|Scapula|It is a common place for pressure injury.
+F|R|Which filament has heads that pull during contraction?|Myosin|Actin|Collagen|Keratin|Myosin heads attach to actin and pull.
+F|A|Which patient is most likely to lose muscle strength quickly?|A man of 80 who stays in bed for ten days|A woman of 30 who walks to work|A boy of 12 who plays football|A farmer of 50 who carries water|Muscle without work becomes thin within days, and faster in old age.
+F|R|After death muscles become stiff because there is no more:|ATP|calcium|water|collagen|ATP is needed to let the filaments go.
+G|R|The gap between two nerve cells is part of the:|synapse|axon|myelin sheath|node of Ranvier|The chemical message crosses this gap.
+G|A|A dentist's injection stops pain because sodium cannot:|enter the nerve fibre|leave the bone|reach the stomach|mix with saliva|Without sodium entry no action potential starts.

@@ -1,0 +1,26 @@
+Hand hygiene audit|102:1 202:1 203:1 301:1 401:1
+Full set of vital signs|102:20 202:10 203:10 302:5 407:5
+Head-to-toe assessment|202:6 203:5 302:3 401:2 407:4
+Written nursing care plan|102:1 202:2 203:2 301:1 302:2 303:2 304:2 305:2 401:1 407:5
+Bed bath and skin care|102:6 202:2 203:2
+Wound dressing|102:3 203:7 303:2 407:3
+Oral medicine administration|102:5 202:12 203:8 302:3 305:5 407:7
+Intramuscular injection|202:5 203:4 301:4 303:3 407:4
+Subcutaneous injection|202:4 203:2 407:4
+Peripheral intravenous cannulation|202:3 203:4 303:2 401:3 407:3
+Intravenous infusion|202:4 203:4 303:2 304:1 401:2 407:2
+Urinary catheter insertion|203:2 303:1 401:1 407:1
+Nasogastric tube insertion|203:1 401:1 407:1
+Oxygen administration|202:3 304:2 401:3 407:2
+Antenatal assessment|301:14 303:4 407:2
+Normal birth|301:2 303:2 407:1
+Immediate newborn care|301:5 303:2 304:1 407:2
+Newborn resuscitation in simulation|301:1 304:3 407:1
+Child growth and nutrition assessment|204:3 302:10 304:5 407:2
+Immunisation session|204:4 402:1
+Mental state assessment|305:5
+Triage of emergency patients|401:12 407:8
+Adult resuscitation in simulation|102:1 401:3 407:1
+Group health education session|204:2 305:1 402:2 407:1
+Home visit|204:5 402:5
+Shift handover|202:3 203:4 304:2 401:2 403:3 407:6

@@ -1,0 +1,102 @@
+@F|agriculture|Agriculture and Environment|#2f6b1f|Growing food, keeping healthy animals and protecting land and water
+AGR101|Introduction to Agriculture|2-1-0||Farming systems, crops, livestock, food security and farm visits
+AGR102|Crop Botany|2-1-0|BIO110|Structure, growth, reproduction and identification of crop plants
+AGR201|Soil Science|3-1-0|CHM110|Formation, texture, water, chemistry, life and tests of soil
+AGR202|Principles of Crop Production|2-1-0|AGR101|Land preparation, planting, weeds, rotation and harvest
+AGR203|Agricultural Economics|3-0-0||Farm decisions, prices, markets, credit and cooperatives
+AGR204|Plant Genetics and Breeding|2-1-0|AGR102|Inheritance, selection, hybrids and variety trials
+AGR301|Irrigation and Water Management|2-1-0|AGR201|Crop water need, wells, canals, drip systems and salinity
+AGR302|Plant Protection|3-1-0|AGR102|Insects, diseases, weeds, integrated control and safe pesticide use
+AGR303|Horticulture|2-1-0|AGR202|Vegetables, fruit, nurseries, pruning and protected growing
+AGR304|Soil Fertility and Fertilisers|2-1-0|AGR201|Nutrients, manure, compost, fertiliser and soil tests
+AGR305|Extension and Farmer Education|2-0-1||Adult learning, farmer groups, demonstrations and radio
+AGR306|Dryland Farming|2-1-0|AGR202|Water harvesting, drought-tolerant crops and soil cover
+AGR307|Farm Machinery|2-1-0||Tractors, tillage, sprayers, pumps, safety and care
+AGR309|Agribusiness and Marketing|3-0-0|AGR203|Value chains, quality, prices, contracts and a business plan
+AGR401|Seed Technology|2-1-0|AGR204|Production, testing, storage and certification of seed
+AGR402|Post-Harvest and Food Technology|2-1-0|AGR202|Losses, storage, drying, processing and food safety
+AGR403|Farm Management|3-0-0|AGR203|Records, budgets, labour, risk and planning
+AGR404|Climate and Agriculture|3-0-0||Climate change, adaptation, early warning and lower emissions
+AGR405|Agricultural Policy and Food Security|3-0-0|AGR203|Hunger, land, trade, aid and national policy
+AGR480|Field Attachment|0-0-4||Supervised work on a farm, project or agency, with a logbook and report
+AGR490|Final Research Project|1-3-0|RES300|A supervised field or laboratory study, with report and defence
+ANS101|Introduction to Animal Science|2-1-0||Livestock species, breeds, products and care
+ANS201|Anatomy and Physiology of Farm Animals|3-1-0|BIO110|Structure and work of the body in cattle, camels, sheep, goats and poultry
+ANS202|Animal Nutrition|2-1-0|ANS201|Nutrients, digestion, feeds and balanced rations
+ANS203|Animal Genetics and Breeding|2-1-0|BIO110|Inheritance, selection, crossing and local breeds
+ANS204|Veterinary Microbiology and Parasitology|3-1-0|BIO110|Bacteria, viruses, fungi, worms, ticks and laboratory methods
+ANS301|Cattle, Sheep and Goat Production|2-1-0|ANS202|Housing, feeding, breeding, growth and herd health
+ANS302|Camel Production|2-1-0|ANS202|Biology, herding, milk, meat, health and markets
+ANS303|Poultry Production|2-1-0|ANS202|Layers, broilers, housing, feeding, disease and business
+ANS304|Animal Diseases and Control|3-1-0|ANS204|Signs, prevention, vaccination and important diseases
+ANS305|Rangeland and Fodder|2-1-0||Grasses, grazing, drought, fodder and community land
+ANS306|Animal Reproduction|2-1-0|ANS201|Cycles, mating, artificial insemination, birth and fertility
+ANS307|Dairy Technology|2-1-0||Clean milking, testing, cooling, yoghurt, butter and cheese
+ANS401|Meat Hygiene and Public Health|2-1-0|ANS304|Inspection, slaughter, diseases shared with people, and food safety
+ANS402|Livestock Marketing and Pastoral Economy|3-0-0|AGR203|Herders, trade routes, prices, export rules and drought
+ANS403|Animal Welfare and Handling|2-0-0||Needs, stress, safe handling, transport and law
+ANS404|Animal Disease Surveillance|3-0-0|ANS304,STA101|Outbreaks, sampling, reporting and control plans
+ANS405|Fisheries and Aquaculture|2-1-0||Fish biology, fishing, ponds, handling and sustainable use
+ENV101|Introduction to Environmental Science|2-1-0||Ecosystems, people, pollution, resources and field methods
+ENV102|Earth Science|2-1-0||Rocks, landforms, soil, water and natural hazards
+ENV201|Ecology|2-1-0|BIO110|Populations, communities, energy flow and field study
+ENV202|Environmental Chemistry|3-1-0|CHM110|Chemistry of air, water and soil, and how to test them
+ENV203|Weather and Climate|3-0-0||Atmosphere, seasons, rain, drought and forecasting
+ENV301|Geographic Information Systems|1-2-0|ICT100|Maps, satellite images, positioning and spatial analysis
+ENV302|Water Resources Management|2-1-0|ENV202|Rivers, groundwater, quality, sharing and planning
+ENV303|Pollution and Waste Management|2-1-0|ENV202|Air, water and soil pollution, solid waste and treatment
+ENV304|Biodiversity and Conservation|2-1-0|ENV201|Species, habitats, protected areas and local knowledge
+ENV305|Environmental Law and Policy|3-0-0||Principles, agreements, national law and enforcement
+ENV306|Land Restoration|2-1-0|AGR201|Erosion, overgrazing, tree planting and recovery of land
+ENV401|Environmental Impact Assessment|3-0-0|ENV303,ENV305|Screening, study, public consultation, report and monitoring
+ENV402|Climate Change and Adaptation|3-0-0|ENV203|Evidence, effects, adaptation, emissions and finance
+ENV403|Disaster Risk Reduction|3-0-0||Hazards, vulnerability, early warning and preparedness
+ENV404|Environmental Health|2-1-0|ENV202|Water, air, food, waste and disease
+ENV405|Energy and Environment|3-0-0||Fuels, charcoal, solar, wind, efficiency and choices
+ENV406|Coastal and Marine Environment|2-1-0|ENV201|Coasts, reefs, mangroves, fisheries and protection
+ENV407|Environmental Education|3-0-0||Changing behaviour, schools, media and community projects
+@P|crop-science|Crop Science|Bachelor of Science in Agriculture: Crop Science|Prepares graduates who help farmers grow more food and keep the soil healthy|Farm manager, extension officer, irrigation or seed specialist, agribusiness owner|UK QAA subject benchmark statement for Agriculture, Animal Studies, Forestry, Food, Horticulture and related subjects (2024)|beekeeping, forestry, medicinal plants or a course from another faculty
+O|Plan and manage the production of field and garden crops
+O|Test soil and advise on water and fertiliser
+O|Identify pests and diseases and choose safe control
+O|Work with farmers as partners and respect local knowledge
+O|Prepare a farm budget and business plan
+O|Use methods that suit a dry and changing climate
+1|ENG101 BIO110 AGR101 MAT100 LAN100 ETH100
+2|ENG102 CHM110 AGR102 ICT100 HIS301
+3|AGR201 AGR202 AGR203 STA101 CRT101
+4|AGR204 AGR301 AGR302 AGR304 AGR307
+5|AGR303 AGR305 AGR306 AGR309 RES300
+6|AGR401 AGR402 AGR403 AGR404 ENT301
+7|AGR480 ENV301 ANS101 E3 E3
+8|AGR490 AGR405 E3 E3
+@P|animal-production-health|Animal Production and Health|Bachelor of Science in Animal Production and Health|Prepares graduates who keep livestock healthy and productive. It does not license graduates as veterinary surgeons|Livestock officer, farm or dairy manager, animal health assistant, meat inspector|Guidelines of the World Organisation for Animal Health, and your national veterinary law|beekeeping, wildlife management, leather technology or a course from another faculty
+O|Feed, house, breed and handle farm animals well
+O|Recognise common diseases and know when to call a veterinary surgeon
+O|Plan vaccination, parasite control and disease reporting
+O|Protect people from diseases that pass from animals
+O|Improve milk, meat and egg quality and marketing
+O|Support herders in drought and in normal seasons
+1|ENG101 BIO110 ANS101 MAT100 LAN100 ETH100
+2|ENG102 CHM110 ANS201 ICT100 HIS301
+3|ANS202 ANS203 ANS403 AGR203 STA101 CRT101
+4|ANS204 ANS301 ANS305 ANS306 AGR305
+5|ANS302 ANS303 ANS304 ANS307 RES300
+6|ANS401 ANS402 ANS404 ANS405 ENT301
+7|AGR480 AGR403 AGR404 E3 E3
+8|AGR490 AGR405 E3 E3
+@P|environmental-science|Environmental Science|Bachelor of Science in Environmental Science|Prepares graduates who study environmental problems and plan practical solutions|Environmental officer, impact assessor, water or conservation officer, climate project worker|UK QAA subject benchmark statement for Earth Sciences, Environmental Sciences and Environmental Studies|forestry, urban environment, ecotourism or a course from another faculty
+O|Measure the quality of air, water and soil
+O|Use maps and satellite images to study land and change
+O|Explain climate, water and life as one connected system
+O|Prepare an environmental impact assessment
+O|Plan restoration and risk reduction with communities
+O|Present evidence fairly to the public and to decision makers
+1|ENG101 BIO110 ENV101 MAT100 LAN100 ETH100
+2|ENG102 CHM110 ENV102 ICT100 HIS301
+3|ENV201 ENV202 ENV203 STA101 CRT101
+4|ENV301 ENV303 ENV304 ENV305 AGR201
+5|ENV302 ENV306 ENV402 ENV403 RES300
+6|ENV401 ENV404 ENV405 ENV406 ENT301
+7|AGR480 AGR305 MGT302 E3 E3
+8|AGR490 ENV407 E3 E3

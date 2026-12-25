@@ -1,0 +1,108 @@
+@F|law-social-sciences|Law and Social Sciences|#5b3410|Justice, good government and support for people and communities
+LAW101|Introduction to Law|3-0-0||Sources of law, courts, legal systems and legal reasoning
+LAW102|Legal Research and Writing|3-0-0|ENG101|Finding law, reading cases, citing and writing memoranda
+LAW103|Constitutional Law|3-0-0|LAW101|State powers, rights, federal and unitary systems, and review
+LAW202|Law of Contract|3-0-0|LAW101|Agreement, terms, breach and remedies
+LAW203|Criminal Law|3-0-0|LAW101|Elements of crime, defences, offences and punishment
+LAW204|Law of Torts|3-0-0|LAW101|Negligence, nuisance, defamation and compensation
+LAW205|Family Law|3-0-0|LAW101|Marriage, divorce, children, support and inheritance
+LAW206|Introduction to Islamic Law|3-0-0||Sources, schools, methods and main fields
+LAW207|Customary Law and Dispute Resolution|3-0-0|LAW101|Elders, mediation, arbitration and links with courts
+LAW301|Civil Procedure|3-0-0|LAW202|Jurisdiction, pleadings, trial, judgment and enforcement
+LAW302|Criminal Procedure|3-0-0|LAW203|Arrest, bail, trial, appeal and rights of the accused
+LAW303|Law of Evidence|3-0-0|LAW203|Relevance, witnesses, documents, proof and digital evidence
+LAW304|Property and Land Law|3-0-0|LAW202|Ownership, registration, tenancy, pastoral land and disputes
+LAW305|International Law|3-0-0|LAW103|States, treaties, sea, refugees and armed conflict
+LAW306|Human Rights|3-0-0||Main rights, treaties, protection bodies and local practice
+LAW307|Administrative Law|3-0-0|LAW103|Public bodies, fair decisions, review and remedies
+LAW308|Labour Law|3-0-0|LAW202|Employment contracts, safety, dismissal and unions
+LAW401|Company Law|3-0-0|LAW202|Formation, directors, shareholders, insolvency
+LAW402|Jurisprudence|3-0-0|LAW103|What law is, justice, rights and main theories
+LAW403|Legal Ethics|2-0-0||Duties to client, court and public; confidentiality and conflict of interest
+LAW404|Legal Drafting|2-1-0|LAW102|Contracts, pleadings, wills, bylaws and plain language
+LAW405|Mock Trial|1-2-0|LAW301,LAW303|Case preparation, questioning, argument and judgment in a practice court
+LAW480|Legal Attachment|0-0-4||Supervised work in a court, law office or legal aid centre
+POL101|Introduction to Political Science|3-0-0||State, power, government, parties and citizens
+POL201|Comparative Politics|3-0-0|POL101|Systems of government, elections and institutions in different countries
+POL202|International Relations|3-0-0|POL101|States, organisations, security, trade and cooperation
+POL301|Peace and Conflict Studies|3-0-0||Causes of conflict, mediation, peace building and reconciliation
+POL401|Diplomacy|3-0-0|POL202|Negotiation, protocol, embassies and regional organisations
+SOC110|Introduction to Sociology|3-0-0||Family, culture, class, institutions and social change
+PSY110|Introduction to Psychology|3-0-0||Perception, learning, memory, development and social behaviour
+PAD101|Introduction to Public Administration|3-0-0||Government work, public service, history and main ideas
+PAD201|Public Sector Management|3-0-0|PAD101|Organising, leading, performance and service quality
+PAD202|Local Government|3-0-0|PAD101|Decentralisation, councils, services, revenue and participation
+PAD203|Public Finance and Budgeting|3-0-0||Revenue, budget cycle, spending control and audit
+PAD301|Public Policy Analysis|3-0-0|PAD201|Problems, options, evidence, decision and evaluation
+PAD302|Human Resources in Public Service|3-0-0|PAD201|Merit, recruitment, pay, training and discipline
+PAD303|Digital Government|2-1-0|ICT100|Online services, records, identity, privacy and access
+PAD304|Development Planning|3-0-0||National and local plans, needs, partners and targets
+PAD305|Ethics, Accountability and Anti-Corruption|3-0-0||Public trust, conflict of interest, controls and reporting
+PAD401|Monitoring and Evaluation|3-0-0||Indicators, data, reports and learning from results
+PAD402|Public Procurement|3-0-0||Planning, bidding, contracts and integrity
+SWK101|Introduction to Social Work|3-0-0||History, values, roles and settings of social work
+SWK201|Human Behaviour and Society|3-0-0|PSY110|People in their families, communities and stages of life
+SWK202|Social Work with Individuals and Families|2-1-0|SWK101|Engagement, assessment, planning and follow-up
+SWK203|Social Work with Groups|2-1-0|SWK202|Forming, leading and ending support groups
+SWK301|Community Development|2-1-0|SWK203|Participation, assets, projects and local leadership
+SWK302|Child Protection|3-0-0|SWK202|Rights, signs of harm, safe response and referral
+SWK303|Social Policy|3-0-0||Poverty, welfare, services and reform
+SWK304|Mental Health and Psychosocial Support|3-0-0|SWK201|Stress, loss, first support, stigma and referral
+SWK305|Disability and Inclusion|3-0-0||Rights, barriers, family support and services
+SWK306|Gender and Protection from Violence|3-0-0||Gender roles, prevention, survivor-centred response and referral
+SWK307|Migration and Displacement|3-0-0||Refugees, displaced people, rights, camps and return
+SWK380|Field Practice I|0-0-4|SWK202|Supervised practice in an agency, with a logbook
+SWK401|Case Management|3-0-0|SWK202|Intake, plans, coordination, records and closure
+SWK402|Ethics and Law in Social Work|3-0-0|SWK101|Confidentiality, consent, boundaries, duty to protect
+SWK403|Humanitarian Projects|3-0-0||Needs, proposals, budgets, standards and accountability
+SWK404|Counselling Skills|2-1-0|SWK101|Listening, questions, problem solving and limits of the role
+SWK405|Social Work with Older People|3-0-0|SWK202|Ageing, care, dignity, loss and family support
+SWK406|Integration Seminar|2-0-0||Linking field practice with theory, and preparing for work
+SWK480|Field Practice II|0-0-8|SWK380|A long placement with own cases under supervision
+SSC480|Public Service Placement|0-0-4||Supervised work in a public office or organisation, with a report
+SSC490|Final Research Project|1-3-0|RES300|A supervised study or dissertation, with report and defence
+@P|law|Law|Bachelor of Laws|Prepares graduates who know the law, reason clearly and serve justice|Lawyer after national licensing, legal officer, court officer, legal aid or human rights worker|UK QAA subject benchmark statement for Law, and the rules of your bar or ministry of justice|maritime law, tax law, intellectual property, or gender and law
+O|Find, read and explain the law that applies to a problem
+O|Argue both sides of a case clearly and respectfully
+O|Draft contracts, pleadings and advice in plain language
+O|Explain how state, religious and customary law work together
+O|Protect the rights of the weak as well as the strong
+O|Follow the ethical duties of the legal profession
+1|ENG101 ICT100 LAW101 POL101 LAN100 ETH100
+2|ENG102 LAW102 LAW103 LAW206 SOC110 HIS301
+3|LAW202 LAW203 LAW204 LAW205 LAW207 CRT101
+4|LAW302 LAW303 LAW304 LAW306 LAW307
+5|LAW301 LAW305 LAW308 LAW401 STA101
+6|LAW402 LAW404 RES300 ENT301 E3
+7|LAW480 LAW405 LAW403 E3 E3
+8|SSC490 E3 E3 E3
+@P|public-administration|Public Administration|Bachelor of Arts in Public Administration|Prepares graduates who run honest and useful public services|Civil servant, local government officer, planning or project officer, policy assistant|Standards of Excellence for Public Administration Education and Training (UN DESA and IASIA, 2025)|urban management, statistics for policy, or disaster management
+O|Explain how government works and where decisions are made
+O|Plan, budget and manage a public service
+O|Analyse a public problem and compare policy options
+O|Measure results and report them truthfully
+O|Serve all citizens fairly, whatever their group or status
+O|Recognise, refuse and report corruption
+1|ENG101 ICT100 PAD101 POL101 LAN100 ETH100
+2|ENG102 ECO101 SOC110 PAD201 STA101 HIS301
+3|ECO102 PAD202 POL201 LAW101 MGT101 CRT101
+4|PAD203 PAD302 PAD303 POL202 LAW103
+5|PAD301 PAD304 PAD305 POL301 RES300
+6|PAD401 PAD402 MGT302 MGT402 ENT301
+7|SSC480 POL401 LAW306 E3 E3
+8|SSC490 E3 E3 E3
+@P|social-work|Social Work|Bachelor of Social Work|Prepares graduates who help people, families and communities to solve problems and use their strengths|Social worker, child protection or case officer, community or humanitarian worker|Global Standards for Social Work Education and Training (IASSW and IFSW, 2020)|school social work, addiction, or social work in hospitals
+O|Listen, assess and plan together with the person who asks for help
+O|Protect children and adults at risk and refer them safely
+O|Lead groups and support community projects
+O|Know the law, policy and services that people can use
+O|Keep records and confidences correctly
+O|Reflect on own values and care for own wellbeing
+1|ENG101 ICT100 SWK101 PSY110 LAN100 ETH100
+2|ENG102 SOC110 SWK201 STA101 LAW101 HIS301
+3|SWK202 SWK303 SWK305 SWK306 SWK404 CRT101
+4|SWK203 SWK302 SWK304 SWK307 RES300
+5|SWK380 SWK301 SWK401 POL301 E3
+6|SWK402 SWK403 PAD401 ENT301 E3
+7|SSC490 SWK405 MGT302 E3 E3
+8|SWK480 SWK406 E3

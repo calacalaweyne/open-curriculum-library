@@ -1,0 +1,34 @@
+{
+ "mins": [
+  120
+ ],
+ "sess": "Laboratory session",
+ "labname": "laboratory manual",
+ "labmin": 120,
+ "lesson": "One plan for each chapter. Each covers a two-hour class (120 minutes) and points to the two-hour session in the laboratory manual. If the class has only 90 minutes, keep the case, one activity in each half and the closing check, and give the rest as reading.",
+ "labhead": [
+  "This manual contains the 13 laboratory sessions of the course. Each session lasts two hours. It is also your laboratory notebook: write every result here on the same day.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in clean, closed shoes, with long hair tied back. Wear a laboratory coat when you use chemicals.",
+  "2. No food, drink, chewing or phones on the bench. **Nothing in the laboratory may be tasted**, also when it is food.",
+  "3. Tell the instructor about pregnancy, illness, allergy, asthma or fasting. You will be given a safe alternative.",
+  "4. Wear eye protection for chemicals and heat. Rinse a splash in the eye with clean water for at least 15 minutes, and call for help.",
+  "5. Handle only your own cheek cells or saliva. Put swabs and slides straight into disinfectant.",
+  "6. Blood group tests use **simulated blood** only.",
+  "7. Harmful organisms are never grown in this course. Closed water tests are not opened.",
+  "8. Keep alcohol far from flames.",
+  "9. Do not touch broken glass with your fingers. Report every injury, spill or broken item at once.",
+  "10. Clean the bench and wash your hands before you leave.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and preparation | At least 90% of sessions; pre-reading done | Required |",
+  "| Laboratory notebook | Thirteen reports, marked 0, 1 or 2 | 26, converted to 5% of the course |",
+  "| Practical examination | Eight stations in the last laboratory week | 40, converted to 15% of the course |",
+  ""
+ ]
+}

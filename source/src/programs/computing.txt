@@ -1,0 +1,89 @@
+@F|computing|Computing and Information Technology|#3f3aa8|Software, networks, data and digital services for every part of society
+CSC100|Introduction to Computing|2-1-0||How computers work, number systems, software, networks and problem solving
+CSC101|Programming I|3-1-0||Variables, decisions, loops, functions, lists and debugging
+CSC102|Programming II|3-1-0|CSC101|Classes, files, exceptions, recursion and testing
+CSC110|Discrete Mathematics|3-0-0||Logic, sets, relations, counting, graphs and proof
+CSC201|Data Structures and Algorithms|3-1-0|CSC102|Lists, stacks, queues, trees, hashing, graphs, sorting and searching
+CSC202|Computer Organisation and Architecture|3-0-0|CSC100|Processor, memory, instruction sets, input and output, performance
+CSC203|Database Systems|2-1-0|CSC101|Data models, normalisation, SQL, transactions and design project
+CSC204|Operating Systems|3-1-0|CSC202|Processes, threads, scheduling, memory, files and security
+CSC205|Object-Oriented Design|2-1-0|CSC102|Design principles, class diagrams, patterns and refactoring
+CSC301|Design and Analysis of Algorithms|3-0-0|CSC201,CSC110|Complexity, divide and conquer, greedy methods, dynamic programming and hard problems
+CSC302|Theory of Computation|3-0-0|CSC110|Automata, grammars, Turing machines and limits of computing
+CSC303|Computer Networks|3-1-0|CSC202|Layers, addressing, routing, transport, wireless and network services
+CSC304|Software Engineering|3-0-0|CSC102|Requirements, design, testing, teamwork and software process
+CSC305|Web Development|2-1-0|CSC203|Pages, styles, scripts, servers, databases and accessibility
+CSC306|Artificial Intelligence|3-0-0|CSC201|Search, knowledge, planning, learning and responsible use
+CSC307|Mobile Application Development|2-1-0|CSC102|Interfaces, storage, sensors, offline use and publishing
+CSC308|Programming Languages|3-0-0|CSC201|Syntax, types, memory, functional and logic styles
+CSC401|Machine Learning|2-1-0|CSC306,STA101|Regression, classification, clustering, neural networks and evaluation
+CSC402|Information Security|3-0-0|CSC303|Threats, cryptography, access control, secure software and policy
+CSC403|Cloud and Distributed Systems|2-1-0|CSC303|Virtual machines, containers, storage, scaling and failure
+CSC404|Human and Computer Interaction|3-0-0||Users, prototypes, usability tests, language and accessibility
+CSC410|Professional Practice in Computing|2-0-0||Ethics, law, privacy, licences, teamwork and career planning
+CSC480|Computing Internship|0-0-4||Supervised work in an organisation, with a logbook and report
+CSC490|Final Project I|1-2-0|RES300|Problem, literature, requirements, design and proposal
+CSC491|Final Project II|0-4-0|CSC490|Building, testing, documenting and presenting the project
+INT201|Computer Hardware and Support|2-1-0|CSC100|Assembly, installation, faults, maintenance and user support
+INT202|Network Administration|2-1-0|CSC303|Switches, routers, wireless, monitoring and troubleshooting
+INT301|Systems Administration|2-1-0|CSC204|Servers, users, scripts, backup and updates
+INT302|Systems Analysis and Design|3-0-0|CSC203|Studying an organisation, modelling processes and data, choosing a solution
+INT303|Database Administration|2-1-0|CSC203|Installation, tuning, backup, recovery and security
+INT304|Digital Media|2-1-0||Images, sound, video, layout and copyright
+INT401|Information Technology Project Management|3-0-0||Scope, time, cost, risk, people and delivery methods
+INT402|Information Technology Services|3-0-0||Help desk, service levels, change, continuity and improvement
+INT403|Security Operations|2-1-0|CSC402|Monitoring, incident response, hardening and recovery
+INT404|Data Analytics|2-1-0|CSC203,STA101|Cleaning, analysing, visualising and explaining data
+SWE201|Requirements Engineering|3-0-0|CSC101|Interviews, user stories, specifications and change
+SWE301|Software Architecture|3-0-0|CSC205|Quality attributes, styles, interfaces and decisions
+SWE302|Software Testing and Quality|2-1-0|CSC304|Test design, automation, reviews and measures
+SWE303|Software Construction|2-1-0|CSC205|Clean code, version control, libraries and debugging
+SWE304|User Interface Design|2-1-0||Layout, colour, forms, navigation and accessible design
+SWE401|Software Project Management|3-0-0|CSC304|Estimation, planning, risk, teams and agile methods
+SWE402|Deployment and Operations|2-1-0|CSC304,CSC204|Build pipelines, containers, monitoring and release
+SWE403|Software Maintenance and Evolution|3-0-0|SWE301|Reading old code, refactoring, migration and documentation
+@P|computer-science|Computer Science|Bachelor of Science in Computer Science|Prepares graduates who understand how computing works and can build new software and systems|Software developer, data analyst, systems programmer, researcher, computing teacher|Computer Science Curricula 2023 (ACM, IEEE Computer Society, AAAI)|data mining, computer graphics, game development, natural language processing or a course from another faculty
+O|Design, write, test and document programs in more than one language
+O|Choose and analyse data structures and algorithms for a given problem
+O|Explain how hardware, operating systems and networks work together
+O|Apply mathematics, statistics and machine learning to data
+O|Work in a team on a software project from idea to delivery
+O|Judge the ethical, legal and security effects of computing
+1|ENG101 MAT101 CSC100 CSC101 LAN100 ETH100
+2|ENG102 MAT102 CSC102 CSC110 STA101 HIS301
+3|CSC201 CSC202 CSC203 CSC205 MAT201 CRT101
+4|CSC204 CSC301 CSC302 CSC304 CSC305
+5|CSC303 CSC306 CSC307 CSC308 RES300
+6|CSC401 CSC402 CSC403 CSC404 ENT301
+7|CSC480 CSC490 CSC410 E3 E3
+8|CSC491 INT401 E3 E3
+@P|information-technology|Information Technology|Bachelor of Science in Information Technology|Prepares graduates who choose, run and protect the technology that organisations depend on|Network or systems administrator, support specialist, database administrator, business analyst, security officer|Information Technology Curricula 2017 (ACM, IEEE Computer Society)|geographic information systems, digital marketing, enterprise systems or a course from another faculty
+O|Install, connect and maintain computers, servers and networks
+O|Study the needs of an organisation and recommend a suitable system
+O|Design, manage and protect databases
+O|Support users with patience and clear explanations
+O|Detect, report and recover from security incidents
+O|Plan and manage technology projects within time and budget
+1|ENG101 MAT100 CSC100 CSC101 LAN100 ETH100
+2|ENG102 STA101 CSC102 INT201 INT304 HIS301
+3|CSC202 CSC203 CSC110 CSC404 BUS101 CRT101
+4|CSC204 CSC303 CSC305 INT302 INT303
+5|INT202 INT301 INT401 CSC307 RES300
+6|CSC402 CSC403 INT402 INT404 ENT301
+7|CSC480 CSC490 INT403 CSC410 E3
+8|CSC491 E3 E3 E3
+@P|software-engineering|Software Engineering|Bachelor of Science in Software Engineering|Prepares graduates who build reliable software in teams and keep it working for years|Software engineer, test engineer, web or mobile developer, product or project lead|Software Engineering 2014 curriculum guidelines (ACM, IEEE Computer Society)|game development, embedded software, data analytics or a course from another faculty
+O|Find out what users need and write clear requirements
+O|Design software that is easy to understand, change and extend
+O|Write clean code and prove by testing that it works
+O|Use version control, automation and deployment tools
+O|Plan and lead software work in a team
+O|Protect users' privacy, safety and rights
+1|ENG101 MAT101 CSC100 CSC101 LAN100 ETH100
+2|ENG102 CSC102 CSC110 STA101 SWE201 HIS301
+3|CSC201 CSC202 CSC203 CSC205 MAT201 CRT101
+4|CSC204 CSC304 CSC305 SWE303 SWE304
+5|CSC303 CSC307 SWE301 SWE302 RES300
+6|CSC402 SWE401 SWE402 SWE403 ENT301
+7|CSC480 CSC490 CSC410 CSC306 E3
+8|CSC491 E3 E3 E3

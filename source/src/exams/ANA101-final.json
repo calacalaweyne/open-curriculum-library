@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":50,"A":35,"N":15},"seed":113,
+"top":[["A","Body plan, tissues and skin","1–3",10,6,0],["B","Bones, joints and muscle","4–6",10,10,0],["C","Nerves, brain and autonomic system","7–9",10,8,0],["D","Senses and pain","10",4,4,0],["E","Endocrine system","11–12",6,12,0],["F","Integration","13",0,0,20]],
+"wr":{"41":["A",{"A":6}],"42":["B",{"R":6}],"43":["B",{"R":4}],"44":["C",{"R":4}],"45":["C",{"R":4}],"46":["D",{"A":4}],"47":["E",{"R":6}],"48":["E",{"A":6}]},"cases":{"49":{"R":2,"A":5,"N":13}},
+"note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks."}

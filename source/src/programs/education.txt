@@ -1,0 +1,96 @@
+@F|education|Education|#8a2a78|Preparing teachers who help every child to learn
+EDU101|Foundations of Education|3-0-0||Purposes, history, philosophy and organisation of education
+EDU102|Child and Adolescent Development|3-0-0||Physical, language, thinking and social growth from birth to adulthood
+EDU201|Educational Psychology|3-0-0|EDU102|How people learn, memory, motivation and differences between learners
+EDU202|General Teaching Methods|2-1-0|EDU101|Lesson planning, questioning, group work and practice lessons
+EDU203|Curriculum Studies|3-0-0|EDU101|Aims, design, textbooks, use and improvement of a curriculum
+EDU204|Educational Technology|2-1-0|ICT100|Low-cost and digital teaching materials, and safe use of phones and computers
+EDU301|Assessment for Learning|3-0-0|EDU202|Questions, tests, marking, feedback and fair results
+EDU302|Classroom Management|3-0-0|EDU202|Routines, positive discipline, large classes and work with parents
+EDU303|Inclusive Education|3-0-0|EDU201|Disability, language, gender, poverty and support for every learner
+EDU304|Action Research for Teachers|3-0-0|EDU202,STA101|Studying and improving your own teaching
+EDU380|Teaching Practice I|0-0-4|EDU202|Observing and teaching in a school with a mentor
+EDU401|School Leadership|3-0-0|EDU101|Planning, staff, money, community and school improvement
+EDU402|Guidance and Counselling|3-0-0|EDU201|Listening, support, careers, child protection and referral
+EDU403|Education in Emergencies|3-0-0|EDU101|Teaching during conflict, drought and displacement
+EDU404|The Professional Teacher|2-0-0||Code of conduct, law, portfolio and first year of work
+EDU480|Teaching Practice II|0-0-8|EDU380|A long school placement with full lessons, records and reflection
+EDU490|Final Education Project|1-2-0|EDU304|A small classroom study, with report and presentation
+PRI101|Science for Primary Teachers|2-1-0||Living things, materials, energy and Earth, with simple experiments
+PRI102|Mathematics for Primary Teachers|3-0-0||Numbers, fractions, measurement, shapes and data understood in depth
+PRI201|Teaching Early Reading|2-1-0|EDU202|Sounds, letters, words, fluency and understanding
+PRI202|Teaching Primary Mathematics I|2-1-0|PRI102,EDU202|Number sense, addition, subtraction and concrete materials
+PRI203|Teaching Primary Science|2-1-0|PRI101,EDU202|Questions, experiments, safety and local materials
+PRI301|Teaching Primary Mathematics II|2-1-0|PRI202|Multiplication, division, fractions, geometry and problem solving
+PRI302|Teaching Social Studies|2-1-0|EDU202|Family, community, maps, history and citizenship
+PRI303|Language and Literacy in Upper Primary|2-1-0|PRI201|Reading to learn, writing, grammar and libraries
+PRI304|Arts, Play and Physical Education|1-2-0||Drawing, music, drama, games and movement for children
+PRI305|Children's Literature and Storytelling|3-0-0||Oral stories, picture books, choosing and reading aloud
+PRI306|Health and Safety at School|2-0-0||Hygiene, food, first aid, water and child protection
+PRI401|Large and Multigrade Classes|3-0-0|EDU302|Grouping, timetables, peer teaching and materials for mixed classes
+EGL101|English Grammar in Use|3-0-0||Tenses, sentence patterns, articles and common errors
+EGL201|Phonetics and Pronunciation|3-0-0||Sounds, stress, rhythm, transcription and teaching them
+EGL202|English Structure|3-0-0|EGL101|Phrases, clauses, word formation and analysis
+EGL203|Introduction to Literature|3-0-0||Story, poetry and drama, and how to read them closely
+EGL204|Advanced Writing|3-0-0|ENG102|Essays, reports, style, revision and use of sources
+EGL301|Introduction to Linguistics|3-0-0|EGL201|Sound, word, sentence, meaning and language in society
+EGL302|World Literature in English|3-0-0|EGL203|Novels, poems and plays from many regions
+EGL303|Teaching English I|2-1-0|EDU202|Listening, speaking, vocabulary and practice lessons
+EGL304|Teaching English II|2-1-0|EGL303|Reading, writing, grammar and integrated units
+EGL305|Second Language Learning|3-0-0|EGL301|How people learn another language, and what helps
+EGL306|English Tests and Materials|3-0-0|EGL303|Choosing, adapting and writing textbooks and tests
+EGL401|Drama and Oral Skills|2-1-0||Role play, debate, storytelling and performance in class
+EGL402|Translation|3-0-0|EGL202|Principles and practice between English and the local language
+EGL403|Discourse and Style|3-0-0|EGL301|How texts and conversations are built
+MAT203|Geometry|3-0-0||Euclidean, coordinate and transformation geometry, with proof
+MAT301|Algebra and Number Theory|3-0-0|MAT201|Divisibility, congruence, groups and links with school mathematics
+SCE301|Teaching Mathematics|2-1-0|EDU202|Concepts, errors, problem solving and practice lessons
+SCE302|Teaching Science|2-1-0|EDU202|Inquiry, experiments, models and practice lessons
+SCE303|The School Laboratory|1-2-0||Safety, organisation, low-cost equipment and demonstrations
+SCE401|Earth and Environmental Science|2-1-0||Earth, weather, water, climate and local environment
+SCE402|History of Mathematics and Science|3-0-0||Ideas from many civilisations, and their use in teaching
+@P|primary-education|Primary Education|Bachelor of Education in Primary Education|Prepares class teachers for the first years of school|Primary teacher, school head, literacy or education project officer|UNESCO ICT Competency Framework for Teachers (2018), and your national teacher standards|early childhood education, school libraries, or teaching children with hearing or sight loss
+O|Teach children to read, write and use numbers with understanding
+O|Plan lessons that fit the age, language and needs of the class
+O|Check learning often and use the results to teach better
+O|Keep a safe, kind and orderly classroom
+O|Include children with disabilities and children who learn slowly
+O|Work with parents and protect children from harm
+1|ENG101 ICT100 EDU101 EDU102 LAN100 ETH100
+2|ENG102 PRI101 PRI102 EDU201 EDU202 HIS301
+3|PRI201 PRI202 PRI305 EDU203 EDU204 CRT101
+4|PRI203 PRI302 PRI303 EDU301 STA101
+5|PRI301 PRI304 EDU302 EDU303 EDU304
+6|EDU380 PRI306 PRI401 EDU403 ENT301
+7|EDU490 EDU401 EDU402 E3 E3
+8|EDU480 EDU404 E3
+@P|english-education|English Education|Bachelor of Education in English|Prepares teachers of English for secondary schools|English teacher, language trainer, translator, materials writer|Common European Framework of Reference for Languages, for levels of English|creative writing, journalism, or English for special purposes
+O|Use English accurately and confidently in speech and writing
+O|Explain how English works in words that learners understand
+O|Teach the four skills with lively, well-planned lessons
+O|Choose and enjoy literature with young readers
+O|Test language fairly and give useful feedback
+O|Respect the languages that learners bring to school
+1|ENG101 ICT100 EDU101 EDU102 LAN100 ETH100
+2|ENG102 EGL101 EGL203 EDU201 EDU202 HIS301
+3|EGL201 EGL202 EGL204 EDU203 EDU204 CRT101
+4|EGL301 EGL302 EGL303 EDU301 STA101
+5|EGL304 EGL305 EDU302 EDU303 EDU304
+6|EDU380 EGL306 EGL401 EGL403 ENT301
+7|EDU490 EDU401 EDU402 EGL402 E3
+8|EDU480 EDU404 E3
+@P|mathematics-science-education|Mathematics and Science Education|Bachelor of Education in Mathematics and Science|Prepares teachers of mathematics and science for secondary schools|Mathematics or science teacher, laboratory coordinator, education officer|UNESCO ICT Competency Framework for Teachers (2018), and your national teacher standards|computing for teachers, astronomy, or statistics teaching
+O|Understand school mathematics and science in depth
+O|Turn difficult ideas into clear steps, pictures and experiments
+O|Run a safe laboratory with simple equipment
+O|Find and correct common wrong ideas
+O|Assess problem solving as well as memory
+O|Encourage girls and boys equally to study science
+1|ENG101 MAT101 PHY101 EDU101 LAN100 ETH100
+2|ENG102 MAT102 PHY102 EDU102 ICT100 HIS301
+3|MAT201 CHM110 EDU201 EDU202 CRT101
+4|BIO110 SCE301 EDU203 EDU204 STA101
+5|SCE302 MAT203 EDU301 EDU303 EDU304
+6|EDU380 SCE303 MAT202 MAT301 EDU302
+7|EDU490 EDU402 SCE401 SCE402 ENT301
+8|EDU480 EDU404 E3

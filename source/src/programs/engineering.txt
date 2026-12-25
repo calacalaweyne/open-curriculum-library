@@ -1,0 +1,106 @@
+@F|engineering|Engineering|#b3261e|Designing and building safe structures, machines and power systems
+ENR101|Introduction to Engineering|2-0-0||What engineers do, problem solving, units, teamwork and safety
+ENR102|Engineering Drawing and Computer-Aided Design|1-2-0||Projections, sections, dimensions and drawing with software
+ENR103|Programming for Engineers|2-1-0||Variables, loops, functions, arrays and plotting for engineering problems
+ENR104|Workshop Practice|0-2-0||Safe use of hand tools and machines, measuring, joining and simple wiring
+ENR201|Statics|3-0-0|PHY101|Forces, moments, trusses, friction, centroids and equilibrium
+ENR202|Engineering Materials|2-1-0||Metals, polymers, ceramics, testing, failure and selection
+ENR203|Fluid Mechanics|3-1-0|PHY101|Pressure, flow, energy equation, pipes, pumps and measurement
+ENR204|Thermodynamics|3-0-0|PHY101|Energy, properties, first and second laws and simple cycles
+ENR205|Strength of Materials|3-1-0|ENR201|Stress, strain, bending, torsion, deflection and columns
+ENR301|Engineering Economics and Management|3-0-0||Cost, time value of money, choice of projects and basic management
+ENR302|Numerical Methods|2-1-0|MAT202,ENR103|Roots, systems, interpolation, integration and errors by computer
+ENR401|Professional Practice and Safety|2-0-0||Ethics, contracts, standards, site safety and public duty
+ENR480|Industrial Training|0-0-4||Supervised work on a site, plant or office, with a logbook and report
+ENR490|Design Project I|1-2-0||Problem, options, calculations, drawings and proposal
+ENR491|Design Project II|0-4-0|ENR490|Detailed design, model or prototype, report and defence
+CIV201|Surveying|2-2-0|MAT101|Distance, level, angles, maps, satellite positioning and setting out
+CIV203|Construction Materials|2-1-0||Cement, aggregate, concrete, masonry, timber, steel and tests
+CIV204|Engineering Geology|2-1-0||Rocks, soils, water, slopes and site investigation
+CIV301|Structural Analysis|3-0-0|ENR205|Beams, frames, influence lines and methods for indeterminate structures
+CIV302|Soil Mechanics|3-1-0|CIV204,ENR205|Classification, compaction, seepage, strength and settlement
+CIV303|Hydraulics and Hydrology|3-1-0|ENR203|Open channels, rainfall, runoff, floods and water structures
+CIV304|Reinforced Concrete Design|3-0-0|CIV301|Beams, slabs, columns, footings and detailing to a code
+CIV305|Highway and Transport Engineering|3-0-0|CIV201|Route, geometry, pavement, drainage and traffic
+CIV306|Building Construction|3-0-0|CIV203|Foundations, walls, roofs, openings, services and finishes
+CIV401|Foundation Engineering|3-0-0|CIV302|Site study, shallow and deep foundations and retaining walls
+CIV402|Water Supply and Sanitation|3-0-0|CIV303|Demand, treatment, networks, sewage and low-cost systems
+CIV403|Steel Structures|3-0-0|CIV301|Tension, compression, beams, connections and simple frames
+CIV404|Construction Management|3-0-0|CIV306|Planning, tendering, resources, quality and safety
+CIV405|Quantity Surveying|2-1-0|CIV306|Measuring work, rates, bills of quantities and valuation
+EEE201|Electric Circuits I|3-1-0|PHY102|Laws, network methods, transients and measurement
+EEE202|Electric Circuits II|3-1-0|EEE201|Alternating current, power, resonance and three-phase circuits
+EEE203|Digital Logic Design|3-1-0||Number systems, gates, combinational and sequential circuits
+EEE204|Electronics I|3-1-0|EEE201|Diodes, transistors, amplifiers and power supplies
+EEE205|Electromagnetic Fields|3-0-0|PHY102,MAT102|Electric and magnetic fields, materials and waves
+EEE301|Electronics II|3-1-0|EEE204|Operational amplifiers, feedback, oscillators and filters
+EEE302|Signals and Systems|3-0-0|EEE202,MAT202|Time and frequency description, Fourier and Laplace methods
+EEE303|Electrical Machines|3-1-0|EEE202|Transformers, motors, generators and tests
+EEE304|Microprocessors and Embedded Systems|2-1-0|EEE203|Microcontrollers, input and output, sensors and programs
+EEE305|Power Systems|3-0-0|EEE303|Generation, transmission, distribution, load flow and faults
+EEE306|Control Systems|3-0-0|EEE302|Models, response, stability and controllers
+EEE307|Communication Systems|3-1-0|EEE302|Modulation, noise, digital transmission and antennas
+EEE401|Power Electronics|2-1-0|EEE301|Rectifiers, converters, inverters and motor drives
+EEE402|Renewable Energy Systems|2-1-0|EEE303|Solar, wind, storage, sizing and mini-grids
+EEE403|Electrical Installation and Safety|2-1-0|EEE202|Wiring, protection, earthing, inspection and rules
+EEE404|Power System Protection|3-0-0|EEE305|Relays, breakers, coordination and testing
+EEE405|Instrumentation and Measurement|2-1-0|EEE204|Sensors, accuracy, signal conditioning and data recording
+MEC201|Dynamics|3-0-0|ENR201|Motion of particles and rigid bodies, work, energy and momentum
+MEC202|Manufacturing Processes|2-1-0|ENR104|Casting, forming, machining, welding and measurement
+MEC301|Theory of Machines|3-0-0|MEC201|Mechanisms, gears, cams, balancing and governors
+MEC302|Machine Design I|3-0-0|ENR205|Failure, fatigue, shafts, bolts and welded joints
+MEC303|Heat Transfer|3-1-0|ENR204,ENR203|Conduction, convection, radiation and heat exchangers
+MEC304|Applied Thermodynamics|3-1-0|ENR204|Engines, steam, gas turbines, compressors and tests
+MEC305|Mechanical Vibrations|3-0-0|MEC201,MAT202|Free, damped and forced vibration, isolation and measurement
+MEC306|Computer-Aided Design and Manufacturing|1-2-0|ENR102|Solid models, drawings, simulation and machine programs
+MEC307|Electrical Technology|2-1-0|PHY102|Circuits, motors, control gear and safety for mechanical engineers
+MEC401|Refrigeration and Air Conditioning|2-1-0|MEC303|Cycles, refrigerants, load, equipment and cold storage
+MEC402|Engines and Vehicles|2-1-0|MEC304|Engine types, fuel, transmission, brakes and electric vehicles
+MEC403|Maintenance Engineering|3-0-0|MEC302|Preventive plans, fault finding, lubrication and spare parts
+MEC404|Machine Design II|3-0-0|MEC302|Gears, bearings, springs, brakes and a complete design
+MEC406|Mechatronics and Control|2-1-0|MEC307|Sensors, actuators, controllers and automatic systems
+@P|civil-engineering|Civil Engineering|Bachelor of Science in Civil Engineering|Prepares graduates who design, build and look after buildings, roads and water systems|Site, structural, road or water engineer; quantity surveyor; public works officer|Graduate Attributes and Professional Competencies (International Engineering Alliance, 2021)|earthquake engineering, urban planning, bridge engineering or low-cost housing
+O|Apply mathematics, science and engineering principles to civil works
+O|Survey a site and investigate its soil and water
+O|Design simple structures, roads and water systems to a recognised code
+O|Plan the cost, time, quality and safety of construction
+O|Judge the effect of a project on people and the environment
+O|Work honestly within professional limits and ask for review
+1|ENG101 MAT101 PHY101 ENR101 LAN100 ETH100
+2|ENG102 MAT102 PHY102 ENR102 ENR104 HIS301
+3|MAT202 ENR201 ENR103 CIV203 CIV204 CRT101
+4|ENR205 ENR203 CIV201 MAT201 STA101
+5|CIV301 CIV302 CIV303 CIV306 ENR302
+6|CIV304 CIV305 CIV402 CIV405 RES300
+7|ENR480 ENR490 CIV401 CIV403 ENR401
+8|ENR491 CIV404 ENR301 ENT301 E3
+@P|electrical-engineering|Electrical and Electronic Engineering|Bachelor of Science in Electrical and Electronic Engineering|Prepares graduates who design, install and maintain power, electronic and communication systems|Power, solar, telecommunication, control or maintenance engineer|Graduate Attributes and Professional Competencies (International Engineering Alliance, 2021)|antennas, robotics, energy management or optical communication
+O|Analyse electric and electronic circuits
+O|Test machines, circuits and systems and explain the results
+O|Design power, control or communication systems to recognised standards
+O|Plan safe electrical installations, including solar systems
+O|Use software and programming for engineering problems
+O|Put public safety before cost and time
+1|ENG101 MAT101 PHY101 ENR101 LAN100 ETH100
+2|ENG102 MAT102 PHY102 ENR102 ENR104 HIS301
+3|MAT202 MAT201 EEE201 ENR103 ENR202 CRT101
+4|EEE202 EEE203 EEE204 EEE205 STA101
+5|EEE301 EEE302 EEE303 EEE304 ENR302
+6|EEE305 EEE306 EEE307 EEE405 RES300
+7|ENR480 ENR490 EEE401 EEE402 ENR401
+8|ENR491 EEE403 EEE404 ENR301 ENT301
+@P|mechanical-engineering|Mechanical Engineering|Bachelor of Science in Mechanical Engineering|Prepares graduates who design, make and maintain machines and energy systems|Design, production, maintenance, energy or vehicle engineer|Graduate Attributes and Professional Competencies (International Engineering Alliance, 2021)|robotics, pumps and turbines, or solar thermal systems
+O|Apply mechanics, heat and fluid science to machines
+O|Design machine parts that are strong, safe and possible to make
+O|Choose materials and manufacturing processes
+O|Test engines, pumps and cooling systems and explain the results
+O|Plan maintenance that prevents breakdown
+O|Work safely and protect workers, users and the environment
+1|ENG101 MAT101 PHY101 ENR101 LAN100 ETH100
+2|ENG102 MAT102 PHY102 ENR102 ENR104 HIS301
+3|MAT202 ENR201 ENR204 ENR103 ENR202 CRT101
+4|MEC201 ENR205 ENR203 MEC202 MAT201
+5|MEC301 MEC302 MEC304 MEC307 ENR302
+6|MEC303 MEC305 MEC306 MEC404 STA101
+7|ENR480 ENR490 MEC402 MEC406 ENR401
+8|ENR491 MEC401 MEC403 ENR301 ENT301

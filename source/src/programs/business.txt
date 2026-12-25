@@ -1,0 +1,99 @@
+@F|business|Business and Economics|#9a4a06|Managing organisations, money and markets honestly and well
+BUS101|Introduction to Business|3-0-0||Types of business, functions, markets, money and responsibility
+BUS110|Business Communication|3-0-0|ENG102|Letters, reports, meetings, presentations and negotiation
+MAT110|Business Mathematics|3-0-0||Percentages, interest, functions, break-even and simple optimisation
+MGT101|Principles of Management|3-0-0||Planning, organising, leading, controlling and decision making
+MGT202|Organisational Behaviour|3-0-0|MGT101|Motivation, teams, power, conflict and culture at work
+MGT301|Operations and Supply Chain Management|3-0-0|MGT101|Processes, quality, stock, transport and suppliers
+MGT302|Project Management|3-0-0||Scope, schedule, budget, risk, people and closing a project
+MGT303|Quantitative Methods for Decisions|3-0-0|STA101|Forecasting, linear programming, decision trees and simulation
+MGT401|Strategic Management|3-0-0|FIN201,MKT201|Industry analysis, choices, growth and putting strategy into practice
+MGT402|Leadership and Change|3-0-0|MGT101|Styles of leadership, ethics, resistance and managing change
+MKT201|Principles of Marketing|3-0-0|BUS101|Customers, segments, product, price, place and promotion
+MKT301|Digital Marketing|2-1-0|MKT201|Websites, social media, search, messaging and measuring results
+MKT302|Consumer Behaviour and Market Research|3-0-0|MKT201|Why people buy, surveys, interviews and analysis
+HRM201|Human Resource Management|3-0-0|MGT101|Recruitment, training, pay, performance and labour relations
+MIS201|Management Information Systems|2-1-0|ICT100|Information for decisions, business systems, data and security
+LAW201|Business Law|3-0-0||Contracts, agency, companies, employment and disputes
+BUS401|Business Ethics and Governance|3-0-0||Fair dealing, corruption, boards, reporting and social duty
+BUS402|Small Business Management|3-0-0|ENT301|Starting, financing, running and growing a small firm
+BUS480|Business Internship|0-0-4||Supervised work in an organisation, with a logbook and report
+BUS490|Final Research Project|1-3-0|RES300|A supervised study of a real question, with report and defence
+ACC101|Principles of Accounting I|3-0-0||Double entry, journals, ledgers, trial balance and simple statements
+ACC102|Principles of Accounting II|3-0-0|ACC101|Partnerships, companies, cash flow and statement analysis
+ACC201|Intermediate Accounting I|3-0-0|ACC102|Framework, cash, receivables, stock and fixed assets
+ACC202|Intermediate Accounting II|3-0-0|ACC201|Liabilities, equity, leases, revenue and cash flow statements
+ACC203|Cost Accounting|3-0-0|ACC102|Cost behaviour, job, process and activity costing
+ACC301|Taxation|3-0-0|ACC201|Tax principles, income tax, sales tax, customs and returns under your national law
+ACC302|Auditing|3-0-0|ACC202|Evidence, risk, internal control, sampling and the audit report
+ACC303|Accounting Information Systems|2-1-0|ACC102,ICT100|Accounting software, controls, documents and reports
+ACC304|Management Accounting|3-0-0|ACC203|Budgets, variances, pricing and decisions
+ACC401|Public Sector Accounting|3-0-0|ACC201|Government budgets, funds, reporting and accountability
+ACC402|Advanced Financial Reporting|3-0-0|ACC202|Groups, foreign currency and international standards
+FIN201|Financial Management|3-0-0|ACC102|Time value of money, working capital, cost of capital and investment choices
+FIN301|Corporate Finance|3-0-0|FIN201|Valuation, capital structure, dividends and long-term finance
+FIN302|Banking and Financial Institutions|3-0-0|FIN201|Bank services, lending, regulation, mobile money and risk
+FIN303|Investment Analysis|3-0-0|FIN201|Shares, bonds, portfolios, risk and return
+FIN401|Islamic Banking and Finance|3-0-0|FIN201|Principles, profit sharing, sale and lease contracts, and governance
+FIN402|Risk Management and Insurance|3-0-0|FIN201|Finding, measuring, reducing and insuring risk
+ECO101|Microeconomics|3-0-0||Demand, supply, firms, markets and market failure
+ECO102|Macroeconomics|3-0-0|ECO101|National income, inflation, unemployment, money and policy
+ECO201|Intermediate Microeconomics|3-0-0|ECO101,MAT101|Consumer and producer theory, game theory and welfare
+ECO202|Intermediate Macroeconomics|3-0-0|ECO102|Growth, business cycles, open economies and policy models
+ECO203|Statistics for Economists|3-0-0|STA101|Distributions, estimation, testing and regression with economic data
+ECO301|International Trade|3-0-0|ECO102|Why countries trade, tariffs, agreements and exchange rates
+ECO302|Econometrics|2-1-0|ECO203|Regression, common problems, panel data and software
+ECO303|Development Economics|3-0-0|ECO102|Poverty, inequality, education, aid, institutions and growth
+ECO304|Public Economics|3-0-0|ECO201|Public goods, taxes, spending and debt
+ECO305|Money and Banking|3-0-0|ECO102|Money, central banks, interest rates and financial crises
+ECO306|Agricultural and Resource Economics|3-0-0|ECO201|Farm decisions, food markets, land, water and common resources
+ECO307|Labour Economics|3-0-0|ECO201|Work, wages, skills, migration and remittances
+ECO401|Economic Policy and Planning|3-0-0|ECO202|Goals, tools, national plans and evaluation
+ECO402|Applied Econometrics|2-1-0|ECO302|A guided study with real data, from question to report
+ECO403|History of Economic Thought|3-0-0|ECO202|Main schools and thinkers, and what they still teach
+ECO404|Environmental Economics|3-0-0|ECO201|Pollution, valuation, climate policy and sustainable use
+@P|business-administration|Business Administration|Bachelor of Business Administration|Prepares graduates who can start, manage and improve a business or public organisation|Business owner, office or branch manager, marketing or human resource officer, project coordinator|UK QAA subject benchmark statement for Business and Management|tourism management, e-commerce, logistics, public relations or a course from another faculty
+O|Plan, organise and lead the work of a team
+O|Read financial statements and use them in decisions
+O|Study a market and prepare a marketing plan
+O|Use data and information systems to solve business problems
+O|Communicate clearly in reports, meetings and negotiation
+O|Act honestly towards customers, workers, owners and society
+1|ENG101 ICT100 MAT110 BUS101 LAN100 ETH100
+2|ENG102 ACC101 ECO101 MGT101 STA101 HIS301
+3|ACC102 ECO102 MKT201 MGT202 BUS110 CRT101
+4|FIN201 HRM201 LAW201 MIS201 MGT303
+5|MGT301 MGT302 MKT302 ENT301 RES300
+6|MKT301 ECO301 BUS401 MGT402 FIN302
+7|BUS480 MGT401 BUS402 E3 E3
+8|BUS490 E3 E3 E3
+@P|accounting-finance|Accounting and Finance|Bachelor of Science in Accounting and Finance|Prepares graduates who record, check and explain money truthfully|Accountant, auditor, tax officer, bank officer, financial analyst|International Education Standards of the International Federation of Accountants|forensic accounting, microfinance, international finance or a course from another faculty
+O|Prepare financial statements that follow accepted standards
+O|Calculate and explain costs, budgets and variances
+O|Plan and carry out an audit under supervision
+O|Advise on investment, borrowing and risk
+O|Use accounting software and spreadsheets with proper controls
+O|Refuse and report fraud, and keep client information private
+1|ENG101 ICT100 MAT110 BUS101 LAN100 ETH100
+2|ENG102 ACC101 ECO101 MGT101 STA101 HIS301
+3|ACC102 ECO102 LAW201 MIS201 BUS110 CRT101
+4|ACC201 ACC203 ACC303 FIN201 MGT303
+5|ACC202 ACC301 ACC304 FIN301 RES300
+6|ACC302 ACC401 FIN302 FIN303 ENT301
+7|BUS480 ACC402 FIN402 BUS401 E3
+8|BUS490 FIN401 E3 E3
+@P|economics|Economics|Bachelor of Science in Economics|Prepares graduates who use theory and data to explain how people, firms and governments choose|Economist, policy or planning officer, data analyst, bank or development worker|UK QAA subject benchmark statement for Economics|health economics, urban economics, monetary policy or a course from another faculty
+O|Explain markets and national economies with clear models
+O|Collect, analyse and present economic data
+O|Test an economic idea with statistical methods
+O|Compare policies by their costs, benefits and fairness
+O|Write a short policy report for people who are not economists
+O|State the limits of a model and of the data
+1|ENG101 MAT101 ECO101 ICT100 LAN100 ETH100
+2|ENG102 MAT102 ECO102 STA101 ACC101 HIS301
+3|ECO201 ECO203 MAT201 MGT101 BUS110 CRT101
+4|ECO202 ECO302 ECO303 ECO305 LAW201
+5|ECO301 ECO304 ECO306 ECO307 RES300
+6|ECO401 ECO402 ECO404 MGT302 ENT301
+7|BUS480 ECO403 BUS401 E3 E3
+8|BUS490 E3 E3 E3

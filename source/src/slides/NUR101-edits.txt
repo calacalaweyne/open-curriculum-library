@@ -1,0 +1,21 @@
+3|+|A nurse who reports an error
+5|+|Assessment of an unstable patient
+6|+|Alcohol catches fire
+7|+|Cleaning always comes first
+8|+|Vital signs show how essential
+8|+|Fever is usually defined
+8|+|Hypothermia is a core
+9|+|Blood pressure is the force
+9|+|In dark skin, look for blueness
+10|+|Use every part of the full name
+11|+|Press gently on a red area
+9|+|At the first visit, measure both arms
+9|+|Choose a warm finger
+9|T|What makes readings wrong
+9|T|Which arm?
+9|T|Procedure
+9|T|Consciousness
+13|T|Screening questions
+11|T|Places at risk
+9|T|Pain
+13|T|Worked example

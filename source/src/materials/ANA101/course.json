@@ -1,0 +1,35 @@
+{
+ "mins": [
+  90,
+  90
+ ],
+ "sess": "Laboratory session",
+ "labname": "laboratory manual",
+ "labmin": 120,
+ "lesson": "One plan for each chapter. Each covers two classes of 90 minutes, and points to the two-hour session in the laboratory manual. If you teach all three hours on one day, take a break of 15 minutes between the classes.",
+ "labhead": [
+  "This manual contains the 13 laboratory sessions of the course. Each session lasts two hours. Bring it to every session. It is also your record of practice.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in clean, closed shoes, with long hair tied back.",
+  "2. No food or drink, except in the taste activity of session 10.",
+  "3. Tell the instructor about pregnancy, illness, fasting, a history of fainting, latex or food allergy. You will be given a safe alternative.",
+  "4. Ask permission each time you touch a partner. Anyone may stop at any moment without giving a reason.",
+  "5. Work on the body only through thin clothing or on the arms, legs, head and neck. Use models for everything else.",
+  "6. Human bones and tissue came from a person. Handle them with respect, and take no photographs.",
+  "7. Wear gloves for animal tissue. Clean the table with disinfectant and wash your hands afterwards.",
+  "8. **Never practise an injection on a person.** Put used lancets straight into the sharps box.",
+  "9. Report every injury, spill or broken item at once.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and preparation | At least 90% of sessions; pre-reading done | Required |",
+  "| Identification test 1 | 20 places, chapters 1 to 4, in week 5 | 7% of the course |",
+  "| Identification test 2 | 20 places, chapters 5 to 9, in week 11 | 8% of the course |",
+  "| Laboratory reports | Thirteen short reports, marked 0, 1 or 2 | 26, converted to 5% of the course |",
+  ""
+ ]
+}

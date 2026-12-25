@@ -1,0 +1,16 @@
+A|A|A student measures how fast tablets dissolve in cold, warm and hot water. What is the dependent variable?|The time until the tablet has dissolved|The temperature of the water in each cup|The number of cups that she uses|The colour of the tablet|It is the thing that she measures.
+A|A|A microscope has a 10× eyepiece and a 10× objective. How large does a cell of 0.02 mm appear?|2 mm|0.2 mm|20 mm|0.02 mm|10 × 10 = 100, and 0.02 × 100 = 2 mm.
+B|R|Which molecule carries the instructions for building proteins?|DNA|Starch|Cholesterol|Glycogen|DNA is a nucleic acid that stores information.
+B|A|A fluid changes from pH 7 to pH 6. The amount of hydrogen ions is now:|ten times higher|twice as high|ten times lower|six times higher|One step on the scale is a tenfold change, and a lower pH means more hydrogen ions.
+C|R|Which part of the cell controls what enters and leaves?|Cell membrane|Nucleus|Ribosome|Cytosol|The membrane is selectively permeable.
+C|A|A medicine blocks the building of cell walls. Which cells will it harm?|Many bacteria|Human skin cells|Viruses in the nose|Human red blood cells|Human cells and viruses have no such wall.
+C|R|Cells of the airways move mucus with:|cilia|villi|flagella|centrioles|Cilia beat together and carry mucus upward.
+D|A|Raisins are placed in plain water overnight. They swell because:|water enters by osmosis|sugar enters by diffusion|water is pumped in with ATP|the skin of the raisin melts|The inside has more dissolved sugar, so water moves in.
+D|R|Which substance needs a carrier protein to enter a cell?|Glucose|Oxygen|Carbon dioxide|Alcohol|Glucose cannot pass through the lipid layer.
+E|R|An enzyme makes a reaction faster because it:|lowers the energy needed to start|raises the temperature of the cell|adds more substrate to the cell|is used up in the reaction|The activation energy is smaller with the enzyme.
+E|A|Pepsin reaches the small intestine, where the pH is about 8. It will:|work very little|work faster than before|turn into another enzyme|become part of the wall|Its shape fits strong acid, not a basic fluid.
+F|R|Which gas is released when cells break down glucose with oxygen?|Carbon dioxide|Nitrogen|Oxygen|Hydrogen|It comes from the carbon in the food.
+F|A|Which cells suffer first when the blood supply stops?|Brain cells|Skin cells|Bone cells|Fat cells|They need ATP all the time and can store almost none.
+F|A|A runner has a high lactate for a few minutes and then feels well. The best explanation is:|her muscles needed ATP faster than oxygen could supply it|her liver has stopped working for the rest of the day|her blood has lost most of its red cells|her muscles made too much insulin|Glycolysis helped for a short time, and the lactate was used again.
+G|R|In which stage are sister chromatids pulled to opposite ends?|Anaphase|Prophase|Metaphase|Telophase|Think of A for apart.
+G|A|A cell with 46 chromosomes goes through meiosis. Each of the final cells has:|23 chromosomes|46 chromosomes|92 chromosomes|12 chromosomes|The number is halved, so that egg and sperm together have 46.

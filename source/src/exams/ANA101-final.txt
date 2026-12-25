@@ -1,0 +1,40 @@
+A|R|The study of how the body works is called:|physiology|anatomy|pathology|psychology|Anatomy studies structure, and physiology studies function.
+A|R|Which word means nearer to the surface?|Superficial|Deep|Medial|Inferior|Skin is superficial to muscle.
+A|R|Which organ is found mainly in the left upper quadrant?|Spleen|Gallbladder|Appendix|Bladder|An injury below the left ribs can damage it.
+A|A|A patient's temperature falls and muscles begin to shiver. In this control system the muscles are the:|effector|receptor|stimulus|control centre|The effector carries out the response.
+A|R|Air sacs in the lung are thin so that:|gases can pass quickly|dust can be caught|food can be absorbed|urine can be stored|A single flat layer allows fast exchange.
+A|R|Which tissue makes up tendons?|Dense connective tissue|Smooth muscle|Transitional epithelium|Nervous tissue|Collagen lies in straight lines and resists pulling.
+A|A|A patient's abdomen is hard like a board and very painful. Which membrane is probably inflamed?|Peritoneum|Pleura|Pericardium|Synovial membrane|The peritoneum lines the abdomen. This is an emergency.
+A|R|Which vitamin does the skin help to make in sunlight?|Vitamin D|Vitamin A|Vitamin C|Vitamin B1|It helps the gut to absorb calcium.
+A|A|On a hot, humid day sweating cools a worker less because the sweat:|cannot evaporate well|contains too much salt|closes the skin vessels|makes the muscles shiver|Cooling comes from evaporation.
+A|R|In a person with very dark skin, jaundice is looked for first in the:|white of the eye|back of the hand|front of the shin|nail beds only|The white of the eye shows yellow colour in every person.
+B|R|How many bones does an adult usually have?|206|126|270|80|Eighty are axial and 126 appendicular.
+B|R|Which part of a long bone lets a child grow taller?|Growth plate|Periosteum|Marrow cavity|Osteon|New bone forms from this layer of cartilage.
+B|R|Which vertebrae carry the ribs?|Thoracic|Cervical|Lumbar|Sacral|Each of the 12 thoracic vertebrae carries a pair.
+B|A|After a high fall a man lies still and says that his neck hurts. The first helper should:|keep the head in line and call for help|sit him up to help breathing|turn the head to test movement|put two pillows under the head|Movement can injure the spinal cord.
+B|R|Bending the elbow is called:|flexion|extension|abduction|rotation|The angle of the joint becomes smaller.
+B|R|Which joint is a pivot joint?|Between the first two neck vertebrae|Between the femur and the tibia|Between the skull bones|Between the thumb and the wrist|It lets the head turn to say "no".
+B|A|Which nursing action best prevents foot drop in an unconscious patient?|Support the feet at a right angle and move the ankles|Keep heavy blankets over the toes all day|Place a pillow only under the calves|Tie the feet together at the ankles|Support and movement keep the calf from shortening.
+B|R|Which muscle lies between the ribs?|Intercostal|Deltoid|Hamstring|Masseter|These muscles help to lift the ribs.
+B|A|A nurse feels the acromion before an injection. Which muscle will be used?|Deltoid|Vastus lateralis|Gluteus medius|Triceps|The site is two to three finger widths below this bone.
+B|R|Which type of muscle is found in the wall of the gut?|Smooth|Skeletal|Cardiac|Striped and voluntary|It works slowly and without our will.
+C|R|Motor fibres carry signals:|from the brain or cord to muscles and glands|from the skin to the cord|from the eye to the brain|between two bones|Motor means efferent: the signal exits.
+C|R|Which ion leaves the cell during repolarisation?|Potassium|Sodium|Iodide|Bicarbonate|Potassium flows out, and the inside becomes negative again.
+C|A|A patient's breathing is very slow after taking alcohol with sleeping tablets. Both act by:|slowing signals in the brain|breaking the myelin sheath|blocking the spinal discs|raising blood calcium|Together they can stop breathing.
+C|R|Which lobe plans actions and controls movement?|Frontal|Occipital|Temporal|Parietal|The motor area lies at the back of the frontal lobe.
+C|R|Cerebrospinal fluid is found:|around the brain and spinal cord|inside the long bones|between the lungs and ribs|inside the joints|It cushions the brain and cord.
+C|A|A man opens his eyes only to pressure, makes sounds without words and bends his arm away normally. His Glasgow Coma Scale is:|8|10|12|6|E2 + V2 + M4 = 8. The airway is in danger.
+C|R|Which cranial nerve carries sight?|Optic|Vagus|Facial|Trigeminal|It is nerve number II.
+C|A|A patient's bladder is full and he feels calm after a meal. Which division helps him to pass urine?|Parasympathetic|Sympathetic|Somatic sensory|Cranial nerve XI|The parasympathetic division empties the bladder.
+C|A|A patient's arm lay under his body for hours. He now cannot lift the wrist. Which nerve is injured?|Radial|Sciatic|Phrenic|Optic|The radial nerve lifts the wrist.
+C|N|Two patients have facial weakness. Mr. A can raise both eyebrows and has a weak arm. Mr. B cannot raise one eyebrow and has strong arms. Who needs emergency stroke care first, and why?|Mr. A, because the arm is weak and the forehead still moves|Mr. B, because the whole half of the face is weak|Both can wait, because the face is not a vital organ|Neither, because strokes do not affect the face|This pattern points to the brain. In doubt, treat both as a stroke.
+D|R|Colour is seen by the:|cones|rods|iris|cornea|Cones work in bright light.
+D|R|The three small bones of the ear lie in the:|middle ear|inner ear|ear canal|throat|They make sound stronger.
+D|A|An older man has a glass of water on his left side but does not see it. He has lost sight on that side after a stroke. The nurse should:|place things on his right and teach him to turn his head|tell him to try harder to look|move the bed so that nobody can enter|raise her voice when she speaks|Use the side that he sees, and teach him to search the other side.
+D|A|Burning, shooting pain in both feet of a man with long diabetes is most likely:|neuropathic pain|referred pain|acute pain from a fracture|pain from tight muscles|The nerves themselves are damaged.
+E|R|Which gland lies at the front of the neck?|Thyroid|Pituitary|Pancreas|Adrenal|It moves up on swallowing.
+E|R|The hormone that keeps water in the body is:|ADH|glucagon|calcitonin|melatonin|It acts on the kidneys.
+E|R|Cortisol is made in the:|adrenal cortex|adrenal medulla|beta cells|posterior pituitary|The outer part of the adrenal gland makes steroids.
+E|A|A woman who takes insulin finds a value of 3.4 mmol/L and feels shaky. She is awake. What should she take?|A small glass of sugary drink|A glass of water|Her next insulin dose|A diet soft drink|She needs 15 to 20 g of fast sugar, then a new test after 15 minutes.
+E|A|Which advice on iodised salt is best?|Keep it dry and covered, and use a small amount|Leave it open in the sun to stay dry|Use a large amount in every meal|Wash it before it is used|Iodine is lost with damp, light and washing, and too much salt raises blood pressure.
+E|N|A patient takes steroid tablets daily for a year. He has vomited for two days, his pressure is 80/50 and he is weak. What is the most dangerous explanation?|His body lacks cortisol because the tablets were lost|He is allergic to the food in the hospital|His thyroid has become too active|He has taken too much vitamin D|His adrenal glands are asleep. He needs steroid and fluids at once.

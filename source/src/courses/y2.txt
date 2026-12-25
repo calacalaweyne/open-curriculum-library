@@ -1,0 +1,315 @@
+@SOC101|Sociology and Anthropology of Health|3|2-0-0|G|None|PLO3:I,PLO5:I,PLO6:I
+D: Examines how family, gender, poverty, migration and belief shape health. Students learn to understand before they advise.
+O: Use sociological ideas to explain differences in health
+O: Describe how families make health decisions
+O: Analyse effects of displacement, poverty and gender on access to care
+O: Compare biomedical, traditional and religious healing
+O: Plan respectful care that takes culture into account
+W: Society and health|Social institutions; sociological imagination; social determinants
+W: Culture|Values, norms and change; avoiding stereotypes; the nurse's own culture
+W: Family, kinship and gender|Kinship, support and decision making; when to involve elders; roles, access to care and consent; men's health and responsibility
+W: Rural, mobile and town life|Farming, livestock, work, food and distance; design of services for remote and mobile families
+W: Poverty, inequality and displacement|Minority and marginalised groups; cost of care; equity; camps, host communities, refugees and return; diaspora
+W: Illness as experience|Sick role; stigma of tuberculosis, HIV, epilepsy and mental illness
+W: Traditional healing and harmful practices|Bone setters, herbalists and Qur'anic healing; working together and recognising harm; female genital mutilation, early marriage and uvula cutting; community-led change
+W: The hospital as a society|Power, professional roles and patient voice
+W: Community study|Observation, interviews, mapping and ethical entry
+X: Presentation of findings: Student groups present a small community study
+A: Community study in groups; reading response; two quizzes
+R: OpenStax, Introduction to Sociology 3e, free at openstax.org
+R: WHO. Commission on Social Determinants of Health, Closing the Gap in a Generation, 2008
+R: One anthropological study of a community in your country, read critically
+
+@MIC201|Microbiology and Parasitology|3|2-1-0|B|BIO101|PLO2:I,PLO3:I
+D: Studies the organisms that cause common and serious disease, how they spread, how the body responds and how laboratories identify them. It strengthens infection prevention practice.
+O: Compare bacteria, viruses, fungi and parasites
+O: Explain transmission, prevention and laboratory diagnosis of priority infections
+O: Describe immunity and the basis of vaccines
+O: Explain antimicrobial resistance and the nurse's role in reducing it
+O: Collect, label and transport specimens correctly
+O: Perform and interpret basic staining and microscopy under supervision
+W: The microbial world|History; classification; normal flora; laboratory safety
+W: Bacteria|Structure, growth, toxins and spores; Gram stain
+W: Viruses, fungi and prions|Structure and replication; acute, chronic and latent infection; yeasts and moulds; skin, mouth and vaginal infection
+W: Host defence and immunisation|Immunity; vaccine types; herd protection; cold chain
+W: Antimicrobials and resistance|How medicines act; resistance; unfinished and unnecessary treatment
+W: Respiratory infections|Tuberculosis, pneumonia, diphtheria, pertussis, influenza and COVID-19
+W: Intestinal infections|Cholera, typhoid, shigella, rotavirus and hepatitis A and E; water safety
+W: Blood-borne and sexually transmitted infections|HIV, hepatitis B and C, syphilis, gonorrhoea and chlamydia; stigma
+W: Malaria and other blood parasites|Life cycle; rapid test and blood film; visceral leishmaniasis
+W: Worms and other parasites|Ascaris, hookworm, schistosoma, giardia and amoeba; scabies and lice
+W: Infections of skin, brain and newborns|Staphylococcus, tetanus, meningitis, measles and neonatal sepsis
+W: Animal-related and emerging infections|Brucellosis, Rift Valley fever, rabies and anthrax; One Health
+P: Microscope and safety; hand culture demonstration; Gram stain; acid-fast stain demonstration; malaria film; stool examination; urine microscopy; sensitivity plate reading; specimen packing
+A: Laboratory notebook; identification test; poster on one local infection
+R: OpenStax, Microbiology, free at openstax.org
+R: Cheesbrough M. District Laboratory Practice in Tropical Countries. Cambridge University Press
+
+@BCH201|Biochemistry for Nurses|3|2-0-0|B|CHM101|PLO3:I
+D: Explains the chemistry of life at the level a nurse needs to interpret common blood tests and understand diabetes, malnutrition, liver disease and kidney disease.
+O: Explain how the body uses carbohydrates, fats and proteins
+O: Describe the role of enzymes, vitamins and hormones in metabolism
+O: Interpret common biochemical results in simple cases
+O: Relate metabolic changes to diabetes, starvation and dehydration
+O: Explain the biochemical basis of oral rehydration
+W: Chemistry of the cell and enzymes|Water, pH and buffers; biological molecules revisited; kinetics in outline; inhibitors; enzymes in diagnosis
+W: Carbohydrates and energy production|Digestion, glycolysis and glycogen; citric acid cycle; electron transport; energy yield
+W: Glucose control and diabetes|Insulin, glucagon, adrenaline and cortisol; hypoglycaemia; types; ketone formation; glycated haemoglobin
+W: Lipids|Fatty acids, cholesterol and lipoproteins; heart disease
+W: Proteins|Amino acids; urea; protein deficiency; albumin
+W: Vitamins and minerals|Iron, iodine, zinc, vitamin A and vitamin D; deficiency
+W: Blood chemistry|Haemoglobin, bilirubin and jaundice; newborn jaundice
+W: Kidney and liver tests, fluid and acid-base chemistry|Urea, creatinine and electrolytes; liver enzymes; diarrhoea, vomiting and kidney failure; glucose-sodium transport
+W: Fasting and refeeding|Ramadan, starvation and refeeding risk in severe malnutrition
+A: Case interpretation assignment; metabolic pathway poster; two quizzes
+R: Betts JG and others. Anatomy and Physiology 2e, metabolism chapters. OpenStax, free
+R: Ferrier DR. Lippincott Illustrated Reviews: Biochemistry. Wolters Kluwer
+
+@NUT201|Nutrition and Dietetics|4|3-0-0|B|ANA102|PLO1:I,PLO3:I,PLO6:I,PLO7:I
+D: Covers nutrition through life, nutrition in illness and management of acute malnutrition. Menus use foods sold in local markets.
+O: Explain the functions and food sources of nutrients
+O: Assess nutritional status using measurements, history and signs
+O: Plan affordable meals for different ages and conditions with local foods
+O: Support breastfeeding and complementary feeding
+O: Classify acute malnutrition and describe its management under national guidelines
+O: Counsel people with diabetes, hypertension and anaemia
+W: Food, culture and health|Local diet; food groups; food security and drought
+W: Energy, carbohydrate, fat and protein|Requirements; local sources; energy density
+W: Vitamins, minerals and water|Iron, vitamin A, iodine, zinc and vitamin D; safe water
+W: Nutritional assessment|Weight, height, arm circumference, body mass index and growth charts; swelling of both feet
+W: Pregnancy and breastfeeding|Needs; supplements; food beliefs; anaemia
+W: Infant feeding|Early start; exclusive breastfeeding for six months; attachment; expressed milk
+W: Complementary feeding and childhood|Frequency, thickness and variety; feeding during illness; school age
+W: Undernutrition|Stunting, wasting and underweight; causes; community screening
+W: Severe acute malnutrition|Appetite test; complications; outpatient and inpatient care; stages of treatment; national protocol
+W: Overweight, heart disease and diabetes|Sugar, salt and oil; portion size; physical activity; meal planning with local staple foods, snacks and drinks; planning for religious fasts
+W: Diet in illness|Kidney and liver disease; diarrhoea; surgery; tube feeding
+W: Food safety and nutrition programs|Storage; market hygiene; fortification; emergency rations
+A: Three-day meal plan within a stated budget; growth chart exercise; counselling role play
+R: OpenStax, Nutrition for Nurses, free at openstax.org
+R: WHO. Guideline on Prevention and Management of Wasting and Nutritional Oedema, 2023, free at who.int
+R: WHO and UNICEF breastfeeding counselling materials
+
+@PHA201|Pharmacology I|3|3-0-0|B|ANA102|PLO2:I,PLO3:I
+D: Introduces how medicines work and how nurses use them safely. It covers calculation and medicines for infection, pain, breathing, heart and blood. Doses are always checked in the current national formulary.
+O: Explain absorption, distribution, metabolism and excretion
+O: Calculate doses and infusion rates with at least 90% accuracy
+O: Describe action, use, unwanted effects and nursing checks for major groups
+O: Identify risks in pregnancy, breastfeeding, childhood, old age and kidney disease
+O: Teach a patient to use a medicine correctly
+O: Report suspected harm and medicine errors
+W: Principles|Names, forms and sources; receptors; half-life; therapeutic range
+W: Movement of medicines in the body|Routes; first-pass effect; interactions
+W: Calculations I|Units; tablets, liquids and injections; weight-based doses
+W: Calculations II|Infusion rates; dilution; children; independent double check
+W: Medicine safety and law|Prescription; controlled medicines; storage in heat; fake medicines; selling without prescription
+W: Pain, fever and inflammation|Paracetamol, anti-inflammatory medicines and opioids; pain ladder and its limits
+W: Antibacterial medicines|Penicillins, cephalosporins and macrolides; allergy; stewardship; aminoglycosides, quinolones, metronidazole and others; monitoring
+W: Tuberculosis, HIV and malaria medicines|Combination therapy; unwanted effects; adherence
+W: Medicines for the lungs and allergy|Inhalers and spacers; steroids; antihistamines; adrenaline in anaphylaxis
+W: Heart and blood pressure medicines|Diuretics, ACE inhibitors, beta blockers and calcium channel blockers
+W: Blood and clotting medicines|Iron, anticoagulants, antiplatelets and tranexamic acid
+W: Vaccines and other biological products|Storage; schedule; reactions; communication
+A: Calculation examination with 90% pass mark; medicine card portfolio; patient teaching role play
+R: OpenStax, Pharmacology for Nurses, free at openstax.org
+R: Open RN, Nursing Pharmacology 2e, free online
+R: Current national essential medicines list and treatment guidelines
+R: Médecins Sans Frontières. Essential Drugs, free at medicalguidelines.msf.org
+
+@NUR201|Health Assessment|3|2-1-0|N|NUR101,ANA102|PLO1:D,PLO2:D,PLO4:D
+D: Teaches systematic history taking and physical examination. Students practise on each other with consent and learn to separate normal from abnormal findings. This course runs in the same semester as Adult Health Nursing I. The first three laboratory sessions therefore cover the core that students need on the ward: history, measurement, and a short check of breathing, circulation, abdomen and consciousness. The full examination of each system follows.
+O: Take a complete, respectful health history in the patient's language and record it clearly
+O: Use inspection, palpation, percussion and auscultation correctly
+O: Examine each body system in an adult
+O: Adapt assessment for children, pregnant women and older people
+O: Distinguish normal findings from those that need urgent referral
+O: Record and report findings accurately
+W: Purpose, process and health history|Types of assessment; preparation; privacy; chaperone; equipment; structure; symptom questions; sensitive topics; family and social history
+W: General survey and measurement|Appearance; vital signs; weight, height and arm circumference; pain
+W: Skin, hair and nails|Inspection in dark skin; pallor, jaundice and cyanosis; lesions
+W: Head, neck, eyes, ears and throat|Lymph nodes; vision and hearing screening; thyroid
+W: Respiratory assessment|Landmarks; breath sounds; signs of distress
+W: Cardiovascular assessment|Heart sounds; pulses; neck veins; swelling
+W: Abdominal assessment|Order of examination; bowel sounds; tenderness; signs of emergency
+W: Nervous system|Consciousness; pupils; strength; sensation; reflexes
+W: Muscles, bones and joints|Movement; injury; walking
+W: Breast, genital and pregnancy assessment|Consent; privacy; female genital mutilation; abdominal examination in pregnancy
+W: Children and older people|Approach; danger signs; growth; frailty and memory
+W: Putting it together|Head-to-toe examination; clinical reasoning; referral note
+P: History; measurement; core ward check (breathing, circulation, abdomen and consciousness), passed before the NUR202 placement starts; skin; head and neck; chest; heart; abdomen; nervous system; joints; child assessment on models; complete examination
+A: Recorded health history; complete head-to-toe practical examination
+R: OpenStax, Clinical Nursing Skills, assessment chapters, free
+R: Open RN, Nursing Skills 2e, free online
+R: Bickley LS. Bates' Guide to Physical Examination and History Taking. Wolters Kluwer
+
+@NUR202|Adult Health Nursing I|3|3-0-2|N|NUR102,ANA102,PAT201 (same semester)|PLO1:D,PLO2:D,PLO3:D,PLO4:D
+D: Covers care of adults with common medical conditions, especially those of the lungs, heart, blood, digestion and hormones, together with pain, fluids and long-term illness. The placement begins in week 4, after students pass the core ward check in Health Assessment: 12 weeks of 7.5 hours make 90 hours.
+O: Explain causes, signs and treatment of common medical conditions
+O: Plan and give care based on priorities
+O: Use an early warning score to identify a deteriorating patient, and call for help as the local protocol requires
+O: Give medicines safely and monitor their effects
+O: Teach self-care to patients with long-term conditions
+O: Prepare a safe discharge plan with the family
+W: Adult patients and clinical reasoning|Acute and chronic illness; priorities; early warning scores
+W: Fluid, electrolyte and acid-base problems|Dehydration, overload, sodium and potassium; cholera in adults
+W: Pain and inflammation|Assessment; medicines and other methods; ethics of untreated pain
+W: Respiratory conditions I|Pneumonia, asthma and chronic obstructive disease; inhaler teaching
+W: Respiratory conditions II|Tuberculosis; pleural disease; oxygen therapy; infection control
+W: Hypertension|Risk; correct measurement; lifestyle; medicines; very high pressure
+W: Coronary heart disease|Risk; angina and heart attack; chest pain as an emergency; care after discharge
+W: Heart failure and rheumatic disease|Signs; fluid balance; medicines; pregnancy risk
+W: Anaemia and blood conditions|Iron deficiency, sickle cell disease and transfusion safety
+W: Upper digestive conditions|Reflux, ulcer, *Helicobacter pylori* and bleeding
+W: Liver and bowel conditions|Hepatitis, cirrhosis, typhoid and bowel disease
+W: Diabetes I|Types; diagnosis; medicines; insulin storage in heat
+W: Diabetes II|Hypoglycaemia; ketoacidosis; foot care; planning for religious fasts
+W: Thyroid and adrenal conditions|Goitre, over and underactivity; steroid safety; discharge planning
+C: Adult medical wards and outpatient clinics, 90 hours: two patients a shift, medicine rounds, diabetes and hypertension teaching, two care plans
+A: Two care plans; case presentation; clinical evaluation; medicine safety check
+R: OpenStax, Medical-Surgical Nursing, free at openstax.org
+R: Hinkle JL, Cheever KH. Brunner and Suddarth's Textbook of Medical-Surgical Nursing. Wolters Kluwer
+R: Current national treatment guidelines
+
+@ARB101|Arabic for Health Professionals|4|2-0-0|G|None|PLO4:I
+D: Gives students practical Arabic for greeting patients, asking about symptoms and reading simple health terms. Students who already speak Arabic work at a higher level with written medical texts.
+O: Read and write common health words in Arabic script
+O: Greet, introduce and reassure a patient
+O: Ask about pain, fever, medicines and allergies
+O: Give simple instructions and check understanding
+O: Read a short appointment card, label or notice
+W: Entry test and foundations|Sounds and script; greetings; grouping by level
+W: People, family and the body|Pronouns; names, ages and relationships; body parts; possessive endings; it hurts here
+W: Symptoms|Fever, cough, diarrhoea and dizziness; how long and how strong
+W: Numbers, time and medicines|Counting, doses, days and appointments; before and after food; morning and evening; allergy
+W: In the clinic: places and instructions|Rooms, staff and equipment; directions; imperative forms; breathe, sit and drink; politeness
+W: Taking a short history|Question words; role play with a patient
+W: Pregnancy and children|Key words; vaccination conversation
+W: Emergencies|Bleeding, breathing, accident and allergy; quick phrases
+W: Reading for health|Notices, labels and posters
+X: Role-play assessment: Full consultation in pairs
+A: Vocabulary quizzes; recorded conversation; role play; reading test
+R: Beginner Arabic course book chosen by the language department
+R: WHO Eastern Mediterranean Region health messages in Arabic, free at emro.who.int
+
+@CRT101|Critical Thinking and Study Skills|4|2-0-0|G|ENG102|PLO1:I,PLO8:I
+D: Teaches students to reason carefully, find weaknesses in arguments, make sound decisions under uncertainty and learn effectively. Examples come from wards, news and social media.
+O: Separate facts, opinions, assumptions and conclusions
+O: Identify common errors in reasoning
+O: Evaluate a health claim using evidence
+O: Use a structured method to solve a problem
+O: Plan and review personal learning
+W: Thinking about thinking|Fast and slow thinking; humility; asking better questions
+W: How we learn|Recall practice, spacing, sleep and group study; ending the habit of copying notes
+W: Claims, reasons and evidence|Parts of an argument; diagramming
+W: Assumptions, bias and faulty reasoning|Confirmation bias, first impressions and stereotypes in care; false cause, false choice, attack on the person and appeal to popularity
+W: Judging sources|Expertise, evidence and interests; health rumours
+W: Numbers, cause and effect|Percentages, small samples, averages and graphs; coincidence, comparison and controlled testing
+W: Clinical reasoning|Cues, patterns, options and checking; a deteriorating patient
+W: Decision making and problem solving|Options, risks and values; deciding with incomplete information; five whys and fishbone diagram; lost laboratory results
+W: Creative and group thinking|Brainstorming; disagreeing respectfully; avoiding groupthink
+X: Debate: Prepared debate on a health policy question
+A: Analysis of a viral health claim; study log; debate; two quizzes
+R: Open textbooks on critical thinking from the Open Textbook Library, free at open.umn.edu
+R: Kahneman D. Thinking, Fast and Slow
+
+@PAT201|Pathophysiology|3|3-0-0|B|ANA102,MIC201 (same semester)|PLO3:D
+D: Explains how disease changes body function and produces the signs that nurses observe. It links basic sciences with adult, child and maternal nursing.
+O: Explain cell injury, inflammation, healing and abnormal growth
+O: Describe mechanisms of common diseases in each system
+O: Connect mechanisms with signs, symptoms and test results
+O: Explain the types and stages of shock
+O: Predict complications and relate them to nursing observation
+W: Cell injury and adaptation|Hypoxia, toxins and infection; atrophy; cell death
+W: Inflammation, fever and healing|Mediators; sepsis; scarring and delayed healing
+W: Disorders of immunity|Allergy, autoimmunity and HIV
+W: Abnormal growth|Benign and malignant change; spread; common cancers and late diagnosis
+W: Fluid, electrolyte and acid-base disorders|Oedema, dehydration and potassium disturbance
+W: Shock|Low volume, heart, distributive and obstructive shock; progression
+W: Heart and vessel disorders|Atherosclerosis, hypertension, heart failure and valve disease
+W: Lung disorders|Obstruction, consolidation, oedema and respiratory failure
+W: Blood disorders|Anaemia, bleeding and clotting
+W: Kidney disorders|Acute injury, chronic disease, stones and infection
+W: Digestive and liver disorders|Ulcer, obstruction, hepatitis and cirrhosis
+W: Endocrine disorders|Diabetes and its complications; thyroid disease
+W: Nervous system disorders|Stroke, raised pressure, seizures and meningitis
+A: Concept map portfolio; two integrated cases; quizzes
+R: OpenStax, Medical-Surgical Nursing, free at openstax.org
+R: McCance KL, Huether SE. Pathophysiology. Elsevier
+
+@PHA202|Pharmacology II|4|3-0-0|B|PHA201|PLO2:D,PLO3:D
+D: Continues with medicines for hormones, digestion, mental illness, seizures, childbirth, emergencies and cancer, and strengthens judgement about medicine use.
+O: Describe action, use, unwanted effects and monitoring for each group studied
+O: Recognise and respond to poisoning and serious reactions
+O: Explain safe use of insulin, magnesium sulfate, oxytocin and other high-risk medicines
+O: Evaluate a prescription for safety
+O: Counsel patients about long-term treatment
+W: Review and prescription checking|Calculation review; ten questions before giving a medicine
+W: Diabetes medicines|Insulins; metformin and other tablets; hypoglycaemia
+W: Thyroid medicines and corticosteroids|Monitoring; danger of sudden stopping; misuse of steroid creams
+W: Digestive medicines|Acid, vomiting, constipation and diarrhoea; oral rehydration and zinc
+W: Medicines in pregnancy and birth|Oxytocin, misoprostol, magnesium sulfate and antenatal steroids; safety checks
+W: Family planning methods|Hormonal and other methods; counselling; medical eligibility
+W: Medicines for mental illness|Antidepressants and anxiety medicines; dependence; antipsychotics and mood stabilisers; side effects; monitoring
+W: Seizure and other nervous system medicines|Emergency control; pregnancy risk; stigma
+W: Anaesthesia and sedation|Local and general agents; monitoring; reversal
+W: Emergency medicines|Adrenaline, atropine, glucose and fluids; emergency trolley checks
+W: Poisoning|Paracetamol, organophosphate, kerosene, snake bite and opioids; when to call for help
+W: Cancer, skin and eye medicines|Safe handling; common skin treatments; eye drops
+A: Calculation test with 90% pass mark; prescription review; medicine cards; quizzes
+R: OpenStax, Pharmacology for Nurses, free at openstax.org
+R: Médecins Sans Frontières. Essential Drugs, free at medicalguidelines.msf.org
+R: WHO. Medical Eligibility Criteria for Contraceptive Use, free at who.int
+
+@NUR203|Adult Health Nursing II|4|3-0-3|N|NUR202|PLO1:D,PLO2:D,PLO3:D,PLO9:I
+D: Covers surgical care and disorders of kidneys, nerves, bones, skin, eyes and ears, with cancer care. Students work in surgical wards and the operating theatre.
+O: Provide safe care before, during and after an operation
+O: Apply the WHO Surgical Safety Checklist
+O: Plan care for patients with kidney, nerve, bone, skin and sensory conditions
+O: Prevent, detect and respond to surgical complications
+O: Plan care for a person with cancer, including pain, side effects of treatment and family support
+O: Perform an assigned role in an operating team, with a clear handover and correct use of the safety checklist
+W: Care before surgery|Assessment; consent; preparation; anxiety; marking
+W: Care during surgery|Theatre roles; asepsis; checklist; counting; positioning
+W: Anaesthesia and recovery|Airway, breathing, circulation and pain; recovery observations
+W: Care after surgery|Ward care; bleeding, infection, clots and early walking
+W: Abdominal surgery|Appendicitis, obstruction, hernia and peritonitis; drains and stomas
+W: Kidney and urinary conditions|Infection, stones, acute and chronic failure; dialysis
+W: Men's urinary and reproductive health|Prostate enlargement and cancer; infection; privacy
+W: Nervous system conditions I|Stroke; raised pressure; unconscious patient
+W: Nervous system conditions II|Epilepsy, meningitis and spinal injury; stigma
+W: Bones and joints|Fractures, traction, casts and osteomyelitis; harm from tight traditional splints; amputation
+W: Skin conditions and burns|Infection; scabies; burn assessment and dressings
+W: Eye conditions|Cataract, trachoma and glaucoma; eye drops; care after eye surgery
+W: Ear, nose and throat conditions|Ear infection; hearing loss; nosebleed; tonsillitis; airway danger signs
+W: Cancer nursing|Warning signs; treatment; pain; communication; breast and cervical cancer
+C: Surgical wards, operating theatre and recovery, 135 hours: care before and after surgery, scrub and circulating roles, wound care and discharge teaching
+A: Surgical care study; checklist audit; clinical evaluation; practical examination
+R: OpenStax, Medical-Surgical Nursing, free at openstax.org
+R: WHO. Surgical Safety Checklist and implementation manual, 2009, free at who.int
+R: WHO. Surgical Care at the District Hospital, 2003, free at who.int
+
+@NUR204|Community Health Nursing I|4|2-0-2|N|NUR101,SOC101|PLO4:D,PLO5:D,PLO6:D
+D: Introduces primary health care, health promotion, immunisation, environmental health and home visiting. Students work with a health centre and one community.
+O: Explain primary health care and the levels of national services
+O: Assess a community and set priorities with its members
+O: Conduct a home visit safely and respectfully
+O: Deliver an immunisation session and maintain the cold chain
+O: Plan, give and evaluate health education
+O: Plan one health activity with community health workers, leaders or teachers, and record the role of each person
+W: Primary health care|History and principles; universal health coverage; national essential package
+W: Community health nursing|Roles; settings; ethics of entering a community
+W: Community assessment|Mapping, walk, interviews and records; strengths as well as problems
+W: Community diagnosis and planning|Setting priorities; objectives; action plan; participation
+W: Family health and home visits|Family assessment; bag technique; safety; follow-up
+W: Health education|Messages, methods and materials; people who cannot read; evaluation
+W: Immunisation|National schedule; vaccines; valid reasons for delay; cold chain; session plan; reactions; children with no doses; hesitancy
+W: Water, sanitation and hygiene|Safe water; latrines; handwashing; cholera prevention
+W: Environment, housing and vectors|Waste; indoor smoke; mosquitoes; school health
+W: Community care of mothers and children|Danger signs; referral; growth monitoring; birth planning
+W: Remote, mobile and displaced communities|Mobile teams; continuity of records; elders and women's groups
+X: Presenting to the community: Returning findings; next steps; ending a placement well
+C: Health centre and community, 90 hours: community assessment, five home visits, immunisation sessions, group education
+A: Community assessment report; health education session; home visit record; clinical evaluation
+R: OpenStax, Population Health for Nurses, free at openstax.org
+R: WHO. Immunization in Practice, free at who.int
+R: The country's essential package of health services or primary care guideline

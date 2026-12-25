@@ -1,0 +1,40 @@
+A|R|Which list shows the levels of life from small to large?|Molecule, cell, tissue, organ, person|Cell, molecule, organ, tissue, person|Tissue, organ, cell, molecule, person|Person, organ, tissue, cell, molecule|Molecules build cells, and cells build tissues.
+A|N|A man says that a new tea cured his cold in a week. What is the best response?|Most colds end in a week, so a comparison group is needed|He feels well now, so the tea must be the cause|One person is enough to prove that a tea works|Teas can never have any effect on the body|Getting better after something does not show that it was the cause.
+A|R|A part of a test that is used for comparison is called the:|control|hypothesis|variable|theory|Without it nobody can tell whether the change had an effect.
+A|A|Which food is mainly protein?|Egg white|Cooking oil|White sugar|Boiled rice|Egg white contains water and protein, and almost no fat or sugar.
+A|R|Sweat cools the body because water:|carries heat away when it evaporates|is colder than ice on the skin|closes the vessels in the skin|stops muscles from making heat|Changing water into vapour needs heat.
+A|A|A food turns blue-black with iodine and stays blue with Benedict's solution. It contains:|starch but no simple sugar|simple sugar but no starch|both starch and simple sugar|neither starch nor simple sugar|Iodine shows starch. Benedict's solution changes colour only with simple sugar.
+B|R|Which part of the cell holds the DNA in humans?|Nucleus|Golgi apparatus|Lysosome|Ribosome|A little DNA is also found in mitochondria.
+B|R|The membrane of a cell is made mainly of:|phospholipids and proteins|starch and cellulose|DNA and RNA|calcium and collagen|Proteins float in a double layer of phospholipids.
+B|A|A cell makes large amounts of a hormone that is a protein. Which part will be well developed?|Rough endoplasmic reticulum|Cell wall|Chloroplast|Flagellum|Ribosomes on it build proteins for export.
+B|R|Bacteria differ from human cells because bacteria have:|no nucleus|no DNA|no ribosomes|no membrane|Their DNA lies free in the cell.
+B|A|A red blood cell is put into pure water. It will:|swell and burst|shrink and become wrinkled|stay the same|divide into two cells|Water enters by osmosis.
+B|R|Active transport is different from diffusion because it:|needs ATP|moves only water|happens only in plants|goes from high to low|It moves substances against the gradient.
+B|A|How many grams of salt are in 250 mL of 0.9% sodium chloride?|2.25 g|0.9 g|9 g|22.5 g|0.9 g in 100 mL × 2.5 = 2.25 g.
+B|A|In rehydration solution, glucose is needed mainly because it:|helps sodium and water to enter the bowel wall|gives the child enough energy for the day|makes the drink cold and pleasant|kills the bacteria in the bowel|One carrier takes in sodium and glucose together, and water follows.
+C|R|The substance that an enzyme changes is the:|substrate|product|inhibitor|coenzyme|It fits into the active site.
+C|R|Boiling stops an enzyme for good because:|its shape is destroyed|it becomes too heavy|its substrate disappears|it turns into a sugar|The active site no longer fits.
+C|A|A patient has a large burn. Which change in metabolism is expected?|More breakdown of muscle, and a higher need for food|Less use of energy than a healthy person at rest|No change if the patient stays in bed|A full stop of all building reactions|Stress and repair need energy and protein.
+C|R|Where does the electron transport chain work?|In the mitochondria|In the nucleus|On the outside of the cell|In the lysosomes|It lies in the inner membrane.
+C|R|Without oxygen, muscle cells turn glucose into:|lactate|alcohol|starch|protein|Two ATP are gained from each glucose.
+C|A|A woman was found in a closed room with burning charcoal. Her oximeter shows 98%, but she is drowsy. The most likely reason is:|carbon monoxide on her haemoglobin|too much oxygen in her blood|a high level of glucose in her blood|a normal deep sleep after work|The oximeter cannot tell the difference. She needs fresh air and oxygen.
+D|R|In which phase of the cell cycle is DNA copied?|S phase|Metaphase|Telophase|G₁|S stands for synthesis.
+D|R|Which cells are made by meiosis?|Eggs and sperm|Skin and hair|Blood and bone|Nerve and muscle|Meiosis halves the number of chromosomes.
+D|A|In a slide of 200 cells, 24 are in mitosis. The mitotic index is:|12%|24%|48%|88%|24 ÷ 200 × 100 = 12.
+D|R|Which feature shows that a tumour is malignant?|It enters nearby tissue and spreads|It can be felt under the skin|It has grown for some months|It presses on a vessel|Spread to other places is called metastasis.
+D|R|In DNA, guanine pairs with:|cytosine|adenine|thymine|uracil|The other pair is adenine with thymine.
+D|A|The mRNA codons are AUG AAA GAG. How many amino acids do they code for?|3|9|1|6|Each codon of three bases gives one amino acid.
+D|R|A person with two equal alleles of a gene is:|homozygous|heterozygous|haploid|dominant|Two different alleles would be heterozygous.
+D|A|One parent is AS and the other AA. What is the chance that a child has sickle cell anaemia (SS)?|0%|25%|50%|100%|The AA parent can give only A.
+D|A|A father has group AB and a mother has group O. Their children can have:|group A or group B|group AB or group O|only group O|any of the four groups|Each child receives O from the mother and A or B from the father.
+D|A|A family has three daughters, and the father's relatives blame the mother. Which fact helps?|The sperm decides the sex of the child|The egg can carry X or Y|Food in pregnancy decides the sex|The mother's age decides the sex|Eggs always carry X. Sperm carry X or Y.
+E|R|Which tissue has cells far apart in a matrix?|Connective tissue|Epithelial tissue|Skeletal muscle|Cardiac muscle|The matrix may be soft, firm, hard or liquid.
+E|R|Striped, branched cells that work without our will are found in the:|heart|bladder|tongue|stomach|This is cardiac muscle.
+E|A|A child has long diarrhoea, and the villi of the intestine are flat. What follows?|Less food is absorbed|More food is absorbed|The stomach stops making acid|The bowel becomes longer|The surface for absorption is smaller.
+E|A|A smoker's airway lining changes from tall cells with cilia to flat cells. This is called:|metaplasia|atrophy|necrosis|hypertrophy|One kind of cell is replaced by another. It can improve after stopping.
+F|R|Which organism causes malaria?|A protozoon|A mosquito|A virus|A bacterium|The mosquito only carries it.
+F|A|Fifty bacteria divide every 20 minutes. How many are there after one hour?|400|150|200|1,000|Three divisions: 50 × 2 × 2 × 2 = 400.
+F|R|Folic acid before and in early pregnancy lowers the risk of defects of the:|brain and spine|hands and feet|teeth and hair|liver and skin|The tube that forms them closes in the fourth week.
+F|A|Twins are a boy and a girl. They:|come from two eggs|come from one egg that split|have the same genes|must have two different fathers|Identical twins have the same sex.
+F|R|Which disease can be caught by drinking raw milk?|Brucellosis|Dengue|Scabies|Malaria|Boiling or pasteurising the milk prevents it.
+F|N|A herder has a fever, his goats lose their young, and his malaria test is negative. What should the nurse do first?|Wear gloves, separate him, and inform the disease officer|Give him a second malaria treatment and send him home|Tell him to sell the sick goats quickly in the next town|Wait until several members of the family are ill|The pattern can mean a disease that passes from animals. Early reporting protects others.

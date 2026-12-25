@@ -1,0 +1,32 @@
+{
+ "mins": [
+  120
+ ],
+ "sess": "Skills session",
+ "labname": "skills laboratory manual",
+ "labmin": 0,
+ "lesson": "One plan for each chapter. Each covers a two-hour class (120 minutes) and points to the four-hour skills session in the laboratory manual. Six full chapters also have a demonstration class at the start of the skills session. Change the times to suit your group. If the class has only 90 minutes, keep the case, one activity in each half and the closing check, and give the rest as reading.",
+ "labhead": [
+  "This manual contains the 13 practical sessions of the course. Each session lasts four hours. Bring it to every session. It is also your record of practice.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in a clean uniform, closed shoes and short nails, without rings, watch or bracelets during skills.",
+  "2. No food, drink or phones in the practice area, except during the feeding session.",
+  "3. Tell the instructor about pregnancy, injury, illness, fasting, latex or food allergy. You will be given a safe alternative.",
+  "4. Ask permission each time you touch a partner. Anyone may stop at any moment without giving a reason.",
+  "5. Skills that need undressing or intimate touch are practised only on manikins.",
+  "6. Used needles go straight into the sharps box. **Never practise an injection on a person.**",
+  "7. Report every injury, spill or broken item at once.",
+  "8. Clean, dry and return equipment. The last person checks water, electricity and doors.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and preparation | At least 90% of sessions; pre-reading done | Required |",
+  "| Laboratory reports | Thirteen short reports, marked 0, 1 or 2 | 26, converted to 5% of the course |",
+  "| Practical examination | Six stations in the final examination pack | 15% of the course |",
+  ""
+ ]
+}

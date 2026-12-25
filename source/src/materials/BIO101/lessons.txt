@@ -1,0 +1,120 @@
+#1|Microscope for demonstration, cards with levels of organisation, two soaps, one advertisement with a health claim
+10|Opening case: two clinics|Tell the story in three parts|Name the observation, the idea and the test
+20|What is alive?|Test five objects against the list|Vote and defend each choice
+15|Levels of organisation|Show the staircase diagram|Put cards in order; trace one illness
+20|From question to test|Work through the well example|Write one hypothesis that can be tested
+5|Break||
+15|Fair tests|Demonstrate a poor test with two soaps|Find the errors and repair the plan
+15|Cause or coincidence|Show an advertisement|Give another explanation
+10|Records and safety|Show a good and a poor notebook page|Correct the poor page
+10|Check and close|Ask self-test questions 3 and 5|Write one question to investigate at home
+#2|Beads or paper clips, food packets with labels, egg white, vinegar, indicator paper
+10|Opening case: Lin|Read the case; collect ideas without correcting|Say what is present and what is missing
+15|Atoms, molecules and water|Show how water holds together on a coin|Predict how many drops the coin can hold
+30|Four families|Build each chain with beads; show the diagram|Complete a table of unit, chain and work
+10|Protein shape|Add vinegar to egg white|Explain what changed, and what did not
+5|Break||
+20|Acids and pH|Work the tenfold rule on the board|Compare pH 5, 6 and 7
+20|Food and health|Give each group one lack|Name the sign and a local food that helps
+10|Check and close|Ask self-test questions 2 and 4|Plan one better meal for Lin
+#3|Large drawing of a cell without labels, cards with organelles and town places, empty antibiotic packet
+10|Opening case: Pavel|Read the case; write both questions on the board|Give a first answer in pairs
+10|Cell theory|Ask where germs in a wound come from|Link one idea to infection control
+35|Inside the cell|Build the drawing one part at a time|Match organelle, town place and work
+10|Cells fit their work|Describe three cells|Predict what each contains
+5|Break||
+20|Three kinds of cell|Show the comparison diagram|Complete the table from memory, then check
+20|Antibiotics|Show targets; explain resistance|Write an answer for Pavel and try it on a partner
+10|Check and close|Ask self-test questions 1 and 4|Name one part and what fails without it
+#4|Empty fluid bags with labels, perfume or orange peel, tea bags, clear cups, salt, raisins soaked overnight
+10|Opening case: two bags|Show the two labels from a distance, then close|Say what happens and how to prevent it
+15|The membrane|Draw the double layer|Sort ten substances: through the fat, or through a protein
+20|Diffusion|Open an orange at the front|Raise a hand when the smell arrives; explain the order
+25|Osmosis|Show dry and soaked raisins; draw three cells|Predict the shape for six fluids
+5|Break||
+15|Fluids at the bedside|Work the 0.9% calculation|Calculate grams in 250 mL, 500 mL and 1 litre
+20|Active transport and rehydration|Act the pump with six students|Explain why sugar and salt belong together
+10|Check and close|Ask self-test questions 1 and 4|Write one sentence for the new worker in the case
+#5|Lock and key, bread to chew, paper strips and scissors, graph paper
+10|Opening case: Chidi|Read the case; ask for a vote: allergy or not|Explain the vote
+25|How enzymes work|Cut long strips with scissors as "enzyme"; show the diagram|Count products in one minute, then add more strips
+25|What changes the speed|Plot foam height against temperature|Explain each part of the curve
+5|Break||
+15|Stopping an enzyme|Block the scissors with a wrong object|Match three blockers with real examples
+15|Metabolism|Compare building and breaking|Decide for six patients which is stronger
+15|Enzymes in the clinic|Present three short cases|Say which enzyme or organ is involved
+10|Check and close|Ask self-test questions 2 and 5|Write an answer for Chidi's friend
+#6|Banknote and coins, three signs with the stage names, matches and a glass jar, limewater
+10|Opening case: two people|Read both; write the lactate question|Say who is in danger, with evidence
+15|ATP|Pay for "work" with coins|Name six kinds of work in a cell
+35|Three stages|Place signs in three corners; walk one glucose through|Act as glucose, electrons and oxygen
+5|Break||
+20|Without oxygen|Cover a flame with a jar; compare 2 and 32|Calculate how many glucose molecules are needed without oxygen for the same ATP
+15|Lactate and the patient|Return to the case|Explain each person in two sentences
+10|Other fuels|Show the table; tell the ketone story|Match the fuel with the situation
+10|Check and close|Ask self-test questions 2 and 3|Correct the sentence "respiration means breathing"
+#7|Wool in two colours, beads or socks in pairs, sticky notes, photograph of a root tip
+10|Opening case: Rosa|Read the question; do not answer yet|Suggest what hair and cancer share
+15|Why cells divide|Show the replacement table|Rank six tissues from fast to slow
+10|Chromosomes and the cycle|Draw one chromosome before and after copying|Mark where DNA is copied
+25|Mitosis|Lead a class of eight "chromosomes" through the stages|Move, freeze and name the stage
+5|Break||
+25|Meiosis|Use pairs of socks in two colours|Count and compare the four results
+20|Cancer|Explain accelerator and brake|Answer Rosa and the neighbour
+10|Check and close|Ask self-test questions 1 and 5|Write one risk that people can reduce
+#8|Zip or paper ladder, letter cards A T C G U, codon table for each pair, message strips
+10|Opening case: Kofi|Show the two sequences|Find the difference; guess its effect
+20|Structure and pairing|Build a ladder with cards|Complete six missing partner strands
+10|Copying|Open the zip and match new sides|Explain "one old, one new"
+25|Gene to protein|Act the nucleus, the messenger and the ribosome|Translate the first message
+5|Break||
+20|Mutation|Change one letter, then remove one|Translate again and compare
+20|DNA in health care|Present PCR, tests and mRNA vaccines|Answer a worried parent in plain words
+10|Check and close|Ask self-test questions 1 and 5|Explain Kofi's illness in five steps
+#9|Two coins for each pair, blank squares, family tree signs, blood group cards
+10|Opening case: Leila and Omar|Read the case with care|Find the two mistakes
+10|The words|Use one gene for all examples|Sort nine genotype and phenotype cards
+25|Punnett square|Solve AS × AS; throw coins|Solve AA × AS and SS × AS
+15|Sickle cell disease|Explain health, malaria and danger signs|Name five reasons to come at once
+5|Break||
+20|Blood groups|Show the table; solve A × B|Find possible groups for two families
+15|Sex-linked patterns|Draw the X and Y square|Solve the haemophilia question
+10|Relatives and counselling|Give numbers; model a kind answer|Improve one judging sentence
+10|Check and close|Ask self-test questions 2 and 5|Write an answer to Omar's mother
+#10|Photographs of eight tissues without names, cloth, rope, sponge and wire as models
+10|Opening case: three injuries|Read the case|Rank the three by speed of healing, and explain
+10|Differentiation|Compare a library with readers|Explain why a skin cell does not make insulin
+40|Four types of tissue|Present one type at a time with photographs|Fill in a table: look, place, work
+5|Break||
+20|Shape fits work|Ask the five "why" questions|Answer in pairs before the slide is shown
+15|How tissue answers stress|Show six pictures|Match each with its word
+10|Return to the case|Ask for the tissue in each patient|Explain each result
+10|Check and close|Ask self-test questions 2 and 3|Describe one photograph in order
+#11|Cards with 24 organisms and diseases, net, empty bottle with standing water, calculator
+10|Opening case: four fevers|Read the case; ask what each person needs|Choose for each patient, and say why
+10|Names and groups|Show the rule for two names|Correct five names
+35|Six groups|Present each with size, disease and medicine|Sort the cards into six groups
+15|Growth|Calculate doubling on the board|Solve the food problem
+5|Break||
+25|Vectors and malaria|Draw the circle of malaria|Find five places to break it
+10|Return to the case|Ask for the organism in each patient|Say what Deng needs first
+10|Check and close|Ask self-test questions 2 and 5|Name one vector at home and one action
+#12|Ten stage cards for each group, calendar, clay or balls for a model
+10|Opening case: Hana|Read the case; agree on respectful words|Say why the pharmacist asked
+10|Two ways to reproduce|Compare bacteria and humans|Give one advantage of each
+20|Eggs, sperm and the cycle|Draw the cycle; calculate ovulation|Calculate for 26, 30 and 34 days
+25|Fertilisation to implantation|Walk through the diagram|Put the ten cards in order
+5|Break||
+25|The first eight weeks|Explain three layers and sensitive weeks|Match each layer with organs; name four risks
+10|Twins|Show the two ways|Decide for four pairs of twins
+15|Check and close|Ask self-test questions 3 and 5|Say the emergency signs aloud
+#13|String for a food web, name cards, clear water with salt, map of the area
+10|Opening case: Musa|Read the case step by step|Draw arrows between rain, mosquito, animal and man
+20|Food webs and energy|Build a web with string; remove one animal|Calculate energy for two chains
+15|Water cycle, drought and flood|Draw the cycle; compare two disasters|List effects on health
+15|Water and disease|Show clear salty water: "Is it clean?"|Sort eight diseases into four routes
+5|Break||
+25|One Health|Show the diagram; discuss six diseases|Plan one message for herders
+10|After a bite|Demonstrate the time: wash for 15 minutes|Say what not to put on a wound
+10|What can one nurse do?|Return to Musa|Practise the five questions
+10|Check and close|Ask self-test questions 3 and 4|Choose one action for the campus

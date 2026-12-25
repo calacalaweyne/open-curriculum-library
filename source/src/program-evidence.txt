@@ -1,0 +1,116 @@
+ENG101 4 Three-minute talk; three paragraphs
+ENG101 8 Reading and note-taking questions in the midterm and final
+LAN101 4 Leaflet or radio script tested with three listeners
+LAN101 5 Glossary of 60 health terms, marked for respectful words
+BIO101 3 Practical examination of eight stations; written examinations
+CHM101 2 Calculation test with 90% pass mark; preparing and labelling a solution in the practical examination
+CHM101 3 Laboratory notebook; written examinations
+ANA101 3 Laboratory identification tests; written examinations
+NUR101 1 Care plan for one case
+NUR101 2 Hand hygiene test; practical examination of six stations
+NUR101 4 Ten-minute patient interview; interview station in the practical examination
+NUR101 5 Ethics questions in the midterm and final; permission and privacy steps in the practical examination
+ENG102 4 Two essays; five-minute presentation
+ENG102 8 Annotated reference list
+ISL101 5 Reflective essay; group case presentation
+ICT101 4 Portfolio: formatted report and presentation
+ICT101 8 Portfolio: database search and judgement of sources
+ANA102 3 Laboratory identification tests; case on dehydration
+ANA102 7 Final examination questions on reproduction, pregnancy and newborn circulation
+PSY101 3 Observation report; written examinations
+PSY101 4 Group case about supporting a person in distress
+NUR102 1 Care plan for one hospital patient
+NUR102 2 Basic life support test; dose calculation test; injection and dressing assessment
+NUR102 4 Placement evaluation: communication and records
+NUR102 5 Placement evaluation: respect, honesty and confidentiality
+MIC201 2 Specimen and safety steps in the laboratory notebook; identification test
+MIC201 3 Poster on one local infection; written examinations
+BCH201 3 Case interpretation assignment; metabolic pathway poster
+NUT201 1 Growth chart exercise; counselling role play
+NUT201 3 Written examinations
+NUT201 6 Three-day meal plan within a stated budget
+NUT201 7 Growth chart exercise; examination questions on infant feeding and acute malnutrition
+PHA201 2 Calculation examination with 90% pass mark
+PHA201 3 Medicine card portfolio; written examinations
+NUR201 1 Recorded health history
+NUR201 2 Head-to-toe practical examination
+NUR201 4 Recorded health history, marked for manner and clear records
+NUR202 1 Two care plans
+NUR202 2 Medicine safety check; placement evaluation
+NUR202 3 Case presentation, with reasons for care; written examinations
+NUR202 4 Case presentation; placement evaluation: SBAR and teaching
+SOC101 3 Reading response; written examinations
+SOC101 5 Community study: permission, confidentiality and respectful reporting
+SOC101 6 Community study in groups
+PAT201 3 Concept map portfolio; two integrated cases
+PHA202 2 Calculation test with 90% pass mark; prescription review
+PHA202 3 Medicine cards; written examinations
+NUR203 1 Surgical care study
+NUR203 2 Practical examination; placement evaluation
+NUR203 3 Surgical care study, with reasons for care; written examinations
+NUR203 9 Checklist audit
+NUR204 4 Health education session
+NUR204 5 Home visit record: consent, privacy and respect
+NUR204 6 Community assessment report
+CRT101 1 Examination questions on clinical reasoning
+CRT101 8 Analysis of a viral health claim
+ARB101 4 Recorded conversation; role play
+STA301 3 Weekly problems; calculation tests
+STA301 8 Data project
+EPI301 3 Written examinations on causes and spread of disease
+EPI301 6 Surveillance data exercise
+EPI301 10 Outbreak simulation report
+ETH301 5 Case analysis
+ETH301 9 Ethics committee simulation: leading a fair decision
+NUR301 1 Antenatal case
+NUR301 2 Birth and newborn care practical examination
+NUR301 3 Antenatal case: explains each finding by the body changes of pregnancy
+NUR301 7 Labour record exercise; placement evaluation
+NUR302 1 Child assessment case
+NUR302 2 Dose calculation test with 90% pass mark
+NUR302 3 Child assessment case: explains each sign by growth and disease process
+NUR302 7 Caregiver teaching; placement evaluation
+NUR405 1 Older person assessment; care plan
+NUR405 4 Reflective essay on a conversation in serious illness
+NUR405 5 Examination questions on truth telling, decisions and dignity
+RES301 8 Literature review; full proposal; defence
+NUR303 1 Case study
+NUR303 2 Emergency drill examination
+NUR303 7 Emergency drill examination; placement evaluation
+NUR303 10 Emergency drill examination: teamwork and referral
+NUR304 1 Family care study
+NUR304 2 Newborn resuscitation assessment
+NUR304 7 Newborn resuscitation assessment; placement evaluation
+NUR305 1 Care plan
+NUR305 4 Reflective conversation record
+NUR305 5 Risk assessment simulation: rights and least restrictive care
+HIS301 5 Source comparison: fair treatment of different accounts
+HIS301 6 Civic action plan
+NUR401 1 Case study
+NUR401 2 Life support assessment
+NUR401 3 Case study: explains shock or breathing failure, and gives the scientific reason for each action
+NUR401 4 Simulated emergency: closed-loop communication and SBAR
+NUR401 10 Simulated emergency: triage and ABCDE
+NUR402 4 Placement evaluation: sharing decisions and presenting results
+NUR402 6 Community project plan and evaluation
+NUR402 9 Data review
+NUR403 4 Placement evaluation: delegation and handover
+NUR403 5 Incident analysis without unfair blame
+NUR403 9 Quality improvement project; staff schedule
+NUR404 5 Simulation: humanitarian principles and protection
+NUR404 6 Rapid assessment report
+NUR404 10 Facility emergency plan; simulation
+ENT401 9 Budget; business plan; pitch
+NUR406 4 Assessed teaching
+NUR406 6 Lesson plan on a health topic for a community group
+NUR406 9 Examination items with blueprint
+RES401 4 Oral defence
+RES401 8 Written report; process and ethics record
+NUR407 1 Clinical evaluation at midpoint and end
+NUR407 2 Final practical examination; skills logbook
+NUR407 3 Case presentation, with reasons for decisions
+NUR407 4 Clinical evaluation: handover, teaching and records
+NUR407 5 Clinical evaluation: honesty, respect and confidentiality
+NUR407 7 Evaluation of the maternity, newborn and child rotations
+NUR407 9 Clinical evaluation: leading part of a shift
+NUR407 10 Evaluation of the emergency rotation

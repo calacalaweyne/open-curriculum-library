@@ -1,0 +1,484 @@
+@STA301|Mathematics and Biostatistics|5|3-0-0|G|ICT101|PLO8:I,PLO3:D
+D: Refreshes essential mathematics and teaches students to summarise, interpret and question health data. Work is done by hand first and then in a spreadsheet.
+O: Calculate rates, ratios, proportions and percentages
+O: Choose suitable tables, graphs and averages
+O: Explain probability, the normal curve and sampling
+O: Interpret confidence intervals and p-values correctly
+O: Select and carry out basic tests with software
+O: Identify misleading statistics
+W: Mathematics review|Fractions, decimals, percentages, ratios and equations; diagnostic test
+W: Data and variables|Types; scales; coding; cleaning
+W: Tables and graphs|Frequency, bar, histogram and line; honest scales
+W: Averages and spread|Mean, median, range and standard deviation; growth z-scores
+W: Rates in health|Births, deaths, maternal and under-five mortality; worked national examples
+W: Probability|Rules; conditional probability; screening tests, sensitivity and specificity
+W: Normal distribution and sampling|Standard error; sample size ideas; sampling methods
+W: Confidence intervals|Meaning; calculation for means and proportions
+W: Hypothesis testing|Null hypothesis; p-value; types of error; common misunderstandings
+W: Comparing means and proportions|t-tests; paired data; assumptions; chi-square test; risk ratio and odds ratio
+W: Correlation and regression|Scatter plot; association and cause; simple linear regression
+X: Data project: Analyse a sample dataset from start to finish; present the result
+A: Weekly problems; data project; calculation tests
+R: OpenStax, Introductory Statistics 2e, free at openstax.org
+R: CDC Epi Info, free software and guide
+
+@EPI301|Epidemiology and Communicable Disease Control|5|3-0-0|B|MIC201|PLO3:D,PLO6:D,PLO10:I
+D: Studies patterns of disease and the control of priority infections. Students practise surveillance, outbreak investigation and program planning.
+O: Calculate and interpret measures of disease frequency
+O: Compare study designs and explain bias and confounding
+O: Describe national surveillance and mandatory reporting
+O: Investigate an outbreak in ten steps
+O: Plan prevention and control of priority infections
+O: Interpret surveillance data for local action
+W: Epidemiology|History; person, place and time; causes of disease
+W: Measuring disease|Incidence, prevalence, attack rate and case fatality
+W: Study designs|Cross-sectional, case-control, cohort and trial; bias and confounding
+W: Screening and surveillance|Case definitions; reporting; early warning; confidentiality
+W: Outbreak investigation|Ten steps; epidemic curve; line list; communication
+W: Cholera and other diarrhoeal disease|Transmission; treatment centre; water; vaccine
+W: Measles, polio and other vaccine-preventable disease|Reporting; campaigns; vitamin A; paralysis surveillance
+W: Tuberculosis|Case finding; contact tracing; treatment support; resistance
+W: Malaria and mosquito-borne disease|Nets; testing; treatment; dengue and chikungunya
+W: HIV, hepatitis and sexually transmitted infections|Testing; treatment; mother to child transmission; stigma
+W: Neglected and animal-related diseases|Schistosomiasis, leishmaniasis, brucellosis and rabies
+W: Epidemic preparedness|Triage; isolation; risk communication; border health
+W: Non-communicable disease epidemiology|Hypertension, diabetes, injury and cancer; prevention
+A: Outbreak simulation report; surveillance data exercise; quizzes
+R: CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov
+R: Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int
+R: Current Ministry of Health surveillance guidelines
+
+@ETH301|Nursing Ethics and Health Law|5|2-0-0|N|NUR101|PLO5:D,PLO9:I
+D: Deepens ethical reasoning and introduces the legal duties of nurses. Law differs between countries, so the lecturer must teach the current national texts and invite a legal expert.
+O: Apply ethical theories and principles to complex cases
+O: Explain duty of care, negligence, consent and confidentiality
+O: Describe registration and the authority of professional regulators
+O: Analyse conflicts between family wishes, faith, law and patient interests
+O: State the steps for reporting unsafe or dishonest practice, and write a factual incident report
+W: Ethical foundations and professional codes|Duty, consequence, virtue and care; Islamic ethics; ICN Code of Ethics for Nurses; national code; boundaries
+W: Law, regulation, duty of care and negligence|Sources of law; courts, religious and customary law; regulatory bodies; standards; records; protection through good practice
+W: Consent, capacity, mental health and restraint|Women, adolescents, emergencies and refusal; family involvement; rights; chaining; least restrictive care
+W: Privacy and confidentiality|Disclosure; duty to protect; records and phones
+W: Justice and resource allocation|Triage; fees; favouritism; bribery
+W: Ethics in reproductive health|Emergency care, birth spacing, female genital mutilation and care after miscarriage
+W: Violence and protection|Survivors of sexual violence; child protection; safe referral
+W: End-of-life decisions|Truth telling; stopping treatment; organ donation; religious guidance
+W: Speaking up|Errors; disclosure; reporting; protection from retaliation
+X: Ethics committee simulation: Student groups hear and decide a case
+A: Case analysis; ethics committee simulation; quizzes
+R: International Council of Nurses. ICN Code of Ethics for Nurses, 2021, free at icn.ch
+R: Beauchamp TL, Childress JF. Principles of Biomedical Ethics. Oxford University Press
+R: Current national health professional laws and codes
+
+@NUR301|Maternal Health Nursing and Midwifery I|5|3-1-2|N|NUR201,NUR202|PLO1:D,PLO2:D,PLO3:D,PLO7:D
+D: Covers normal pregnancy, labour, birth, the weeks after birth, newborn care and birth spacing. Students practise in the laboratory before entering antenatal clinics and labour wards. Male and female students take the course; privacy and consent guide placement.
+O: Provide antenatal care and birth planning
+O: Monitor labour and use the WHO Labour Care Guide
+O: Assist a normal birth using respectful and clean practice
+O: Give immediate newborn care and support breastfeeding
+O: Assess mother and baby after birth and detect danger signs
+O: Provide informed counselling on birth spacing
+O: Demonstrate respectful history taking, assessment and referral, in role play, for women who have experienced female genital mutilation
+W: Maternal health worldwide and at home|Deaths and causes; three delays; respectful care; role of midwife and nurse
+W: Reproductive anatomy and conception|Pelvis; cycle; fertilisation; fetal growth
+W: Changes of pregnancy|Body and mind; minor discomforts; dating a pregnancy
+W: Antenatal care I|First visit; history; examination; tests; risk
+W: Antenatal care II|WHO schedule of eight contacts; supplements; vaccination; birth plan; danger signs
+W: Normal labour|Stages; signs; fetal position; support and companion of choice
+W: Monitoring labour|Labour Care Guide; fetal heart; progress; referral thresholds
+W: Normal birth|Second stage; clean birth; avoiding unnecessary cutting; third stage and prevention of bleeding
+W: Immediate newborn care|Drying, warmth, breathing, cord care and first hour feeding
+W: Care after birth|Mother and baby checks; bleeding; infection; mood; home visits
+W: Breastfeeding|Position; attachment; problems; working mothers
+W: Female genital mutilation and childbirth|Types; assessment; opening under supervision; no re-stitching closed; prevention
+W: Birth spacing|Methods; counselling; Islamic perspectives; rights and safety
+P: Antenatal examination; fetal heart; pelvis and fetal skull; labour record; hand skills for birth on model; third stage; newborn care; breastfeeding support; birth-spacing counselling
+C: Antenatal clinic, labour ward and postnatal ward, 90 hours: antenatal assessments, labour support, observed and assisted births, mother and baby checks
+A: Labour record exercise; birth and newborn care practical examination; antenatal case; clinical evaluation
+R: OpenStax, Maternal-Newborn Nursing, free at openstax.org
+R: WHO. Recommendations on Antenatal Care, 2016; Intrapartum Care, 2018; Postnatal Care, 2022, free at who.int
+R: WHO. Labour Care Guide User's Manual, 2020, free at who.int
+R: WHO. Care of Girls and Women Living with Female Genital Mutilation: A Clinical Handbook, 2018, free
+
+@NUR302|Child Health Nursing I|5|3-0-2|N|NUR201,PHA202|PLO1:D,PLO2:D,PLO3:D,PLO7:D
+D: Prepares students to care for well and sick children and their families, with emphasis on the main causes of childhood death: pneumonia, diarrhoea, malnutrition, measles and malaria.
+O: Assess growth and development
+O: Use the WHO integrated approach to classify a sick child
+O: Provide care for pneumonia, diarrhoea, fever and malnutrition
+O: Calculate children's medicine doses and fluids safely
+O: Use at least two methods to reduce a child's fear and pain during a procedure, and record the effect
+O: Teach caregivers home care and danger signs
+W: Child health worldwide and at home|Causes of death; children's rights; family-centred care
+W: Growth|Measuring; growth standards; interpreting a chart
+W: Development and play|Milestones; early stimulation; disability; play in hospital
+W: Communication and assessment|Approach by age; vital signs by age; danger signs
+W: Integrated management of childhood illness I|Principles; danger signs; cough; diarrhoea
+W: Integrated management of childhood illness II|Fever; ear problems; malnutrition; immunisation; counselling
+W: Breathing problems|Pneumonia, bronchiolitis, asthma and croup; oxygen
+W: Diarrhoea and dehydration|Classification; treatment plans; zinc; feeding
+W: Severe acute malnutrition|Ten steps; glucose, warmth and infection; feeding; caregiver support
+W: Fever and rash|Malaria, measles, meningitis and typhoid; seizures
+W: Medicines and fluids|Weight-based calculation; routes; double checking; pain
+W: Immunisation and prevention|Schedule; missed opportunities; injury prevention; harmful practices
+W: The child in hospital|Separation; preparation; safeguarding; discharge
+C: Children's ward, outpatient clinic and nutrition centre, 90 hours: growth assessments, integrated assessments, fluid treatment, feeding support, caregiver teaching
+A: Child assessment case; dose calculation test with 90% pass mark; caregiver teaching; clinical evaluation
+R: Ernstmeyer K, Christman E (eds). Nursing Health Promotion. Open RN, 2025, chapters 12 to 17 on newborns and children, free online
+R: Hockenberry MJ, Gibbs KD, Duffy EA. Wong's Essentials of Pediatric Nursing, 12th edition. Elsevier, 2025
+R: WHO. Pocket Book of Hospital Care for Children, 2nd edition, 2013, free at who.int; check for later updates
+R: WHO. Integrated Management of Childhood Illness Chart Booklet, 2014, free at who.int
+
+@HIS301|National History, Society and Citizenship|6|2-0-0|G|None|PLO5:D,PLO6:D
+D: Studies the history, institutions, constitution and civic duties of the country where the university works, with attention to how its health system developed. The lecturer presents disputed events from several sources and gives every group fair treatment.
+O: Outline the main periods of national history
+O: Explain how political events affected health services
+O: Describe constitutional rights and civic duties
+O: Compare different accounts of the same event using evidence
+O: Propose a civic contribution to health in a local community
+W: Studying history|Sources, oral history and evidence; respectful discussion
+W: Early societies, learning and culture|Peoples, trade, belief and government before modern times; scholars, faith, arts and centres of learning
+W: Outside influence and empire|Contact, colonial rule or resistance; economy and early hospitals
+W: Forming the modern state and periods of change|Independence or unification; institutions; hopes and difficulties; governments, reforms and different experiences of them
+W: Conflict, recovery and recent history|Causes; displacement; effects on health services; role of communities and women; political and social questions still open
+W: Constitution and institutions|Rights; branches and levels of government
+W: Law, custom and reconciliation|Courts, customary practice and dispute resolution; women and minorities
+W: Economy and environment|Work, trade, migration and climate
+W: History of nursing and health care|Early schools; public health campaigns; interviews with older nurses
+X: Citizenship project: Student groups present a local civic action
+A: Oral history interview; source comparison; civic action plan
+R: Two national histories by authors with different views, chosen by the lecturer
+R: Current constitution, from an official government source
+R: Archives, museums and recorded interviews
+
+@RES301|Research Methods in Nursing|6|3-0-0|N|STA301|PLO8:D
+D: Guides students from a clinical question to an ethical research proposal. The finished proposal is used in RES401.
+O: Write a clear research question and objectives
+O: Search for and critically review literature
+O: Choose a suitable design, sample and data collection method
+O: Explain ethical approval and protect participants
+O: Write a complete proposal with timetable and budget
+W: Research and nursing practice|Evidence-based practice; types of research; priorities
+W: Research questions|PICO; problem statement; objectives
+W: Finding literature|Databases; search strategy; reference manager
+W: Reading critically|Appraisal checklists; strengths and limits
+W: Quantitative design|Descriptive, analytic and experimental designs; validity
+W: Qualitative design|Interviews, focus groups and observation; trustworthiness
+W: Sampling and data collection tools|Population; probability and other methods; sample size; questionnaires; translation into local languages; pilot test; reliability
+W: Research ethics|History; consent; children and displaced people; approval; honesty
+W: Data management and analysis|Coding; analysis plan; thematic analysis
+W: Writing the proposal|Structure; timetable; budget; references
+W: Quality improvement|Plan, do, study, act; audit; difference from research
+X: Proposal defence: Student presentations with panel questions
+A: Literature review; appraisal; full proposal; defence
+R: Open textbooks on research methods from the Open Textbook Library, free at open.umn.edu
+R: Polit DF, Beck CT. Nursing Research. Wolters Kluwer
+R: CIOMS. International Ethical Guidelines for Health-related Research Involving Humans, 2016, free at cioms.ch
+
+@NUR303|Maternal Health Nursing and Midwifery II|6|2-1-2|N|NUR301|PLO1:M,PLO2:D,PLO7:M,PLO10:D
+D: Prepares students to recognise complications of pregnancy and birth, give first treatment and refer without delay. Emergency drills are repeated until the team responds correctly.
+O: Recognise danger signs in pregnancy, labour and after birth
+O: Start first treatment for bleeding, severe pre-eclampsia, eclampsia and sepsis under protocol
+O: Assist with difficult birth and prepare for caesarean section
+O: Demonstrate supportive communication and plan follow-up care after miscarriage, stillbirth and maternal death
+O: Care for women with common gynaecological conditions, including fistula
+O: Perform an assigned role in an obstetric emergency drill, and complete a referral form
+W: High-risk pregnancy|Risk and danger; three delays; basic and comprehensive emergency care
+W: Bleeding in early pregnancy|Miscarriage; ectopic pregnancy; care after abortion within law; compassion
+W: Bleeding in late pregnancy|Placenta praevia and abruption; no vaginal examination before praevia is excluded
+W: High blood pressure in pregnancy|Pre-eclampsia; eclampsia; magnesium sulfate monitoring
+W: Anaemia, diabetes and infection in pregnancy|Screening; malaria; HIV and syphilis; heart disease
+W: Early labour and ruptured membranes|Antenatal steroids; infection; referral
+W: Prolonged and obstructed labour|Causes; signs; rupture of the uterus; fistula prevention
+W: Difficult births|Breech, twins, shoulder dystocia and cord prolapse; drills
+W: Assisted and caesarean birth|Preparation; care before and after; next pregnancy
+W: Severe bleeding after birth|Early detection; first-response bundle; shock; teamwork
+W: Infection and mental illness after birth|Sepsis; depression; psychosis; safety of baby
+W: Loss|Stillbirth and maternal death; communication; burial; maternal death review
+W: Gynaecological conditions|Fistula, prolapse, infection, infertility, cervical and breast cancer
+P: Bleeding drill; eclampsia drill; manual skills on models; shoulder dystocia drill; breech model; caesarean preparation; referral handover; breaking bad news role play
+C: Labour ward, theatre and gynaecology ward, 90 hours: high-risk monitoring, assisted emergencies, care after caesarean
+A: Emergency drill examination; case study; clinical evaluation
+R: WHO. Managing Complications in Pregnancy and Childbirth, 2nd edition, 2017, free at who.int
+R: WHO, FIGO and ICM. Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage, 2025, free at who.int
+R: OpenStax, Maternal-Newborn Nursing, free at openstax.org
+
+@NUR304|Newborn and Child Health Nursing II|6|2-0-2|N|NUR302|PLO1:M,PLO2:D,PLO7:M
+D: Covers sick and small newborns, long-term childhood conditions, children's surgery, emergencies and adolescents.
+O: Resuscitate a newborn in simulation using current guidance
+O: Care for small, premature and sick newborns, including skin-to-skin care
+O: Plan care for children with long-term, surgical and developmental conditions
+O: Recognise and respond to a deteriorating child
+O: Write a support plan for a family facing a child's disability or death, naming at least one local service
+O: Provide confidential, respectful care for adolescents
+W: The newborn|Transition at birth; full examination; danger signs
+W: Newborn resuscitation|Preparation; first minute; ventilation; when to stop; repeated practice
+W: Small and premature babies|Kangaroo mother care; warmth; feeding; breathing
+W: Newborn infection and jaundice|Sepsis; tetanus; phototherapy; harmful cord practices
+W: Birth defects, birth asphyxia and children's surgery|Observation; cleft lip; neural tube defects; club foot; preparation; hernia; obstruction; pain after surgery
+W: Children's emergencies|Triage; shock; seizures; choking; poisoning; burns
+W: Heart and blood conditions|Congenital and rheumatic heart disease; sickle cell disease
+W: Kidney, hormone and nervous system conditions|Nephrotic syndrome; type 1 diabetes; epilepsy
+W: Tuberculosis and HIV in children|Diagnosis; treatment; adherence; disclosure
+W: Disability and development|Cerebral palsy; hearing; autism; rehabilitation and inclusion
+W: Adolescent health|Growth; mental health; early marriage and pregnancy; substance use
+W: Dying and bereaved families|Comfort; siblings; faith; staff support
+C: Newborn unit and children's wards, 90 hours: small baby care, feeding, phototherapy, long-term illness teaching
+A: Newborn resuscitation assessment; family care study; clinical evaluation
+R: WHO. Standards for Improving the Quality of Care for Small and Sick Newborns, 2020, free at who.int
+R: WHO. Essential Newborn Care Course, 2nd edition, 2023, with the provider guide for immediate care and Helping Babies Breathe at birth, 2024, free at who.int
+R: Ernstmeyer K, Christman E (eds). Nursing Health Promotion. Open RN, 2025, chapters on newborns, ill children and high-risk newborns, free online
+R: WHO. Pocket Book of Hospital Care for Children, 2nd edition, 2013, free at who.int
+
+@NUR305|Mental Health Nursing|6|3-0-2|N|PSY101,PHA202|PLO1:D,PLO4:M,PLO5:D
+D: Develops skill in caring for people with mental illness in hospital and community. It addresses war, displacement, substance use, stigma and the harmful practice of chaining.
+O: Assess mental state and risk
+O: Build and end a therapeutic relationship
+O: Plan care for common and severe mental conditions
+O: Respond safely to crisis using the least restrictive approach
+O: Monitor medicines and support adherence
+O: Identify rights at risk in a mental health case, and plan one action with families or healers to reduce stigma
+W: Mental health and illness|Definitions; causes; local terms and beliefs; services
+W: Therapeutic relationship|Phases; boundaries; self-awareness; listening
+W: Mental state assessment|History; observation; thought, mood and perception; risk
+W: Anxiety and stress-related conditions|Panic; trauma; grounding; referral
+W: Depression|Recognition; body complaints; treatment; care after childbirth
+W: Suicide and self-harm|Asking directly; safety planning; safe environment; care for family and staff
+W: Bipolar illness|Mania; safety; sleep; mood stabilisers
+W: Psychosis|Schizophrenia; communication; early treatment; relapse signs
+W: Substance use|Alcohol, tobacco, khat, opioids and other substances; assessment; harm; brief intervention; withdrawal and referral
+W: Aggression and crisis|Early signs; calming; team response; restraint only as last resort and with monitoring
+W: Children, adolescents and older people|Behaviour; epilepsy; dementia and confusion
+W: Talking therapies and recovery|Problem solving; cognitive ideas; family education; work
+W: Rights and community care|Ending chaining; working with religious healers; mhGAP
+C: Mental health unit, clinic and community, 90 hours: conversations, mental state assessments, group activity and family teaching
+A: Reflective conversation record; care plan; risk assessment simulation; clinical evaluation
+R: OpenStax, Psychiatric-Mental Health Nursing, free at openstax.org
+R: Open RN, Nursing: Mental Health and Community Concepts, free online
+R: WHO. Mental Health Gap Action Programme (mhGAP) Guideline, 3rd edition, 2023, free at who.int
+R: WHO. mhGAP Intervention Guide, version 2.0, 2016, free at who.int; where it differs, follow the 2023 guideline
+
+@ENT401|Entrepreneurship and Innovation in Health|7|3-0-0|G|None|PLO9:D
+D: Helps students turn a health problem into an honest, sustainable service. Projects may be businesses, social enterprises or improvements inside a hospital.
+O: Identify a real need through interviews
+O: Develop and test a simple service idea
+O: Prepare a basic budget and price
+O: Explain legal, ethical and professional limits of private practice
+O: Write and present a short business plan
+W: Entrepreneurship and service|Social and commercial enterprise; local examples; ethics of profit in health
+W: Finding problems and generating ideas|Observation; interviews; avoiding assumptions; brainstorming; choosing; low-cost innovation
+W: Knowing the customer and patient|Segments; ability to pay; fairness
+W: Business model|Value, partners, activities, costs and income on one page
+W: Testing an idea|Prototype; pilot; learning from failure
+W: Money|Start-up and running costs; pricing; break-even point; cash flow; records; mobile money; financing without interest
+W: Law and professional limits|Registration; licensing; scope of practice; what a nurse may not offer
+W: Quality and trust|Honest advertising; complaints; staff; waste
+W: Marketing and communication|Reputation; social media; health claims
+W: Growth and risk|Partnership; security; insurance; leaving well
+X: Pitch day: Five-minute presentations to a panel
+A: Interview report; budget; business plan; pitch
+R: OpenStax, Entrepreneurship, free at openstax.org
+R: ILO. Start and Improve Your Business materials, free at ilo.org
+
+@NUR401|Emergency and Critical Care Nursing|7|2-1-2|N|NUR203,PHA202|PLO1:M,PLO2:M,PLO3:M,PLO4:D,PLO10:D
+D: Prepares students to recognise and treat life-threatening conditions in a fixed order of priorities, in hospitals with full equipment and in those without it.
+O: Triage patients using a recognised tool
+O: Assess and manage airway, breathing, circulation, disability and exposure
+O: Perform basic life support and assist advanced care
+O: Care for patients with trauma, shock, poisoning and acute medical emergencies
+O: Monitor a critically ill patient and prevent complications
+O: Transfer a patient safely
+W: Emergency care system|Emergency unit; triage tool; team roles; safety and violence
+W: The ABCDE approach|Assessment; reassessment; SBAR; emergency trolley
+W: Airway and breathing|Opening the airway; oxygen; bag and mask; choking
+W: Cardiac arrest|Basic life support; defibrillation; causes; stopping; family presence
+W: Shock|Types; fluid treatment and its dangers; blood; sepsis
+W: Trauma I|Primary survey; bleeding control; chest injury
+W: Trauma II|Head, spine, abdomen and limbs; gunshot and blast injury; evidence
+W: Burns, heat and drowning|Severity; first care; fluid; heat stroke
+W: Acute medical emergencies|Chest pain, stroke, seizure, asthma and diabetic emergency
+W: Poisoning, bites and stings|Snake, scorpion and dog bite; organophosphates; antivenom
+W: Intensive care I|Monitoring; ventilator basics; sedation; infection prevention
+W: Intensive care II|Fluids; feeding; pressure injury; confusion; family
+W: Transfer and end of emergency care|Stabilise; handover; ambulance; death; debriefing
+P: Triage; ABCDE; airway and bag-mask; life support; bleeding control; spinal care; shock scenario; monitoring; team simulation
+C: Emergency department and intensive care, 90 hours: triage, resuscitation team observation, close monitoring, transfer
+A: Life support assessment; simulated emergency; case study; clinical evaluation
+R: WHO and ICRC. Basic Emergency Care: Approach to the Acutely Ill and Injured, 2018, free at who.int
+R: American Heart Association, 2025; European Resuscitation Council, 2025; or Resuscitation Council UK, 2025. Use the one your country has adopted, for the whole course
+R: OpenStax, Medical-Surgical Nursing, free at openstax.org
+
+@NUR402|Community Health Nursing II|7|2-0-3|N|NUR204,EPI301|PLO4:M,PLO6:M,PLO9:D
+D: Advances from single households to whole programs. Students plan, deliver and evaluate a community project and manage care in a health centre.
+O: Plan a public health program with measurable indicators
+O: Manage community care for long-term illness
+O: Coordinate school, occupational and outreach services
+O: Use health centre data to improve performance
+O: Plan a community meeting that shares decisions, and record how members' views changed the plan
+O: Evaluate a completed project
+W: Public health nursing|Functions; policy; financing; equity
+W: Program planning|Problem tree; objectives; indicators; logical framework
+W: Community mobilisation|Participation; power; women, youth and minorities
+W: Health centre management of care|Patient flow; standards; supplies; referral
+W: Long-term illness in the community|Hypertension, diabetes, asthma and epilepsy; registers and follow-up
+W: Tuberculosis and HIV in the community|Treatment supporters; contact tracing; stigma
+W: School and adolescent health|Screening; hygiene; menstruation; mental health
+W: Work, road and home safety|Farm, port and market workers; road injury; burns
+W: Rehabilitation and older people|Home care; disability; caregivers
+W: Reducing harmful practices|Dialogue; local leaders; evaluation; avoiding harm to advocates
+W: Supervising community workers|Selection; training; supportive supervision; incentives
+W: Monitoring and evaluation|Data quality; charts; use of findings; learning
+X: Project presentation: Presentation to community and health authority
+C: Health centre and community project, 135 hours: program delivery, follow-up clinics, outreach and supervision
+A: Community project plan and evaluation; data review; clinical evaluation
+R: OpenStax, Population Health for Nurses, free at openstax.org
+R: Current Ministry of Health community health strategy and guidelines
+R: WHO. Package of Essential Noncommunicable Disease Interventions for Primary Health Care, free at who.int
+
+@NUR403|Nursing Leadership and Management|7|2-0-1|N|NUR203,ETH301|PLO4:D,PLO5:M,PLO9:M
+D: Prepares students to lead a shift, manage people and supplies, improve quality and act with integrity.
+O: Compare leadership styles and reflect on personal style
+O: Prepare a safe staff schedule and delegate correctly
+O: Manage supplies, equipment and a small budget
+O: Use a structured method to resolve a simulated conflict, and give a colleague specific feedback
+O: Lead a small quality improvement project
+O: Analyse an incident without unfair blame
+W: Leadership, management and organisations|Difference; styles; servant leadership and trust; structure; policy; health governance; planning
+W: Planning and time|Priorities; shift plan; meetings
+W: Staffing and scheduling|Workload; skill mix; fairness; fatigue
+W: Delegation and supervision|Right task, person, instruction and follow-up; accountability
+W: Teamwork and conflict|Team stages; negotiation; group and status pressures; bullying
+W: Feedback and performance|Appraisal; coaching; discipline
+W: Budget, stock and equipment|Costs; procurement; corruption; transparency; forms; first expired, first out; cold chain; maintenance
+W: Quality improvement|Standards; audit; plan, do, study, act
+W: Patient safety|Systems thinking; incident analysis; just culture; disclosure
+W: Leading change|Resistance; communication; sustaining change
+W: Career and policy influence|Mentoring; associations; advocacy; women in leadership
+C: Ward or health centre management, 45 hours: shadowing a manager, scheduling, stock check, audit and leading a shift under supervision
+A: Quality improvement project; staff schedule; incident analysis; clinical evaluation
+R: Open RN, Nursing Management and Professional Concepts, free online
+R: Marquis BL, Huston CJ. Leadership Roles and Management Functions in Nursing. Wolters Kluwer
+R: WHO. Patient Safety Curriculum Guide: Multi-professional Edition, 2011, free at who.int
+
+@NUR404|Humanitarian and Disaster Nursing|7|2-1-0|N|EPI301,NUR302|PLO5:M,PLO6:M,PLO10:M
+D: Prepares nurses for drought, flood, conflict, displacement and outbreaks. It covers humanitarian principles, rapid assessment, essential services in camps and protection.
+O: Apply humanitarian principles and Sphere standards
+O: Conduct a rapid health assessment
+O: Organise mass-casualty triage in simulation
+O: Plan priority health, nutrition and reproductive services in an emergency
+O: State the rules that protect people from abuse, including by aid workers, and describe how to report a concern safely
+O: Prepare a facility emergency plan
+W: Understanding disasters|Drought, flood, conflict and outbreak; risk and vulnerability; climate
+W: Humanitarian system|Principles; coordination; clusters; local organisations
+W: Preparedness|Hazard map; facility plan; stocks; communication; drills
+W: Rapid assessment|Information needed in 72 hours; sampling; bias; safety
+W: Water, shelter and disease|Sphere standards; crowding; sanitation
+W: Mass casualty|Triage; treatment areas; documentation; care of the dead
+W: Outbreak care|Cholera treatment unit; measles; isolation; staff protection
+W: Nutrition in emergencies|Screening; treatment programs; infant feeding; milk powder risks
+W: Reproductive health in emergencies|Minimum initial service package; safe birth; newborns
+W: Protection|Children, sexual violence, trafficking and disability; referral; confidentiality
+W: Mental health and psychosocial support|Layers of support; psychological first aid; staff care
+W: Safe access|Security; negotiation; neutrality of health care; field conduct
+X: Full simulation and review: Displacement scenario over one day; debriefing
+P: Hazard mapping; assessment form; triage exercise; cholera unit layout; nutrition screening; psychosocial role play; full simulation
+A: Facility emergency plan; simulation; rapid assessment report
+R: Sphere Association. The Sphere Handbook, 2018, free at spherestandards.org
+R: Inter-Agency Working Group. Inter-Agency Field Manual on Reproductive Health in Humanitarian Settings, 2018, free at iawgfieldmanual.com
+R: WHO. Emergency medical and outbreak toolkits, free at who.int
+
+@RES401|Nursing Research Project|8|1-2-0|N|RES301|PLO8:M,PLO4:M
+D: Students carry out the approved proposal from RES301, individually or in groups of no more than three. Data collection begins only after written ethical approval.
+O: Conduct a small study according to an approved protocol
+O: Protect participants and data
+O: Analyse findings by the approved plan, and report all results, including unexpected ones
+O: Discuss limits and implications for practice
+O: Write a complete report and defend it orally
+W: Project start|Supervisor agreement; timetable; approval check; roles
+W: Tool testing|Pilot; revision; training of data collectors
+W: Data collection I|Consent; daily quality check; safe storage
+W: Data collection II|Problem solving; supervision; field diary
+W: Data entry|Codebook; double entry; cleaning
+W: Analysis I|Description of sample; tables
+W: Analysis II|Main findings; tests or themes
+W: Results chapter|Tables and figures; text without repetition
+W: Discussion chapter|Meaning; comparison with other studies; limits
+W: Introduction and methods|Updating the proposal into the report
+W: Abstract and references|Style; accuracy; similarity check
+W: Final report|Supervisor feedback; revision; submission
+W: Defence|Presentation; questions; sharing results with the study site
+P: Weekly supervision and project work, with a signed progress record
+A: Process and ethics record 20%; written report 60%; oral defence 20%
+R: Students' own literature from RES301
+R: EQUATOR Network reporting guidelines, free at equator-network.org
+
+@NUR405|Older Adult, Rehabilitation and Palliative Nursing|5|2-0-0|N|NUR203|PLO1:D,PLO4:D,PLO5:D
+D: Addresses ageing, disability, serious long-term illness and dying, in homes as well as hospitals.
+O: Conduct a full assessment of an older person
+O: Plan care for falls, confusion, frailty and incontinence
+O: Write a rehabilitation plan after injury or stroke, with goals agreed with the person and the family
+O: Assess and relieve suffering in serious illness
+O: Assess the needs of a family caregiver and a bereaved relative, and plan support for each
+W: Ageing and assessment of older people|Normal change; attitudes; respect for elders and hidden neglect; function; memory; medicines; family; home
+W: Falls and frailty|Risk; prevention; bone health
+W: Confusion and dementia|Delirium as an emergency; communication; safety
+W: Continence, skin and nutrition|Practical care; pressure injury; dignity
+W: Medicines in later life|Many medicines; side effects; simplification
+W: Rehabilitation, disability and inclusion|Goals; positioning; exercises; stroke and spinal injury; models; rights; assistive devices; community rehabilitation
+W: Palliative care, pain and symptom relief|Principles; who needs it; common myths; pain assessment; opioid safety; breathlessness; nausea; wounds
+W: Communication in serious illness|Truth, hope and family requests for silence; decisions
+W: Dying, grief and supporting caregivers|Islamic care; last days; bereavement; teaching; rest; financial strain; community support
+A: Older person assessment; care plan; reflective essay; quizzes
+R: Open RN, Nursing Fundamentals 2e, chapters on ageing, grief and loss, free online
+R: WHO. Integrated Care for Older People, free at who.int
+R: Worldwide Hospice Palliative Care Alliance. Palliative Care Toolkit, free online
+
+@NUR406|Health Education and Clinical Teaching|7|2-0-0|N|NUR204|PLO4:M,PLO6:M,PLO9:D
+D: Prepares graduates to teach patients, communities, students and new colleagues. It also encourages some graduates to become nurse educators.
+O: Apply adult learning principles
+O: Write a lesson plan with measurable outcomes
+O: Teach a practical skill in four stages
+O: Give specific feedback on an observed skill, and check the change at the next attempt
+O: Design a fair assessment
+O: Evaluate a teaching session
+W: How people learn|Adult learning; motivation; culture; previous experience
+W: Learning needs and outcomes|Assessment; readiness; literacy; language; knowledge, skill and attitude; measurable verbs; alignment
+W: Lesson planning|Opening, activity, check and closing; timing
+W: Teaching methods and materials|Discussion, case, story, demonstration and role play; posters, models and phone media; copyright; low-cost aids
+W: Teaching a skill and bedside teaching|Four stages; checklists; deliberate practice; patient permission; preparation; questions; debriefing
+W: Feedback|Observation; specific advice; difficult conversations
+W: Assessment|Good questions; blueprint; practical stations; fairness
+W: Preceptorship|Welcoming students; struggling learners; safety
+W: Evaluating teaching|Student feedback; results; improvement
+X: Teaching practice: Assessed 20-minute sessions
+A: Lesson plan; assessed teaching; examination items with blueprint
+R: WHO. Nurse Educator Core Competencies, 2016, free at who.int
+R: Billings DM, Halstead JA. Teaching in Nursing. Elsevier
+R: This library's development process and lecture note pattern
+
+@NUR407|Clinical Internship|8|0-0-10|N|All Year 1 to Year 3 nursing courses,NUR401,NUR402,NUR403|PLO1:M,PLO2:M,PLO3:M,PLO4:M,PLO5:M,PLO7:M,PLO9:M,PLO10:M
+D: Final supervised practice of 450 hours. The student moves gradually to the responsibility of a new graduate, while a registered professional remains accountable and available. In weeks 14 and 15 the student works 45 hours in a chosen area: mental health, wherever a supervised unit exists, or any other rotation area.
+O: Manage care for a group of patients with indirect supervision
+O: State each clinical decision, its reason and its urgency for assigned patients, and act or call for help as the local protocol requires
+O: Give medicines and perform core procedures safely
+O: Coordinate care, handover and referral
+O: Lead a shift with support
+O: Complete the skills logbook and a personal development plan
+W: Adult medical care|Orientation; policies; preceptor agreement; two patients|Adult medical 30
+W: Adult medical care|Medicine rounds; early signs of deterioration; three patients|Adult medical 30
+W: Adult medical care|Admission and discharge; teaching; four patients; end of rotation evaluation|Adult medical 30
+W: Surgical care|Care before surgery; checklist; theatre or recovery|Surgical 30
+W: Surgical care|Care after surgery; wounds; pain; drains|Surgical 30
+W: Surgical care|Discharge plan; teaching; end of rotation evaluation|Surgical 30
+W: Maternity care|Antenatal care and labour under a midwife|Maternity and newborn 30
+W: Maternity care and midpoint evaluation|Birth and postnatal care; formal midpoint evaluation; logbook check; learning plan|Maternity and newborn 30
+W: Newborn care|Small and sick newborns; warmth; breastfeeding support; end of rotation evaluation|Maternity and newborn 30
+W: Child health|Integrated assessment; fluids; caregiver teaching|Child 30
+W: Child health, then emergency care|End of child rotation evaluation; triage; ABCDE|Child 15; Emergency 15
+W: Emergency care|Team role; one night shift with supervision; transfer; end of rotation evaluation|Emergency 30
+W: Community or health centre|Clinic management; outreach; supplies; follow-up|Community 30
+W: Community, then chosen area|End of community rotation evaluation; first shifts in the chosen area, which may be mental health|Community 15; Chosen area 15
+W: Chosen area and transition|Leading part of a shift; final practical examination; case presentation; completed logbook; registration and applying for work|Chosen area 30
+C: Rotations totalling 450 hours: adult medical 90, surgical 90, maternity and newborn 90, child 45, emergency 45, community 45 and chosen area 45
+A: Clinical evaluation at midpoint and end 50%; skills logbook 15%; case presentation 15%; final practical examination 20%
+R: National treatment guidelines and hospital policies
+R: All previous course materials

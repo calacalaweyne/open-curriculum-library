@@ -1,0 +1,305 @@
+@ENG101|English for Academic Study I|1|3-0-0|G|None|PLO4:I,PLO8:I
+D: Builds the reading, listening, vocabulary and sentence skills that students need to follow lectures and textbooks in English. All texts are about health, so students learn subject vocabulary and language together. Students are placed in groups by an entry test.
+O: Identify the main idea and supporting details in a one-page health text
+O: Write correct simple, compound and complex sentences
+O: Write an organised paragraph with a topic sentence, support and conclusion
+O: Take useful notes from a ten-minute talk
+O: Use common medical word parts to work out the meaning of new terms
+O: Speak for three minutes on a familiar health topic
+W: Learning in a second language|Entry test and learning goals; dictionaries and vocabulary notebooks; classroom language; parts of speech
+W: Reading for the main idea|Previewing, skimming and scanning; finding topic sentences; text: a day in a health centre
+W: Sentences that work|Subject and verb agreement; present simple and present continuous; describing routines and observations
+W: Talking about the past|Past simple and present perfect; reporting what happened to a patient; irregular verbs
+W: Medical word parts I|Prefixes, roots and suffixes; plural forms; words for the heart, lungs, blood and digestion
+W: Listening and note taking|Signal words; abbreviations; Cornell method; comparing notes in pairs
+W: The paragraph|Topic sentence, support and conclusion; unity; linking words
+W: Reading charts and instructions|Tables, bar charts and medicine labels; imperatives; language of quantity
+W: Medical word parts II|Terms for nerves, bones, kidneys, hormones and skin; common abbreviations and those that should be avoided
+W: Asking questions|Question forms; polite requests; interviewing a classmate about health habits
+W: Comparing and explaining causes|Comparatives; because, therefore and as a result; paragraph of cause and effect
+W: Editing your own work|Punctuation, spelling and common errors linked with the students' first language
+X: Short presentation: Planning, opening, pronunciation, eye contact; student talks with peer feedback
+A: Entry diagnostic (not graded); four vocabulary quizzes; three paragraphs; three-minute talk
+R: Purdue Online Writing Lab, free at owl.purdue.edu
+R: British Council LearnEnglish, free at learnenglish.britishcouncil.org
+R: Open RN, Medical Terminology, free online
+R: Glendinning EH, Howard R. Professional English in Use: Medicine. Cambridge University Press
+
+@LAN101|Professional Communication in the Local Language|1|2-0-0|G|None|PLO4:I,PLO5:I
+D: Develops accurate written and spoken use of the language that patients speak. Students learn to explain health ideas in plain words that people from different regions understand, and to write letters, reports and health messages. Each university teaches the course in its own national or regional language.
+O: Apply standard spelling and punctuation
+O: Write a formal letter, a short report and a public notice
+O: Explain five common health problems in plain words without unnecessary technical terms
+O: Compare regional words used for symptoms and body parts
+O: Analyse how proverbs, songs and stories carry health messages
+W: Language and professional life|History and standard form of the language; why patients need clear words
+W: Spelling, sound and grammar|Common spelling errors; pronunciation; dictation; main sentence patterns; correcting real notices
+W: Clear sentences|Short sentences; active voice; removing unnecessary words
+W: Words for the body and illness|Building a glossary; differences between regions; sensitive words and respectful alternatives
+W: Letters, reports and minutes|Structure, greeting, request and closing; application letter; facts and opinions; summary; recording a meeting
+W: Health messages and oral tradition|One message, one action; posters, radio scripts and messages for people who cannot read; proverbs, poems, songs and stories used in public campaigns
+W: Translating health information|Translating meaning, not words; back-translation; testing with a listener
+W: Interviewing patients|Open questions; listening; avoiding blame; speaking with older people
+W: Public speaking|Preparing and delivering a talk to a community group
+X: Project presentation: Students present a tested leaflet or radio message
+A: Spelling test; formal letter; glossary of 60 health terms; leaflet or radio script tested with three listeners
+R: Dictionary and grammar approved by the university
+R: Ministry of health posters and radio messages, collected by the lecturer
+R: WHO health messages in the local language, where available
+
+@BIO101|General Biology for Health Sciences|1|2-1-0|G|None|PLO3:I
+D: Provides the biology needed for anatomy, physiology, microbiology and genetics. Laboratory work teaches careful observation, use of the microscope and honest recording.
+O: Describe the structure and function of cell parts
+O: Explain how substances move across cell membranes
+O: Compare mitosis and meiosis
+O: Explain how genetic information is stored, copied and expressed
+O: Solve simple inheritance problems, including sickle cell disease
+O: Use a light microscope and record observations accurately
+W: Biology and scientific thinking|Characteristics of life; levels of organisation; observation, hypothesis and testing; laboratory safety
+W: Molecules of life|Water; carbohydrates, lipids, proteins and nucleic acids; what each does in the body
+W: The cell|Plant, animal and bacterial cells; membrane, nucleus, mitochondria, ribosomes and other organelles
+W: Movement across membranes|Diffusion, osmosis and active transport; why a drip of the wrong strength damages blood cells
+W: Enzymes and metabolism|How enzymes work; effect of temperature and acidity; anabolism and catabolism
+W: Cellular respiration|Glycolysis, citric acid cycle and electron transport in outline; aerobic and anaerobic respiration
+W: Cell division|Cell cycle; mitosis; meiosis; cancer as uncontrolled division
+W: DNA and protein production|Structure, copying, transcription and translation; mutation
+W: Inheritance|Dominant, recessive and sex-linked patterns; blood groups; sickle cell disease and marriage between relatives
+W: Tissues|Epithelial, connective, muscle and nervous tissue; relation of structure to function
+W: Diversity of living things|Classification; viruses, bacteria, fungi, parasites and insects that carry disease
+W: Reproduction and early development|Gametes, fertilisation and early embryo; twins
+W: Ecology and human health|Food chains, water cycle, drought and livestock; diseases shared by animals and people
+P: Laboratory safety and the microscope; onion and cheek cells; osmosis in potato; enzyme activity; stages of mitosis; blood group demonstration; tissue slides; water sample examination
+A: Weekly laboratory notebook; practical examination of eight stations
+R: OpenStax, Concepts of Biology or Biology 2e, free at openstax.org
+R: Urry LA and others. Campbell Biology. Pearson
+
+@CHM101|Chemistry for Health Sciences|1|2-1-0|G|None|PLO3:I,PLO2:I
+D: Introduces the chemistry that explains body fluids, medicines, disinfectants and nutrition. Calculations use examples from nursing, such as making chlorine solutions and understanding intravenous fluids.
+O: Describe atoms, ions and chemical bonds
+O: Convert units of mass, volume and concentration without error
+O: Calculate percentage, molar and diluted solutions
+O: Explain acids, bases, pH and buffers in blood
+O: Identify functional groups found in medicines and foods
+O: Prepare and label a solution safely
+W: Matter and measurement|SI units; prefixes; conversion; significant figures; errors that can harm patients
+W: Atoms and the periodic table|Protons, neutrons and electrons; isotopes; elements important to the body
+W: Bonds|Ionic, covalent and hydrogen bonds; polarity; why water dissolves salts
+W: Chemical reactions|Equations; balancing; the mole; oxidation and reduction
+W: Solutions and dilution|Solute and solvent; percentage and molar concentration; solubility; C1V1 = C2V2; making 0.5% and 0.05% chlorine solutions from different strengths of bleach
+W: Osmosis and tonicity|Isotonic, hypotonic and hypertonic fluids; oral rehydration solution
+W: Acids, bases and buffers|pH; strong and weak acids; safe handling; stomach acid; bicarbonate system; acidosis and alkalosis in outline
+W: Gases|Pressure; Boyle's law and breathing; partial pressure; safe use of oxygen
+W: Organic chemistry and molecules in food|Alcohols, aldehydes, ketones, acids, esters and amines; examples in medicines; sugars, starch, fats and amino acids; simple food tests
+W: Chemistry and safety|Radioactivity in medical imaging; storage of chemicals; poisoning by kerosene, pesticides and mercury
+P: Weighing and measuring; preparing solutions; serial dilution; pH testing; properties of water; food tests; preparing cleaning-strength chlorine under supervision; reading safety labels
+A: Calculation test with 90% pass mark; laboratory notebook; practical examination
+R: OpenStax, Chemistry 2e, free at openstax.org
+R: Timberlake KC. Chemistry: An Introduction to General, Organic, and Biological Chemistry. Pearson
+
+@ANA101|Anatomy and Physiology I|1|3-1-0|B|None|PLO3:I
+D: First of two courses on the structure and function of the human body. It covers organisation, skin, bones, muscles, nerves, senses and hormones. Each topic is connected with something nurses see or do.
+O: Use anatomical terms to describe position and direction
+O: Explain homeostasis with examples of negative and positive feedback
+O: Identify the main bones, joints and muscles on a model
+O: Explain how nerves carry signals
+O: Describe the hormones of each endocrine gland and their effects
+O: Relate structure to common nursing actions, such as injection sites and pressure areas
+W: Organisation of the body|Anatomical position, planes and cavities; organ systems; homeostasis
+W: Tissues and membranes|Epithelium, connective tissue, muscle and nerve; membranes; tissue repair
+W: Skin|Layers, glands, hair and nails; temperature control; healing; skin colour and assessment in dark skin
+W: Bones|Structure, growth and repair; calcium; axial skeleton
+W: Limbs and joints|Appendicular skeleton; types of joints and movement; the pelvis and childbirth
+W: Muscle|Contraction; energy; main muscle groups; injection sites
+W: Nervous tissue|Neurons; resting and action potentials; synapses and neurotransmitters
+W: Brain and spinal cord|Lobes, brainstem and cerebellum; meninges; cerebrospinal fluid; reflexes
+W: Peripheral and autonomic nerves|Cranial and spinal nerves; sympathetic and parasympathetic action
+W: Senses|Vision, hearing, balance, taste, smell and touch; pain pathways
+W: Endocrine system I|Hormone action; hypothalamus and pituitary; thyroid and parathyroid; iodine
+W: Endocrine system II|Adrenal glands; pancreas and blood glucose; pineal and sex hormones; stress response
+W: Integration|How nerves and hormones respond together to heat, hunger, injury and fear; case discussion
+P: Anatomical language; tissue slides; skin model; bones; joints and movement; muscles and injection landmarks; reflexes; brain model; eye and ear models; endocrine gland location
+A: Laboratory identification tests in weeks 5 and 11; labelled drawing portfolio
+R: OpenStax, Anatomy and Physiology 2e, free at openstax.org
+R: Waugh A, Grant A. Ross and Wilson Anatomy and Physiology in Health and Illness. Elsevier
+R: Tortora GJ, Derrickson B. Principles of Anatomy and Physiology. Wiley
+
+@NUR101|Fundamentals of Nursing I|1|2-2-0|N|None|PLO1:I,PLO2:I,PLO4:I,PLO5:I
+D: Introduces nursing as a profession and teaches the first skills every nurse must perform safely: communication, hand hygiene, standard precautions, vital signs, safe movement and personal care. Full lecture notes, skills checklists and an examination bank are included in this library.
+O: Explain what nursing is and trace its development in the world and in the student's country
+O: Apply ethical principles, confidentiality and consent to everyday situations
+O: Use the five steps of the nursing process in a simple case
+O: Use open questions, active listening and a structured handover in role play with a patient, a family member and a colleague
+O: Perform hand hygiene and apply standard precautions without error
+O: Measure, interpret and record vital signs in adults
+O: Move, position and assist patients safely while protecting their dignity
+O: Provide hygiene, comfort and basic nutrition care to a dependent adult
+W: Nursing as a profession|Meaning of nursing; history; nursing in your country; roles; regulation and professional conduct
+W: Health, illness and the health system|Definitions; determinants of health; levels of prevention; levels of care; referral
+W: Ethics, law and professional behaviour|Principles; consent; confidentiality; faith and culture; decision making
+W: Communication and the helping relationship|Verbal and non-verbal communication; listening; interviewing; difficult situations; handover
+W: The nursing process and records|Assessment, diagnosis, planning, implementation and evaluation; writing notes
+W: Infection prevention I|Chain of infection; hand hygiene; standard precautions; protective equipment
+W: Infection prevention II|Asepsis; cleaning, disinfection and sterilisation; waste; sharps; transmission-based precautions
+W: Vital signs I|General rules; temperature; pulse; fever and heat illness
+W: Vital signs II|Respiration; oxygen saturation; blood pressure; pain; early warning signs
+W: Patient safety and body mechanics|Hazards; falls; fire; safe lifting; restraint; incident reporting
+W: Mobility and positioning|Effects of immobility; positions; turning, transfer and walking; exercises
+W: Hygiene and comfort|Bathing; mouth, hair, nail and eye care; bed making; pressure injury prevention; sleep
+W: Nutrition, fluids and elimination|Feeding; swallowing safety; intake and output; urinal, bedpan and constipation
+P: Uniform and laboratory rules; interviewing in the patients' language; writing nursing notes; hand hygiene; protective equipment; sterile field and gloves; temperature and pulse; respiration, blood pressure and oxygen saturation; full vital signs set; moving and transferring; positioning; bed bath and mouth care; feeding and fluid chart
+A: Hand hygiene test, which must be passed before the final; practical examination of six stations; care plan for one case
+R: OpenStax, Fundamentals of Nursing, free at openstax.org
+R: Ernstmeyer K, Christman E (eds). Nursing Fundamentals 2e. Open RN, free online
+R: Potter PA, Perry AG and others. Fundamentals of Nursing. Elsevier
+R: WHO. Guidelines on Hand Hygiene in Health Care, 2009, free at who.int
+
+@ENG102|English for Academic Study II|2|3-0-0|G|ENG101|PLO4:D,PLO8:I
+D: Moves from paragraphs to essays, professional communication and reading of simple research articles. Students learn to use sources honestly.
+O: Read a short research article and state its question, method and finding
+O: Write a 600-word essay with an introduction, body and conclusion
+O: Summarise and paraphrase without copying
+O: Cite and list sources in one consistent style
+O: Write a clear professional email and patient summary
+O: Give a five-minute presentation with visual support
+W: From paragraph to essay|Essay structure; thesis statement; outline
+W: Reading longer texts|Active reading; questions in the margin; identifying argument and evidence
+W: Paraphrase, summary and citing sources|Changing structure and words; keeping meaning; practice with health texts; why we cite; in-text citation and reference list; plagiarism; honest use of artificial intelligence
+W: Language of evidence|May, suggests and proves; reporting verbs; careful claims
+W: Reading a research article|Title, abstract, methods, results and discussion; reading in a useful order
+W: Describing data|Trends, percentages and comparisons; describing a national health chart
+W: Professional writing|Emails, referral letters and requests; tone
+W: Patient communication and advice in English|Taking a history; explaining a procedure; working with international colleagues; if, unless, should and must; writing instructions
+W: Argument|Presenting both sides; counter-argument; persuasive health writing
+W: Revising an essay|Coherence, grammar and style; peer review with a checklist
+X: Presentations: Slides with few words; answering questions; student presentations
+A: Two essays with drafts; annotated reference list; five-minute presentation
+R: Purdue Online Writing Lab, free at owl.purdue.edu
+R: OpenStax, Writing Guide with Handbook, free at openstax.org
+R: Swales JM, Feak CB. Academic Writing for Graduate Students. University of Michigan Press
+
+@ISL101|Islamic Studies and Ethics|2|2-0-0|G|None|PLO5:I
+D: Explores Islamic teaching on life, health, illness, honesty and service, and how it guides the daily conduct of a health worker. The course should be reviewed by a qualified scholar at each university, because rulings on some medical questions differ.
+O: Explain the objectives of Islamic law and their relation to health care
+O: Explain the duty to seek treatment and to care for the sick, with one example of each
+O: Describe the concessions for prayer and fasting during illness, and when to refer a patient to a scholar
+O: Apply trust, justice and modesty to work in health care
+O: Compare scholarly views on selected medical questions with respect
+W: Foundations and human dignity|Sources of guidance; objectives of the law: protection of faith, life, intellect, family and property; honour of every person; body as a trust; respect for the dead
+W: Health, cleanliness and treatment|Purification, food, moderation and prevention of harm; patience and seeking treatment; visiting the sick; hope
+W: Worship and fasting during illness|Purification with a wound or cast; prayer while seated or lying; combining prayers; whom to ask; who may delay or break the fast; diabetes, pregnancy and breastfeeding; planning with doctor and scholar before Ramadan
+W: Character of the health worker|Sincerity, trust, humility, truthfulness and keeping secrets
+W: Modesty and care across sexes|Necessity; permission; chaperones; privacy in crowded facilities
+W: Family|Rights and duties; birth spacing; breastfeeding; scholarly statements about harm from female genital mutilation
+W: Beginning and end of life|Fertility treatment, miscarriage and end-of-life care; range of scholarly views
+W: Justice and social responsibility|Charity, care for the poor and orphans; honesty in pay and work
+W: Living with difference|Respect for patients and colleagues of other faiths and views; avoiding extremism
+X: Case discussions: Student groups analyse cases with a scholar and a clinician
+A: Reflective essay; group case presentation; two quizzes
+R: Qur'an and recognised hadith collections, chosen by the lecturer
+R: Islamic Organization for Medical Sciences, published recommendations
+R: Al-Bar MA, Chamsi-Pasha H. Contemporary Bioethics: Islamic Perspective. Springer, open access
+
+@ICT101|Computer Skills and Digital Health|2|2-1-0|G|None|PLO4:I,PLO8:I
+D: Teaches practical computer skills and introduces health information systems, safe searching and patient data protection. Practical work can be completed with free software and limited internet.
+O: Create, organise, back up and protect files
+O: Produce a formatted report, a spreadsheet and a presentation
+O: Use formulas and charts to summarise health data
+O: Search for reliable health information and judge its quality
+O: Explain how digital records and DHIS2 support health services
+O: Protect passwords, devices and patient information
+W: Computers and phones at work|Hardware, software and operating systems; files and folders
+W: Word processing|Typing, styles, headings and page layout; tables, references, tracked changes and saving as PDF
+W: Spreadsheets|Cells, formats, sums, averages and percentages; sorting, filtering, charts and checking for errors
+W: Presentations|Clear slides, images with permission and speaker notes
+W: Searching and judging health information|Search terms; PubMed, HINARI and Google Scholar; offline resources; author, date, evidence and purpose; health rumours on social media
+W: Digital safety|Strong passwords, two-step login, phishing, viruses and backup
+W: Patient data|Confidentiality; why patient details do not belong in personal chat groups; lost phones
+W: Health information systems|Registers, monthly reports, DHIS2 and quality of data
+W: Digital health tools|Telehealth, reminders, clinical decision tools and artificial intelligence; benefits and limits
+X: Project presentation: Students present a report produced from sample clinic data
+P: File management; report; reference list; clinic register in a spreadsheet; charts; slides; database search; security check; mock monthly report
+A: Portfolio of five digital products; practical test at the computer
+R: GCFGlobal computer lessons, free at edu.gcfglobal.org
+R: LibreOffice guides, free at documentation.libreoffice.org
+R: DHIS2 documentation, free at docs.dhis2.org
+
+@ANA102|Anatomy and Physiology II|2|3-1-0|B|ANA101|PLO3:I,PLO7:I
+D: Continues with blood, circulation, immunity, breathing, digestion, kidneys, fluid balance and reproduction. It prepares students for pathophysiology and adult health nursing.
+O: Describe the composition of blood and the process of clotting
+O: Trace blood flow through the heart and explain blood pressure
+O: Explain gas exchange and control of breathing
+O: Describe digestion and absorption
+O: Explain how kidneys maintain fluid and acid-base balance
+O: Compare male and female reproductive function, including pregnancy
+W: Blood|Plasma, red cells, white cells and platelets; clotting; ABO and rhesus groups
+W: The heart|Chambers, valves, conduction and cardiac cycle; heart sounds
+W: Vessels and blood pressure|Arteries, capillaries and veins; pressure control; shock in outline
+W: Lymph and immunity|Innate and adaptive defence; antibodies; how vaccines work
+W: Breathing I|Airways, lungs and mechanics; volumes
+W: Breathing II|Gas exchange, transport and control; high altitude; children's airways
+W: Digestion I|Mouth to stomach; swallowing; gastric function
+W: Digestion II|Small and large intestine, liver, gall bladder and pancreas; absorption
+W: Metabolism and temperature|Use of energy; fasting; heat production and loss
+W: Kidneys|Filtration, reabsorption and secretion; control of water and blood pressure
+W: Fluids, electrolytes and acid-base balance|Body compartments; sodium and potassium; dehydration in children and adults
+W: Reproduction|Male and female systems; menstrual cycle; anatomy after female genital mutilation
+W: Pregnancy, birth and breastfeeding|Placenta; changes in the mother; newborn circulation; milk production
+P: Blood film and groups; heart model and sounds; pulses and pressure; respiratory model and peak flow; digestive organs; urine testing; fluid balance problems; reproductive models; fetal circulation
+A: Laboratory identification tests in weeks 6 and 12; case on dehydration
+R: OpenStax, Anatomy and Physiology 2e, free at openstax.org
+R: Waugh A, Grant A. Ross and Wilson Anatomy and Physiology in Health and Illness. Elsevier
+
+@PSY101|Psychology for Health Professionals|2|3-0-0|G|None|PLO3:I,PLO4:I
+D: Applies psychology to patients, families and health workers. Students examine development, learning, stress, trauma and behaviour change, and practise supporting people in distress.
+O: Describe major approaches to human behaviour
+O: Explain development from infancy to old age
+O: Apply learning and motivation theories to health behaviour
+O: Identify common responses to stress, loss and trauma in written cases, and state when to refer
+O: Demonstrate psychological first aid
+O: Identify personal stress and plan healthy responses
+W: What psychology offers health care|History; approaches; evidence and common myths
+W: Brain, perception and memory|Nerves, hormones, sleep and consciousness; attention; why patients forget instructions; aids to memory
+W: Learning|Conditioning, observation and reinforcement; teaching a patient a skill
+W: Motivation and emotion|Needs; emotion and body; adherence to treatment
+W: Child development|Attachment, play, language and thinking; effects of hospital stay
+W: Adolescents and adults|Identity, risk and relationships; ageing and memory
+W: Personality and individual difference|Traits; coping styles; avoiding labels
+W: Social influence|Groups, norms, prejudice and stigma; family and community influence on decisions
+W: Stress and coping|Body response; problem and emotion focused coping; social support and faith
+W: Trauma, loss and psychological first aid|War, displacement and bereavement; normal reactions; signs that specialist help is needed; look, listen and link; limits of the helper; burnout
+W: Changing health behaviour|Stages of change; motivational interviewing; tobacco, alcohol, other substances and exercise
+A: Observation report on a child or older adult; group case; reflection on personal coping
+R: OpenStax, Psychology 2e, free at openstax.org
+R: WHO. Psychological First Aid: Guide for Field Workers, 2011, free at who.int
+
+@NUR102|Fundamentals of Nursing II|2|2-1-2|N|NUR101|PLO1:I,PLO2:D,PLO4:I,PLO5:I
+D: Continues basic skills with medicines, injections, wounds, oxygen, tubes and elimination, and introduces students to real patients in a hospital. Clinical practice begins only after the basic life support test and the laboratory skills are passed. Students meet medicines here before Pharmacology I, so there are limits: a student gives medicine only at supervision Level 2 of the clinical handbook, with the supervisor checking each dose before it is given, and only after passing the dose calculation test at 90%.
+O: Give basic life support and first aid for choking to an adult manikin, to the standard in the checklist
+O: Calculate doses and give oral, topical and injected medicines safely under supervision
+O: Clean and dress a simple wound with aseptic technique
+O: Care for a patient receiving oxygen or an intravenous infusion
+O: Insert and care for urinary catheters and nasogastric tubes on a model
+O: Prepare patients for procedures and collect specimens correctly
+O: Plan and demonstrate comfort care for a dying patient and support for the family in simulation
+O: Write a care plan for one hospital patient
+W: Basic life support and choking|Scene safety; chest compressions; rescue breaths; defibrillator; choking; tested before the first placement
+W: Preparing for clinical practice|Ward routines; admission, transfer and discharge; student limits; safety
+W: Safe medicine administration|Rights of administration; prescriptions; labels; high-risk medicines; errors and honesty
+W: Dose calculation|Tablets, liquids and injections; checking an answer by estimation; written test
+W: Oral, topical and inhaled medicines|Technique; children and older adults; eye, ear, vaginal and rectal routes
+W: Injections|Intradermal, subcutaneous and intramuscular sites; angles; safe disposal; refusing unnecessary injections
+W: Intravenous therapy|Purpose; fluid types; drip rates; monitoring; infiltration, phlebitis and overload
+W: Wounds|Healing; assessment; cleaning; dressings; signs of infection; local remedies that delay healing
+W: Oxygen and airway care|Hypoxia; masks and prongs; concentrators; suction; fire safety
+W: Urinary elimination|Retention, incontinence and catheter care; preventing infection
+W: Bowel elimination and gastric tubes|Enemas; tube insertion, position checks and feeding
+W: Specimens and tests|Blood, urine, stool and sputum; labelling; glucose test; preparing patients
+W: Care around surgery|Consent; fasting; checklist; observation after an operation
+W: End-of-life care|Comfort; communication; faith and family practices; care after death; support for staff
+P: Basic life support and choking; medicine round; injection technique on models; cannulation on arm model; infusion set up; dressing; oxygen; catheterisation; nasogastric tube; specimen collection
+C: Medical and surgical wards, 90 hours: hygiene, vital signs, feeding, assisted medicine rounds, simple dressings and one full care plan
+A: Basic life support test, which must be passed before the first placement; dose calculation test with 90% pass mark; injection and dressing assessment; clinical evaluation; care plan
+R: OpenStax, Clinical Nursing Skills, free at openstax.org
+R: American Heart Association. Guidelines for CPR and Emergency Cardiovascular Care, 2025, free at cpr.heart.org; or European Resuscitation Council. Guidelines, 2025
+R: Open RN, Nursing Skills 2e and Nursing Advanced Skills, free online
+R: WHO. Best Practices for Injections and Related Procedures Toolkit, 2010, free at who.int
