@@ -61,4 +61,4 @@ Full list by chapter: section 7 of `team/ANA102/plan.md` and section 3 of `team/
 | Run | Started | Last sign of life | Finished | Result |
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:35 | 2026-12-25 15:35 | stopped early | Task (a) started, nothing saved |
-| 2 | 2026-12-25 17:11 | 2026-12-25 17:50 | not finished | Task (a) approved after 3 review rounds; saving |
+| 2 | 2026-12-25 17:11 | 2026-12-25 17:50 | 2026-12-25 17:50 | Task (a) approved after 3 review rounds. 78 web calls. Next: chapter 1 |
