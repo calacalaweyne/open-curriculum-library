@@ -1,0 +1,187 @@
+# ENG101 English for Academic Study I: checked sources
+
+Prepared by the Researcher, 25 December 2026. Chapter numbers (C1 to C12) follow the order of the `W:` lines in `source/src/courses/y1.txt`. "Talk" means the short presentation (`X:` line).
+
+**How it was checked**
+
+- **Opened**: the page or PDF itself was opened and read for the facts in the row.
+- **Abstract**: only the abstract was read, in the Consensus paper index. The full paper was not read.
+- **Title in menu**: the title and link were seen in the menu of a page that was opened. The page itself was not opened.
+
+**Reuse in short**
+
+| Group | What we may do |
+|---|---|
+| Open RN (S1) | Reuse and adapt with credit (CC BY 4.0) |
+| All other sources here | Link and cite. Do not copy text, tables, exercises or pictures into our CC BY materials |
+
+## 1. The four readings in the outline
+
+| ID | Claim or use | Source | Licence or terms | Checked | Chapters |
+|---|---|---|---|---|---|
+| S1 | Main free source for medical word parts. The current online edition is the 2nd (2e). See the match table below | Ernstmeyer K, Christman E (editors). *Medical Terminology 2e*. Open RN series, WisTech Open, Chippewa Valley Technical College. Published 31 May 2024. Ebook ISBN 978-1-957068-06-0. https://wtcs.pressbooks.pub/medterm | CC BY 4.0, "except where otherwise noted". Check the credit line of each picture | Opened: book page and full contents list. Chapter texts not opened | C5, C9 |
+| S2 | Grammar, punctuation, sentence and paragraph help, and help for multilingual students | Purdue Online Writing Lab (Purdue OWL), Purdue University. Site copyright 1995-2026. https://owl.purdue.edu. Terms: https://owl.purdue.edu/owl/about_the_owl/owl_information/fair_use_policy.html | **Link only for us.** All rights reserved. Links are free and need no permission, but must name Purdue OWL. Teachers may print or copy whole handouts for class, unchanged, with the copyright notice and URL. Copying and pasting into another document is not allowed. No mirroring, no frames | Terms opened. Useful pages: title in menu | C1, C3, C4, C7, C12 |
+| S3 | Free practice in reading, listening, writing, speaking, grammar and vocabulary, sorted by CEFR level | British Council, LearnEnglish. https://learnenglish.britishcouncil.org. Terms: https://www.britishcouncil.org/terms | **Link only.** Personal, non-commercial use with credit. Copying into other websites or products needs written permission. Text links to free pages are generally accepted. Do not link straight to a PDF or sound file: link to the page that holds it | Terms and site map opened. Useful pages: title in menu | All |
+| S4 | Practice book for medical vocabulary. 60 units: diseases, symptoms, investigations, treatment, parts of the body, staff, presentations | Glendinning EH, Howard R. *Professional English in Use Medicine*. Cambridge University Press, 25 April 2007. ISBN 978-0-521-68201-5. https://shop.cambridge.org/english/product/2700075392 | Paid book, all rights belong to the publisher. Cite only | Opened: publisher's shop page. The book was not seen | C5, C9, Talk |
+
+### S1: which Open RN chapters match ours
+
+| Our chapter | Open RN 2e chapters |
+|---|---|
+| C5 Word parts I | 1 (1.1 to 1.5: word parts, prefixes, roots and combining vowels, suffixes); 9 Cardiovascular; 10 Blood; 4 Respiratory; 12 Digestive |
+| C9 Word parts II | 16 Nervous; 13 Skeletal; 5 Urinary; 17 Endocrine; 3 Integumentary. Optional: 14 Muscular |
+
+In each body system chapter, section 2 is on word components and section 3 gives examples of terms that are easy to work out from their parts. Start from these two sections. No section title names plural forms (C5) or abbreviations (C9), so the writer must look inside the chapters or use another source.
+
+### S2: Purdue OWL pages to look at first (title in menu)
+
+| Page | Chapters |
+|---|---|
+| Grammar: https://owl.purdue.edu/owl/general_writing/grammar/index.html | C1, C3, C4 |
+| Punctuation: https://owl.purdue.edu/owl/general_writing/punctuation/index.html | C12 |
+| Academic writing: https://owl.purdue.edu/owl/general_writing/academic_writing/index.html | C7, C11 |
+| The writing process: https://owl.purdue.edu/owl/general_writing/the_writing_process/index.html | C7, C12 |
+| Multilingual students: https://owl.purdue.edu/owl/multilingual/multilingual_students/index.html | C1, C12 |
+| Exercises for multilingual students: https://owl.purdue.edu/owl_exercises/multilingual_exercises/index.html | C3, C4, C12 |
+
+### S3: LearnEnglish pages to look at first (title in menu)
+
+| Page | Chapters |
+|---|---|
+| Reading A2 and B1: https://learnenglish.britishcouncil.org/free-resources/reading/a2 and `/reading/b1` | C2, C8 |
+| Listening A2 and B1: https://learnenglish.britishcouncil.org/free-resources/listening/a2 and `/listening/b1` | C6 |
+| Writing A2 and B1: https://learnenglish.britishcouncil.org/free-resources/writing/a2 and `/writing/b1` | C7, C11 |
+| Speaking A2 and B1: https://learnenglish.britishcouncil.org/free-resources/speaking/a2 and `/speaking/b1` | C10, Talk |
+| Grammar A1-A2 and B1-B2: https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2 and `/grammar/b1-b2` | C3, C4, C10, C11 |
+| Grammar reference: https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference | C1, C3, C4 |
+
+## 2. Language level (CEFR)
+
+| ID | Claim or use | Source | Licence or terms | Checked | Chapters |
+|---|---|---|---|---|---|
+| S5 | Published level descriptors for the alignment table | Council of Europe (2020). *Common European Framework of Reference for Languages: Learning, teaching, assessment. Companion volume*. Strasbourg: Council of Europe Publishing. ISBN 978-92-871-8621-8. https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4 | All rights reserved. Paraphrase and cite. Do not copy the scales | Opened: PDF text | All |
+
+**Best match: B1 as the level at the end of the course.** The descriptors below are paraphrased. Page numbers come from the contents list of the volume and show where each scale starts; check them in the PDF before printing. In the scales, when a level has two rows, the upper row is the "plus" level (section 2.6).
+
+| Outcome | Scale (page) | Level | What the descriptor says, in our words |
+|---|---|---|---|
+| 1. Main idea and details | Reading for information and argument (56) | B1 | Finds the significant points in clear news articles on familiar subjects; understands most facts on familiar subjects if there is time to read again |
+| 1. | Same | B1+ | Understands clear factual texts linked to own interests or studies |
+| 1. | Overall reading comprehension (54) | B1 | Reads clear factual texts in own field with satisfactory understanding |
+| 1. | Reading for orientation (55) | B1+ | Scans longer texts for the information wanted and gathers it from different parts |
+| 2. Correct sentences | Grammatical accuracy (132) | B1 | Fairly accurate with common patterns in predictable situations |
+| 2. | Same | B1+ | Generally good control in familiar contexts, with clear influence of the first language; the meaning stays clear |
+| 2. | Same | A2 | Some simple structures are correct, but basic mistakes are still systematic |
+| 3. Organised paragraph | Coherence and cohesion (140) | B1 | Links short elements into a connected line of points; makes simple, logical paragraph breaks |
+| 3. | Overall written production (66) | B1 | Writes straightforward connected texts on familiar subjects |
+| 3. | Reports and essays (68) | B1 | Writes very brief standard reports of routine facts, with reasons for actions |
+| 3. | Same | B1+ | Writes short, simple essays; summarises and reports facts in own field |
+| 4. Notes from a talk | Note-taking (lectures, seminars, meetings, etc.) (105) | B1 | Lists the key points of a simple, clearly spoken lecture on a familiar topic |
+| 4. | Same | A2 | Takes simple notes when the topic is familiar and the presenter allows time and questions |
+| 5. Word parts | Identifying cues and inferring (60) | B1 | Works out the probable meaning of unknown words from roots, prefixes and suffixes. **Almost the same as our outcome** |
+| 6. Three-minute talk | Addressing audiences (65) | A2+ | Gives a short, rehearsed talk on a topic from everyday life, with brief reasons |
+| 6. | Same | B1 | Gives a prepared, clear presentation on a familiar topic in own field, with the main points explained |
+| 6. | Sustained monologue: giving information (63) | B1 | Reports simple facts on a familiar topic, with preparation |
+
+Two more points, for C8:
+
+- Understanding a medicine label written as a simple command is **A2** (Reading instructions, 58).
+- Picking out important information on preparation and use from medicine labels is **B1** (Reading for orientation, 55).
+
+Limits:
+
+- B2 is too high as the target. At B2 the scales ask for complex texts, developed arguments and several sources.
+- The descriptors give no number of minutes or pages. "Ten-minute talk", "one-page text" and "three minutes" are our choices.
+- The outcome says "correct" sentences. No descriptor in this range expects sentences without errors, so the marking guide should allow small errors that do not hide the meaning.
+- The CEFR does not say that 45 hours are enough to reach a level. The course gives practice towards B1; it cannot promise it.
+- A2 or A2+ as the entry level is the Researcher's suggestion, not a rule from the source.
+
+## 3. Evidence for the teaching choices
+
+All papers in this group were read as abstracts only. Use the Consensus link to find the paper, then add the DOI from the publisher's page before printing a citation.
+
+| ID | What it supports, and its limits | Source | Terms | Checked | Chapters |
+|---|---|---|---|---|---|
+| S6 | **Spaced practice.** 98 effect sizes from 48 experiments (3,411 people). Medium to large benefit for second language learning. Longer gaps were better on later tests. Equal gaps and growing gaps gave the same result. *Limit:* effects changed with the task, number of sessions and timing of the test. It gives no single best timetable | Kim SK et al. (2022). The effects of spaced practice on second language learning: a meta-analysis. *Language Learning*. https://consensus.app/papers/details/w:e2f1ae0c-1d75-418f-95e5-5e433e165be1/ | Cite only | Abstract | C1, C5, C9, four quizzes |
+| S7 | **Recalling words with feedback, spaced over time.** 48 Turkish university students, 64 English words, 17 days. Gain of 18 percentage points, against 8 for normal study. *Limit:* one small study; several methods mixed, so we cannot say which one worked; last test after 11 days | Karataş NB et al. (2021). Improving second language vocabulary learning and retention by leveraging memory enhancement techniques. *Language Teaching Research*. https://consensus.app/papers/details/w:0aed8287-636c-46d0-aa16-5bd232a6f58e/ | Cite only | Abstract | C1, C5, C9, four quizzes |
+| S8 | **Word cards.** Review of 32 studies. Teachers should show students how to use cards and choose words. *Limit:* most studies tested recognising a word, not using it. More studies favoured learning new words in one block first, so the authors advise a block first and spaced recall later. This does not fully agree with S6. Ready-made cards did better than cards made by students in more studies | Lei Y, Reynolds (2022). Learning English vocabulary from word cards: a research synthesis. *Frontiers in Psychology*. https://consensus.app/papers/details/w:443774ad-c274-4956-a309-dad47d828022/ | Licence not checked | Abstract | C1, C5, C9 |
+| S9 | **Meeting words again in reading.** 26 studies, 1,918 people. Medium link (r = .34) between number of meetings and learning. *Limit:* it shows a link, not a cause, and gives no fixed number of meetings | Uchihara T et al. (2019). The effects of repetition on incidental vocabulary learning: a meta-analysis of correlational studies. *Language Learning*. https://consensus.app/papers/details/w:d4d5b296-dee8-48c1-8e56-01d24c9f0d58/ | Cite only | Abstract | All reading texts |
+| S10 | **Teaching note-taking with the Cornell method.** 108 Taiwanese college students. The taught group understood conversations and lectures better. Notes in English went with better scores. *Limit:* one teacher, one country; it tested listening scores, not the quality of notes | Tsai T-F et al. (2010). Effects of note-taking instruction and note-taking languages on college EFL students' listening comprehension. *New Horizons in Education*. https://consensus.app/papers/details/w:817248e4-ade8-4a23-8490-84b3ce32a3ed/ | Cite only | Abstract | C6 |
+| S11 | **The other side: taking notes matters more than the form.** 61 international students in Canada. Both groups who took notes understood more than the group without notes, but structured notes were not better than normal notes. *Limit:* small, one lecture, graduate students | Borkovska N et al. (2026). The effect of structured and conventional note-taking on lecture listening comprehension and specialized vocabulary recall in EMI academic contexts. *English for Specific Purposes*. https://consensus.app/papers/details/w:b1bb8a6e-6881-4fb1-8230-7200cade98fb/ | Cite only | Abstract | C6 |
+| S12 | **Written correction helps accuracy.** First set of 52 studies with control groups. Moderate effect that lasts. Direct correction, hints and grammar explanations gave similar results. *Limit:* it is about grammar accuracy, not about good paragraphs | Brown D et al. (2023). Effectiveness of written corrective feedback in developing L2 accuracy: a Bayesian meta-analysis. *Language Teaching Research*. https://consensus.app/papers/details/w:3ed168ff-ccdb-4cf3-8c72-873db00adad1/ | Cite only | Abstract | C3, C7, C11, C12 |
+| S13 | **Comment on ideas and organisation too.** 200 comparisons. For foreign language learners, correcting only the surface helped accuracy (g = 0.69) but may harm content and organisation (g = -0.23). Both kinds together helped both. Peer feedback helped content and organisation (g = 0.76). *Limit:* the effect of content comments alone was not significant for foreign language learners; secondary school and university students are mixed | Scherer S et al. (2024). How effective is feedback for L1, L2, and FL learners' writing? A meta-analysis. *Learning and Instruction*. https://consensus.app/papers/details/w:6e1b4ecb-b4dc-4ac1-8141-bd6c4e2017d5/ | Cite only | Abstract | C7, C11, C12 |
+| S14 | **Health content in English lessons for nursing students.** Review of 50 studies (2015-2025). Courses built on nursing needs improved speaking, professional words and confidence; tasks and role play did well. *Limit:* results were joined by theme, with no single effect size; the focus is clinical communication, not first-year academic reading and writing | Lasekan OA et al. (2026). English for nursing purposes in EFL contexts: a systematic review of communication outcomes and curriculum alignment. *Arab World English Journal*. https://consensus.app/papers/details/w:cbd2b99b-404a-4a2d-aa94-c00de50d0405/ | Cite only | Abstract | All; C10, Talk |
+
+**Origin of the Cornell method.** The abstract of Şahin A et al. (2015, *Dumlupınar Üniversitesi Sosyal Bilimler Dergisi*, https://consensus.app/papers/details/w:b0942e11-d976-4df7-84e1-f50d2bbac3ee/) says that Walter Pauk devised it. Pauk's own book was not opened (see NOT VERIFIED).
+
+## 4. Abbreviations and medicine safety
+
+| ID | Claim or use | Source | Licence or terms | Checked | Chapters |
+|---|---|---|---|---|---|
+| S15 | Main list of abbreviations, symbols and dose forms to avoid. The newest version found is **2024**, still offered on the ISMP/ECRI page | Institute for Safe Medication Practices (2024). *ISMP List of Error-Prone Abbreviations, Symbols, and Dose Designations*. Page: https://home.ecri.org/blogs/ismp-resources/list-of-error-prone-abbreviations. PDF: https://online.ecri.org/hubfs/ISMP/Resources/ISMP_ErrorProneAbbreviation_List.pdf | Copyright ISMP 2024. Only healthcare providers may copy parts, for internal non-commercial use. **All other use needs written permission. Do not copy the table.** Cite it, link to it, and write a few examples in our own words | Opened: page and PDF | C9, C8, C6 |
+| S16 | The Joint Commission "Do Not Use" list is **still in force** on its site. It is in the hospital manual, Standard IM.02.02.01, elements of performance 2 and 3. The list was created in 2004 and moved into this standard in 2010 | Joint Commission. Do Not Use List/Prohibited Abbreviations. No date on the page. https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/do-not-use-list-of-abbreviations | Terms not checked. Cite and link | Opened (copy of 24 December 2026) | C9 |
+| S17 | Patient booklet for safe use of medicines, 12 pages. Five moments: starting, taking, adding, reviewing and stopping a medicine. Good for simple health reading, imperatives and questions | World Health Organization (2019). *5 moments for medication safety*. https://qualityhealthservices.who.int/quality-toolkit/qt-catalog-item/5-moments-for-medication-safety. File: https://iris.who.int/handle/10665/311153 | Licence not seen. Until checked: cite and link only | Opened: WHO description page. Booklet not opened | C8, C10, C2 |
+
+Items marked in the ISMP PDF (S15) as also on the Joint Commission list:
+
+- U or u (unit); IU (international unit)
+- QD, qd and forms with full stops (every day); QOD, qod and forms with full stops (every other day)
+- a zero after a whole number (1.0 mg); no zero before a decimal point (.5 mg)
+- MS and MSO4 (morphine sulfate); MgSO4 (magnesium sulfate)
+
+**Important for C6 and C9:** short forms such as "&", "+" and "@" are good in study notes. ISMP lists symbols like these as unsafe in medicine orders. Students must hear both facts: your own notebook is one place, a patient record is another.
+
+S17 is about using medicines safely. It was not shown to teach how to read a printed label. No WHO source on reading labels, made for language learners, was found.
+
+## 5. Entry (diagnostic) test
+
+| ID | Claim or use | Source | Licence or terms | Checked | Chapters |
+|---|---|---|---|---|---|
+| S18 | Free online level test. Multiple choice, three answers for each question. Gives an approximate level. *Limit:* it tests grammar, vocabulary and phrasing only. It does not test reading a page, listening, writing or speaking. Students must register or log in | British Council, LearnEnglish. Online English level test. https://learnenglish.britishcouncil.org/english-levels/online-english-level-test | Same terms as S3. Link only. Do not copy the questions | Opened: test start page. The test was not taken | Entry test, C1 |
+| S19 | Self-assessment grid for students to judge their own level in each skill, and written assessment grid for teachers | S5, Appendix 2 (p. 177) and Appendix 4 (p. 187) | All rights reserved. Link to the PDF and cite | Opened | Entry test, C1, C12 |
+
+Suggestion of the Researcher: write our own ungraded entry test, with a short reading text, a short talk, one paragraph and a one-minute talk. Use S18 as an extra check. No published source that proves a cut-off score for our groups was found.
+
+## 6. Extra free resources
+
+**No CC BY or CC BY-SA textbook for English learners was confirmed.** Both books below are open and free to read, but their licence is CC BY-NC-SA 4.0. It forbids commercial use and asks for the same licence on adaptations, so their text cannot go into our CC BY 4.0 materials. Link to them only.
+
+| ID | Claim or use | Source | Licence | Checked | Chapters |
+|---|---|---|---|---|---|
+| S20 | **Best extra match.** For intermediate learners of English as a second language. Unit 3 paragraph; 7 simple, compound and complex sentences; 8 three common errors; 9 verbs; 10 subject-verb agreement; 11 present tenses; 12 past tenses | Cui L (2022). *Building Academic Writing Skills*. Harper College. https://harpercollege.pressbooks.pub/academic-writing-skills | CC BY-NC-SA 4.0. Link only | Opened: book page and contents list | C3, C4, C7, C12 |
+| S21 | Writing guide with a grammar handbook, for teachers and stronger students. *Limit:* a general university writing book, not made for learners of English | Robinson MB, Jerskey M, with Fulwiler T (2021). *Writing Guide with Handbook*. OpenStax. https://openstax.org/books/writing-guide/pages/1-introduction. Handbook: https://openstax.org/books/writing-guide/pages/handbook | CC BY-NC-SA 4.0 (stated on the page; do not assume CC BY for OpenStax books). Link only | Opened: chapter 1 page and licence. Handbook: title in menu | C7, C11, C12 |
+
+## NOT VERIFIED
+
+Do not print any of these as facts until someone opens the source.
+
+- **Nation** on vocabulary learning: no page or book by Nation was opened. S6 to S9 cover the main claims without it.
+- **Pauk**, *How to Study in College*: the book, its editions and its year were not opened. Only a later paper names Pauk as the author of the method.
+- **Papers S6 to S14**: full texts, DOIs, volume and page numbers were not checked. Most first names and co-authors were not shown.
+- **S4**: the language level is not stated on the shop page. No newer edition was seen, but no special search was made for one.
+- **S17**: the licence, the reading level and the text of the booklet.
+- **S16**: the "Do Not Use" list itself, in the Joint Commission FAQ, was not opened. The items above come from the marks in the ISMP PDF.
+- **Purdue OWL and LearnEnglish pages**: titles and links were seen, but not the content.
+- **S1**: whether it covers plural forms and abbreviations, and at what reading level.
+- **Grammar, sentence and public speaking books with CC BY or CC BY-SA**: none confirmed.
+- **Genre teaching**: no source was checked.
+- **Placement testing**: no research source on placement or diagnostic testing was checked.
+
+## Notes for the chapter writers
+
+1. Write all reading texts, dialogues, talks and exercises ourselves. This is the only safe way under CC BY 4.0, except for Open RN (S1).
+2. Credit for Open RN: "Adapted from *Medical Terminology 2e* by Ernstmeyer and Christman (eds.), WisTech Open, 2024, CC BY 4.0", with the link and a note of what was changed.
+3. **C1:** teach students to test themselves on words, not only to read them again (S6, S7). Show them how to use word cards (S8).
+4. **C2:** keep the text factual, clear and on a familiar subject (S5, B1).
+5. **C5 and C9:** split words into parts, then check the meaning in a dictionary. Word parts give a *probable* meaning (S5). Bring C5 words back in C9 and in the quizzes (S6).
+6. **C6:** do not say that Cornell is proved to be the best method. S10 supports teaching it; S11 found no advantage over normal notes. Say: "Taking notes helps. Cornell is one clear way to do it."
+7. **C7, C11, C12:** give comments on ideas and organisation as well as grammar (S13). Mark the main errors in a way students can use to correct them (S12).
+8. **C8:** use an invented label. Short commands are easier (A2); details on preparation and use are harder (B1) (S5).
+9. **C9:** write "daily", "every other day" and "units" in full. Say that the lists S15 and S16 come from the United States and that students must also follow the rules of their own hospital.
+10. **C12:** do not name typical errors of a language group without a source. Let students find their own errors.
+11. **Talk:** three minutes and peer feedback fit A2+ to B1 (S5). S13 is about peer feedback on writing, not on speaking.
+12. Check every link again before publishing.
+
+## Count of web calls
+
+**30 of 30.** 8 WebSearch, 16 page fetches (Firecrawl scrape), 6 paper searches (Consensus). Failed calls are counted: 2 Consensus searches were refused by a rate limit, 1 page was not found, and 1 page led to a different page.
