@@ -35,3 +35,33 @@ All 27 findings were corrected in the plan before round 2.
 ### Researcher check
 
 All 64 core word parts, the linking vowel rule, the 16 clinic terms and the 12 abbreviations were compared with opened sources (section 8 of `sources.md`). None had to be removed.
+
+The 6 Minor findings and all source corrections were made before the next two reviews.
+
+### Fact reviewer (new agent): Approved (0 Critical, 0 Major, 6 Minor)
+
+Totals were recalculated by script, both examination blueprints passed the real `paper()` function with dummy questions, and claims about the build were checked in the code.
+
+| No. | Level | Finding |
+|---|---|---|
+| 1 | Minor | 4.0: the class activity heading says 15 minutes, but the rows are 20 to 35 minutes |
+| 2 | Minor | 4.0: outcomes and self-test need plain numbered lists, or the build loses them silently |
+| 3 | Minor | Marking guides must be shown in week 1 (policy part 1) |
+| 4 | Minor | C8: *most of* can also stand before *them* |
+| 5 | Minor | 2.1, O5: the chapters where word parts return do not agree with the chapter plans |
+| 6 | Minor | Three references: policy part 13; P4 also needs 5.8; an old line in `sources.md` on the 15 signs |
+
+### Quality reviewer (new agent): Approved (0 Critical, 0 Major, 10 Minor)
+
+| No. | Level | Finding |
+|---|---|---|
+| 1 | Minor | Extra time in quizzes: no workable method |
+| 2 | Minor | Same as fact finding 1 |
+| 3 | Minor | C5: the task and minutes for Text 5A are not clear |
+| 4 | Minor | The place of the reading questions in C3, C4, C5 and C7 is not named |
+| 5 | Minor | 3.6: "90 class minutes" of reading includes other work |
+| 6 | Minor | Five "Speak" rows have no section title |
+| 7 | Minor | Who comments on the draft of Paragraph 3 |
+| 8 | Minor | No adjustment for dyslexia, reading or attention difficulties |
+| 9 | Minor | Real quizzes and scripts of real papers are missing from the private list |
+| 10 | Minor | Case names need more variety |
