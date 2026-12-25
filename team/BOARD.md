@@ -4,13 +4,13 @@ This folder is for the committee only. It must never go to main.
 
 ## Current course
 
-ENG101, English for Academic Study I, 3 credits (3-0-0), Nursing semester 1. Shared with other programs.
+ENG101, English for Academic Study I, 3 credits (3-0-0), Nursing semester 1. Shared with other programs. Claimed by Team 1 on 2026-12-25 with the branch `course-ENG101`.
 
 ## Task list
 
 | Task | Responsible role | Status | Review round |
 |---|---|---|---|
-| (a) Check the outline, alignment table and chapter plan | Curriculum designer | In progress | 0 |
+| (a) Check the outline, alignment table and chapter plan | Curriculum designer | Returned after round 1, being corrected | 1 |
 
 The chapter tasks are added after task (a) fixes the number of chapters.
 
