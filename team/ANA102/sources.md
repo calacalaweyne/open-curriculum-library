@@ -2,7 +2,9 @@
 
 Researcher's file for the chapter writers. Checked 25 December 2026. First round: 40 web calls.
 
-> **Update 2 (25 Dec 2026, 22 more web calls, limit reached).** Opened and moved from section 3 to section 2: postpartum haemorrhage threshold (S9), every WHO haemoglobin cut-off (S7), adult urine output and GFR (S16, S17, OpenStax 25.5), heart sounds (S11), ORS composition (S19), menstrual cycle (S20). New sources S25 to S30: donor blood, pre-transfusion tests, plasma groups, shock, teenage cycles, breathing trouble, heat stroke. Also new: clotting, bile and pancreatic juice (OpenStax 18.5, 23.6). Corrected: heat stroke is "typically, not always" above 40 C; filtrate is 180 L/day in men and 150 in women (C5). **Still open:** platelet range, a guideline value for children's urine output, whether WHO 2024 keeps the old fast-breathing and dehydration cut-offs (the chapter opened does not print them), why infants dehydrate faster.
+> **Update 2 (25 Dec 2026, 22 more web calls, limit reached).** Opened and moved from section 3 to section 2: postpartum haemorrhage threshold (S9), every WHO haemoglobin cut-off (S7), adult urine output and GFR (S16, S17, OpenStax 25.5), heart sounds (S11), ORS composition (S19), menstrual cycle (S20). New sources S25 to S30: donor blood, pre-transfusion tests, plasma groups, shock, teenage cycles, breathing trouble, heat stroke. Also new: clotting, bile and pancreatic juice (OpenStax 18.5, 23.6). Corrected: heat stroke is "typically, not always" above 40 C; filtrate is 180 L/day in men and 150 in women (C5). **Still open:** platelet range (settled in Update 3), a guideline value for children's urine output, whether WHO 2024 keeps the old fast-breathing and dehydration cut-offs (the chapter opened does not print them), why infants dehydrate faster.
+
+> **Update 3 (25 Dec 2026, 18 more web calls, limit reached; chapter 1 only).** Six calls opened a page; nine failed or were blocked; three were searches that returned only titles and links, so there are no new [X] facts. New sources S31 to S34. Now settled: usual platelet range (S31). Added: haemoglobin structure, erythropoietin, white cell jobs, wrong-blood reaction, colour of blood in veins, first aid pressure, unit conversion. The pages were read through a fetch tool that returns quoted passages, not the whole page, so "not on the page" means "not in what the tool returned". **Still open for chapter 1 (3B):** wrong identification as the main cause, one-person or two-person bedside check, labelling the tube at the bedside, graft-versus-host disease and relatives, emergency O negative before the crossmatch and women of childbearing age, haemoglobin early after a bleed, places to look for pallor. The UK transfusion handbook and the StatPearls anaemia page could not be opened.
 
 ## How to read this file
 
@@ -33,6 +35,10 @@ No medicine doses are given here, on purpose. Facts are in our own words; do not
 | S28 | Committee Opinion 651: Menstruation in girls and adolescents | ACOG, December 2015 | https://www.ovid.com/jnls/greenjournal/fulltext/10.1097/aog.0000000000001215~committee-opinion-no-651-menstruation-in-girls-and | © ACOG, all rights reserved; facts only | 12 |
 | S29 | Signs of respiratory distress | Johns Hopkins Medicine, web page, no date seen | https://www.hopkinsmedicine.org/health/conditions-and-diseases/signs-of-respiratory-distress | Licence not seen; facts only | 5, 6 |
 | S30 | Heat stroke (marked "Archived") | StatPearls, last update 13 Feb 2023 | https://www.ncbi.nlm.nih.gov/books/NBK537135/ | © StatPearls; facts only | 9 |
+| S31 | Platelet count | MedlinePlus Medical Encyclopedia (US National Library of Medicine; text by A.D.A.M.), reviewed 3 Feb 2025 | https://medlineplus.gov/ency/article/003647.htm | © A.D.A.M., all rights reserved; facts only | 1 |
+| S32 | Hemolytic transfusion reaction | MedlinePlus Medical Encyclopedia (as S31), reviewed 3 Feb 2025 | https://medlineplus.gov/ency/article/001303.htm | © A.D.A.M., no copying without written consent; facts only | 1 |
+| S33 | Is blood blue? | Ask A Biologist, Arizona State University, S. Manivasagam, 12 Oct 2022 | https://askabiologist.asu.edu/questions/is-blood-blue | Licence terms not seen; facts only | 1 |
+| S34 | 2024 Guidelines for First Aid | American Heart Association and American Red Cross, 2024. About the first half of the page read | https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines | Licence not seen; facts only | 1 |
 
 S7, S9, S11, S16, S17, S19, S20 and S24 were opened in Update 2 as well; their rows are in 1.2.
 
@@ -88,7 +94,7 @@ Chapter numbers follow the numbers of the sections opened; for sections not open
 
 | Our chapter | OpenStax 2e | Other key source |
 |---|---|---|
-| 1 Blood | Ch 18 | S7, S8, S25, S26 |
+| 1 Blood | Ch 18 | S7, S8, S25, S26, S31, S32, S33, S34 |
 | 2 The heart | Ch 19 | S11 |
 | 3 Vessels and blood pressure | Ch 20 | S2, S3, S10, S27 |
 | 4 Lymph and immunity | Ch 21 | S6 |
@@ -115,6 +121,19 @@ Chapter numbers follow the numbers of the sections opened; for sections not open
 - Red cells per microlitre: men about 5.4 million, women about 4.8 million. Diameter 7 to 8 micrometres. Life up to 120 days. More than 2 million made each second. Reticulocytes 1 to 2% of red cells. [O] S1-18.3
 - White cells 5,000 to 10,000 per microlitre: neutrophils 50 to 70%, lymphocytes 20 to 30%, monocytes 2 to 8%, eosinophils 2 to 4%. [O] S1-18.4
 - Platelets: a fragment of a megakaryocyte, life about 10 days. [O] S1-18.4. Do not use its count: see contradiction C3.
+- **Usual platelet count: 150,000 to 400,000 per microlitre = 150 to 400 x 10^9/L.** Below 150 is low. Below 50 x 10^9/L the risk of bleeding is higher. [O] S31, 2025. No level for bleeding that starts by itself was read. Many books give 450 as the upper limit: no page opened. Use the laboratory's own range.
+- Platelets help blood to clot [O] S31; they also release growth factors that help tissue repair. [O] S1-18.4
+- **Haemoglobin:** four globin chains; each holds one haem; each haem holds one iron ion; each iron carries one oxygen molecule. So one haemoglobin carries up to four oxygen molecules. [O] S1-18.3
+- **Erythropoietin:** made by cells in the kidney when the kidney gets too little oxygen; it raises red cell production. When oxygen rises again, less is released. [O] S1-18.3
+- **Needed to make red cells:** iron (in haem; less than 20% of the iron eaten is absorbed), folate and vitamin B12 (help to make DNA), also copper and zinc. [O] S1-18.3
+- **White cell jobs, one line each** [O] S1-18.4
+  - Neutrophils: arrive fast at an infection and eat microbes, mainly bacteria.
+  - Eosinophils: carry substances that harm parasitic worms and that counteract histamine.
+  - Basophils: release histamine (inflammation) and heparin (slows clotting). Usually less than 1% of white cells.
+  - Lymphocytes: B cells become plasma cells that make antibodies; T cells attack foreign or diseased cells directly; NK cells recognise cells that lack the body's own "self" markers.
+  - Monocytes: leave the blood and become macrophages, which eat microbes, debris and worn-out cells.
+- **Colour of blood:** bright red with oxygen, darker red after giving it up. [O] S1-18.3, S33. It is never blue. Veins look blue because of light and skin: red light goes deeper into the skin, more blue light is sent back, and the contrast with the skin around adds to the effect. [O] S33, 2022. An educational page, not a research paper.
+- **Units (our arithmetic, no source needed):** 1 g/dL = 10 g/L, because 1 L = 10 dL; 12 g/dL = 120 g/L. 1 L = 1,000,000 microlitres, so count per microlitre x 10^6 = count per litre: 7,000 per microlitre = 7.0 x 10^9/L; 250,000 platelets per microlitre = 250 x 10^9/L. Short way: divide the count per microlitre by 1,000.
 - Old red cells are removed by macrophages in marrow, liver and spleen. Haem without its iron becomes biliverdin, then bilirubin, which travels on albumin to the liver and leaves in bile. [O] S1-18.3
 - ABO: group A has A antigen and anti-B; group B has B antigen and anti-A; group AB has both antigens and neither antibody; group O has neither antigen and both antibodies. ABO antibodies form without any transfusion. [O] S1-18.6
 - Matching blood is best. O negative red cells are the emergency choice; AB positive can in theory receive any red cells. Rh positive patients can receive Rh positive or negative. [O] S1-18.6. This is teaching on **red cells only**.
@@ -124,9 +143,13 @@ Chapter numbers follow the numbers of the sections opened; for sections not open
 - **Tests before a transfusion:** blood type (ABO and Rh) of patient and donor blood, antibody screen, then crossmatch. A crossmatch must be done before red cells: a little donor blood is mixed with the patient's blood, and if they clump that unit is not used. It is usually not needed for plasma or platelets. [O] S26. A US page; follow local policy.
 - **Donated blood:** WHO says all donations should be screened for infection before use; HIV, hepatitis B, hepatitis C and syphilis should be mandatory. WHO also asks for blood grouping and compatibility testing. [O] S25. The page does not list malaria; do not say that WHO makes it mandatory.
 - **Donors:** regular, voluntary, unpaid donors are the safest group, because infections carried in blood are least common among them. In 59 countries more than half the supply still comes from family/replacement or paid donors; 80 countries collect over 90% from voluntary unpaid donors. [O] S25. Blood from a relative is therefore not safer, and it needs the same tests (teaching point drawn from this).
+- **Wrong blood group given (haemolytic reaction):** the patient's immune system destroys the donor red cells. Signs: fever, chills, back or flank pain, flushing, dizziness or fainting, blood in the urine. They come most often during the transfusion or right after it, sometimes days later. It can lead to shock, acute kidney failure and lung problems, and can be life-threatening. [O] S32, 2025
+- **First action: stop the transfusion at once** if signs appear. [O] S32. "Call for help" is a teaching point; the page does not say it. The next steps follow local policy (NUR202).
+- Blood is grouped and crossmatched first, and staff usually check again just before giving it that it is the right blood. [O] S32. The page does not say how many people check, and does not name the main cause of mistakes: see 3B.
 - **Stopping bleeding, three steps:** vessel spasm, platelet plug (helped by von Willebrand factor), clotting. [O] S1-18.5
 - Clotting: the extrinsic pathway starts with tissue damage (tissue factor) and takes seconds; the intrinsic pathway takes a few minutes. Both activate factor X. Prothrombin becomes thrombin, and thrombin turns fibrinogen into fibrin threads. [O] S1-18.5
 - Calcium is needed throughout. The liver makes most clotting factors and needs vitamin K for several (among them VII, IX and X). Lack of factor VIII gives haemophilia A, of factor IX haemophilia B. [O] S1-18.5
+- **First aid for a bleed: direct pressure first.** The 2024 AHA and Red Cross guideline puts direct pressure first, followed by a tourniquet or wound packing. [O] S34. Only its summary message was read, so the exact kind of bleed and the method (how firm, how long) are not confirmed. In class teach only: press on the wound and call for help.
 - As the vessel heals, plasminogen becomes plasmin, which breaks the fibrin down. [O] S1-18.5
 - Few platelets (thrombocytopenia) bring bleeding; too many (thrombocytosis) bring a risk of clots. [O] S1-18.5. The section gives no normal count.
 - **WHO 2024 haemoglobin cut-offs**, g/L (divide by 10 for g/dL). Every row read in WHO Table 3. [O] S7, 2024
@@ -354,7 +377,14 @@ These come from strong sources and are probably right, but the page was not open
 
 | Ch | Item | Where to look first |
 |---|---|---|
-| 1 | Platelet range usually taught (150,000 to 400,000 or 450,000). OpenStax 18.5 opened: gives no count | StatPearls; WHO laboratory material |
+| 1 | Platelets: 450 as upper limit; level at which bleeding starts without injury (150 to 400 is settled, S31) | NHLBI; StatPearls |
+| 1 | Wrong identification or labelling as the main cause of ABO-mismatched transfusion; death named as an outcome | UK Transfusion Handbook (JPAC, https://www.jpac.org.uk/; the old address now only leads to the home page); SHOT reports |
+| 1 | Bedside identity check: one person or two; labelling the sample tube at the bedside. **Plan says "two-person bag check": no source yet** | BSH guideline on giving blood components; JPAC; WHO clinical transfusion material |
+| 1 | Blood from relatives: graft-versus-host disease; chance that a brother or sister has the same ABO group | JPAC; https://pmc.ncbi.nlm.nih.gov/articles/PMC9128360 (found by search, not opened, content unknown) |
+| 1 | O Rh D negative red cells before the crossmatch is finished; priority for girls and women who may become pregnant | JPAC; NHS Blood and Transplant |
+| 1 | Haemoglobin can be normal early after a bleed | StatPearls "Anemia", https://www.ncbi.nlm.nih.gov/books/NBK499994/ (fetch limit reached, not read) |
+| 1 | Places to look for pallor in every skin colour (inner eyelids, gums, tongue, palms) | the same StatPearls page; WHO IMCI (palms); S2 |
+| 1 | WHO, IFRC or full AHA text on how to press on a bleed | WHO Basic Emergency Care; IFRC first aid guidelines; second half of S34 |
 | 2 | Firing rates of AV node and Purkinje fibres | OpenStax 19.2 |
 | 3 | WHO 2021 hypertension treatment guideline itself (only the fact sheet was opened); full measuring steps such as rest time, cuff size, number of readings | WHO 2021 guideline; WHO HEARTS |
 | 3 | Capillary refill limit in adults | none given; use the child value for children only |
@@ -382,7 +412,7 @@ These come from strong sources and are probably right, but the page was not open
 |---|---|---|
 | C1 | **Anaemia in the 2nd trimester:** WHO 2024 uses below 105 g/L [O]; FIGO (S8) uses below 110 g/L in all trimesters [X] | Teach WHO 2024. One line: "FIGO uses 110 throughout. Follow your country." The guidelinecentral copy has mistakes in its pregnancy rows; do not use it |
 | C2 | **Postpartum haemorrhage:** old definition 500 mL or more in 24 hours (also in FIGO's 2022 protocol); new WHO/FIGO/ICM 2025 adds 300 mL with an abnormal sign (confirmed on the guideline page) | Teach the 2025 rule and say older books and wards may still use 500 mL alone. The 500 mL line has not been abolished. Some short posts write "300 mL **or** abnormal signs"; that is wrong, it is 300 mL **with** a sign |
-| C3 | **Platelets:** OpenStax 18.4 says typically 150,000 to 160,000 per microlitre, far narrower than the range usually taught | Do not use the OpenStax figure. Confirm the usual range first (3B; still open after Update 2) |
+| C3 | **Platelets:** OpenStax 18.4 says typically 150,000 to 160,000 per microlitre, far narrower than the range usually taught | **Settled in Update 3:** teach 150 to 400 x 10^9/L (150,000 to 400,000 per microlitre), S31. Do not use the OpenStax figure. Say that some laboratories print a different upper limit |
 | C4 | **Globulins:** OpenStax 18.1 gives 1.0 to 1.5 g/dL, but also says globulins are 38% of plasma protein against 54% for albumin at 3.5 to 5.0. By that share they would be about 2.5 to 3.5 | Give the shares, leave out the g/dL value |
 | C5 | **Filtrate:** OpenStax 25.1 says 200 L/day; 18.3 says 180 L "of blood"; 25.5 says 180 L in men, 150 L in women. A table in 25.5 also uses a GFR of 110 mL/min | **Settled:** use 25.5, "about 180 L of filtrate a day in men, 150 in women". It is filtrate, not blood |
 | C6 | **Sodium** 136-146 (OpenStax) against the common 135-145. **Bicarbonate** 22-29 (OpenStax) against 22-26 (S18) | Use OpenStax for plasma electrolytes and S18 for blood gases, and tell students to use the range printed by their laboratory |
