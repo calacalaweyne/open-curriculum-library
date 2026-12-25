@@ -10,7 +10,7 @@ ANA102, Anatomy and Physiology II, 4 credits (3-1-0), Nursing semester 2. Claime
 
 | Task | Responsible role | Status | Review round |
 |---|---|---|---|
-| (a) Check the outline, alignment table and chapter plan | Curriculum designer | In review | 2 |
+| (a) Check the outline, alignment table and chapter plan | Curriculum designer | In review | 3 |
 
 The chapter tasks are added after task (a) fixes the number of chapters.
 
@@ -27,4 +27,4 @@ None yet.
 | Run | Started | Last sign of life | Finished | Result |
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:35 | 2026-12-25 15:35 | stopped early | Task (a) started, nothing saved |
-| 2 | 2026-12-25 17:11 | 2026-12-25 17:42 | not finished | Task (a) continued |
+| 2 | 2026-12-25 17:11 | 2026-12-25 17:48 | not finished | Task (a) continued |

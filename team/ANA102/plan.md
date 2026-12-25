@@ -118,11 +118,24 @@ The laboratory part must be passed separately. The pass mark is 60%, which is 12
 
 **Rule for chapters 8 and 9.** Class 1 must stand alone, because chapters 10 and 11 use it. It holds what is needed next: absorption with sodium, the portal vein, heat balance. Class 2 widens and repeats. The opening line of these two chapters says: "Suggested time: 90 minutes of class in week 9, 90 minutes in week 14, and 2 hours of laboratory."
 
+### 3.3 The two examination packs
+
+**`07-midterm.md`, week 8.** Outcome: the student finds the weak points in chapters 1 to 7 and plans two actions.
+
+- Class, 90 min: 30 path of blood and two pressure sums; 20 blood groups; 20 counting breathing by age and danger signs; 20 swallow and stomach. Then the 90-minute examination.
+- Laboratory, 120 min: 40 heart and lung models, ten labels each; 30 pulses and manual pressure; 30 blood group simulation or oximeter, chosen by the class; 20 feedback on test 1 and assignment 1.
+
+**`14-final.md`, week 15.** Outcome: the student links at least five systems in one person.
+
+- Class, 180 min: 90 integrated case; 60 each group teaches one chapter with one drawing and one question; 30 course feedback and study plan.
+- **Integrated case, in four parts:** Jonas, 63, a farmer, has had a cough and fever for three days. (1) Fast breathing, leaning forward, low oximeter reading: 5.5, 6.6. (2) Dizzy on standing, little urine: 3.6, 10.5, 11.3. (3) Two days almost without food, hot and shivering: 9.1, 9.3. (4) His pregnant daughter asks why older people and babies get vaccines, and why the clinic wants her blood group: 4.5, 1.4, 13.1. It is not the birth case of the final.
+- Laboratory, 120 min: 50 stations on kidney, reproductive and fetal models; 30 fluid balance and strip reading; 40 second attempts at tests 1 and 2 and missing reports, with free practice for the others.
+
 ## 4. Chapter plan
 
 **Figure rule.** ANA101 already uses `an01-` to `an13-`, for example `an01-cavities`. Every ANA102 figure id is `an2-` + two-digit chapter + `-` + one word, for example `an2-01-blood`. Never write `an02-blood`: that looks like ANA101 chapter 2. All drawings go in one new file, `source/figures_ana2.py`, with `save('an2-01-blood', 1, title, alt, body, height)`. The build loads every `figures_*.py` into one shared space after `figures_ana.py`, so use the helpers `E`, `Q`, `lead` and `lab` and the colours from there, and do not define a new thing with an old name. The notes call a figure with `{{fig:an2-01-blood}}`, and the slides with `@an2-01-blood`. The SVG files are made by the build.
 
-Class plans below are "minutes, part". A number in brackets is the section of the notes. Each class adds up to 90 and each laboratory to 120. The rows follow the order of the sections, and class 2 always starts with a later section than the last one of class 1: the build needs this. Give a quiz, activity or presentation row the section title as fifth item in `lessons.txt`. A demonstration class (`++`) is not planned.
+Class plans below are "minutes, part". A number in brackets is the section of the notes. Each class adds up to 90 and each laboratory to 120. The rows follow the order of the sections, and class 2 always starts with a later section than the last one of class 1: the build needs this. Give a quiz, activity or presentation row the section title as fifth item in `lessons.txt`. The build shows the slide of a row **after** its section, so a quiz follows the section named beside it. A row with the word "case" gets no slide: use that word only for the opening case. A demonstration class (`++`) is not planned.
 
 ### Chapter 1. Blood
 
@@ -144,7 +157,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 3. White cells: five kinds and their work; 5,000 to 10,000 per microlitre and the shares (S1-18.4).
 4. Stopping a bleed: vessel spasm, platelet plug, clotting; thrombin turns fibrinogen into fibrin; plasmin removes the clot. Calcium, the liver and vitamin K are needed (S1-18.5). No list of factor numbers in class.
 5. ABO and Rh: antigen, antibody, red cell matching (S1-18.6). Plasma has a different rule, for **ABO only**: AB plasma can be given to anyone, and an AB patient can receive only AB plasma (S26). Say nothing about Rh for plasma.
-6. From donor to patient: **every** donation, also from a relative, needs (1) ABO and Rh group, (2) a crossmatch with the patient's blood before red cells are given (S26), (3) infection tests: HIV, hepatitis B, hepatitis C and syphilis (S25). Regular, voluntary, unpaid donors are the safest group (S25). Care during a transfusion is NUR202.
+6. From donor to patient: **every** donation, also from a relative, needs (1) ABO and Rh group, (2) a crossmatch with the patient's blood before red cells are given (S26), (3) infection tests: HIV, hepatitis B, hepatitis C and syphilis (S25). Regular, voluntary, unpaid donors are the safest group (S25). In a life-threatening bleed, O negative red cells are the emergency choice (S1-18.6) and may be released before the crossmatch is finished, by local policy. Infection tests are still done on every donation. Care during a transfusion is NUR202.
 7. Reading a blood count: haemoglobin, white cells, platelets; unit first, then the laboratory's own range. WHO anaemia limits: women 120, men 130 g/L; full table in the notes (S7).
 
 **To open first:** platelet range (no source yet; do not use the OpenStax figure, C3).
@@ -171,7 +184,9 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 - 2.4 link each part of the cardiac cycle with the valves and the two heart sounds (CO2)
 - 2.5 calculate cardiac output and explain what changes it (CO2)
 
-**Case.** Kiran, 20, has a pulse of 52 and feels well. She runs every morning. A new nurse wants to call a doctor at once. In the next bed a man of 70 also has a pulse of 52. He is dizzy and grey. *Why does one number mean two different things?*
+**Case.** Kiran, 20, has a pulse of 52 and feels well. She runs every morning. A new nurse wants to call a doctor at once. In the next bed a man of 70 also has a pulse of 52. He is dizzy and grey. *Why does one number mean two different things? What must be done now for the man?*
+
+*First actions in the answer:* call for help at once, lay him down safely, stay with him, and repeat pulse, blood pressure and oximeter. No medicine.
 
 **Sections**
 
@@ -262,7 +277,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 
 **Common errors:** vaccines give the disease; natural infection is always the safer way; antibiotics help the immune system against viruses; every swollen node is cancer; breast milk replaces vaccines.
 
-**Class 1:** 10 case; 15 quiz 1 (1); 20 lymph vessels and return of fluid (1); 15 lymph organs (2); 20 innate defence (3); 10 check. **Class 2:** 25 adaptive defence (4); 20 five antibody classes (5); 15 memory and vaccines (6); 20 activity: act a first and second infection with role cards (6); 10 check and close.
+**Class 1:** 10 case; 20 lymph vessels and return of fluid (1); 15 quiz 1 (1); 15 lymph organs (2); 20 innate defence (3); 10 check. **Class 2:** 25 adaptive defence (4); 20 five antibody classes (5); 15 memory and vaccines (6); 20 activity: act a first and second infection with role cards (6); 10 check and close.
 
 **In class:** two responses, why repeat doses, meaning of a tender node. **In notes:** complement, tissue matching, coverage figures.
 
@@ -291,10 +306,10 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 5. Counting breathing. WHO fast breathing in a calm child, one full minute: under 2 months 60 or more; 2 to 11 months 50 or more; 1 to 5 years 40 or more (S2). Adults 12 to 20 (NUR101 chapter 9).
 6. Seeing hard breathing, and what to do.
    - **Child:** chest indrawing (S2), head nodding, flaring nostrils, grunting; danger signs: cannot drink, vomits everything, fits, very sleepy, harsh noise on breathing in (S24).
-   - **Adult and any age:** faster breathing, blue lips or grey skin, flaring nostrils, skin pulled in at the neck or between the ribs, cool sweat, wheeze, leaning forward (S29).
+   - **Adult and any age:** faster breathing, blue lips or grey skin, flaring nostrils, skin pulled in at the neck or between the ribs, cool sweat, wheeze, leaning forward (S29). In adults also, from NUR101 chapter 9: speaks only one or two words between breaths; rate urgent at 8 or less, or 25 or more.
    - **Action for both:** call for help at once, let the person sit in the easiest position, stay, count and check the oximeter.
 
-**To open first:** a clinical reviewer confirms the 60, 50 and 40 limits, because the opened chapter of S24 does not print them. No source yet: "cannot finish a sentence", an adult danger rate, residual volume and dead space figures, peak flow technique and reasons not to do it.
+**To open first:** a clinical reviewer confirms the 60, 50 and 40 limits, because the opened chapter of S24 does not print them. The adult speech sign and urgent rates come from NUR101 chapter 9; add its source beside them. No source yet: residual volume and dead space figures, peak flow technique and reasons not to do it.
 
 **Figures:** `an2-05-airway`, from nose to alveolus; `an2-05-mechanics`, breathing in and out with pressure arrows.
 
@@ -354,7 +369,9 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 - 7.4 explain what the stomach makes and what each product does (CO4)
 - 7.5 explain how nerves and hormones control the stomach (CO4)
 
-**Case.** Viktor, 47, has a burning feeling behind the breastbone when he lies down after a late meal. His brother says, "That is only your stomach." Tonight it is different: the pain is heavy, he is sweating, and he is not lying down. *Which organs lie behind the breastbone? Why must nobody guess tonight?*
+**Case.** Viktor, 47, has a burning feeling behind the breastbone when he lies down after a late meal. His brother says, "That is only your stomach." Tonight it is different: the pain is heavy, he is sweating, and he is not lying down. *Which organs lie behind the breastbone? Why must nobody guess tonight? What must be done now?*
+
+*First actions in the answer:* stop all activity, let him rest in the easiest position, call emergency help at once. Do not leave him and do not let him walk. No medicine.
 
 **Sections**
 
@@ -407,7 +424,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 
 **Common errors:** bile digests fat like an enzyme (it only breaks fat into drops); the large intestine absorbs most food; ORS stops diarrhoea at once (it replaces water and salts); yellow palms from carrots and jaundice are the same (look at the white of the eye).
 
-**Class 1 (week 9):** 10 case; 15 the small intestine (1); 10 the pancreas (2); 15 the liver, gall bladder and portal vein (3); 20 absorption, with sodium and glucose together (4); 10 activity: send five food tokens to the right door (4); 10 check. **Class 2 (week 14):** 10 the large intestine (5); 20 two group presentations: passing stool, lactose and wind (5); 20 two group presentations: the liver's tasks, the path of bilirubin (6); 20 lecturer closes gaps with the bilirubin drawing (6); 10 return to the case; 10 check and close.
+**Class 1 (week 9):** 10 case; 15 the small intestine (1); 10 the pancreas (2); 15 the liver, gall bladder and portal vein (3); 20 absorption, with sodium and glucose together (4); 10 activity: send five food tokens to the right door (4); 10 check. **Class 2 (week 14):** 10 the large intestine (5); 20 two group presentations: passing stool, lactose and wind (5); 20 two group presentations: the liver's tasks, the path of bilirubin (6); 20 lecturer closes gaps with the bilirubin drawing (6); 10 Ruth again: explain her eyes, urine and stool (6); 10 check and close.
 
 **In class 1, always:** villus, enzymes in one table, portal vein, sodium with glucose. **In notes:** hormones of digestion, names of brush border enzymes, vitamins stored in the liver.
 
@@ -474,7 +491,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 3. Three steps: filter, take back, add. GFR about 125 mL a minute in men and 105 in women: about 180 L of filtrate a day in men and 150 in women; 99% is taken back (S1-25.5, C5). It is filtrate, not blood. Urine 1 to 2 L a day (S1-25.1).
 4. Control: ADH for water, aldosterone for salt, renin for pressure. Link ANA101 chapters 11 and 12.
 5. Other work: erythropoietin (S1-18.3), acid, vitamin D.
-6. Reading urine: colour, pH 4.5 to 8.0, density 1.003 to 1.032; strip normally shows no glucose, ketones, blood, nitrite or leukocyte esterase (S1-25.1). Adult output about 0.5 to 1.0 mL/kg/h; below 0.5 is too little (S16), and for 6 hours it is one sign of kidney injury (S17). 60 kg x 0.5 = 30 mL an hour.
+6. Reading urine: colour, pH 4.5 to 8.0, density 1.003 to 1.032; strip normally shows no glucose, ketones, blood, nitrite or leukocyte esterase, and no protein or only a trace (S1-25.1). Adult output about 0.5 to 1.0 mL/kg/h; below 0.5 is too little (S16), and for 6 hours it is one sign of kidney injury (S17). 60 kg x 0.5 = 30 mL an hour.
 
 **To open first:** a guideline for child output limits (Medscape only: do not print a child limit).
 
@@ -486,7 +503,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 
 **In class:** three steps, two hormones, mL/kg/h, strip. **In notes:** each part of the tubule, countercurrent idea, bladder nerves.
 
-**Laboratory session 10. Kidney model and urine testing.** 10 recall; 25 kidney model and nephron drawing; 20 filter model: coffee filter, sand, coloured water; 45 Skill 10.1: test a urine sample with a strip; 10 output sums; 10 report. *Equipment:* kidney model, strips, timer, four **training liquids** (water, a **very pale** colour so that the pads can be read, a little glucose or vinegar), printed cards for positive nitrite, blood and leukocytes. The instructor tests each liquid before class. *Safety:* training liquids only, no real urine; gloves as for real work; strips closed and dry; no tasting. *Result sheet:* drawing with three labels; strip table for four liquids and three cards with "normal" or "report".
+**Laboratory session 10. Kidney model and urine testing.** 10 recall; 25 kidney model and nephron drawing; 20 filter model: coffee filter, sand, coloured water; 45 Skill 10.1: test a urine sample with a strip; 10 output sums; 10 report. *Equipment:* kidney model, strips, timer, four **training liquids** (water, a **very pale** colour so that the pads can be read, a little glucose or vinegar), printed cards for positive nitrite, blood, leukocytes and protein. The instructor tests each liquid before class. *Safety:* training liquids only, no real urine; gloves as for real work; strips closed and dry; no tasting. *Result sheet:* drawing with three labels; strip table for four liquids and four cards with "normal" or "report".
 
 **Links.** Back: ANA101 chapter 12, NUR101 chapter 13 (output, elimination). Forward: chapter 11, NUR102 (catheter), PAT201, PHA201. **Nursing actions:** weigh and measure, not guess; calculate per kg; read the strip at the time on the box. **Stop at** normal work: kidney injury stages belong to PAT201.
 
@@ -505,20 +522,21 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 
 **Sections**
 
-1. Water and its rooms: infants about 75% of body mass, adults 50 to 60%, old age as low as 45%; a little more than half to about 60% is inside cells (S1-26.1, C13). The larger share of water is our only sourced reason why a small child loses balance faster.
+1. Water and its rooms: infants about 75% of body mass, adults 50 to 60%, old age as low as 45%; a little more than half to about 60% is inside cells (S1-26.1, C13). Teach these shares as facts. **A larger share is not the reason why a small child loses balance faster.** The reason is the small total reserve (BIO101 chapter 2): 9 kg x 0.75 = 6.75 L of water in a child, 50 kg x 0.45 = 22.5 L in an old woman, so the same loss is a much larger part of the child's water.
 2. Sodium 136 to 146 and potassium 3.5 to 5.0 mmol/L in plasma (S1-26.3). Use the range of the laboratory. Potassium and the heart: one warning line.
 3. Water follows salt: links BIO101 chapter 4 and ANA101 chapter 7.
-4. Dehydration in children: WHO table, two or more signs, skin pinch 2 seconds or more is very slow (S2, S19). **Not for a child with severe malnutrition.** Adults: thirst, pulse, standing pressure, urine; older people feel less thirst.
+4. Dehydration in children: WHO table, two or more signs, skin pinch 2 seconds or more is very slow (S2, S19). **Not for a child with severe malnutrition.** Adults: thirst, dry mouth, little dark urine, fast pulse, dizziness on standing, confusion in older people (NUR101 chapter 13). Older people feel less thirst, and their skin pinch is less reliable (ANA101 chapter 3).
+   - **Worked balance,** adult of 60 kg, 8 hours: in 1,200 mL; out 360 urine + 900 stool + 200 vomit = 1,460 mL; balance 1,200 − 1,460 = **−260 mL**. Urine 360 ÷ 60 ÷ 8 = 0.75 mL/kg/h, above 0.5: the kidneys still have enough flow, but the loss goes on.
 5. Why ORS works: sodium with glucose (chapter 8). Sodium 75, chloride 65, glucose 75, potassium 20, citrate 10 mmol/L, total 245 mOsm/L (S19). Composition only: mix as the packet says.
 6. Acid and base: pH 7.35 to 7.45 (S1-19.4); buffers in seconds, lungs in minutes, kidneys in hours to days. Four patterns in outline.
 
-**To open first:** a clinical reviewer confirms the child classification, because the opened chapter of S24 does not print it; blood gas values (to open: S18). No source yet: other reasons why infants dehydrate faster (body surface, water turnover, kidneys); acid-base sections of OpenStax chapter 26.
+**To open first:** a clinical reviewer confirms the child classification, because the opened chapter of S24 does not print it; blood gas values (to open: S18). No source yet, so leave out: body surface, water turnover and kidneys as further reasons why infants dehydrate faster; acid-base sections of OpenStax chapter 26.
 
 **Figures:** `an2-11-rooms`, three compartments with ions; `an2-11-pinch`, three child pictures beside the WHO classes; `an2-11-acid`, balance with lungs and kidneys.
 
 **Common errors:** plain water is the best drink in severe diarrhoea; stop drinks until the diarrhoea stops; skin pinch works the same in an old person; normal potassium in blood tells the store inside cells; fast deep breathing is always a lung disease.
 
-**Class 1:** 10 case; 15 quiz 2 (1); 20 water and its rooms (1); 20 sodium and potassium (2); 15 water follows salt (3); 10 check. **Class 2:** 25 dehydration in children and adults (4); 20 activity: six cards, classify and defend (4); 10 why ORS works (5); 25 acid and base (6); 10 check and close.
+**Class 1:** 10 case; 20 water and its rooms (1); 15 quiz 2 (1); 20 sodium and potassium (2); 15 water follows salt (3); 10 check. **Class 2:** 25 dehydration in children and adults, with one worked fluid balance (4); 20 activity: six cards, classify and defend (4); 10 why ORS works (5); 25 acid and base (6); 10 check and close.
 
 **In class:** compartments, WHO signs, ORS reason, two exits for acid. **In notes:** calcium, magnesium, phosphate, gas patterns, chloride and bicarbonate.
 
@@ -543,7 +561,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 1. Words, privacy and respect: correct names; bodies differ; ask permission.
 2. The male system: testis, epididymis, duct, glands, penis; sperm and testosterone.
 3. The female system: ovary, tube, uterus, cervix, vagina, vulva; breast in chapter 13.
-4. The monthly cycle: BIO101 chapter 12 gave the short form. Now add FSH, LH, oestrogen and progesterone. **Adults** 24 to 38 days (S20). **First years after the first period** often irregular, 90% last 21 to 45 days (S28), so both girls in the case are within the range. Advise a check when there is no period by 15, cycles are shorter than 21 or longer than 45 days, a gap is over 90 days, or bleeding lasts over 7 days (S28). A calendar does not protect from pregnancy.
+4. The monthly cycle: BIO101 chapter 12 gave the short form. Now add FSH, LH, oestrogen and progesterone. **Adults** 24 to 38 days (S20). **First years after the first period** often irregular, 90% last 21 to 45 days (S28), so both girls in the case are within the range. Advise a check when there is no period by 15, cycles are shorter than 21 or longer than 45 days, a gap is over 90 days, or bleeding lasts over 7 days (S28). **A pad soaked every 1 to 2 hours (S28) needs help the same day.** Pregnancy is one possible cause of a missed period (S28): ask in private and without blame. A calendar does not protect from pregnancy.
 5. Two systems compared; menopause (link ANA101 chapter 12).
 6. Anatomy after female genital mutilation: types 1 to 4, harm to urine flow, periods, sex and birth; no health benefit; health workers must not do it (S4). More than 230 million girls and women alive today (S4, "WHO fact sheet, read December 2026").
 
@@ -615,7 +633,7 @@ Topics are given in week 9 and planned in session 8. The lecturer checks the sci
 |---|---|---|---|---|
 | 1. One drop of blood | Week 2 | Week 7 | 20 | 4 |
 | 2. Case on dehydration | Week 11 | End of week 12 | 30 | 6 |
-| 3. Explain the body to a family (spare or second attempt) | Week 9 | Week 14 | 20 (form A) or 30 (form B) | Replaces one |
+| 3. Explain the body to a family (spare or second attempt) | Week 9 | If needed: form A by week 14, form B by the end of week 15 | 20 (form A) or 30 (form B) | Replaces one |
 
 **Course mark = (assignment 1 + assignment 2) ÷ 50 × 10.** Example: 15 and 24 give 39 ÷ 50 × 10 = 7.8. Rules on own drawing, artificial intelligence, disability and late work are the same as in ANA101. Assignment 2 goes back in week 14.
 
@@ -632,14 +650,14 @@ Topics are given in week 9 and planned in session 8. The lecturer checks the sci
 | Task | Marks |
 |---|---|
 | (a) Classify the child by the WHO signs, naming the signs used (S2) | 5 |
-| (b) Explain with the share of body water why a child loses balance faster than an adult | 5 |
+| (b) The infant share of body water is about 75%, and in old age as low as 45%. Calculate the total body water of each patient, and the measured loss as a percentage of it. Say who has lost the larger part, and why the body size matters | 5 |
 | (c) Calculate both balances, and the grandmother's urine output in mL/kg/h. Say what they mean | 5 |
 | (d) Explain why ORS works, and why plain water or a very sweet drink does not do the same | 5 |
 | (e) Explain fast deep breathing in severe diarrhoea with acid and base | 3 |
 | (f) Compare the signs in the grandmother; say which sign is not reliable in old age | 3 |
 | (g) Write what you would say to the family in plain words, with three signs that need help at once | 4 |
 
-**Expected answers.** (a) Some dehydration: three signs, two are enough. (c) Child: 450 − 600 = **−150 mL**, and the real loss is larger because the nappy was not measured; judge the child by the signs, **with no urine limit** (1 + 1). Grandmother: 800 − 1,170 = **−370 mL** (1); 120 ÷ 50 ÷ 6 = **0.4 mL/kg/h** (1), below the adult 0.5 for 6 hours, so report now (S16, S17) (1). (b) Water is about 75% of an infant's body and 50 to 60% of an adult's (S1-26.1); other reasons have no source yet, so do not ask for them. (e) Needs its source first (OpenStax chapter 26, not opened). (f) Skin pinch (NUR101 chapter 13); her confusion needs help at once.
+**Expected answers.** (a) Some dehydration: three signs, two are enough. (c) Child: 450 − 600 = **−150 mL**, and the real loss is larger because the nappy was not measured; judge the child by the signs, **with no urine limit** (1 + 1). Grandmother: 800 − 1,170 = **−370 mL** (1); 120 ÷ 50 ÷ 6 = **0.4 mL/kg/h** (1), below the adult 0.5 for 6 hours, so report now (S16, S17) (1). (b) Child: 9 x 0.75 = 6.75 L (1); 600 ÷ 6,750 = about **9%** (1). Grandmother: 50 x 0.45 = 22.5 L (1); 1,170 ÷ 22,500 = about **5%** (1). She lost more mL, but the child lost the larger part, because the total reserve is small (1). These are estimates. (d) Glucose carries sodium into the body and water follows (2); plain water replaces no salt, so sodium can fall (ANA101 chapter 7) (2); too much sugar pulls water into the bowel (BIO101 chapter 4) (1). (e) Needs its source first (OpenStax chapter 26, not opened). (f) Dry mouth, dizziness and confusion against restlessness and thirst (2). Not reliable: thirst (ANA101 chapter 3) **or** skin pinch (ANA101 chapter 3, NUR101 chapter 13) (1). Her confusion needs help at once. (g) Plain words (1); three signs, such as very sleepy or confused, cannot drink, vomits everything, a fit, almost no urine in the grandmother (3).
 
 An answer that would delay urgent help must be corrected before the work is accepted. The student prescribes no treatment volume.
 
@@ -685,7 +703,7 @@ Half marks for small gaps, low marks for unsafe or unclear work. A second attemp
 "note":"The paper follows the balance for Year 1: remember and explain 20 marks, apply 14 marks, analyse and decide 6 marks."}
 ```
 
-Multiple choice by level: 11 R, 5 A, 0 N. Written: 17 choose safe red cells for two patients; 18 path of blood; 19 calculate and explain two pressures; 20 swallow or stomach products. Case 21: a baby with fast breathing, chapters 5 and 6: (a) R 1, (b) A 1, (c) N 3, (d) N 3.
+Multiple choice by level: 11 R, 5 A, 0 N. Written: 17 choose safe red cells for two patients; 18 path of blood; 19 calculate and explain two pressures; 20 the three stages of a swallow (2) and two stomach products with their work (2). Case 21: a baby with fast breathing, chapters 5 and 6: (a) R 1, (b) A 1, (c) N 3, (d) N 3.
 
 ### 5.5 Final, chapters 1 to 13, 100 marks
 
@@ -696,7 +714,7 @@ Multiple choice by level: 11 R, 5 A, 0 N. Written: 17 choose safe red cells for 
 "note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks."}
 ```
 
-Multiple choice by level: 24 R, 14 A, 2 N. Topic D needs at least three multiple-choice questions from chapter 9.
+Multiple choice by level: 24 R, 14 A, 2 N. Topic D needs at least three multiple-choice questions from chapter 9 and one from chapter 7 (7.2).
 
 | Question | Content | Outcomes |
 |---|---|---|
@@ -717,7 +735,7 @@ Multiple choice by level: 24 R, 14 A, 2 N. Topic D needs at least three multiple
 | (b) | Calculate her pulse pressure, and explain her fast pulse and cold clammy skin as early shock with a pressure that is still kept (S27) | A | 5 | 2, 3 |
 | (c) | Explain why her haemoglobin is still normal and her urine is little | N | 4 | 1, 10 |
 | (d) | The baby's hands are blue and the tongue is pink: explain with circulation at birth, and judge | N | 5 | 13 |
-| (e) | Decide the first actions for mother (call for help, lay flat, keep warm, repeat signs) and baby (warm, skin to skin), with a reason for each | N | 4 | 3, 13 |
+| (e) | Decide the first actions for mother (call for help and stay, look at and measure the bleeding, lay flat, keep warm, repeat the signs) and baby (dry, covered and warm; skin to skin only if someone watches both, otherwise with a helper), with a reason for each | N | 4 | 3, 13 |
 
 The case is solved from signs. If a measured loss is given, use the rule of S9: 300 mL with an abnormal sign, or 500 mL. PLO7 evidence: topic F 12 + parts (a), (d) and (e) 11 = 23 of 100 marks.
 
@@ -733,7 +751,7 @@ Q1 to Q3 quizzes; P presentation; A1, A2 assignments; T1, T2 identification test
 | 4 | **4.1** T1 F; **4.2** T1 M; **4.3** M F; **4.4** T1 M; **4.5** M F |
 | 5 | **5.1** T1 A1; **5.2** T1 M; **5.3** T1 F; **5.4** M F; **5.5** M F |
 | 6 | **6.1** T2 F; **6.2** T2 F; **6.3** M F; **6.4** M F; **6.5** M F; **6.6** T2 M |
-| 7 | **7.1** T2; **7.2** M; **7.3** M T2; **7.4** T2 M; **7.5** M |
+| 7 | **7.1** T2; **7.2** M F; **7.3** M T2; **7.4** T2 M; **7.5** M |
 | 8 | **8.1** T2; **8.2** Q2 T2; **8.3** Q2 T2 F; **8.4** Q2 A2 F; **8.5** P Q3 F; **8.6** P Q3 F |
 | 9 | **9.1** Q2 T2 F; **9.2** T2 F; **9.3** Q2 T2 F; **9.4** P Q3 F; **9.5** P Q3 F |
 | 10 | **10.1** T2; **10.2** T2 F; **10.3** Q2 F; **10.4** Q2 F; **10.5** Q2 A2; **10.6** T2 |
@@ -741,7 +759,7 @@ Q1 to Q3 quizzes; P presentation; A1, A2 assignments; T1, T2 identification test
 | 12 | **12.1** Q3 F; **12.2** F; **12.3** F; **12.4** F; **12.5** Q3 F |
 | 13 | **13.1** Q3 F; **13.2** Q3 F; **13.3** Q3 F; **13.4** F; **13.5** Q3 F |
 
-Final case 49 covers 1.6, 3.4, 3.6, 10.4, 13.1, 13.3 and 13.4. Midterm written questions: 17 is 1.4; 18 is 2.2; 19 is 3.4; 20 is 7.3 or 7.4; case 21 is 5.4, 5.5 and 6.5.
+Final case 49 covers 1.6, 3.4, 3.6, 10.4, 13.1, 13.3 and 13.4. Midterm written questions: 17 is 1.4; 18 is 2.2; 19 is 3.4; 20 is 7.3 and 7.4; the two multiple-choice questions on chapter 7 are 7.2 and 7.5; case 21 is 5.4, 5.5 and 6.5.
 
 ### 5.7 Private question bank
 
@@ -767,7 +785,7 @@ Final case 49 covers 1.6, 3.4, 3.6, 10.4, 13.1, 13.3 and 13.4. Midterm written q
 
 7. Our text is CC BY. OpenStax is CC BY-NC-SA, so **never copy, translate closely or adapt its text, tables or figures**. Read, close the page, write from understanding, cite and link. WHO facts only: no copied tables.
 8. Every number needs an opened source with a year. If the source is not open, leave a line for the researcher and do not write the number.
-9. Use the decision in section 4 of `sources.md` for every contradiction C1 to C14.
+9. Use the decision in section 4 of `sources.md` for every contradiction C1 to C17.
 
 **Units and children**
 
@@ -821,7 +839,7 @@ The private bank is not in this list, because it is never in the repository.
 | 2 | Lower pacemaker rates (no source yet) | Leave the numbers out |
 | 3 | European categories (to open: S10); WHO 2021 guideline and adult refill limit (no source yet) | WHO line 140/90 only. No adult refill value |
 | 4 | Lymph and innate pages not opened; vaccine types, lives saved (no source yet) | Open OpenStax chapter 21. Write "2025" beside coverage |
-| 5 | Child limits are from 2013 (S2); S24 does not confirm or change them. Peak flow method and exclusions, adult sentence sign and danger rate (no source yet) | **A clinical reviewer confirms the limits before release** |
+| 5 | Child limits are from 2013 (S2); S24 does not confirm or change them. Peak flow method and exclusions (no source yet) | **A clinical reviewer confirms the limits before release** |
 | 6 | Oximeter and skin colour (to open: S12, S13; C8); gas values (to open: S18); altitude, adult target, child airway (no source yet) | Give the message, not a correction number |
 | 7 | Volumes, acid level, *H. pylori* (no source yet); mouth and stomach pages not opened | Teach function without numbers |
 | 8 | Bilirubin levels (no source yet); large intestine page not opened | Signs in plain words |
@@ -844,9 +862,9 @@ The private bank is not in this list, because it is never in the repository.
 Checked on 25 December 2026:
 
 - 13 chapters, 71 chapter outcomes (4 to 6 each), all mapped: CO1 11, CO2 12, CO3 11, CO4 16, CO5 12, CO6 10 (10.4 counts twice). Each has a test place in 5.6, and the places fit the number of questions.
-- Class plans 90 and 90, laboratory plans 120. Section order and class order agree, and class 2 always starts at a later section.
+- Class plans 90 and 90, laboratory plans 120, examination packs 90 + 90, 180 and 120. Section order and class order agree, and class 2 always starts at a later section.
 - 2,700 + 1,800 minutes = 45 + 30 hours. Course marks 100.
-- Assignment 2: 30 marks, balances −150 and −370 mL, urine 0.4 mL/kg/h. Assignment 3: 20 and 30 marks.
+- Assignment 2: 30 marks, balances −150 and −370 mL, losses 9% and 5% of body water, urine 0.4 mL/kg/h. Worked balance in chapter 11: −260 mL, 0.75 mL/kg/h. Assignment 3: 20 and 30 marks.
 - Blueprints: 40 (20, 14, 6) and 100 (50, 35, 15). Bank: 208 = 156 + 26 + 26, levels 104, 73, 31.
 - 30 different figure ids in the form `an2-NN-name`.
 

@@ -38,3 +38,13 @@ A qualified lecturer should check: child cut-offs against WHO 2024; exclusions f
 | Q7 | Major | Assignment 3 has only a title |
 | Q8 | Major | The question bank rule must be absolute: never on GitHub |
 | Q9-Q12 | Minor | Bank count; quiz 1 row; equipment section 3; seven pulses and large intestine |
+
+## Round 2 (fresh reviewers)
+
+| Reviewer | Verdict | Findings |
+|---|---|---|
+| Faculty | Return (0 Critical, 1 Major, 5 Minor) | Major: chapter 11 and assignment 2 (b) gave "a larger share of water" as the reason why a child loses balance faster. The reason is the small total reserve. Minor: first actions in the chapter 2 and 7 cases and final case 49; protein on the urine strip; very heavy menstrual bleeding; emergency release of O negative red cells |
+| Fact | Approved (10 Minor) | 8 pages opened: postpartum bleeding 2025, haemoglobin 2024, adult shock, urine output, first-years cycles, plasma rule, blood screening. All confirmed. All sums right. Minor: fluid balance not in class; expected answers; chapter 7 in the final; quiz rows on slides |
+| Quality | Approved (4 Minor) | Dates of assignment 3; examination packs; first action in chapter 2; C1 to C17 |
+
+All points went back to the curriculum designer.
