@@ -19,7 +19,7 @@ Prepared by the Researcher, 25 December 2026. Chapter numbers (C1 to C12) follow
 
 | ID | Claim or use | Source | Licence or terms | Checked | Chapters |
 |---|---|---|---|---|---|
-| S1 | Main free source for medical word parts. The current online edition is the 2nd (2e). See the match table below | Ernstmeyer K, Christman E (editors). *Medical Terminology 2e*. Open RN series, WisTech Open, Chippewa Valley Technical College. Published 31 May 2024. Ebook ISBN 978-1-957068-06-0. https://wtcs.pressbooks.pub/medterm | CC BY 4.0, "except where otherwise noted". Check the credit line of each picture | Opened: book page and full contents list. Chapter texts not opened | C5, C9 |
+| S1 | Main free source for medical word parts. The current online edition is the 2nd (2e). See the match table below | Ernstmeyer K, Christman E (editors). *Medical Terminology 2e*. Open RN series, WisTech Open, Chippewa Valley Technical College. Published 31 May 2024. Ebook ISBN 978-1-957068-06-0. https://wtcs.pressbooks.pub/medterm | CC BY 4.0, "except where otherwise noted". Check the credit line of each picture | Opened: the whole book as one web text (second round). All word lists read by search. Results in section 8 | C5, C9 |
 | S2 | Grammar, punctuation, sentence and paragraph help, and help for multilingual students | Purdue Online Writing Lab (Purdue OWL), Purdue University. Site copyright 1995-2026. https://owl.purdue.edu. Terms: https://owl.purdue.edu/owl/about_the_owl/owl_information/fair_use_policy.html | **Link only for us.** All rights reserved. Links are free and need no permission, but must name Purdue OWL. Teachers may print or copy whole handouts for class, unchanged, with the copyright notice and URL. Copying and pasting into another document is not allowed. No mirroring, no frames | Terms opened. Useful pages: title in menu | C1, C3, C4, C7, C12 |
 | S3 | Free practice in reading, listening, writing, speaking, grammar and vocabulary, sorted by CEFR level | British Council, LearnEnglish. https://learnenglish.britishcouncil.org. Terms: https://www.britishcouncil.org/terms | **Link only.** Personal, non-commercial use with credit. Copying into other websites or products needs written permission. Text links to free pages are generally accepted. Do not link straight to a PDF or sound file: link to the page that holds it | Terms and site map opened. Useful pages: title in menu | All |
 | S4 | Practice book for medical vocabulary. 60 units: diseases, symptoms, investigations, treatment, parts of the body, staff, presentations | Glendinning EH, Howard R. *Professional English in Use Medicine*. Cambridge University Press, 25 April 2007. ISBN 978-0-521-68201-5. https://shop.cambridge.org/english/product/2700075392 | Paid book, all rights belong to the publisher. Cite only | Opened: publisher's shop page. The book was not seen | C5, C9, Talk |
@@ -31,7 +31,7 @@ Prepared by the Researcher, 25 December 2026. Chapter numbers (C1 to C12) follow
 | C5 Word parts I | 1 (1.1 to 1.5: word parts, prefixes, roots and combining vowels, suffixes); 9 Cardiovascular; 10 Blood; 4 Respiratory; 12 Digestive |
 | C9 Word parts II | 16 Nervous; 13 Skeletal; 5 Urinary; 17 Endocrine; 3 Integumentary. Optional: 14 Muscular |
 
-In each body system chapter, section 2 is on word components and section 3 gives examples of terms that are easy to work out from their parts. Start from these two sections. No section title names plural forms (C5) or abbreviations (C9), so the writer must look inside the chapters or use another source.
+In each body system chapter, section 2 is on word components and section 3 gives examples of terms that are easy to work out from their parts. Start from these two sections. The book has no section on plural forms: use S23 or S24 to check them. Several C9 abbreviations are explained in the body system chapters (section 8.3).
 
 ### S2: Purdue OWL pages to look at first (title in menu)
 
@@ -119,7 +119,7 @@ All papers in this group were read as abstracts only. Use the Consensus link to 
 | ID | Claim or use | Source | Licence or terms | Checked | Chapters |
 |---|---|---|---|---|---|
 | S15 | Main list of abbreviations, symbols and dose forms to avoid. The newest version found is **2024**, still offered on the ISMP/ECRI page | Institute for Safe Medication Practices (2024). *ISMP List of Error-Prone Abbreviations, Symbols, and Dose Designations*. Page: https://home.ecri.org/blogs/ismp-resources/list-of-error-prone-abbreviations. PDF: https://online.ecri.org/hubfs/ISMP/Resources/ISMP_ErrorProneAbbreviation_List.pdf | Copyright ISMP 2024. Only healthcare providers may copy parts, for internal non-commercial use. **All other use needs written permission. Do not copy the table.** Cite it, link to it, and write a few examples in our own words | Opened: page and PDF | C9, C8, C6 |
-| S16 | The Joint Commission "Do Not Use" list is **still in force** on its site. It is in the hospital manual, Standard IM.02.02.01, elements of performance 2 and 3. The list was created in 2004 and moved into this standard in 2010 | Joint Commission. Do Not Use List/Prohibited Abbreviations. No date on the page. https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/do-not-use-list-of-abbreviations | Terms not checked. Cite and link | Opened (copy of 24 December 2026) | C9 |
+| S16 | The Joint Commission "Do Not Use" list is **still in force** on its site. It is in the hospital manual, Standard IM.02.02.01, elements of performance 2 and 3. The list was created in 2004 and moved into this standard in 2010 | Joint Commission. Do Not Use List/Prohibited Abbreviations. No date on the page. https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/do-not-use-list-of-abbreviations | Terms not checked. Cite and link | Opened (copy of 24 December 2026). The list itself is in S22, also opened | C9 |
 | S17 | Patient booklet for safe use of medicines, 12 pages. Five moments: starting, taking, adding, reviewing and stopping a medicine. Good for simple health reading, imperatives and questions | World Health Organization (2019). *5 moments for medication safety*. https://qualityhealthservices.who.int/quality-toolkit/qt-catalog-item/5-moments-for-medication-safety. File: https://iris.who.int/handle/10665/311153 | Licence not seen. Until checked: cite and link only | Opened: WHO description page. Booklet not opened | C8, C10, C2 |
 
 Items marked in the ISMP PDF (S15) as also on the Joint Commission list:
@@ -151,6 +151,86 @@ Suggestion of the Researcher: write our own ungraded entry test, with a short re
 | S20 | **Best extra match.** For intermediate learners of English as a second language. Unit 3 paragraph; 7 simple, compound and complex sentences; 8 three common errors; 9 verbs; 10 subject-verb agreement; 11 present tenses; 12 past tenses | Cui L (2022). *Building Academic Writing Skills*. Harper College. https://harpercollege.pressbooks.pub/academic-writing-skills | CC BY-NC-SA 4.0. Link only | Opened: book page and contents list | C3, C4, C7, C12 |
 | S21 | Writing guide with a grammar handbook, for teachers and stronger students. *Limit:* a general university writing book, not made for learners of English | Robinson MB, Jerskey M, with Fulwiler T (2021). *Writing Guide with Handbook*. OpenStax. https://openstax.org/books/writing-guide/pages/1-introduction. Handbook: https://openstax.org/books/writing-guide/pages/handbook | CC BY-NC-SA 4.0 (stated on the page; do not assume CC BY for OpenStax books). Link only | Opened: chapter 1 page and licence. Handbook: title in menu | C7, C11, C12 |
 
+## 8. Checks for the working plan
+
+Second round, 25 December 2026. Results: **confirmed**, **differs** or **not found**. "Opened" and "Abstract" mean the same as at the top of this file.
+
+### 8.1 New sources
+
+| ID | Claim or use | Source | Licence or terms | Checked | Chapters |
+|---|---|---|---|---|---|
+| S22 | The Joint Commission "Do Not Use" list itself | Joint Commission. Standards FAQ on terminology, abbreviations, symbols and dose designations. First published 11 April 2016, last updated 7 December 2026. https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001229 | Terms not checked. Cite and link | Opened | C9, C6 |
+| S23 | Plural patterns of medical nouns | Hutchins J et al. *Medical English*, chapter "Singular and Plural Forms of a Word". UEN Pressbooks, year not seen. https://uen.pressbooks.pub/medicalenglish/chapter/singular-and-plural-forms-of-a-word/ | CC BY-NC-SA 4.0. **Link only.** Do not copy the table | Opened | C5 |
+| S24 | Second book for word parts and the vowel rules. Has *-crine*, which S1 does not list. Some plurals in the text | Carter K, Rutherford M. *Building a Medical Terminology Foundation*. eCampusOntario, year not seen. https://ecampusontario.pressbooks.pub/medicalterminology | CC BY 4.0, "except where otherwise noted". May be adapted with credit | Opened: whole book as web text, read by search | C5, C9 |
+| S25 | Meanings of *phlebitis*, *laryngoscope*, *arteriogram* and *-emia* | Merriam-Webster.com Dictionary (2026). https://www.merriam-webster.com/dictionary/phlebitis (also `/laryngoscope`, `/arteriogram`, `/-emia`) | Terms not opened. Cite and link | Opened: four entries | C5 |
+| S26 | Grammar points of C1, C8 and C10 | Carter R, McCarthy M, Mark G, O'Keeffe A (2016). *English Grammar Today*, on Cambridge Dictionary. https://dictionary.cambridge.org/grammar/british-grammar/ | © Cambridge University Press. Cite and link | Opened: five pages, named in 8.4 | C1, C8, C10 |
+| S27 | Subject and verb agreement | Purdue OWL. *Making Subjects and Verbs Agree*. https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html | Same terms as S2. Link only | Opened | C3, C8 |
+
+Slow speech for learners (all read as abstracts, cite only):
+
+| ID | What it supports, and its limits | Source |
+|---|---|---|
+| S28 | Lower-intermediate adults, rates of 100, 150 and 200 words a minute. Understanding was lower at the fast rate. The slow rate was not clearly better than the average rate | Griffiths R (1990). Speech rate and NNS comprehension: a preliminary study in time-benefit analysis. *Language Learning*. https://consensus.app/papers/details/w:02f6eeab-cfd7-4f3d-a3ef-173731589da9/ |
+| S29 | 66 junior high school students in Taiwan. 98 words a minute helped, compared with 116. A much slower 58 made no significant difference. *Limit:* young learners, one country | Chiu C-W et al. (2023). Speech rate and young EFL learners' listening comprehension. *English Language Teaching*. https://consensus.app/papers/details/w:ac9de6e7-0bdb-46f2-8376-b1e25e39fd62/ |
+| S30 | Overview. Results are mixed, but slower speech generally helps | Chang AC-S (2018). Speech rate in second language listening. Wiley. https://consensus.app/papers/details/w:352b5e5e-3a1f-474e-ba82-d137eedfa267/ |
+| S31 | Academic lectures, 134 to 199 words a minute: no significant differences. *Limit:* only 11 students | Le F (2006). Faster, normal or slower? Iowa State University. https://consensus.app/papers/details/w:da0d7dc6-e74c-49ba-ab3a-151adcc1e5e9/ |
+
+**Result for section 3.5 of the plan:** 110 words a minute lies between two rates that were tested with learners (98 and 116, S29). No source says that 110 is the best rate. It stays our choice.
+
+### 8.2 Word parts, rule, terms and plurals
+
+| Item | Result | Where |
+|---|---|---|
+| 40 parts of C5 | **All 40 confirmed** | S1: 1.3 (10 prefixes), 1.5 (12 suffixes), 1.4, 4.2, 9.2, 10.2 and 12.2 (18 roots) |
+| *pulmon/o, pneumon/o, trache/o, phleb/o, thromb/o, enter/o, hepat/o* | Confirmed, but not in the general list of 1.4 | S1: *pulmon, pneumon, trache* in 4.2; *phleb* in 10.2; *thromb* in 9.2 and 10.2; *enter* in 12.2; *hepat* in 10.2 and 12.2 |
+| 24 parts of C9 | **23 confirmed in S1. *-crine* not found** in its word lists; S24 gives "to secrete" | S1: 1.3 to 1.5, 3.2, 5.2, 13.2, 14.2, 16.2, 17.2 |
+| *myel/o*, two meanings | Confirmed: bone marrow and spinal cord | S1: 13.2, 16.2 |
+| *scler/o* | Confirmed as "hardening" (3.2). It also means the sclera of the eye (15.2) | S1 |
+| *cyst/o* | Confirmed: bladder. Also a sac or cyst | S1: 1.4, 5.2 |
+| *-emia* | S1 is not the same everywhere: "pertaining to blood" (1.5), "in the blood" (4.2, 10.2). S25: a condition of the blood, or of having something in the blood | S1, S25 |
+| Linking vowel before a consonant suffix: keep | Confirmed | S1: Table 1.4a; S24 |
+| Before a vowel suffix: drop | Confirmed. S1 says "usually" | S1: Table 1.4a; S24 |
+| Between two roots: keep, also before a vowel | Confirmed. S24 uses the same *gastr/o* + *enter/o* + *-logy* example | S1: Table 1.4a; S24 |
+| No linking vowel after a prefix | Confirmed | S1: 1.4; S24 |
+| Name of the vowel, and reading from the suffix | Confirmed: "combining vowel", usually *o*; begin with the suffix | S1: 1.2 |
+| Clinic terms C5 | *Bronchoscopy, hepatomegaly, gastroenteritis* are explained in S1. *Colectomy* and *angiography* appear only inside longer names ("partial colectomy", "cerebral angiography"). *Phlebitis, laryngoscope, arteriogram* **not found in S1**; confirmed in S25 | S1: 4.3, 12.3, and chapters 12 and 16; S25 |
+| Clinic terms C9 | All eight confirmed in S1. *Nephrectomy* only as "partial", "simple" and "radical" | S1: 16.3, 13.7, 13.4, 3.5, 5.3, 5.5, 5.6, 17.4 |
+| Plural patterns *-a/-ae, -us/-i, -um/-a, -is/-es, -on/-a* | **Not taught in S1.** All five confirmed in S23. Examples there: vertebra/vertebrae, bronchus/bronchi, bacterium/bacteria, diagnosis/diagnoses, ganglion/ganglia | S23; S24 has *pleurae* and *thrombi* |
+| Plurals outside the five patterns | Confirmed that they exist: *carcinoma/carcinomata*, *epididymis/epididymides*, *thorax/thoraces* | S23 |
+
+Take care: list 1.4 of S1 misprints *chondr/o* as "chrondr". The right form is in 13.2.
+
+### 8.3 Abbreviations and note signs
+
+- **The 12 abbreviations of C9** (BP, HR, RR, BMI, ICU, ECG, CT, MRI, CNS, UTI, ENT, WHO): **none is on S15 or S22.** All 12 can stay. This does not prove that they are always safe: S15 asks writers to explain an unusual or unclear abbreviation.
+- *HR* is heart rate. S15 accepts *hr* for "hour". This is a useful small example of two meanings.
+- Full words found in S1: BP, HR, ECG (also EKG), CT, MRI, CNS, UTI, ENT. Not found there with their full words: RR, BMI, ICU, WHO.
+- **S22 confirms every item** listed in section 4: U, IU, daily and every-other-day forms, trailing zero, missing leading zero, MS, MSO4, MgSO4.
+- **Scope of S22:** orders, preprinted forms and medicine-related documents, on paper or on a screen. **Exception:** a trailing zero may stand where it is needed to show precision, such as a laboratory result, the size of a lesion or a tube size. It may not stand in a medicine order.
+
+For the 15 signs of C6:
+
+| Group | Signs |
+|---|---|
+| Named as unsafe in S15: keep in the notebook only | &, +, @, <, >, ↑, ↓, / between two doses, # for pounds, ° for hour, the crossed zero, x1 for "once", 1/2 for half a tablet, Roman numbers for a dose |
+| Not named in S15 | =, →, ?, and the numbers 1, 2, 3 for a list |
+
+"Not named" does not mean "approved for a patient record".
+
+### 8.4 Grammar
+
+| Point in the plan | Result | Page of S26 |
+|---|---|---|
+| Determiners stand before a noun; articles, *my*, *this*, *some* and numbers are determiners (C1) | Confirmed | `/determiners-the-my-some-this` |
+| *Most students* is general; *most of the*, *most of my* is a known group (C8) | Confirmed. *Most of* also stands before place names and pronouns (*most of them*) | `/most-the-most-mostly` |
+| *Few* and *little* are negative; *a few* and *a little* mean "some" (C8) | Confirmed | `/little-a-little-few-a-few` |
+| *Would you mind* + *-ing* asks a person to do something (C10) | Confirmed | `/mind` |
+| "No, not at all" is the friendly answer (C10) | Confirmed for permission questions (*Would you mind if we ...?*). The page does not show an answer to a request with *-ing* | `/mind` |
+| *Do you mind if I ...?* asks permission (C10) | Confirmed. The page also gives *Would you mind if I* + past | `/mind` |
+| Main verb *be* takes no *do* or *did* in a question (C10) | Confirmed | `/questions-yes-no-questions-are-you-feeling-cold` |
+| After *most of* and *half of* the verb follows the noun (C8) | **Not found** on the pages opened, nor in S27 | |
+| *Everyone*, *neither* and *news* take a singular verb (C3) | Confirmed in S27 | |
+
 ## NOT VERIFIED
 
 Do not print any of these as facts until someone opens the source.
@@ -160,9 +240,15 @@ Do not print any of these as facts until someone opens the source.
 - **Papers S6 to S14**: full texts, DOIs, volume and page numbers were not checked. Most first names and co-authors were not shown.
 - **S4**: the language level is not stated on the shop page. No newer edition was seen, but no special search was made for one.
 - **S17**: the licence, the reading level and the text of the booklet.
-- **S16**: the "Do Not Use" list itself, in the Joint Commission FAQ, was not opened. The items above come from the marks in the ISMP PDF.
-- **Purdue OWL and LearnEnglish pages**: titles and links were seen, but not the content.
-- **S1**: whether it covers plural forms and abbreviations, and at what reading level.
+- **S16 and S22**: the terms for reuse of the Joint Commission pages. The list itself is now checked (section 8.3).
+- **The 15 note signs of C6**: the plan does not name them yet, so they could not be compared one by one. Use the two lists in section 8.3 when they are chosen.
+- **Full words for RR, BMI, ICU and WHO**: S1 does not link these four short forms to their full words. Check them in a dictionary.
+- **British spellings** *haem/o*, *-aemia*, *-pnoea*: no opened source shows them.
+- **Verb after *most of* and *half of***: not stated on the pages opened (S26, S27).
+- **Student speaking rate** of about 100 words a minute: no source found.
+- **Papers S28 to S31**: abstracts only.
+- **Purdue OWL and LearnEnglish pages**: titles and links were seen, but not the content. One exception: the Purdue OWL page on subject and verb agreement was opened (S27).
+- **S1**: its reading level.
 - **Grammar, sentence and public speaking books with CC BY or CC BY-SA**: none confirmed.
 - **Genre teaching**: no source was checked.
 - **Placement testing**: no research source on placement or diagnostic testing was checked.
@@ -184,4 +270,8 @@ Do not print any of these as facts until someone opens the source.
 
 ## Count of web calls
 
-**30 of 30.** 8 WebSearch, 16 page fetches (Firecrawl scrape), 6 paper searches (Consensus). Failed calls are counted: 2 Consensus searches were refused by a rate limit, 1 page was not found, and 1 page led to a different page.
+First round: **30 of 30.** 8 WebSearch, 16 page fetches (Firecrawl scrape), 6 paper searches (Consensus). Failed calls are counted: 2 Consensus searches were refused by a rate limit, 1 page was not found, and 1 page led to a different page.
+
+Second round (checks for the working plan): **22 of 22.** 19 page fetches (Firecrawl scrape), 1 Firecrawl search, 1 WebSearch, 1 paper search (Consensus). Failed calls are counted: 1 search gave no web results, 1 page led to a different page, and 1 page had a server error.
+
+**Total: 52 calls.**
