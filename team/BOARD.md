@@ -62,4 +62,4 @@ The full list is in the plan, section 7.2. The main ones:
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:17 | 2026-12-25 15:38 | stopped early | Task (a): sources, plan and round 1 faculty review saved; findings not yet corrected |
 | 2 | 2026-12-25 17:26 | 2026-12-25 17:48 | 2026-12-25 17:48 | Task (a) approved in round 2. Next: chapter 1. About 25 web calls |
-| 3 | 2026-12-25 17:49 | 2026-12-25 17:54 | not finished | Chapter 1: sources checked, writing |
+| 3 | 2026-12-25 17:49| 2026-12-25 18:10 | not finished | Chapter 1: written; round 1 faculty review: Return; being corrected |
