@@ -274,3 +274,107 @@ First round: **30 of 30.** 8 WebSearch, 16 page fetches (Firecrawl scrape), 6 pa
 Second round (checks for the working plan): **22 of 22.** 19 page fetches (Firecrawl scrape), 1 Firecrawl search, 1 WebSearch, 1 paper search (Consensus). Failed calls are counted: 1 search gave no web results, 1 page led to a different page, and 1 page had a server error.
 
 **Total: 52 calls.**
+
+## 9. Checks for chapter 1
+
+Third round, 25 December 2026 (2026-12-25). "Opened" and "Abstract" mean the same as at the top of this file. For S6, S7 and S8 this section replaces the short citations in section 3. It closes request R5 **for these three papers only**.
+
+### 9.1 Full citations and what we may claim
+
+The full papers were not read. Citations come from Crossref (S6, S7) and PubMed (S8), and the claims come from the abstracts there.
+
+| ID | Full citation | Licence or terms | You may write | Do not write |
+|---|---|---|---|---|
+| S6 | Kim SK, Webb S (2022). The effects of spaced practice on second language learning: a meta-analysis. *Language Learning*, 72(1), 269-319. https://doi.org/10.1111/lang.12479 | Wiley terms. Cite and link | "Practice spread over several days helps language learning more than practice in one block." "In later tests, longer gaps did better than shorter gaps." | That day 2, day 7 and day 30 are proved. That growing gaps are better than equal gaps: the two gave equal results |
+| S7 | Karatas NB, Özemir O, Lovelett JT, Demir B, Erkol K, Veríssimo J, Erçetin G, Ullman MT (online 2021, in print 2025). Improving second language vocabulary learning and retention by leveraging memory enhancement techniques: a multidomain pedagogical approach. *Language Teaching Research*, 29(1), 112-149. https://doi.org/10.1177/13621688211053525 | Sage terms. Cite and link | "In one small study with 48 university students, one group recalled words, got feedback and spread the practice over time. It gained more than a group that studied the words again on the first and last day (18 against 8 percentage points)." | That recall alone, or feedback alone, caused the gain: recall, feedback, spacing and growing gaps were mixed. That it works equally for all words: the gain came mainly from frequent words |
+| S8 | Lei Y, Reynolds BL (2022). Learning English vocabulary from word cards: a research synthesis. *Frontiers in Psychology*, 13, 984211. https://doi.org/10.3389/fpsyg.2022.984211 (PubMed 36148102, free full text PMC9485613) | Licence not checked. Cite and link | "In a review of 32 studies, more studies found larger effects for ready-made cards than for cards that students made." "Learn how to use the cards first." | That students should not make cards: the authors also tell teachers to encourage it. That ready-made cards are proved better: the authors ask for more studies that compare the two |
+
+**Two points for the writer**
+
+- Cite S7 as 2021 or 2025, but the same way in every chapter. Suggestion: "2021" with the DOI.
+- S8 found larger effects for learning in one block in more studies, while S6 favours spacing. The authors of S8 advise a block for new words first, then spaced recall. Our plan (learn today, review later) fits both.
+
+### 9.2 Word classes
+
+| Claim in C1 | Result | Source, year, link |
+|---|---|---|
+| Noun, pronoun, verb, adjective, adverb, preposition, conjunction and determiner are word classes | **Confirmed.** The page has a **ninth** class, interjections (*oh, wow*). Write "eight classes **that we use in this course**", never "English has eight classes" | S26 (2016; site copyright 2026), page `/word-classes-and-phrase-classes`, opened |
+| Articles are determiners | **Confirmed.** *a/an* and *the* are in its list of determiners. S33 uses other labels: *a, an* is "indefinite article" there | S26, same page; S33 |
+| *My* before a noun is a determiner | **Confirmed** | S26, same page; S32, entry *determiner*; S33 |
+| *This* can be a determiner or a pronoun | **Confirmed.** It is in both lists on the page | S26, same page; S33 ("det./pron.") |
+| *Some* is a determiner | **Confirmed.** It can also be a pronoun | S26, same page; S33 ("det., pron.") |
+| *Two* is a determiner | **Confirmed in S26** (section 8.4). S33 calls it "number". Accept "number" if a student shows the entry, as the plan says | S26, page `/determiners-the-my-some-this`; S33 |
+| Many words belong to more than one class | **Confirmed.** Examples there: *book* (noun, verb), *fast* (adjective, adverb) | S26, page `/word-classes-and-phrase-classes` |
+| *Plan, water, help, answer, test* are nouns and verbs | **Confirmed**, all five | S33 |
+| *Record* is a noun and a verb; *patient* is a noun and an adjective | **Confirmed** | S32, S33 |
+| *Light* is a noun and an adjective | **Partly.** Adjective ("not heavy"): confirmed. The list has a separate entry for light from the sun or a lamp, but its class label was missing in the text that we could read. Noun is NOT VERIFIED: use *plan, water, help, answer* or *test* instead | S33 |
+| *Care* (noun, verb), *careful* (adjective), *carefully* (adverb) | **Confirmed.** Note that *care* has two classes | S33 |
+
+LearnEnglish and Purdue OWL pages on word classes were not opened. Link to them only as further practice.
+
+### 9.3 Dictionary entries
+
+| ID | Claim or use | Source | Licence or terms | Checked |
+|---|---|---|---|---|
+| S32 | What an entry in a learner dictionary shows | *Cambridge Dictionary* online (2026). Cambridge University Press. Entries `/record`, `/patient`, `/determiner`, `/preposition`, `/vocabulary` under https://dictionary.cambridge.org/dictionary/english/record. Labels: https://dictionary.cambridge.org/help/codes.html | © Cambridge University Press. Cite and link. **Do not copy definitions or examples.** Our sample entry stays invented | Opened: five entries and the page of labels |
+| S33 | Word classes of common words, with a CEFR level for each | Oxford University Press. *The Oxford 3000*. Year not seen. https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000.pdf | Terms not seen. Cite. Do not copy the list | Opened: PDF text |
+| S34 | Second check of stress, American English only | Carnegie Mellon University. *CMU Pronouncing Dictionary* (cmudict). Year not seen. https://github.com/cmusphinx/cmudict | Licence not checked. Cite and link | Opened: the word file |
+
+**What an entry shows (S32, confirmed):** word class; British and American sound in signs, with audio; the stress mark ˈ before the strong part; [C] countable and [U] uncountable; the meaning; example sentences; often a CEFR level.
+
+**Several meanings:** confirmed. *Record* has several noun meanings, each with a guide word. The British and the American part of the same page put them in a **different order**. You may write: "The first meaning is not always the one you need. Read the guide words and the examples." Do not write that the first meaning is always the most common one: no source was checked.
+
+| Word | Class | Stress (strong part in capitals) | Source |
+|---|---|---|---|
+| record | noun | RE-cord /ˈrek.ɔːd/ | S32, British and American |
+| record | verb | re-CORD /rɪˈkɔːd/ | S32, British and American |
+| patient | noun [C] and adjective | PA-tient, the same in both classes | S32, British and American |
+| determiner | noun [C] | de-TER-mi-ner | S32, British and American |
+| preposition | noun [C] | prep-o-SI-tion, with a lighter stress on *prep* | S32, British and American |
+| vocabulary | noun, [C] or [U] by meaning | vo-CAB-u-lar-y | S32, British and American |
+| noun | noun | one part only, so no stress mark is needed | S34 |
+| adjective | noun | AD-jec-tive | S34, American only |
+| conjunction | noun | con-JUNC-tion | S34, American only |
+| dictionary | noun (S33) | DIC-tion-ar-y | S34, American only |
+
+The class "noun" for the words *noun*, *adjective* and *conjunction* was not looked up in an entry. It follows from their use on the opened pages ("nouns", "a conjunction").
+
+### 9.4 CEFR self-assessment grid
+
+| ID | Claim or use | Source | Licence or terms | Checked |
+|---|---|---|---|---|
+| S19 | The grid in the Companion volume | S5 (2020), Appendix 2, p. 177. The Council of Europe page S35 still links to the same PDF address | All rights reserved. Link and cite | PDF not opened again in this round |
+| S35 | **Better link for students.** Short page with the grid as separate files in English and more than 30 other languages | Council of Europe. *Self-assessment grid - Table 2 (CEFR 3.3): Common Reference levels*. Page changed 13 October 2025. https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid | Use the official translations and quote the copyright reference. Do not print the grid. Link only | Opened: the page. The language files were not opened |
+
+S35 is Table 2 of the first CEFR book (section 3.3), and S19 is the grid in the 2020 volume. Do not call them the same table. You may write: "Many languages have an official version of this grid. Is yours there?"
+
+### 9.5 Limits of machine translation
+
+Found in PubMed and read as abstracts. Cite only.
+
+| ID | What it supports, and its limits | Source |
+|---|---|---|
+| S36 | **Main source.** Review of 33 studies from 2018 to 2023. Machine translation was not yet suitable for direct use with patients, because it was not accurate enough and this brings clinical risk. It showed promise for articles, terms and teaching material. *Limit:* the tools have changed since then | Merx R, Phillips C, Suominen H (2024). Machine translation technology in health: a scoping review. *Studies in Health Technology and Informatics*, 318, 78-83. https://doi.org/10.3233/SHTI240895 |
+| S37 | 50 sets of emergency department instructions, put from English into three languages by two tools. Between 16% and 66% of the sets had at least one inaccuracy. Results differed by language. Possible harm was rare (at most 6% of sets). *Limit:* three languages only | Kong M et al. (2026). Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis. *BMJ Quality & Safety*, 35(3), 150-158. https://doi.org/10.1136/bmjqs-2024-018384 |
+| S38 | **The other side.** 53 instructions, three other language versions. Two tools were not worse than professional interpreters in most parts of accuracy, but less fluent in Spanish and Portuguese | Rodriguez G et al. (2026). Comparative evaluation of machine translation accuracy of emergency department discharge instructions: a non-inferiority study. *Academic Emergency Medicine*, 33(4), e70289. https://doi.org/10.1111/acem.70289 |
+
+**You may write:** "Translation tools are useful, but they can make mistakes, and they work better in some languages than in others (S37). Check important words in a dictionary. Do not use a tool alone for a patient (S36)."
+
+**Do not write** that the tools are always bad, or that they stop students from learning. No source on translation tools and language learning was checked.
+
+### 9.6 Goals
+
+**Make no evidence claim about goals in C1.** One quick search found only a review on physical activity in adults who were not active enough (Garstang KR et al., 2024, https://doi.org/10.1123/jpah.2023-0340). It is not about language study. Write "A clear goal has a skill, an amount and a date" as our advice, without a source.
+
+### 9.7 NOT VERIFIED after this round
+
+- Full texts of S6, S7, S8 and S36 to S38. The licence of S8.
+- British stress of *adjective, conjunction* and *dictionary*: only an American source was opened.
+- *Light* as a noun (label not readable in S33) and as a verb (not looked up).
+- Years of S33 and S34.
+- The order in which dictionaries put meanings, as a general rule.
+- When a two-language dictionary helps more than an English-English one: no source was checked. Give it as advice.
+- That goals help language learners.
+- R5 for S9 to S14 and S28 to S31, and the page numbers of S5.
+
+**Web calls, third round: 18 of 18.** 12 page fetches (Firecrawl scrape) and 6 PubMed calls. No call failed. **Total for this file: 70 calls.**
