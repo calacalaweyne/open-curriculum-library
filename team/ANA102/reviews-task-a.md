@@ -16,3 +16,25 @@ AI roles only. No human expert has reviewed this work.
 | 6-19 | Minor | Adult shock signs; name the seven pulses and permission; step-out rule and girl at risk in chapter 12; Rh link in chapter 13; large intestine outcome; bicarbonate; why children lose balance faster; cardiac output time and factors; laboratory 9 bottles; laboratory 10 colours; laboratory 1 clumping liquid; placenta model limit; picture side error; quiz 1 row |
 
 A qualified lecturer should check: child cut-offs against WHO 2024; exclusions for peak flow, straw, step and standing tasks; the first actions in the cases; the FGM and reproduction classes with local law; blood donation rules against national policy.
+
+### Fact reviewer: Return (0 Critical, 2 Major, 13 Minor). 8 web pages opened, all sums run again
+
+| No. | Level | Finding |
+|---|---|---|
+| F1 | Major | "The plasma rule is reversed" has no source, stands as fact, and is wrong if read for Rh |
+| F2 | Major | "The left side of a picture is the patient's right" is true, but stands in the list of errors |
+| F3-F15 | Minor | Quiz 1 row; weight of CO5 and CO6; naming skills of other courses breaks a build check; class order in chapters 3 and 5; closing row name in chapter 9; bank count sentence; oximeter and thermometer; equipment section 3; test 2 proposal; newborn pulse; cycles in the first years; 180 L needs a source; content of final questions 42 to 48 |
+
+### Quality reviewer: Return (0 Critical, 8 Major, 4 Minor)
+
+| No. | Level | Finding |
+|---|---|---|
+| Q1 | Major | Absorption has no class time (same as faculty 2) |
+| Q2 | Major | Chapter 3: section order and class order do not agree |
+| Q3 | Major | Quiz 2 and test 2 cover untaught content (same as faculty 3) |
+| Q4 | Major | Assignment 2 (c) cannot be marked (same as faculty 4) |
+| Q5 | Major | Chapter 1: crossmatch and infection tests missing (same as faculty 1) |
+| Q6 | Major | Adult half of outcomes 3.6 and 5.5 not planned or sourced |
+| Q7 | Major | Assignment 3 has only a title |
+| Q8 | Major | The question bank rule must be absolute: never on GitHub |
+| Q9-Q12 | Minor | Bank count; quiz 1 row; equipment section 3; seven pulses and large intestine |
