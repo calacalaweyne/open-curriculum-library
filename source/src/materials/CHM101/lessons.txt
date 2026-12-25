@@ -1,0 +1,94 @@
+#1|Two objects of different mass, a measuring cylinder, printed orders with number errors, calculators
+10|Opening case: the lost point|Read the case; write .5 mg on the board|Say what made the error easy
+15|What is matter|Show salt, water, tea and a nail|Sort twelve things: element, compound or mixture
+15|Units and prefixes|Draw the staircase|Say which unit fits: a baby, a tablet, a bag of fluid
+30|Converting without error|Work four examples aloud, and make one mistake on purpose|Solve six conversions and check each by going back
+5|Break||
+20|Writing numbers that nobody can misread|Show five unsafe orders|Rewrite each order safely
+10|Heat and temperature|Ask why a wet baby becomes cold|Change 37 °C and 20 °C to kelvin
+15|Check and close|Ask self-test questions 2, 3 and 5|Write one rule for the wall of the medicine room
+#2|Large periodic table, one printed table for each pair, coloured beads or seeds in three colours, a food label, two sample reports with invented results
+10|Opening case: what is K⁺|Read the case; write K⁺ 2.6 on the board|Say what the letter, the plus and the number mean
+20|Inside the atom|Draw sodium step by step|Count particles for four atoms
+20|The periodic table|Point to groups 1, 2, 17 and 18|Predict what each group does with electrons
+10|Isotopes|Compare two kinds of iodine|Say what is the same and what is different
+5|Break||
+20|From atom to ion|Act a transfer with paper electrons|Calculate the charge of five ions
+20|Elements and ions of the body|Show two sample reports|Mark each result: low, usual or high
+15|Check and close|Ask self-test questions 1, 2 and 4|Explain K⁺ to a family in two sentences
+#3|Oil, soap, two clear cups, salt, a coin, dropper, magnets, coloured paper heads and tails
+10|Opening case: oil on the skin|Read the case; show oil and water in a cup|Guess what soap will do, and why
+10|Why atoms join|Draw a full and an open shell|Count atoms in four formulas
+20|Ionic bonds|Use magnets for opposite charges|Write six formulas so that the charges cancel
+20|Covalent bonds|Let pairs of students share a rope as electrons|Count the bonds of hydrogen, oxygen, nitrogen and carbon
+5|Break||
+20|Hydrogen bonds and water|Place drops on a coin|Match five properties with five uses in the body
+20|Like dissolves like|Add soap to the oil and water|Sort ten substances: water or fat
+15|Check and close|Ask self-test questions 2, 3 and 5|Teach a partner how soap works in 30 seconds
+#4|Beads in three colours, vinegar, baking soda, balance, two fizzing tablets, two cups, periodic tables, calculators
+10|Opening case: charcoal in the bedroom|Read the case quietly|Say what they would do first
+25|Reading an equation|Balance methane on the board with beads|Balance three equations in pairs
+10|Reactions in and around us|Mix vinegar and baking soda|Match five reactions with five places
+25|The mole|Work the salt and glucose examples|Calculate moles for four masses
+5|Break||
+15|Oxidation and reduction|Act the transfer of an electron|Decide for five examples: lost or gained
+15|What makes a reaction faster|Drop a whole and a crushed tablet into water|Explain which finishes first, and what this means on the ward
+15|Check and close|Ask self-test questions 1, 3 and 4|Write one safety message about charcoal for a village meeting
+#5|Two bleach labels of different strength (empty bottles), salt, balance, beaker, measuring cylinder, red water, five cups, printed calculation cards, calculators
+10|Opening case: the new bottle|Read the case; show both labels|Vote: too strong, too weak or right
+25|The language of solutions|Show a clear, a cloudy and a settled mixture|Decide which must be shaken, and why
+35|Percentage solutions|Work four examples|Solve eight questions, from easy to hard
+5|Break||
+30|Molar concentration|Work saline and glucose step by step|Change four results between mmol/L and mg/dL
+15|Check|Give a quiz of five calculations|Solve alone, then mark in pairs
+--
+10|Case again: how strong was it|Ask for the strength in the clinic|Calculate 3.5 ÷ 10
+30|Dilution|Pour a dilution and a serial dilution|Calculate five dilutions, and predict the colours
+35|Chlorine for the clinic|Work the liquid and the powder formula|Plan 10 litres for three different products
+5|Break||
+15|The label|Show three bad labels|Find what is missing, and write one complete label
+25|Check and close|Start the class activity; then ask self-test questions 3 and 5|Work as a team of four; write one rule for the storeroom
+#6|Two packets of oral rehydration salts, a 1-litre bottle and a glass, six empty fluid bags, dry and soaked raisins, calculators
+10|Opening case: two mothers|Show one packet, a glass and a large bottle|Say what each child received
+25|Counting particles|Work saline and 5% glucose|Calculate the osmolarity of four fluids
+25|Tonicity|Show six fluid bags|Place each bag on the line: weaker, equal or stronger than blood
+5|Break||
+30|Oral rehydration solution|Add the five parts on the board; mix one packet|Explain why each part is there, and teach a partner
+10|Osmosis as treatment|Draw the dialysis membrane|Say what crosses and what stays
+15|Check and close|Ask self-test questions 2, 4 and 5|Write one sentence for each mother in the case
+#7|pH paper, vinegar, soap, baking soda, water, a sponge, printed blood results with invented numbers
+10|Opening case: why does she breathe so deeply|Read the case; show how she breathes|Guess the cause
+20|Acids and bases|Test vinegar, water and soap with paper|Sort twelve liquids into acid, neutral and base
+15|The pH scale|Draw the scale with steps of ten|Calculate three comparisons
+15|Handling acids and bases safely|Ask what to do after a splash|Say the first aid steps in the right order
+5|Break||
+20|Buffers|Use a sponge to show how a buffer works; draw the reaction|Act the three lines of defence
+20|Acidosis and alkalosis|Work Maria's result with three questions|Solve three results in pairs
+15|Check and close|Ask self-test questions 1, 2 and 5|Explain Maria's breathing to her family in two sentences
+#8|Syringes without needles, a balloon in a bottle, a picture of an oxygen gauge, calculators
+10|Opening case: the empty cylinder|Read the case|Name the numbers that were missing
+10|What gas pressure is|Close a syringe with a finger and push|Say what they feel, and why
+25|Boyle's law and breathing|Show the balloon lung; work the syringe example|Breathe slowly and name each step; solve two problems
+20|Partial pressure|Work the example of air|Calculate oxygen at three heights
+5|Break||
+10|Gases dissolve in liquids|Open a bottle of fizzy water|Explain the bubbles
+25|Oxygen: a medicine and a danger|Show a gauge; work the calculation|Calculate the time for three cylinders
+15|Check and close|Ask self-test questions 2, 4 and 5|Write a safety sign for an oxygen room
+#9|Beads or clay, straight and bent straws, an empty bottle of hand rub, food pictures, a medicine packet
+10|Opening case: only snow|Read the case with care|Say who must be found, and why
+10|The element that builds life|Build methane|Count the bonds of each carbon
+30|Functional groups|Draw seven groups; tell the aspirin story|Find the group in ten formulas; explain why all who drank need care
+15|Carbohydrates|Compare starch and cellulose|Sort eight foods: one, two or many units
+5|Break||
+15|Fats|Show straight and bent straws|Predict: solid or liquid
+20|Proteins|Draw a chain of amino acids|Plan a cheap meal with all nine essential amino acids
+15|Check and close|Ask self-test questions 2, 3 and 5|Write one warning about drinks without a label
+#10|Empty product packs with warning signs, coins, a lemonade bottle with coloured water, picture cards of chemicals, gloves
+10|Opening case: the lemonade bottle|Show the bottle|Say what they would do, and what they would not do
+25|Radiation|Draw half-life; walk away from a "source" to show distance|Calculate two half-life problems
+10|Reading a label|Pass round packs|Name three signs, and what they mean
+15|Storing chemicals|Put cards on a drawn shelf, with mistakes|Correct the shelf, and give reasons
+5|Break||
+30|Poisoning|Give three short cases: kerosene, pesticide, mercury|Act the first aid in groups of three
+10|Prevention|Ask about storage at home|Plan one change for this week
+15|Check and close|Ask self-test questions 1, 3 and 5|Write a message for parents in three short sentences

@@ -106,7 +106,7 @@ def walk(bk, shown):
                 if q: it.append(RAW(q[2]))
                 elif L[i].strip(): it[-1] += ' ' + RAW(re.sub(r'^\s*(-|\d+\.) ', '', L[i]))
                 i += 1
-            it = [re.sub(r'^(\**)(\w)', lambda q: q[1]+q[2].upper(), z).rstrip(';') for z in it]; ld = lead()
+            it = [re.sub(r'^(\**)(?!pH\b|ppm\b)(\w)', lambda q: q[1]+q[2].upper(), z).rstrip(';') for z in it]; ld = lead()
             if len(it) < 3 and not ld.endswith(':'): text.extend(([ld] if ld else [])+it); continue
             flush(); ttl = ld[:-1] if 12 < len(ld) < 62 and '.' not in ld and ld.endswith(':') else bt; sub = ld if ttl == bt else ''; pg = [[]]
             for z in it:

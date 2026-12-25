@@ -160,7 +160,13 @@ Used in CHM101.
 | Test tubes, racks and holders | 5 sets | A | |
 | Heat source with stands | 3 | A | |
 | Ventilation or fume hood | 1 | A | Work outside or beside open windows with low-risk chemicals only |
-| Food test reagents | 1 set | A | Iodine for starch |
+| Food test reagents: iodine, Benedict, biuret | 1 set | A | Iodine for starch |
+| Battery tester with lamp, 9 V | 5 | A | Made from a battery, a small lamp and wire |
+| Chlorine test strips | 1 box | B | |
+| Plastic syringes of 20 mL or more, without needles | 10 | A | |
+| Training oxygen cylinder with gauge | 1 | B | Photographs of gauges |
+| Molecule kit | 5 | B | Beads, clay and sticks |
+| Thick gloves, eye protection and aprons | 15 sets | A | |
 | Salts, sugar, weak acids and bases, household bleach | Stock | A | |
 | Labelled chemical cupboard with a lock | 1 | A | |
 | Safety data sheet for every chemical | 1 folder | A | Free from manufacturers |

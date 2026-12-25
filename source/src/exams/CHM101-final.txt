@@ -1,0 +1,40 @@
+A|R|Which list goes from the largest to the smallest unit?|kg, g, mg, microgram|g, kg, mg, microgram|kg, mg, g, microgram|microgram, mg, g, kg|Each step is 1,000 times smaller.
+A|A|A patient receives 0.25 mg of a medicine. How many micrograms is that?|250|25|2,500|0.00025|0.25 × 1,000 = 250.
+A|R|Which order is written safely?|4 mg|4.0 mg|.4 mg|4.00 mg|A zero after the point can be read as 40 or 400.
+A|A|An infusion of 750 mL runs for 6 hours. The rate is:|125 mL/h|150 mL/h|45 mL/h|175 mL/h|750 ÷ 6 = 125.
+A|R|All atoms of the same element have the same number of:|protons|neutrons|electrons in every ion|particles in the nucleus|The number of protons decides the element.
+A|R|Which mineral does the body need for thyroid hormones?|Iodine|Iron|Zinc|Calcium|The thyroid builds iodine into its hormones.
+A|R|Sodium in the blood is present as:|ions with the charge 1+|metal atoms|molecules of Na₂|ions with the charge 1−|The atom has lost one electron.
+B|R|A shared pair of electrons is a:|covalent bond|ionic bond|hydrogen bond|crystal|The two atoms hold the pair together.
+B|R|Which property of water depends on hydrogen bonds?|Its high boiling point|Its lack of colour|Its lack of smell|Its lack of calories|Much heat is needed to pull the molecules apart.
+B|A|What is the formula of the salt from Al³⁺ and Cl⁻?|AlCl₃|AlCl|Al₃Cl|Al₂Cl₃|One 3+ needs three 1−.
+B|R|Vitamin D dissolves well in:|fat|water|saline|urine|It is mostly non-polar and can be stored in the body.
+B|A|How many moles are in 45 g of water (18 g/mol)?|2.5|0.4|27|810|45 ÷ 18 = 2.5.
+B|R|Carbon monoxide is dangerous because it:|takes the place of oxygen on haemoglobin|burns the skin of the face|dissolves the wall of the stomach|makes the blood too sweet|Then the blood carries too little oxygen.
+B|R|Enzymes speed up reactions in the body, so they are:|catalysts|reactants|electrolytes|products|They help the reaction and are not used up.
+C|R|One percent of a solid in a liquid means:|1 g in 100 mL|1 g in 10 mL|1 mg in 100 mL|1 g in 1 litre|This is the same as 10 g in 1 litre.
+C|A|How many milligrams of lidocaine are in 5 mL of a 1% solution?|50 mg|5 mg|10 mg|500 mg|1% is 10 mg in 1 mL, and 10 × 5 = 50.
+C|A|Powder has 65% active chlorine. For 1 litre of 0.5% solution you need about:|7.7 g|0.8 g|15.4 g|65 g|0.5 ÷ 65 × 1,000 = 7.7.
+C|R|When you prepare chlorine solution, you first pour in:|the water|the chlorine|the soap|the acid|This prevents splashing of the strong chlorine.
+C|N|A new brand of bleach is weaker than the old one, but the cleaner uses the old recipe. The solution will be:|too weak, so germs can survive|too strong, so it burns the skin|correct, because the volume is the same|safe to drink, because it is weak|The same volume now brings less chlorine.
+C|A|A stock is diluted 1 in 10 and then 1 in 100. The total dilution is:|1 in 1,000|1 in 110|1 in 100|1 in 10,000|10 × 100 = 1,000.
+C|R|What does "saturated" mean for a salt solution?|No more salt will dissolve|All the salt has sunk|The salt has become a gas|The water has no salt|At this temperature the largest amount is dissolved.
+C|R|Which fluid has nearly the same osmolarity as blood?|0.9% sodium chloride|3% sodium chloride|Sterile water|0.45% sodium chloride|It has about 308 mOsm/L.
+C|R|Sterile water is never given alone into a vein, because the red cells would:|burst|shrink|divide|stick to glass|Water would enter the cells by osmosis.
+C|R|In oral rehydration solution, sodium enters the body together with:|glucose|protein|fat|chlorine gas|One carrier takes in both, and water follows.
+D|R|A liquid with pH 3 is:|acidic|neutral|basic|always poisonous|Values below 7 are acidic.
+D|R|Which gas is made when acid reacts with baking soda?|Carbon dioxide|Oxygen|Chlorine|Hydrogen|HCl + NaHCO₃ → NaCl + H₂O + CO₂.
+D|A|How many times more H⁺ has a liquid of pH 5 than one of pH 8?|1,000|3|30|100|Three steps of ten: 10 × 10 × 10.
+D|R|Which organs correct the pH slowly, over hours to days?|The kidneys|The lungs|The bones|The muscles|They remove H⁺ and keep bicarbonate.
+D|N|A patient has pH 7.25, CO₂ 70 mmHg and HCO₃⁻ 28 mmol/L. What is the main problem?|He breathes out too little CO₂|He breathes out too much CO₂|He has lost bicarbonate in the stool|He has lost acid by vomiting|The high CO₂ explains the low pH: respiratory acidosis.
+E|R|During breathing in, the volume of the chest:|becomes larger|becomes smaller|stays the same|falls to zero|The diaphragm moves down, and the pressure falls.
+E|A|A gas has 4 L at 100 kPa. It is pressed to 1 L. The new pressure is:|400 kPa|25 kPa|104 kPa|40 kPa|100 × 4 ÷ 1 = 400.
+E|R|At a height of 3,000 m the percentage of oxygen in the air is:|about 21%|about 15%|about 10%|about 30%|The share stays the same. Only the total pressure is lower.
+E|R|Why is smoking forbidden near oxygen?|Oxygen makes fires fierce|Smoke turns oxygen into water|Oxygen becomes heavier|Smoke closes the valve|One spark can set clothes or hair on fire.
+F|R|The group –OH in a molecule makes it an:|alcohol|amine|ester|aldehyde|Ethanol and glycerol have this group.
+F|R|Starch is built from units of:|glucose|amino acids|fatty acids|glycerol|Digestion splits it into sugar again.
+F|R|A blue-black colour with iodine shows:|starch|protein|fat|table sugar|Iodine enters the coiled chain of starch.
+F|R|Heat makes the white of an egg solid because the proteins:|lose their shape|turn into fat|become sugar|lose all their atoms|This is denaturation.
+F|A|A radioactive sample has 160 units and a half-life of 6 hours. After 12 hours there are:|40 units|80 units|20 units|13 units|Two half-lives: 160 → 80 → 40.
+F|R|Which action is wrong after a child has swallowed kerosene?|Making the child vomit|Taking off the wet clothes|Bringing the bottle to the clinic|Watching the breathing|Kerosene can enter the lungs when the child vomits.
+F|R|Bleach must be stored away from:|acids|plastic buckets|clean towels|cold water|Together they can make poisonous gas.

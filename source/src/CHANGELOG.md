@@ -11,7 +11,7 @@ The first public release of the Open Curriculum Library.
 
 **Complete courses**
 
-- NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I and BIO101 General Biology for Health Sciences. Each has a course outline, lecture notes, slides, lesson plans, assignments and a laboratory or skills manual.
+- NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I, BIO101 General Biology for Health Sciences and CHM101 Chemistry for Health Sciences. Each has a course outline, lecture notes, slides, lesson plans, assignments and a laboratory or skills manual.
 - The other 41 nursing courses have a course outline.
 
 **Slides**

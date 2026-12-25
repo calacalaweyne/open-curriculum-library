@@ -1,0 +1,47 @@
+{
+ "mins": [
+  120
+ ],
+ "sess": "Laboratory session",
+ "labname": "laboratory manual",
+ "labmin": 120,
+ "lesson": "One plan for each chapter. Each covers a two-hour class (120 minutes) and points to the two-hour session in the laboratory manual. Chapter 5 is the most important for safe practice. It has two classes and two laboratory sessions. If the class has only 90 minutes, keep the case, one activity in each half and the closing check, and give the rest as reading.",
+ "labhead": [
+  "This manual contains the laboratory sessions of the course, one for each chapter. Each session lasts two hours. Chapter 5 has two sessions, so there are 11 in all. It is also your laboratory notebook: write every result here on the same day.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in clean, closed shoes, with long hair tied back. Wear a laboratory coat and eye protection when you use chemicals.",
+  "2. No food, drink, chewing or phones on the bench. **Nothing in the laboratory may be tasted**, also when it is food.",
+  "3. Tell the instructor in private about pregnancy, asthma, allergy, damaged skin or fasting. You will be given a safe alternative.",
+  "4. Learn where the water, eye wash, exit, fire blanket and first aid box are before you begin.",
+  "5. **Read the label twice:** when you take the bottle and before you pour.",
+  "6. Add acid to water, never water to acid. **Never mix chlorine with acid, ammonia or another cleaner.**",
+  "7. Rinse a chemical splash at once with much clean water, for at least 20 minutes, and call for help. Do not try to neutralise it on the skin.",
+  "8. Never close a container in which gas is made. Keep alcohol and acetone far from flames.",
+  "9. Label every solution before you make it. A bottle without a label is treated as unknown waste.",
+  "10. Do not touch broken glass with your fingers. Report every injury, spill or broken item at once.",
+  "11. Do not put a chemical back into its bottle. Follow the waste plan, clean the bench and wash your hands.",
+  "",
+  "Solutions made in this laboratory are **for practice only**. They are not sterile and are never given to a person.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and preparation | At least 90% of sessions; pre-reading done | Required |",
+  "| Laboratory notebook | Ten reports, marked 0, 1 or 2 | 20, converted to 5% of the course |",
+  "| Calculation test | 20 questions; the pass mark is 90%, that is 18 of 20 | 20, converted to 5% of the course |",
+  "| Practical examination | Eight stations in the last laboratory week | 40, converted to 10% of the course |",
+  ""
+ ],
+ "mins_by": {
+  "5": [
+   120,
+   120
+  ]
+ },
+ "labmin_by": {
+  "5": 240
+ }
+}

@@ -33,11 +33,11 @@ The course has 10 chapters. The schedule fits a 15-week semester, with a midterm
 
 | Week | Chapter | Topic | Content |
 |---|---|---|---|
-| 1–2 | 1 | Matter and measurement | SI units; prefixes; conversion; significant figures; errors that can harm patients |
-| 3 | 2 | Atoms and the periodic table | Protons, neutrons and electrons; isotopes; elements important to the body |
-| 4 | 3 | Bonds | Ionic, covalent and hydrogen bonds; polarity; why water dissolves salts |
-| 5 | 4 | Chemical reactions | Equations; balancing; the mole; oxidation and reduction |
-| 6 | 5 | Solutions and dilution | Solute and solvent; percentage and molar concentration; solubility; C1V1 = C2V2; making 0.5% and 0.05% chlorine solutions from different strengths of bleach |
+| 1 | 1 | Matter and measurement | SI units; prefixes; conversion; significant figures; errors that can harm patients |
+| 2 | 2 | Atoms and the periodic table | Protons, neutrons and electrons; isotopes; elements important to the body |
+| 3 | 3 | Bonds | Ionic, covalent and hydrogen bonds; polarity; why water dissolves salts |
+| 4 | 4 | Chemical reactions | Equations; balancing; the mole; oxidation and reduction |
+| 5–6 | 5 | Solutions and dilution | Solute and solvent; percentage and molar concentration; solubility; C1V1 = C2V2; making 0.5% and 0.05% chlorine solutions from different strengths of bleach |
 | 7 | 6 | Osmosis and tonicity | Isotonic, hypotonic and hypertonic fluids; oral rehydration solution |
 | 8 | – | Midterm | Review and midterm examination; feedback on progress |
 | 9 | 7 | Acids, bases and buffers | pH; strong and weak acids; safe handling; stomach acid; bicarbonate system; acidosis and alkalosis in outline |

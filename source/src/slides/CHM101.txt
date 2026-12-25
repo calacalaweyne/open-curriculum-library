@@ -1,0 +1,354 @@
+#1
+= A small point can harm a patient
+- .5 mg was read as 5 mg
+- That is ten times too much
+- A second person stopped the error
+N: Write .5 on the board from a distance. Ask who sees the point.
+= Everything with mass is matter
+- Element :: One kind of atom, such as iron
+- Compound :: Joined in a fixed ratio, such as water
+- Mixture :: Together but not joined, such as blood
+N: Ask for one more example of each from the ward.
+= Each step on the staircase is 1,000 @chem01-units
+- To a smaller unit: multiply
+- To a larger unit: divide
+- Check by going back
+N: Let students point up or down before they calculate.
+= Ask three questions about every answer
+- Is the unit right?
+- Is the size sensible?
+- Does it go back to the start?
+N: Give one silly answer, such as an adult of 7 kg.
+= A zero before the point, never after it
+- 0.5 mg and not .5 mg
+- 5 mg and not 5.0 mg
+- Write micrograms in full
+N: Ask students to correct one handwritten order.
+= Precise is not always accurate
+- Accurate :: Close to the true value
+- Precise :: The same result again and again
+N: Use the scale that always shows 2 kg too much.
+#2
+= K⁺ is potassium, and the heart depends on it
+- K comes from the Latin name kalium
+- The plus means one electron is missing
+- 2.6 mmol/L is dangerously low
+N: Ask what the family may think when they read K.
+= An atom is a heavy centre with light electrons @chem02-atom
+- Protons are positive
+- Neutrons have no charge
+- Electrons are negative and very light
+N: Count each particle in the drawing together.
+= Protons decide which element it is
+- Atomic number :: Number of protons
+- Mass number :: Protons and neutrons
+- Neutral atom :: Electrons equal protons
+N: Work the sodium example: 11, 12 and 11.
+= One column, one behaviour
+- Group 1 loses one electron
+- Group 2 loses two electrons
+- Group 17 gains one electron
+N: Link lithium with sodium in the kidney.
+= Isotopes differ only in neutrons
+- Same chemistry, another mass
+- The thyroid takes up both kinds of iodine
+- Not every isotope is radioactive
+N: Ask why this helps in thyroid treatment.
+= An ion has lost or gained electrons
+- Lost electrons: positive
+- Gained electrons: negative
+- The protons never change
+N: Let one student give a paper electron to another.
+= Four elements make about 96% of the body @chem02-body
+- Oxygen, carbon, hydrogen, nitrogen
+- Ions are few in mass but keep us alive
+N: Ask which ion is mostly inside the cells.
+#3
+= Water cannot wash oil away
+- Water removes salt, sugar and sweat
+- Oil stays on the skin
+- Soap removes it in seconds
+N: Show a drop of oil on a wet plate, then add soap.
+= Atoms join to fill the outer shell @chem03-bonds
+- Give and take: ionic bond
+- Share: covalent bond
+- Attract weakly: hydrogen bond
+N: Ask students to show each bond with their hands.
+= In salts the charges must cancel
+- Na⁺ with Cl⁻ :: NaCl
+- Ca²⁺ with Cl⁻ :: CaCl₂
+- Na⁺ with CO₃²⁻ :: Na₂CO₃
+N: Let students find the third formula alone.
+= Water has two different sides @chem03-water
+- Oxygen is slightly negative
+- Hydrogen is slightly positive
+- Each molecule holds the next one
+N: Ask what would happen to our blood without these bonds.
+= Hydrogen bonds keep us alive
+- Sweat cools the skin
+- The body temperature changes slowly
+- DNA and proteins keep their shape
+N: Link heat and acid with the loss of shape.
+= Like dissolves like
+- Vitamins B and C :: In water, leave with urine
+- Vitamins A, D, E, K :: In fat, can build up
+N: Ask which group is easier to overdose.
+= Soap has one end for water and one for fat
+- Tails enter the grease
+- Heads stay in the water
+- Rubbing and time do the work
+N: Connect this with 40 to 60 seconds of handwashing.
+#4
+= The same charcoal made a poison
+- Open air gives carbon dioxide
+- A closed room gives carbon monoxide
+- No colour, no smell, no warning
+N: Ask who has slept in a room with charcoal. Be respectful.
+= No atom is lost and none is made @chem04-balance
+- Change only the large numbers
+- Never change the small numbers
+- Leave oxygen until the end
+N: Count each atom aloud with the class.
+= Carbon monoxide takes the place of oxygen
+- It holds haemoglobin over 200 times more strongly
+- The oximeter may look normal
+- Fresh air first, then oxygen
+N: Let students say the order of actions aloud.
+= The mole lets us count by weighing
+- Molar mass :: Mass of one mole, in grams
+- Moles :: Grams divided by molar mass
+- 9 g of salt :: 0.154 mol, or 154 mmol
+N: Compare it with a dozen eggs.
+= Loss is oxidation, gain is reduction
+- LEO: lose electrons, oxidation
+- GER: gain electrons, reduction
+- The two always happen together
+N: Use chlorine and rust as examples.
+= Four things make a reaction faster
+- Heat :: Fever needs more oxygen
+- Concentration :: More particles meet
+- Surface :: A crushed tablet acts sooner
+- Catalyst :: Enzymes in every cell
+N: Warn about slow-release tablets.
+#5
+= The recipe was right for another bottle
+- The old bleach was 5%
+- The new bleach is 3.5%
+- One part and nine parts gave only 0.35%
+N: Ask how anybody could have noticed. The answer is the label.
+= One percent is one gram in 100 mL
+- 1% :: 10 g in 1 litre
+- 1% :: 10 mg in 1 mL
+- 0.9% salt :: 9 g in 1 litre
+N: Let students say these three lines until they are easy.
+= Read the unit of blood glucose
+- mmol/L :: 5 is normal
+- mg/dL :: 90 is normal
+- Multiply mmol/L by 18
+N: Ask what "5" would mean in the other unit.
+= The amount stays, only the volume grows @chem05-dilution
+- C₁ × V₁ = C₂ × V₂
+- Use the same units on both sides
+- The stock volume must be the smaller one
+N: Pour red water into clear water while you speak.
+= Each step makes it ten times weaker @chem05-serial
+- 1 mL into 9 mL of water
+- A clean pipette for every step
+- One wrong tube spoils all the next
+N: Ask for the strength of tube 3 if the stock is 5%.
+= Chlorine must have the right strength
+- 0.5% :: Spills and outbreak areas, after cleaning
+- 0.05% :: Hands only when nothing else is there
+- New every day
+N: Use the clinic's own guideline for contact time.
+= Water first, then chlorine
+- Gloves, eye protection, fresh air
+- Never with acid, ammonia or urine
+- Close, label, keep from children
+N: Ask a student to repeat the three rules.
+= No label, no use
+- Name, strength and unit
+- Date, time and person
+- Warning and time to throw away
+N: Show a bottle without a label and ask what to do with it.
+#6
+= Both mothers wanted to help
+- One packet in a glass was too strong
+- One packet in three litres was too weak
+- Nobody had shown them how to mix
+N: Speak about them with respect. The system failed, not the mothers.
+= Water follows the number of particles
+- Glucose :: 1 particle
+- NaCl :: 2 particles
+- CaCl₂ :: 3 particles
+N: Size does not matter. Only the number matters.
+= Compare each fluid with blood @chem06-bars
+- Near the line: isotonic
+- Below the line: hypotonic
+- Above the line: hypertonic
+N: Ask students to place 0.45% saline before you show the bar.
+= 5% glucose leaves water behind
+- Isotonic in the bag
+- The cells use the glucose
+- Free water remains and enters the cells
+N: This is the most important trap of the chapter.
+= Five parts add up to 245 @chem06-ors
+- Glucose and sodium are equal, 75 and 75
+- Potassium and citrate repair the losses
+- The total is a little lower than blood
+N: Let students add the numbers themselves.
+= One packet, the right volume, every time
+- Read the volume on the packet
+- Use the whole packet
+- Throw away after 24 hours
+N: Ask a student to teach the class as if they were parents.
+#7
+= Her lungs are healthy, and she breathes for her blood
+- No insulin for two days
+- Deep, fast breathing and fruity breath
+- pH 7.12 is an emergency
+N: Let students guess first. Come back to Maria after buffers.
+= Acids give H⁺, bases take it
+- Acids :: Stomach juice, vinegar, lemon
+- Bases :: Baking soda, ammonia, drain cleaner
+- Together :: Salt and water
+N: Ask which of these are in their kitchen.
+= One step on the pH scale is ten times @chem07-ph
+- A lower number means more acid
+- pH 7 is neutral
+- Blood stays between 7.35 and 7.45
+N: Ask how many times more acid pH 5 has than pH 7.
+= Rinse first, ask later
+- Much running water, at once
+- At least 20 minutes
+- Never neutralise on the skin
+N: Bases go deep and may hurt less at first.
+= Three lines defend the pH @chem07-buffer
+- Buffers in seconds
+- Lungs in minutes
+- Kidneys in hours to days
+N: Point to each arrow. Ask what happens when acid is added.
+= CO₂ acts as an acid, bicarbonate as a base
+- High CO₂ :: pH falls
+- Low bicarbonate :: pH falls
+- Low CO₂ :: pH rises
+- High bicarbonate :: pH rises
+N: Practise with thumbs up and thumbs down.
+= Ask three questions about a blood result
+- Is the pH low, usual or high?
+- Does the CO₂ explain it?
+- Does the bicarbonate explain it?
+N: Solve Maria's result together: 7.12, 20 and 6.
+#8
+= Nobody read the gauge
+- The road took 180 minutes
+- The gas lasted 70 minutes
+- Weight and sound tell nothing
+N: Ask which two numbers they needed: pressure and cylinder size.
+= Pressure is particles that hit the wall
+- More particles, more pressure
+- Less space, more pressure
+- More heat, more pressure
+N: 1 atm is 760 mmHg or 101.3 kPa. Write it on the board.
+= Make space, and air flows in @chem08-boyle
+- Diaphragm down: more volume, less pressure
+- Diaphragm up: less volume, more pressure
+- P₁ × V₁ = P₂ × V₂
+N: Put a hand on the belly and breathe slowly together.
+= Each gas gives its part of the pressure @chem08-partial
+- Oxygen is 21% of the air
+- 0.21 × 760 = 160 mmHg
+- Oxygen moves from high to low pressure
+N: Follow oxygen from the air to the cell with a finger.
+= On a mountain the percentage stays, the pressure falls
+- Sea level :: 160 mmHg of oxygen
+- 3,000 metres :: About 110 mmHg of oxygen
+N: Ask what happens to breathing and to saturation.
+= Oxygen makes other things burn
+- No smoking, no flames, no sparks
+- No oil, grease or greasy cream
+- Chain the cylinder and read the label
+N: Ask for one reason for each rule.
+= Two steps tell you how long it lasts
+- Litres :: Water volume × pressure in bar
+- Minutes :: Litres ÷ flow
+- Reserve :: Take away one third
+N: Work the ambulance case: 10 × 35 ÷ 5 = 70 minutes.
+#9
+= One carbon less can make a person blind
+- Methanol looks and smells like a drink
+- The liver turns it into formic acid
+- The danger comes hours later
+N: Speak without judgement. Ask who else should be called to the hospital.
+= Carbon has four hands
+- Chains, branches and rings
+- Single or double bonds
+- Food, hair, plastic and medicines
+N: Let four students link arms to show a chain.
+= The group decides the behaviour @chem09-groups
+- The chain is the body
+- The functional group is the hand that works
+N: Cover the names and let students read the groups.
+= Old aspirin smells of vinegar
+- Water splits the ester
+- Acetic acid is formed
+- Keep tablets dry, cool and in their packet
+N: Ask where medicines are kept at home. A bathroom is a poor place.
+= Digestion splits carbohydrates into simple sugars
+- Starch :: Many glucose units; our enzymes fit
+- Cellulose :: Also glucose, but our enzymes do not fit
+- Lactose :: Needs the enzyme lactase
+N: The splitting with water is called hydrolysis. Fats and proteins are split in the same way.
+= Straight chains are solid, bent chains are liquid
+- Saturated :: Butter and animal fat
+- Unsaturated :: Olive and fish oil
+- Trans :: Best avoided
+N: Use a bundle of straight and of bent straws.
+= Beans and grain complete each other
+- Nine amino acids must come from food
+- Eggs, milk, fish and meat have all nine
+- Beans with rice, maize or bread do too
+N: Ask for a local dish that joins both.
+#10
+= The bottle said lemonade
+- Kerosene was in a bottle for drinks
+- The cough means it may be in the lungs
+- Vomiting would make it worse
+N: Ask what each student has in a drink bottle at home.
+= Half is gone after every half-life @chem10-halflife
+- Technetium-99m :: 6 hours
+- Iodine-131 :: 8 days
+- After four half-lives about 6% is left
+N: Count the steps aloud: 50, 25, 12.5, 6.25.
+= Time, distance and shielding protect you
+- Stay for a short time
+- Twice the distance, one quarter of the dose
+- Stand behind the lead screen
+N: Show the distances with steps in the classroom.
+= Every bottle speaks in pictures
+- Flame :: Catches fire
+- Skull :: Can kill
+- Drops on a hand :: Burns
+- Danger :: Stronger than warning
+N: Pass round empty packs. Let students read them.
+= Some chemicals must never be neighbours @chem10-storage
+- Chlorine far from acid and ammonia
+- Alcohol far from heat and oxygen
+- Everything far from food and medicines
+N: Ask what stands together in their own store.
+= First protect yourself, then help
+- Gloves and fresh air
+- Airway, breathing, circulation
+- Wash the skin, bring the label
+- Never make the person vomit
+N: Let the class repeat the last line.
+= Pesticide poisoning makes a person wet and weak
+- Saliva, tears, sweat, loose stool
+- Small pupils, twitching, weak breathing
+- Take off the clothes, wash, go now
+N: Remind them that some people take poison on purpose. They need care without blame.
+= Mercury: no broom, no vacuum cleaner
+- People out, window open
+- Card and tape, closed container
+- Choose devices without mercury
+N: Practise the order with beads in the laboratory.

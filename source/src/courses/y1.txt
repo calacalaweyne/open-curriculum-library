@@ -93,6 +93,7 @@ W: Organic chemistry and molecules in food|Alcohols, aldehydes, ketones, acids, 
 W: Chemistry and safety|Radioactivity in medical imaging; storage of chemicals; poisoning by kerosene, pesticides and mercury
 P: Weighing and measuring; preparing solutions; serial dilution; pH testing; properties of water; food tests; preparing cleaning-strength chlorine under supervision; reading safety labels
 A: Calculation test with 90% pass mark; laboratory notebook; practical examination
+L: 5
 R: OpenStax, Chemistry 2e, free at openstax.org
 R: Timberlake KC. Chemistry: An Introduction to General, Organic, and Biological Chemistry. Pearson
 

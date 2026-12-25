@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":50,"A":35,"N":15},"seed":173,
+"top":[["A","Measurement, atoms and ions","1–2",7,4,0],["B","Bonds and reactions","3–4",7,6,0],["C","Solutions, dilution and tonicity","5–6",10,10,0],["D","Acids, bases and buffers","7",5,8,0],["E","Gases","8",4,4,0],["F","Organic chemistry and chemical safety","9–10",7,8,0],["G","Integration","All",0,0,20]],
+"wr":{"41":["A",{"R":4}],"42":["B",{"R":3,"A":3}],"43":["C",{"A":6}],"44":["C",{"A":4}],"45":["D",{"R":4}],"46":["D",{"R":1,"A":3}],"47":["E",{"A":4}],"48":["F",{"R":4}],"49":["F",{"R":4}]},"cases":{"50":{"R":2,"A":5,"N":13}},
+"note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks."}

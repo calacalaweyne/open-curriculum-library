@@ -10,10 +10,10 @@ def blocks(p): return {int(m[1]): (m[2], m[3].strip('\n')) for m in re.finditer(
 def part(t, h):  # text under a heading, to the next heading of the same or higher level
     m = re.search(r'^(#+) ' + h + r'.*$', t, flags=re.M); lv = len(m[1]); e = re.search(r'^#{1,%d} ' % lv, t[m.end():], flags=re.M)
     return t[m.end(): m.end()+e.start()] if e else t[m.end():]
-TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101') else 9, f.parent.name))}
+TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101') else 9, f.parent.name))}
 CHX, D = {}, []
 for code in TEACH:
-    CF = TEACH[code]; ND = S/'notes'/code; NCH = len([f for f in ND.glob('*.md') if f.stem.isdigit()]); CH = {n: (ND/f'{n:02d}.md').read_text() for n in range(1, NCH+1)}; assert NCH == len(by[code]['W']), (code, 'chapters written', NCH, 'in the outline', len(by[code]['W']))
+    CF = TEACH[code]; ND = S/'notes'/code; NCH = len([f for f in ND.glob('*.md') if f.stem.isdigit()]); MINS = lambda n: CF.get('mins_by', {}).get(str(n), CF['mins']); LMIN = lambda n: CF.get('labmin_by', {}).get(str(n), CF['labmin']); CH = {n: (ND/f'{n:02d}.md').read_text() for n in range(1, NCH+1)}; assert NCH == len(by[code]['W']), (code, 'chapters written', NCH, 'in the outline', len(by[code]['W']))
     DM = {}; haslab = (S/f'materials/{code}/lab.txt').exists(); PL = {}
     name = {n: re.match(r'# Chapter \d+\. (.+)', t)[1] for n, t in CH.items()}
     CHX.update({(code, n): t for n, t in CH.items()}); MD = REPO/'courses'/code
@@ -24,11 +24,11 @@ for code in TEACH:
         rows, *dem = rows.split('\n++\n')                                    # after ++ comes the demonstration class, taught at the start of the practical session
         if dem: DM[n] = [x.split('|') for x in dem[0].split('\n')]
         cls = PL[n] = [[x.split('|') for x in g.split('\n')] for g in rows.split('\n--\n')]
-        assert [sum(int(x[0]) for x in g) for g in cls] == CF['mins'], (code, n, [sum(int(x[0]) for x in g) for g in cls])
+        assert [sum(int(x[0]) for x in g) for g in cls] == MINS(n), (code, n, [sum(int(x[0]) for x in g) for g in cls])
         out = re.findall(r'^\d+\. (.+)$', part(CH[n], 'Outcomes'), flags=re.M)
         L += [f'## Chapter {n}. {name[n]}', '', '**Outcomes:**', ''] + [f'- {o}' for o in out] + ['', f'**Bring:** slides for chapter {n}, printed chapter, board and markers. {mat}.', '', '**Students prepare:** read the opening case and the first two sections.', '']
         for ci, g in enumerate(cls, 1):
-            L += ([f'### Class {ci} ({CF["mins"][ci-1]} minutes)', ''] if len(cls) > 1 else []) + ['| Minutes | Part | Lecturer | Students |', '|---|---|---|---|']; c = 0
+            L += ([f'### Class {ci} ({MINS(n)[ci-1]} minutes)', ''] if len(cls) > 1 else []) + ['| Minutes | Part | Lecturer | Students |', '|---|---|---|---|']; c = 0
             for m, a, le, st, *_ in g: L.append(f'| {c}–{c+int(m)} | {a} | {le} | {st} |'); c += int(m)
             L.append('')
         if n in DM: L += [f'### Demonstration class ({sum(int(r[0]) for r in DM[n])} minutes, at the start of the {CF["sess"].lower()})', '', '| Minutes | Part | Lecturer | Students |', '|---|---|---|---|'] + [f'| 0–{r[0]} | {r[1]} | {r[2]} | {r[3]} |' for r in DM[n]] + ['']
@@ -44,7 +44,7 @@ for code in TEACH:
             e = re.search(r'^#{2,%d} ' % len(m[1]), t[m.end():], flags=re.M); body = t[m.end(): m.end()+e.start()] if e else t[m.end():]
             k = re.search(r'Skill \d+\.\d', m[2])[0]; used.add(k); nm = re.sub(r'^\d+\. |\s*\(Skill.*?\)|Skill \d+\.\d: ?', '', m[2]).strip()
             M += [f'### {k}: {nm}', re.sub(r'^###+ ', '#### ', body, flags=re.M).strip(), '']
-        if CF['labmin']: assert sum(int(x) for x in re.findall(r'\| (\d+) min \|', part(t, '(?:Skills laboratory|Laboratory)'))) == CF['labmin'], (code, n, 'lab minutes')
+        if LMIN(n): assert sum(int(x) for x in re.findall(r'\| (\d+) min \|', part(t, '(?:Skills laboratory|Laboratory)'))) == LMIN(n), (code, n, 'lab minutes')
         lab = re.sub(r'^###+ ', '#### ', part(t, '(?:Skills laboratory|Laboratory)'), flags=re.M).strip()
         lab = re.sub(r'^#### Skill \d+\.\d.*?(?=^#### |\Z)', '', lab, flags=re.M | re.S).strip()   # skills are printed above
         M += ['### Work plan', '', lab, '', f'### Report {n}', '', q, '', '| | |', '|---|---|', '| Date and partner | |', '| What I practised, and how many times | |', '| My answer | |', '| One thing I do safely | |', '| One thing I must practise | |', '| Mark (0, 1 or 2) and instructor | |', '']
@@ -64,7 +64,7 @@ for code in TEACH:
         t = CH[n]; qa = part(t, 'Self-test'); qs = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[0], flags=re.M); an = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[1], flags=re.M)
         cl = lambda s: re.sub(r'\*+', '', s)
         D.append(dict(code=code, course=by[code]['name'], sess=CF.get('sess', ''), n=n, nch=NCH, nxt=name.get(n+1, ''), title=name[n], outcomes=[cl(o).rstrip(';.') for o in re.findall(r'^\d+\. (.+)$', part(t, 'Outcomes'), flags=re.M)], slides=deck.build(t, [dict(s, items=[[cl(q) for q in i] for i in s['items']]) for s in sl], FIG, code, n), alts={k: FIG[k][2] for k in re.findall(r'\{\{fig:([\w-]+)', t)}, quiz=[[cl(q), cl(a)] for q, a in zip(qs, an)], lab=blocks(S/f'materials/{code}/lab.txt')[n][0].split('|')[0] if haslab and n in blocks(S/f'materials/{code}/lab.txt') else ''))
-        deck.clock(D[-1], PL[n], CF['mins'], t, DM.get(n))
+        deck.clock(D[-1], PL[n], MINS(n), t, DM.get(n))
         W += deck.page(D[-1]) + ['']
 
     for id, ti, tx, fn in [('slides', 'Slides', '\n'.join(W), '3-slides/slides-as-text'), ('lessons', 'Lesson plans', lessons, '4-lesson-plans'), ('assignments', 'Assignments', assign, '5-assignments')] + ([('lab', CF['labname'].capitalize(), labm, '6-'+CF['labname'].replace(' ', '-'))] if haslab else []):

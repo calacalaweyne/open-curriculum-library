@@ -20,7 +20,7 @@ This folder is a complete website. When it is on GitHub Pages, open the site add
 | Agriculture and Environment | Crop Science, Animal Production and Health, Environmental Science |
 | Law and Social Sciences | Law, Public Administration, Social Work |
 
-19 programs have a study plan with 383 different courses. Complete courses: BIO101, ANA101, NUR101. See [STATUS.md](STATUS.md) for every course.
+19 programs have a study plan with 383 different courses. Complete courses: BIO101, CHM101, ANA101, NUR101. See [STATUS.md](STATUS.md) for every course.
 
 | Folder | Contents |
 |---|---|

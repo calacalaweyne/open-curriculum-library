@@ -29,6 +29,7 @@ for f in sorted((S/'courses').glob('*.txt'), key=lambda f: (f.stem not in ('y1',
         for l in lines[1:]:
             k, v = l[0], l[3:].strip()
             if k in 'OWR': c[k].append(v)
+            elif k == 'L': c[k] = [int(x) for x in v.split(',')]          # chapters that need two weeks
             else: c[k] = v
         c['cr'] = sum(c['tlc']); (C if f.stem in ('y1', 'y2', 'y34') else EX).append(c)
 C.sort(key=lambda c: c['sem'])
@@ -96,7 +97,9 @@ def schedule(c):
     def place(chs, weeks):
         g = [[x] for x in chs]
         while len(g) > len(weeks): i = min(range(len(g)-1), key=lambda i: (g[i][0] not in PAIR.get(c['code'], ()), len(g[i])+len(g[i+1]), size[g[i][0]-1]+size[g[i+1][0]-1])); g[i:i+2] = [g[i]+g[i+1]]
-        need = [1]*len(g); out = []; k = 0                 # spare weeks go to the longest chapters
+        need = [1]*len(g); out = []; k = 0                 # spare weeks go to the chapters in the L line, then to the longest ones
+        for i, x in enumerate(g):
+            if len(x) == 1 and x[0] in c.get('L', []) and sum(need) < len(weeks): need[i] += 1
         while sum(need) < len(weeks): i = max(range(len(g)), key=lambda i: size[g[i][0]-1]/need[i] if len(g[i]) == 1 else 0); need[i] += 1
         for x, d in zip(g, need): out.append((weeks[k:k+d], x)); k += d
         assert k == len(weeks); return out

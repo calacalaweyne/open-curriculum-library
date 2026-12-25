@@ -14,7 +14,7 @@ COL = {'All course outlines': '1D5FAE', 'Nursing curriculum': '1D5FAE', 'Lecture
 GROUP = ('Nursing curriculum', 'Student handbook', 'Lecturer handbook', 'Clinical handbook')      # books with several parts
 BREAK = {'All course outlines': '.', **{g: '.' for g in GROUP}, 'Dose workbook': '^(Six|Answers)', 'NUR101 Lecture notes': '.', 'NUR101 Lesson plans': '.', 'NUR101 Question bank with answers': '^Chapter', 'NUR101 Skills laboratory manual': '^(Laboratory rules|Session)',
          'NUR101 Assignments': '^(Assignment|Patient)', 'Assessment map': '^(2|3)\\.', 'Forms': '^Form', 'Clinical logbook': '^Part [234]', 'Dose calculation workbook': '^(Six|Answers)'}
-for _c, _n in (('ANA101', 'laboratory manual'), ('BIO101', 'laboratory manual')):
+for _c, _n in (('ANA101', 'laboratory manual'), ('BIO101', 'laboratory manual'), ('CHM101', 'laboratory manual')):
     for _k, _v in {'Lecture notes': '1F6F8B', _n.capitalize(): '0F766E', 'Lesson plans': '6A35C9', 'Assignments': 'B3175A', 'Question bank with answers': '0B2A4D'}.items(): COL[f'{_c} {_k}'] = _v
     BREAK.update({f'{_c} Lecture notes': '.', f'{_c} Lesson plans': '.', f'{_c} Question bank with answers': '^Chapter', f'{_c} {_n.capitalize()}': '^(Laboratory rules|Session)', f'{_c} Assignments': '^Assignment'})
 KIND = {'Course outline': '1D5FAE', 'Lecture notes': '1F6F8B', 'Lesson plans': '6A35C9', 'Assignments': 'B3175A', 'Question bank with answers': '0B2A4D', 'program': '1D5FAE'}

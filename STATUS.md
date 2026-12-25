@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-3 courses are complete, 41 have an outline, and 339 are still to be written.
+4 courses are complete, 40 have an outline, and 339 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -15,7 +15,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready |
 | 1 | LAN101 | Professional Communication in the Local Language | 2 (2-0-0) | Outline ready |
 | 1 | BIO101 | General Biology for Health Sciences | 3 (2-1-0) | Complete |
-| 1 | CHM101 | Chemistry for Health Sciences | 3 (2-1-0) | Outline ready |
+| 1 | CHM101 | Chemistry for Health Sciences | 3 (2-1-0) | Complete |
 | 1 | ANA101 | Anatomy and Physiology I | 4 (3-1-0) | Complete |
 | 1 | NUR101 | Fundamentals of Nursing I | 4 (2-2-0) | Complete |
 | 2 | ENG102 | English for Academic Study II | 3 (3-0-0) | Outline ready |

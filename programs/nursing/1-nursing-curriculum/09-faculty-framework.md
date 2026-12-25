@@ -32,7 +32,7 @@ To educate health professionals who are safe, ethical and close to their communi
 
 | Program | Award | Length | Stage |
 |---|---|---|---|
-| Nursing | Bachelor of Science in Nursing | 4 years | Program document and all course outlines complete; lecture notes complete for three courses |
+| Nursing | Bachelor of Science in Nursing | 4 years | Program document and all course outlines complete; lecture notes complete for four courses |
 | Midwifery | Bachelor of Science in Midwifery | 4 years | Planned |
 | Public Health | Bachelor of Science in Public Health | 4 years | Planned |
 | Medical Laboratory Science | Bachelor of Science in Medical Laboratory Science | 4 years | Planned |

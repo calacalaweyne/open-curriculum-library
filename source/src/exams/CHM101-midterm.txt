@@ -1,0 +1,16 @@
+A|R|Which of these is a mixture?|Blood|Pure water|Table salt|Oxygen gas|The parts of blood are not joined, and their amounts can change.
+A|A|A child weighs 12.4 kg. In grams this is:|12,400 g|1,240 g|124 g|124,000 g|12.4 × 1,000 = 12,400.
+A|A|A medicine cup holds 15 mL. How many litres is that?|0.015 L|0.15 L|1.5 L|0.0015 L|15 ÷ 1,000 = 0.015.
+B|R|The nucleus of an atom contains:|protons and neutrons|protons and electrons|electrons and neutrons|electrons only|The electrons move around the nucleus.
+B|R|An atom loses two electrons. It becomes:|an ion with the charge 2+|an ion with the charge 2−|another element|an isotope without charge|Two negative charges are gone, and the protons stay.
+B|R|Which symbol stands for potassium?|K|P|Po|Pt|K comes from the Latin name kalium. P is phosphorus.
+C|R|Which substance is held together by ionic bonds?|Potassium chloride|Glucose|Carbon dioxide|Cooking oil|Potassium gives an electron to chlorine, and opposite charges attract.
+C|R|Oil does not dissolve in water because oil is:|non-polar|too heavy|full of ions|too acidic|Water molecules hold on to each other and leave non-polar molecules outside.
+D|R|In a chemical reaction the total mass:|stays the same|becomes larger|becomes smaller|falls to zero|No atom is lost and none is made.
+D|R|A substance is reduced when it:|gains electrons|loses electrons|loses its colour|gains protons|GER: gain electrons, reduction.
+E|R|In sugar water, the water is the:|solvent|solute|precipitate|suspension|The solvent is the liquid that dissolves the other substance.
+E|A|How many grams of glucose are in 200 mL of 5% glucose?|10 g|5 g|20 g|100 g|5 × 200 ÷ 100 = 10.
+E|A|You need 2 litres of 0.5% chlorine. The bleach is 5%. How much bleach do you take?|200 mL|100 mL|250 mL|400 mL|0.5 × 2,000 ÷ 5 = 200.
+E|R|Chlorine solution is prepared fresh each day because:|heat, light and dirt make it weaker|it becomes stronger every hour|it turns into strong acid at night|the smell attracts insects|A weak solution no longer disinfects.
+F|R|A red blood cell in a hypertonic solution:|shrinks|swells|bursts|divides|Water leaves the cell toward the side with more particles.
+F|A|The osmolarity of a solution with 120 mmol/L of KCl is:|240 mOsm/L|120 mOsm/L|60 mOsm/L|360 mOsm/L|KCl gives two particles: 120 × 2 = 240.

@@ -36,6 +36,7 @@ P: Practical work (only if the course has laboratory credits)
 C: Field or placement hours (only if the course has field credits)
 A: Assignments and practical assessment
 R: Reading, one source on each line, with at least one free source
+L: Numbers of chapters that need two weeks (optional). Add their times to course.json: "mins_by": {"5": [120, 120]}, "labmin_by": {"5": 240}
 ```
 
 There is one `W` line for each chapter. The content decides the number of chapters. The build spreads them over 15 weeks, with a midterm in week 8, presentations in weeks 13 and 14, and a review in week 15.

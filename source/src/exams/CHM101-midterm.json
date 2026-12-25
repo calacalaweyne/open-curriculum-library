@@ -1,0 +1,4 @@
+{"mc":16,"short":16,"case":8,"levels":{"R":20,"A":14,"N":6},"seed":64,
+"top":[["A","Matter and measurement","1",3,0,0],["B","Atoms and ions","2",3,4,0],["C","Bonds","3",2,4,0],["D","Chemical reactions","4",2,4,0],["E","Solutions and dilution","5",4,4,0],["F","Osmosis and tonicity","6",2,0,8]],
+"wr":{"17":["B",{"R":4}],"18":["C",{"R":4}],"19":["D",{"A":4}],"20":["E",{"A":4}]},"cases":{"21":{"R":1,"A":1,"N":6}},
+"note":"The paper follows the balance for Year 1: remember and explain 20 marks, apply 14 marks, analyse and decide 6 marks."}
