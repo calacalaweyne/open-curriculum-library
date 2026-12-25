@@ -122,13 +122,13 @@ The laboratory part must be passed separately. The pass mark is 60%, which is 12
 
 **`07-midterm.md`, week 8.** Outcome: the student finds the weak points in chapters 1 to 7 and plans two actions.
 
-- Class, 90 min: 30 path of blood and two pressure sums; 20 blood groups; 20 counting breathing by age and danger signs; 20 swallow and stomach. Then the 90-minute examination.
+- Class, 90 min: 30 path of blood and two pressure sums; 20 blood groups, and first and second antibody response; 20 counting breathing by age and danger signs; 20 swallow and stomach. Then the 90-minute examination.
 - Laboratory, 120 min: 40 heart and lung models, ten labels each; 30 pulses and manual pressure; 30 blood group simulation or oximeter, chosen by the class; 20 feedback on test 1 and assignment 1.
 
 **`14-final.md`, week 15.** Outcome: the student links at least five systems in one person.
 
 - Class, 180 min: 90 integrated case; 60 each group teaches one chapter with one drawing and one question; 30 course feedback and study plan.
-- **Integrated case, in four parts:** Jonas, 63, a farmer, has had a cough and fever for three days. (1) Fast breathing, leaning forward, low oximeter reading: 5.5, 6.6. (2) Dizzy on standing, little urine: 3.6, 10.5, 11.3. (3) Two days almost without food, hot and shivering: 9.1, 9.3. (4) His pregnant daughter asks why older people and babies get vaccines, and why the clinic wants her blood group: 4.5, 1.4, 13.1. It is not the birth case of the final.
+- **Integrated case, in four parts:** Jonas, 63, a farmer, has had a cough and fever for three days. (1) Fast breathing, leaning forward, low oximeter reading: 5.5, 6.6. (2) Dizzy on standing, little urine: 3.6, 10.5, 11.3. (3) Two days almost without food, hot and shivering: 9.1, 9.3. (4) His pregnant daughter asks why older people and babies get vaccines, and why the clinic wants her blood group: 4.5, 1.4, 13.1. It is not the birth case of the final. **First actions:** call for help at once, stay, let him sit in the easiest position, do not make him stand or walk, count breathing, repeat the signs, the pressure and the oximeter reading. No medicine.
 - Laboratory, 120 min: 50 stations on kidney, reproductive and fetal models; 30 fluid balance and strip reading; 40 second attempts at tests 1 and 2 and missing reports, with free practice for the others.
 
 ## 4. Chapter plan
@@ -234,7 +234,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 6. High, low and shock in outline. High, WHO: 140/90 or more on two different days (S3).
    - **Shock in a child:** cold hands, refill longer than 3 seconds, weak fast pulse, lethargic; low pressure may come late (S2).
    - **Shock in an adult:** fast pulse, fast breathing, cold clammy hands and feet, mottled skin, confusion or drowsiness, little urine. Systolic below 90 or mean below 65 mmHg counts as low, but early shock can have a normal pressure (S27).
-   - **Action for both:** call for help at once, lay the person flat, press on bleeding that you see, keep warm, give nothing by mouth, repeat the signs (ANA101 chapter 13).
+   - **Action for both:** call for help at once, lay the person flat, press on bleeding that you see, keep warm, give nothing by mouth, repeat the signs (ANA101 chapter 13). If lying flat makes breathing harder, let the person take the easiest position and tell the helper (a source is still needed for this line).
 
 **To open first:** measuring rules and the WHO 2021 guideline (no source yet); European categories, notes only (to open: S10). Adult refill limit: none, use the child value for children only (no source yet).
 
@@ -518,7 +518,7 @@ Class plans below are "minutes, part". A number in brackets is the section of th
 - 11.5 explain how buffers, lungs and kidneys keep blood pH steady (CO5)
 - 11.6 calculate and explain a fluid balance (CO5)
 
-**Case.** Fatou, 11 months, has had watery stools since last night. She is restless and drinks eagerly. Her grandfather, 78, has the same illness. He says that he is not thirsty, but he is confused. *Both lose water. Why do they look so different? Which one worries you?*
+**Case.** Fatou, 11 months, has had watery stools since last night. She is restless and drinks eagerly. Her grandfather, 78, has the same illness. He says that he is not thirsty, but he is confused. *Both lose water. Why do they look so different? Which one worries you?* **First actions:** both need care now. The grandfather's confusion is a danger sign: call for help at once, stay with him, and give no drink if he is not fully awake. Fatou has two signs of some dehydration: she needs assessment now and oral rehydration solution under supervision. Watch for sleepiness or poor drinking. Give no volumes.
 
 **Sections**
 
@@ -657,7 +657,7 @@ Topics are given in week 9 and planned in session 8. The lecturer checks the sci
 | (f) Compare the signs in the grandmother; say which sign is not reliable in old age | 3 |
 | (g) Write what you would say to the family in plain words, with three signs that need help at once | 4 |
 
-**Expected answers.** (a) Some dehydration: three signs, two are enough. (c) Child: 450 − 600 = **−150 mL**, and the real loss is larger because the nappy was not measured; judge the child by the signs, **with no urine limit** (1 + 1). Grandmother: 800 − 1,170 = **−370 mL** (1); 120 ÷ 50 ÷ 6 = **0.4 mL/kg/h** (1), below the adult 0.5 for 6 hours, so report now (S16, S17) (1). (b) Child: 9 x 0.75 = 6.75 L (1); 600 ÷ 6,750 = about **9%** (1). Grandmother: 50 x 0.45 = 22.5 L (1); 1,170 ÷ 22,500 = about **5%** (1). She lost more mL, but the child lost the larger part, because the total reserve is small (1). These are estimates. (d) Glucose carries sodium into the body and water follows (2); plain water replaces no salt, so sodium can fall (ANA101 chapter 7) (2); too much sugar pulls water into the bowel (BIO101 chapter 4) (1). (e) Needs its source first (OpenStax chapter 26, not opened). (f) Dry mouth, dizziness and confusion against restlessness and thirst (2). Not reliable: thirst (ANA101 chapter 3) **or** skin pinch (ANA101 chapter 3, NUR101 chapter 13) (1). Her confusion needs help at once. (g) Plain words (1); three signs, such as very sleepy or confused, cannot drink, vomits everything, a fit, almost no urine in the grandmother (3).
+**Expected answers.** (a) Some dehydration: three signs, two are enough. (c) Child: 450 − 600 = **−150 mL**, and the real loss is larger because the nappy was not measured; judge the child by the signs, **with no urine limit** (1 + 1). Grandmother: 800 − 1,170 = **−370 mL** (1); 120 ÷ 50 ÷ 6 = **0.4 mL/kg/h** (1), below the adult 0.5 for 6 hours, so report now (S16, S17) (1). (b) Child: 9 x 0.75 = 6.75 L (1); 600 ÷ 6,750 = about **9%** (1). Grandmother: 50 x 0.45 = 22.5 L (1); 1,170 ÷ 22,500 = about **5%** (1). She lost more mL, but the child lost the larger part, because the total reserve is small (1). These are estimates. The infant share is used for a child of 14 months; the share falls as a child grows, so the true part lost may be larger. (b) is everything lost, before drinks are counted; (c) is what is still missing from these six hours. Neither shows the full deficit, because earlier losses and the nappy are not measured. Judge by the signs. (d) Glucose carries sodium into the body and water follows (2); plain water replaces no salt, so sodium can fall (ANA101 chapter 7) (2); too much sugar pulls water into the bowel (BIO101 chapter 4) (1). (e) Needs its source first (OpenStax chapter 26, not opened). (f) Dry mouth, dizziness and confusion against restlessness and thirst (2). Not reliable: thirst (ANA101 chapter 3) **or** skin pinch (ANA101 chapter 3, NUR101 chapter 13) (1). Her confusion needs help at once. (g) Plain words (1); three signs, such as very sleepy or confused, cannot drink, vomits everything, a fit, almost no urine in the grandmother (3).
 
 An answer that would delay urgent help must be corrected before the work is accepted. The student prescribes no treatment volume.
 
@@ -714,7 +714,7 @@ Multiple choice by level: 11 R, 5 A, 0 N. Written: 17 choose safe red cells for 
 "note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks."}
 ```
 
-Multiple choice by level: 24 R, 14 A, 2 N. Topic D needs at least three multiple-choice questions from chapter 9 and one from chapter 7 (7.2).
+Multiple choice by level: 24 R, 14 A, 2 N. The eight multiple-choice questions of topic D are: one from chapter 7 (7.2), three from chapter 8 (8.3, 8.4, 8.5) and four from chapter 9 (9.1, 9.3, 9.4, 9.5).
 
 | Question | Content | Outcomes |
 |---|---|---|

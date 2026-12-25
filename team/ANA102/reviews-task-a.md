@@ -48,3 +48,15 @@ A qualified lecturer should check: child cut-offs against WHO 2024; exclusions f
 | Quality | Approved (4 Minor) | Dates of assignment 3; examination packs; first action in chapter 2; C1 to C17 |
 
 All points went back to the curriculum designer.
+
+## Round 3 (fresh reviewers)
+
+| Reviewer | Verdict | Findings |
+|---|---|---|
+| Faculty | Approved (5 Minor) | Total loss against balance in assignment 2; infant share used at 14 months; first actions for the week 15 case and the chapter 11 case; position when breathing is hard |
+| Fact | Approved (3 Minor) | Number of topic D questions; first action in the week 15 case; chapter 4 in the midterm review. All sums run again and right |
+| Quality | Approved (1 Minor) | Number of topic D questions |
+
+The coordinator put in the minor corrections with the wording that the reviewers gave. **Task (a) approved by the three AI review roles, 25 December 2026.**
+
+A qualified lecturer should check: child limits (fast breathing, dehydration) against current guidance; first actions and body position in shock with hard breathing, and heat stroke steps; exclusions for physical tasks; the female genital mutilation content and reporting duty against national law; the bleeding rule after birth against local policy; the expected answer to final question 47 (ADH and aldosterone after heavy sweating).
