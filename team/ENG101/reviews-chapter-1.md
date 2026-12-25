@@ -20,3 +20,21 @@ AI roles only. No human expert has reviewed this work.
 | 10 | Minor | The weakest part of the test may be shown to a classmate |
 | 11 | Minor | Card numbers on the dictionary slide clash with the meaning numbers |
 
+
+## Round 2 (2026-12-25, new reviewers)
+
+### Faculty reviewer: Approved (0 Critical, 0 Major, 7 Minor)
+
+Ten of the 11 findings of round 1 were corrected, and number 11 only in part. New minor findings: time for the three entries, order and minutes of the word class sort, card numbers on the dictionary slide, use of questions 2 and 4 only, the end of class 1, no privacy warning for translation tools, students who are not heard in the speaking part.
+
+### Fact reviewer: Approved (0 Critical, 0 Major, 8 Minor)
+
+Three of the five papers were read again as summaries in PubMed and agree. All answers were solved again and are right. New minor findings: an unsafe test for determiners in "Common errors", adverbs can also describe adverbs, the advice of the word card review was not complete, two shortened titles, "there are four" was too strict, and three points of the slide build.
+
+### Quality reviewer: Approved (0 Critical, 0 Major, 7 Minor)
+
+New minor findings: slide minutes and lesson minutes differ, the nine words were not on the slide, the 24 cards were not in "What to bring", the example in a dictionary entry was taught but not tested, two slides were hard to read.
+
+### After round 2
+
+All minor findings in the course files were corrected by the coordinator, and the build was run again without an error and with 0 text fit warnings. These last small corrections were checked by the coordinator only. The points that need a change in shared build files are on the board as proposals B1 to B3.

@@ -9,7 +9,7 @@ N: Ask students what is the same and what is different when they learn in Englis
 - You did not understand :: Could you explain that in another way, please?
 - You need a word :: How do you say this in English?
 - You want to speak :: Excuse me, may I ask a question?
-N: Say each phrase clearly two times. The class says it with you. Then ask for a short, direct form of each one.
+N: Say each phrase clearly two times. The class says it with you. Then ask for a short, direct form of each one. Stop the pair work 5 minutes before the end of the class. Show the class plan again for the closing sentence and the home reading.
 = A clear goal has a skill, an amount and a date
 - Skill :: What will I do?
 - How much :: How many words, texts or minutes?
@@ -17,9 +17,9 @@ N: Say each phrase clearly two times. The class says it with you. Then ask for a
 - Example :: I will learn 20 new words by Friday of week 2
 N: Return the results privately before this slide. Never show a list of names or groups. Repair "I will improve my English" together.
 = One dictionary entry answers many questions
-- Noun, meaning 1 (MUSIC) :: a flat, round piece of plastic that plays songs
-- Noun, meaning 2 (WRITTEN FACTS) :: facts that somebody writes down and keeps for later
-- Noun, meaning 3 (BEST RESULT) :: a result that is better than all results before it
+- 1 (MUSIC) :: noun: a flat, round piece of plastic that plays songs
+- 2 (WRITTEN FACTS) :: noun: facts that somebody writes down and keeps for later
+- 3 (BEST RESULT) :: noun: a result that is better than all results before it
 - The noun: /ˈrek.ɔːd/ [C] :: REC-ord. You can count it
 - The verb: /rɪˈkɔːd/ :: re-CORD. To write facts down and keep them
 N: Point to the word class, the stress mark, the guide words and the meanings. Ask which meaning fits "The clinic has a record of every visit". The answer is meaning 2. The full entry with examples is in section 4 of the notes.
