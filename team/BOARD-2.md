@@ -62,4 +62,5 @@ Full list by chapter: section 7 of `team/ANA102/plan.md` and section 3 of `team/
 |---|---|---|---|---|
 | 1 | 2026-12-25 15:35 | 2026-12-25 15:35 | stopped early | Task (a) started, nothing saved |
 | 2 | 2026-12-25 17:11 | 2026-12-25 17:50 | 2026-12-25 17:50 | Task (a) approved after 3 review rounds. 78 web calls. Next: chapter 1 |
-| 3 | 2026-12-25 18:11 | 2026-12-25 18:11 | running | Task (b) chapter 1, Blood |
+| 3 | 2026-12-25 18:11 | 2026-12-25 18:11 | stopped early | Task (b) chapter 1 started, nothing saved |
+| 4 | 2026-12-25 22:12 | 2026-12-25 22:12 | running | Task (b) chapter 1, Blood |
