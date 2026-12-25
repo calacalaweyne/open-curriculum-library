@@ -326,7 +326,7 @@ LearnEnglish and Purdue OWL pages on word classes were not opened. Link to them 
 
 | Word | Class | Stress (strong part in capitals) | Source |
 |---|---|---|---|
-| record | noun | RE-cord /ˈrek.ɔːd/ | S32, British and American |
+| record | noun | REC-ord /ˈrek.ɔːd/ | S32, British and American |
 | record | verb | re-CORD /rɪˈkɔːd/ | S32, British and American |
 | patient | noun [C] and adjective | PA-tient, the same in both classes | S32, British and American |
 | determiner | noun [C] | de-TER-mi-ner | S32, British and American |
