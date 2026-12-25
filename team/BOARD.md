@@ -26,5 +26,5 @@ None yet.
 
 | Run | Started | Last sign of life | Finished | Result |
 |---|---|---|---|---|
-| 1 | 2026-12-25 15:17 | 2026-12-25 15:38 | stopped early | Task (a) started, nothing saved |
+| 1 | 2026-12-25 15:17 | 2026-12-25 15:38 | stopped early | Task (a): sources, plan and round 1 faculty review saved; findings not yet corrected |
 | 2 | 2026-12-25 17:26 | 2026-12-25 17:26 | not finished | Task (a) continued |
