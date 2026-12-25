@@ -215,7 +215,7 @@ For the 15 signs of C6:
 | Named as unsafe in S15: keep in the notebook only | &, +, @, <, >, ↑, ↓, / between two doses, # for pounds, ° for hour, the crossed zero, x1 for "once", 1/2 for half a tablet, Roman numbers for a dose |
 | Not named in S15 | =, →, ?, and the numbers 1, 2, 3 for a list |
 
-"Not named" does not mean "approved for a patient record".
+"Not named" does not mean "approved for a patient record". The 15 signs that the plan now names were compared with the ISMP PDF (S15) by the fact reviewer: 11 are named there and 4 (=, →, ?, and 1, 2, 3 for a list) are not.
 
 ### 8.4 Grammar
 
@@ -241,7 +241,6 @@ Do not print any of these as facts until someone opens the source.
 - **S4**: the language level is not stated on the shop page. No newer edition was seen, but no special search was made for one.
 - **S17**: the licence, the reading level and the text of the booklet.
 - **S16 and S22**: the terms for reuse of the Joint Commission pages. The list itself is now checked (section 8.3).
-- **The 15 note signs of C6**: the plan does not name them yet, so they could not be compared one by one. Use the two lists in section 8.3 when they are chosen.
 - **Full words for RR, BMI, ICU and WHO**: S1 does not link these four short forms to their full words. Check them in a dictionary.
 - **British spellings** *haem/o*, *-aemia*, *-pnoea*: no opened source shows them.
 - **Verb after *most of* and *half of***: not stated on the pages opened (S26, S27).

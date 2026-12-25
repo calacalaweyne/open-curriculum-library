@@ -65,3 +65,5 @@ Totals were recalculated by script, both examination blueprints passed the real 
 | 8 | Minor | No adjustment for dyslexia, reading or attention difficulties |
 | 9 | Minor | Real quizzes and scripts of real papers are missing from the private list |
 | 10 | Minor | Case names need more variety |
+
+All 16 Minor findings were corrected. The coordinator compared the changes with the findings and ran the check script again (310 checks, 0 errors). Result of task (a): Approved in review round 2 by all three AI reviewers.
