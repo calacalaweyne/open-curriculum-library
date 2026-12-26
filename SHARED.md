@@ -52,9 +52,9 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | 2. Reading with a purpose | ENG101 English Language I, chapter 2: Reading for the main idea | Yes | Reading speed; textbook chapters |
 | 4. The paragraph | ENG101 English Language I, chapter 7: The paragraph | Yes | One week in place of two |
 | 5. Listening and notes | ENG101 English Language I, chapter 6: Listening and note taking | Yes | Turning notes into a summary |
-| 6. Paraphrase, summary and citation | ENG201 English Language III, chapter 5: Paraphrase and summary | Not yet | Citation in the same chapter |
-| 7. From paragraph to essay | ENG201 English Language III, chapter 3: From short essay to academic essay | Not yet | One essay of 500 words |
-| 9. Tables, graphs and careful claims | ENG201 English Language III, chapter 8: Describing data in academic texts | Not yet | Nothing new; choose tables from the student's field |
+| 6. Paraphrase, summary and citation | ENG201 English Language III, chapter 5: Paraphrase and summary | Yes | Citation in the same chapter |
+| 7. From paragraph to essay | ENG201 English Language III, chapter 3: From short essay to academic essay | Yes | One essay of 500 words |
+| 9. Tables, graphs and careful claims | ENG201 English Language III, chapter 8: Describing data in academic texts | Yes | Nothing new; choose tables from the student's field |
 | 10. Revising | ENG101 English Language I, chapter 12: Editing your own work | Yes | Peer review |
 
 ## ENG104 Reading and Vocabulary
@@ -77,9 +77,9 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
 | 3. Paragraphs | ENG101 English Language I, chapter 7: The paragraph | Yes | More paragraph practice |
-| 5. The essay | ENG201 English Language III, chapter 3: From short essay to academic essay | Not yet | Essays of 800 words |
-| 8. Using sources honestly | ENG201 English Language III, chapter 5: Paraphrase and summary | Not yet | Quotation |
-| 9. Citation and reference lists | ENG201 English Language III, chapter 6: Citing sources | Not yet | More types of source |
+| 5. The essay | ENG201 English Language III, chapter 3: From short essay to academic essay | Yes | Essays of 800 words |
+| 8. Using sources honestly | ENG201 English Language III, chapter 5: Paraphrase and summary | Yes | Quotation |
+| 9. Citation and reference lists | ENG201 English Language III, chapter 6: Citing sources | Yes | More types of source |
 | 11. Reports | ENG202 English Language IV, chapter 4: Writing a report | Not yet | A report with two tables |
 | 12. Editing and proofreading | ENG101 English Language I, chapter 12: Editing your own work | Yes | Final layout |
 

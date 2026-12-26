@@ -10,7 +10,7 @@ This library follows a seven-stage curriculum development cycle. The cycle combi
 | 2. Graduate profile and competencies | What must a graduate be able to do? | Graduate profile and ten program outcomes | Done |
 | 3. Program design | Which courses, in what order, with how many credits? | Eight-semester plan and curriculum map | Done |
 | 4. Course design | What does each course teach and assess? | Outline for every nursing course | Done |
-| 5. Materials development | What does the lecturer use in class? | Lecture notes, skills checklists, question banks | NUR101, ANA101, BIO101, CHM101, NUR102, ENG101, ENG102 and ICT100 done; other courses to follow |
+| 5. Materials development | What does the lecturer use in class? | Lecture notes, skills checklists, question banks | NUR101, ANA101, BIO101, CHM101, NUR102, ENG101, ENG102, ENG201 and ICT100 done; other courses to follow |
 | 6. Validation and approval | Do experts, employers and regulators agree? | Validation report, senate and regulator approval | To be done by the university |
 | 7. Implementation and evaluation | Does it work, and what should change? | Annual course review, five-year program review | Tools supplied; to be done by the university |
 

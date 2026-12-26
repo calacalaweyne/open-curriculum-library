@@ -1,0 +1,98 @@
+1|-|Answers
+1|-|Answer:
+1|-|Possible answers
+1|-|Possible answer
+1|-|Example
+1|-|At home:
+1|+|✗
+1|+|✓
+2|-|Answers
+2|-|Answer:
+2|-|Possible answers
+2|-|Possible answer
+2|-|Example
+2|-|At home:
+2|+|✗
+2|+|✓
+3|-|Answers
+3|-|Answer:
+3|-|Possible answers
+3|-|Possible answer
+3|-|Example
+3|-|At home:
+3|+|✗
+3|+|✓
+4|-|Answers
+4|-|Answer:
+4|-|Possible answers
+4|-|Possible answer
+4|-|Example
+4|-|At home:
+4|+|✗
+4|+|✓
+5|-|Answers
+5|-|Answer:
+5|-|Possible answers
+5|-|Possible answer
+5|-|Example
+5|-|At home:
+5|+|✗
+5|+|✓
+6|-|Answers
+6|-|Answer:
+6|-|Possible answers
+6|-|Possible answer
+6|-|Example
+6|-|At home:
+6|+|✗
+6|+|✓
+7|-|Answers
+7|-|Answer:
+7|-|Possible answers
+7|-|Possible answer
+7|-|Example
+7|-|At home:
+7|+|✗
+7|+|✓
+8|-|Answers
+8|-|Answer:
+8|-|Possible answers
+8|-|Possible answer
+8|-|Example
+8|-|At home:
+8|+|✗
+8|+|✓
+9|-|Answers
+9|-|Answer:
+9|-|Possible answers
+9|-|Possible answer
+9|-|Example
+9|-|At home:
+9|+|✗
+9|+|✓
+10|-|Answers
+10|-|Answer:
+10|-|Possible answers
+10|-|Possible answer
+10|-|Example
+10|-|At home:
+10|+|✗
+10|+|✓
+11|-|Answers
+11|-|Answer:
+11|-|Possible answers
+11|-|Possible answer
+11|-|Example
+11|-|At home:
+11|+|✗
+11|+|✓
+4|-|You know this step from SIFT
+4|-|Wikipedia and other encyclopaedias
+4|-|You will need the author
+4|-|You learned the steps in ICT100
+4|-|A source can be good for one question
+4|-|A general rule for your essay
+11|-|An outline is made
+11|-|Look at the third column
+11|-|A paragraph with [?]
+11|-|You cannot see your own small errors

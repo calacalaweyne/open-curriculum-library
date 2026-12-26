@@ -278,7 +278,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Communication Systems | EEE307 Communication Systems | To be written |
 | Communicative English I | ENG101 English Language I | Complete |
 | Communicative English II | ENG102 English Language II | Complete |
-| Communicative English III | ENG201 English Language III | Outline ready |
+| Communicative English III | ENG201 English Language III | Complete |
 | Communicative English IV | ENG202 English Language IV | Outline ready |
 | Community Development | SWK301 Community Development | To be written |
 | Community Health | NUR204 Community Health Nursing I | Outline ready |
@@ -594,12 +594,12 @@ Universities use different names for the same course. This list has 1767 titles 
 | English Grammar in Use | EGL101 English Grammar in Use | To be written |
 | English I | ENG101 English Language I | Complete |
 | English II | ENG102 English Language II | Complete |
-| English III | ENG201 English Language III | Outline ready |
+| English III | ENG201 English Language III | Complete |
 | English in One Semester | ENG103 Academic English | Outline ready |
 | English IV | ENG202 English Language IV | Outline ready |
 | English Language I | ENG101 English Language I | Complete |
 | English Language II | ENG102 English Language II | Complete |
-| English Language III | ENG201 English Language III | Outline ready |
+| English Language III | ENG201 English Language III | Complete |
 | English Language IV | ENG202 English Language IV | Outline ready |
 | English Phonetics and Phonology | EGL201 Phonetics and Pronunciation | To be written |
 | English Proficiency | ENG115 English Test Preparation | Outline ready |
@@ -713,7 +713,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Freshman English | ENG103 Academic English | Outline ready |
 | Freshman English I | ENG101 English Language I | Complete |
 | Freshman English II | ENG102 English Language II | Complete |
-| Freshman English III | ENG201 English Language III | Outline ready |
+| Freshman English III | ENG201 English Language III | Complete |
 | Freshman English IV | ENG202 English Language IV | Outline ready |
 | Fruit and Vegetable Production | AGR303 Horticulture | To be written |
 | Full Stack Development | CSC305 Web Development | To be written |
@@ -893,7 +893,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Intensive Care Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
 | Interaction Design | CSC404 Human and Computer Interaction | To be written |
 | Interface Design | SWE304 User Interface Design | To be written |
-| Intermediate Academic English | ENG201 English Language III | Outline ready |
+| Intermediate Academic English | ENG201 English Language III | Complete |
 | Intermediate Accounting I | ACC201 Intermediate Accounting I | To be written |
 | Intermediate Accounting II | ACC202 Intermediate Accounting II | To be written |
 | Intermediate English | ENG092 General English II | Outline ready |

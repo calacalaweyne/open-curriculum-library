@@ -1,0 +1,40 @@
+A|R|Which three questions does the report of Haas look at?|Work done, health of the workers, people who need the office|Pay, holidays and the price of a new computer program for the town hall|Meetings, the dentist and passports|The newspaper, the mayor and larger cities|See the end of paragraph 2.
+A|R|Why did the mayor want the test?|Good workers were leaving, and there was no money for higher pay|The town hall was too expensive to clean|The workers had refused to come to the town hall on Fridays any more|A newspaper had asked for it many times|See the beginning of paragraph 2.
+A|R|What happened to the number of finished applications?|It fell a little|It rose sharply|It stayed exactly the same|It fell by half|It went from 410 to 400 a week.
+A|R|Who complained most in the first two months?|People who came to the town hall on a Friday|Workers who wanted more pay|The daughter of a man who wrote letters|People who had to wait on the telephone until six|They had taken a free Friday and found a closed door.
+A|R|What does the word "mixed" mean in paragraph 5?|Partly good and partly bad|Very bad|Difficult to see because of the dark|Exactly as people had expected|Complaints rose first and fell later.
+A|R|What is the main idea of paragraph 7?|A free day is harder in places where work cannot wait|Nurses should work more days than office workers|All bakeries should close on Fridays|Hospitals are more important than town halls|The hospital, the school and the bakery are examples of this idea.
+A|A|"72 of the 90 workers said that they felt more rested." Which kind of evidence is this?|A survey|One story|A comparison of two groups|Many studies together|It shows what people say about themselves.
+A|N|Why is it not certain that the free day made the work faster?|A new computer program came in the same spring|The town hall counts all applications|The report was written by an institute|The meetings became shorter|Two things changed at the same time.
+A|N|Which sentence about the text goes too far?|The four-day week makes workers healthy|In this test, workers had fewer days of illness|Haas is careful about his results|The town will continue the test|It leaves out the place and the time, and it says that the free day is the cause.
+A|N|What does the text not tell us?|What will happen after three years|How many people worked in the town hall|How long the test took|Why some people were angry at first|Paragraph 6 says that nobody knows this.
+B|R|What is the unit in Table 1?|Per cent of the students|Number of students|Hours in a week|Number of libraries|It is in the title of the table.
+B|R|Which place was used by most students in 2024?|Home|The library|A café|College rooms|40 per cent is the highest number in the second column.
+B|R|How many students answered in each year?|400|100|50|800|See the note under the table.
+B|A|Which sentence describes the café correctly?|The percentage doubled from 10 to 20|The percentage rose by 20|The percentage fell from 20 to 10|The percentage rose from 20 to 10 in four years|Two times 10 is 20.
+B|A|Which sentence gives a careful meaning?|Longer opening hours may be one reason why more students use the library|The library is now the best place to study in the evening for all students|The table proves that students hate their homes|Longer opening hours doubled the number of students in cafés|It uses "may" and "one reason", and it fits the note.
+C|R|What is an abstract?|A short summary at the beginning of an article|The list of sources at the end|A picture that shows numbers|The first draft of an essay|You read it to decide if you need the full text.
+C|R|Which source has usually been checked by other experts before it is printed?|An article in a research journal|A blog about healthy food with many readers|A page of a company|A message in a chat|This check is called peer review.
+C|R|Which question asks if a source wants to sell something?|Why?|When?|How many?|Where?|The four questions are who, when, why and how.
+C|R|What does a reference list contain?|Only the sources that are cited in the text|All books that you have ever read about the topic|Only web addresses|The names of your classmates|Citations and list must match one to one.
+C|R|In which order do the entries of the list stand?|By the alphabet|By the year|By the place in the text|By the length|The family name of the first author decides.
+C|R|What needs no citation?|Your own opinion|A number from a report|An idea of another writer in your own words|A picture from a book|Ideas, numbers, words and pictures of other people need one.
+C|A|Which citation is right inside a sentence?|Berg and Osei (2021) found less waste.|Berg & Osei (2021) found less waste.|Berg and Osei, 2021 found less waste.|(Berg and Osei) 2021 found less waste.|Use "and" outside the brackets, and put only the year in brackets.
+D|R|What should you do before you write a paraphrase?|Close the text|Copy the sentence two times|Change every third word|Ask a tool to write it|If you look at the sentence, your hand will copy it.
+D|R|What must not be in a summary?|Your own opinion|The name of the author|The year|The main result|The summary says only what the writer says.
+E|R|What does "whereas" show?|A contrast|A reason|A result|A time|Example: North improved, whereas Hill Road stayed the same.
+E|R|Which word means "if not"?|Otherwise|Therefore|Similarly|Respectively|Example: Write it down now. Otherwise, you will forget it.
+E|R|What is a colon used for?|Before a list or an explanation|Between a subject and its verb|At the end of a question|Before every "that"|The part before the colon must be a complete sentence.
+E|R|Which reporting verb gives advice?|recommend|find|describe|report|Example: Lind recommends a short test.
+E|R|What does "respectively" mean?|In the same order|With respect|Again and again|In a careful way|Example: A and B rose to 5 and 9, respectively.
+E|R|What does "point out" mean?|To show something important|To show with a finger only|To forget a detail|To ask a question|Example: Lind points out that the pots were not weighed.
+E|R|When is a strong verb right?|When a result was measured|When only one person says it|When the writer hopes for it|When the study is not finished|Example: The waste fell by 30 per cent.
+E|R|Which mark can stand between two complete sentences that belong together?|A semicolon|A comma|A hyphen|No mark|Example: The first test was short; the second took six weeks.
+E|R|Which part of a sentence can stand alone?|The main part|A part with "although"|A part with "which"|A part with "because"|It has a subject and a main verb, and no joining word before it.
+E|A|Which sentence is correct?|Students living near the college walk to class.|Students lives near the college walk to class.|Students living near the college.|Students who living near the college walk to class.|"Living" replaces "who live", and "walk" is the main verb.
+F|R|Which pattern fits the question "Why do fewer people read newspapers?"|Cause and effect|Comparison|Problem and solution|A list of steps|"Why" asks for causes.
+F|R|What does a good comparison need?|The same points for both sides|More words for the better side|Two different topics in one long paragraph|A joke at the beginning|Without the same points it is only two descriptions.
+F|R|What do you write in a reverse outline?|What each paragraph says|The text from the end to the beginning|All spelling errors|A new title for each page|It is made after the draft and shows the real order.
+F|R|Which job comes first?|Revise|Proofread|Edit|Print|First ideas and order, then sentences, then small errors.
+F|R|What does the other side in an essay need?|A fair description and an answer|A joke about the people who disagree|The longest paragraph of the essay|A new thesis|Show the best argument, say what is true in it, and answer it.
+F|N|An essay says that students should sleep more. One body paragraph describes how beds are made. What is the best repair?|Take the paragraph out|Move it to the introduction|Add a source about beds|Make it longer, so that readers understand it|It does not support the thesis, and a source does not change this.

@@ -172,7 +172,7 @@ def present(out, ed):
         if x['kind'] == 'terms' and len(x['rows']) > 10: x['more'] = len(x['rows'])-10; x['rows'] = x['rows'][:10]
         if x['title'] == 'Read more': x['kind'] = 'home'; x['title'] = 'Read at home'; x['read'] = 0
     return out
-SKIP = ('In positive feedback', 'Treatment that starts', 'Turn the person on the side', 'If you cannot measure', 'The history of nursing', 'I am a first-year', 'Cold hands, shock', 'Coughing or throat', 'The hypothalamus in the brain compares', 'Mucus stays', 'In an adult the lowest', 'No sodium enters', 'You need to see', 'Think of it', 'A thyroid storm', 'The thyroid also', 'When a person takes them', 'Without insulin, glucose stays', 'The distance becomes', 'Salted fish', 'Use little salt', 'After correction')
+SKIP = ('Food left on the plate', 'In positive feedback', 'Treatment that starts', 'Turn the person on the side', 'If you cannot measure', 'The history of nursing', 'I am a first-year', 'Cold hands, shock', 'Coughing or throat', 'The hypothalamus in the brain compares', 'Mucus stays', 'In an adult the lowest', 'No sodium enters', 'You need to see', 'Think of it', 'A thyroid storm', 'The thyroid also', 'When a person takes them', 'Without insulin, glucose stays', 'The distance becomes', 'Salted fish', 'Use little salt', 'After correction')
 def build(text, authored, figs, code, n):
     secs = [s for s in re.split(r'(?m)^(?=## )', text) if re.match(r'## ', s)]; get = lambda k: next((s for s in secs if s.startswith('## '+k)), '')
     num = [s for s in secs if re.match(r'## \d+\. ', s)]

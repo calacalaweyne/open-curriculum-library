@@ -92,9 +92,9 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | 2. Reading with a purpose | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 2: Reading for the main idea (ready) | Reading speed; textbook chapters |
 | 4. The paragraph | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 7: The paragraph (ready) | One week in place of two |
 | 5. Listening and notes | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 6: Listening and note taking (ready) | Turning notes into a summary |
-| 6. Paraphrase, summary and citation | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 5: Paraphrase and summary | Citation in the same chapter |
-| 7. From paragraph to essay | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 3: From short essay to academic essay | One essay of 500 words |
-| 9. Tables, graphs and careful claims | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 8: Describing data in academic texts | Nothing new; choose tables from the student's field |
+| 6. Paraphrase, summary and citation | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 5: Paraphrase and summary (ready) | Citation in the same chapter |
+| 7. From paragraph to essay | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 3: From short essay to academic essay (ready) | One essay of 500 words |
+| 9. Tables, graphs and careful claims | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 8: Describing data in academic texts (ready) | Nothing new; choose tables from the student's field |
 | 10. Revising | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 12: Editing your own work (ready) | Peer review |
 
 ## Assessment

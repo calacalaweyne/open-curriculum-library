@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-8 courses are complete, 58 have an outline, and 338 are still to be written.
+9 courses are complete, 57 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -32,7 +32,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 3 | NUR201 | Health Assessment | 3 (2-1-0) | Outline ready |
 | 3 | NUR202 | Adult Health Nursing I | 5 (3-0-2) | Outline ready |
 | 3 | PAT201 | Pathophysiology | 3 (3-0-0) | Outline ready |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete |
 | 4 | ARB101 | Arabic Language | 2 (2-0-0) | Outline ready |
 | 4 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready |
 | 4 | PHA202 | Pharmacology II | 3 (3-0-0) | Outline ready |
@@ -83,7 +83,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | CSC201 | Data Structures and Algorithms | 4 (3-1-0) | To be written |
 | 3 | CSC202 | Computer Organisation and Architecture | 3 (3-0-0) | To be written |
 | 3 | CSC203 | Database Systems | 3 (2-1-0) | To be written |
@@ -130,7 +130,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | INT304 | Digital Media | 3 (2-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | CSC202 | Computer Organisation and Architecture | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CSC203 | Database Systems | 3 (2-1-0) | To be written, shared with Computer Science |
 | 3 | CSC110 | Discrete Mathematics | 3 (3-0-0) | To be written, shared with Computer Science |
@@ -177,7 +177,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | SWE201 | Requirements Engineering | 3 (3-0-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | CSC201 | Data Structures and Algorithms | 4 (3-1-0) | To be written, shared with Computer Science |
 | 3 | CSC202 | Computer Organisation and Architecture | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CSC203 | Database Systems | 3 (2-1-0) | To be written, shared with Computer Science |
@@ -225,7 +225,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | MGT101 | Principles of Management | 3 (3-0-0) | To be written |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | ACC102 | Principles of Accounting II | 3 (3-0-0) | To be written |
 | 3 | ECO102 | Macroeconomics | 3 (3-0-0) | To be written |
 | 3 | MKT201 | Principles of Marketing | 3 (3-0-0) | To be written |
@@ -270,7 +270,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | MGT101 | Principles of Management | 3 (3-0-0) | To be written, shared with Business Administration |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | ACC102 | Principles of Accounting II | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | ECO102 | Macroeconomics | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | LAW201 | Business Law | 3 (3-0-0) | To be written, shared with Business Administration |
@@ -317,7 +317,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | ACC101 | Principles of Accounting I | 3 (3-0-0) | To be written, shared with Business Administration |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | ECO201 | Intermediate Microeconomics | 3 (3-0-0) | To be written |
 | 3 | ECO203 | Statistics for Economists | 3 (3-0-0) | To be written |
 | 3 | MAT201 | Linear Algebra | 3 (3-0-0) | To be written, shared with Computer Science |
@@ -365,7 +365,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENR104 | Workshop Practice | 2 (0-2-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | MAT202 | Differential Equations | 3 (3-0-0) | To be written |
 | 3 | ENR201 | Statics | 3 (3-0-0) | To be written |
 | 3 | ENR103 | Programming for Engineers | 3 (2-1-0) | To be written |
@@ -416,7 +416,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENR104 | Workshop Practice | 2 (0-2-0) | To be written, shared with Civil Engineering |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | MAT202 | Differential Equations | 3 (3-0-0) | To be written, shared with Civil Engineering |
 | 3 | MAT201 | Linear Algebra | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | EEE201 | Electric Circuits I | 4 (3-1-0) | To be written |
@@ -468,7 +468,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENR104 | Workshop Practice | 2 (0-2-0) | To be written, shared with Civil Engineering |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | MAT202 | Differential Equations | 3 (3-0-0) | To be written, shared with Civil Engineering |
 | 3 | ENR201 | Statics | 3 (3-0-0) | To be written, shared with Civil Engineering |
 | 3 | ENR204 | Thermodynamics | 3 (3-0-0) | To be written |
@@ -521,7 +521,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | EDU201 | Educational Psychology | 3 (3-0-0) | To be written |
 | 2 | EDU202 | General Teaching Methods | 3 (2-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | PRI201 | Teaching Early Reading | 3 (2-1-0) | To be written |
 | 3 | PRI202 | Teaching Primary Mathematics I | 3 (2-1-0) | To be written |
 | 3 | PRI305 | Children's Literature and Storytelling | 3 (3-0-0) | To be written |
@@ -567,7 +567,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | EDU201 | Educational Psychology | 3 (3-0-0) | To be written, shared with Primary Education |
 | 2 | EDU202 | General Teaching Methods | 3 (2-1-0) | To be written, shared with Primary Education |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | EGL201 | Phonetics and Pronunciation | 3 (3-0-0) | To be written |
 | 3 | EGL202 | English Structure | 3 (3-0-0) | To be written |
 | 3 | EGL204 | Advanced Writing | 3 (3-0-0) | To be written |
@@ -614,7 +614,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written, shared with Primary Education |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | MAT201 | Linear Algebra | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CHM110 | General Chemistry | 4 (3-1-0) | To be written |
 | 3 | EDU201 | Educational Psychology | 3 (3-0-0) | To be written, shared with Primary Education |
@@ -662,7 +662,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | AGR102 | Crop Botany | 3 (2-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | AGR201 | Soil Science | 4 (3-1-0) | To be written |
 | 3 | AGR202 | Principles of Crop Production | 3 (2-1-0) | To be written |
 | 3 | AGR203 | Agricultural Economics | 3 (3-0-0) | To be written |
@@ -706,7 +706,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ANS201 | Anatomy and Physiology of Farm Animals | 4 (3-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | ANS202 | Animal Nutrition | 3 (2-1-0) | To be written |
 | 3 | ANS203 | Animal Genetics and Breeding | 3 (2-1-0) | To be written |
 | 3 | ANS403 | Animal Welfare and Handling | 2 (2-0-0) | To be written |
@@ -751,7 +751,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENV102 | Earth Science | 3 (2-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | ENV201 | Ecology | 3 (2-1-0) | To be written |
 | 3 | ENV202 | Environmental Chemistry | 4 (3-1-0) | To be written |
 | 3 | ENV203 | Weather and Climate | 3 (3-0-0) | To be written |
@@ -798,7 +798,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | LAW206 | Introduction to Islamic Law | 3 (3-0-0) | To be written |
 | 2 | SOC110 | Introduction to Sociology | 3 (3-0-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | LAW202 | Law of Contract | 3 (3-0-0) | To be written |
 | 3 | LAW203 | Criminal Law | 3 (3-0-0) | To be written |
 | 3 | LAW204 | Law of Torts | 3 (3-0-0) | To be written |
@@ -842,7 +842,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | PAD201 | Public Sector Management | 3 (3-0-0) | To be written |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | ECO102 | Macroeconomics | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | PAD202 | Local Government | 3 (3-0-0) | To be written |
 | 3 | POL201 | Comparative Politics | 3 (3-0-0) | To be written |
@@ -887,7 +887,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | LAW101 | Introduction to Law | 3 (3-0-0) | To be written, shared with Law |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
-| 3 | ENG201 | English Language III | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 3 | ENG201 | English Language III | 2 (2-0-0) | Complete, shared with Nursing |
 | 3 | SWK202 | Social Work with Individuals and Families | 3 (2-1-0) | To be written |
 | 3 | SWK303 | Social Policy | 3 (3-0-0) | To be written |
 | 3 | SWK305 | Disability and Inclusion | 3 (3-0-0) | To be written |

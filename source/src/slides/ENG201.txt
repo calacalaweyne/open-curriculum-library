@@ -1,0 +1,289 @@
+#1
+= Two students, one chapter
+- Ivo :: starts on page 1 with a dictionary; after two hours he is on page 7
+- Leila :: starts at the end; after 90 minutes she knows the main points
+- Who learned more?
+N: Do not laugh at Ivo. He worked hard. Ask what Leila knew before she read the first page.
+= Look for the signs @en301-chapter
+- Read the summary and the questions first
+- Then all headings
+- Then the first sentence of each paragraph
+N: Let students open a textbook from their own field. Which sign is missing there?
+= Three rounds
+- Look :: five minutes, with a guess and three questions
+- Read :: find the answers, mark one thing in each paragraph
+- Say :: close the book, one sentence for each section
+N: Most students leave out round 3. Say that it shows what they did not understand.
+= Which words should I learn?
+- Everyday words :: you know them
+- Academic words :: in all fields, five new ones each week
+- Terms of your field :: in your other courses
+N: Write analyse, analysis, analytical on the board and mark the stress.
+= Words per minute
+- Number of words ÷ minutes
+- 567 words in 6 minutes :: about 95 words a minute
+- Fast is only good when you still understand
+N: The number is private. Students compare it only with their own number in week 7.
+#2
+= Buy our breakfast bread!
+- "Students who eat breakfast get better marks."
+- One son eats bread and is the best in his class
+- His brother also eats bread
+- What do you need to know?
+N: Read it as a small play. Wait after "his brother". Let students find the problem.
+= How do you know?
+- Fact :: can be checked
+- Opinion :: what I like or feel
+- Claim :: needs reasons
+N: The question "How do you know?" is the most useful sentence of the whole course.
+= A claim stands on evidence @en302-claim
+- One story is a thin leg
+- Similar studies together are a thick leg
+N: Put your hand flat on one finger, then on four. Ask which claim is safe.
+= Ice cream and the river
+- More ice cream, and more people fall into the water
+- Is ice cream dangerous?
+- A third thing :: warm weather
+- Two things together are not cause and effect
+N: Let students say the third thing. Then ask for an example from their own field.
+= What does the text not say?
+- Some is not all
+- One afternoon is not a year
+- "No difference" is also a result
+N: Ask students to begin a sentence with "The text does not say whether".
+#3
+= More words or more thinking?
+- 300 words last year, 551 words this year
+- The second half says the same as the first
+- What should Kwame add?
+N: Collect ideas: a new point, evidence, an answer to other people.
+= The house of an essay @en303-essay
+- 500 to 600 words, five or six paragraphs
+- The thesis stands at the end of the introduction
+- Introduction and conclusion must match
+N: Point to each part. Say that sources come in the next weeks.
+= Position, limit, plan
+- What is my answer?
+- For whom, when, how much?
+- Which reasons, in which order?
+N: Write the thesis of Text 3A on the board and mark the three parts in three colours.
+= Can somebody disagree?
+- "Many colleges have rules." :: a fact
+- "Education is important." :: too big
+- "Laboratory classes should be compulsory." :: a thesis
+N: If nobody can disagree, there is nothing to argue about.
+= So what?
+- Claim :: a signature does not show learning
+- Evidence :: a tired student signs and sleeps
+- Explanation :: the college counts the wrong thing
+N: Say "So what?" after the evidence each time, until students laugh and answer it.
+#4
+= Mine is nicer. Mine has numbers.
+- A page with beautiful photos and a lunch box to buy
+- A dry title with two names, a year and a short text
+- Which one do you trust?
+N: Ask for three signs. Then ask what the nice page wants.
+= From a question to search words
+- Should college canteens use smaller plates?
+- canteen :: cafeteria, dining hall
+- plates :: plate size, portion size
+- waste :: food waste, leftovers
+N: Say that experts use other words than we do. Look at their titles and search again.
+= Who checked it? @en304-sources
+- Two sources from the first three rows
+- An encyclopaedia is a door, not a source
+N: Peer review means that experts read the article before it is printed.
+= Who, when, why, how? @en304-judge
+- Do not ask the page if the page is good
+- Open a new tab and look at what others say
+N: This is the step "leave the page" from ICT100. Judge one page together.
+= A tool can invent a source
+- Search for the title
+- Not found? Do not use it
+- A chatbot is not a source
+- Say what you did, in one line
+N: Stay calm and clear. Say the rule of your own university here.
+#5
+= Whose sentence is this?
+- "Students who could choose the size of their portion were more satisfied."
+- "Pupils who could select the size of their portion were more happy."
+- What did Petra change?
+N: Read both aloud. Students hear that the melody is the same.
+= Quotation, paraphrase, summary
+- Quotation :: exact words, seldom
+- Paraphrase :: one idea in my words and my structure
+- Summary :: the main points of a whole text
+- All three :: name and year
+N: A quotation shows that you can copy. A paraphrase shows that you understood.
+= Close the text @en305-paraphrase
+- Say it to a friend, then write it
+- Compare the meaning and the structure
+N: Do one sentence together. Really turn the page over.
+= What is easily lost?
+- may
+- almost half
+- in two of three canteens
+- fell by, not fell to
+N: Write these four on the board and leave them there while students write.
+= A summary is not a review
+- Author, year and main idea first
+- One sentence for each part
+- No examples, no opinion
+N: Read the weak summary with the soup. Let students find what is wrong.
+#6
+= Where does the number come from?
+- Hana :: (Berg & Osei, 2021)
+- Luis :: "From the internet. I closed the page."
+- What can a reader do with Hana's essay?
+N: Luis may be right, but nobody can use his number.
+= Do I need a citation?
+- A number from a study :: yes
+- An idea in my own words :: yes
+- My own opinion :: no
+- Water boils at 100 °C :: no
+N: If you are not sure, cite.
+= One sign, one address @en306-citation
+- Short in the text, full in the list
+- Who? When? What? Where?
+N: Go from the bracket to the list with your finger. Do it two times.
+= Two names, three names
+- Two :: (Berg & Osei, 2021), but Berg and Osei (2021)
+- Three or more :: (Tanaka et al., 2022)
+- The full stop comes after the bracket
+N: Say "et al." aloud. Check the full stop after "al".
+= Copying at midnight
+- Most plagiarism comes from bad notes and no time
+- Put copied words in quotation marks at once
+- Write the source beside each note
+- A mistake? Tell your lecturer early
+N: The aim is to protect students, not to frighten them.
+#7
+= From Monday to Wednesday
+- Monday :: smaller plates may help, but not in every place
+- Tuesday :: study shows, small plates reduce waste
+- Wednesday :: small plates stop food waste!
+- What was lost?
+N: Ask who made the mistake. The first text was careful and right.
+= As strong as the evidence @en307-strength
+- Careful is not weak. Careful is exact
+- One careful word in a sentence is enough
+N: Draw the line in the air with your hands: small evidence, small word.
+= Make it careful
+- may, might, could
+- tend to
+- many, some, often, probably
+- in this survey, in one small college
+N: Let students change "Tired people make mistakes" with four tools.
+= What does the writer do?
+- find, show :: a result
+- suggest :: an idea
+- argue :: an opinion with reasons
+- recommend :: advice
+N: Say "discuss the problem", never "discuss about". Repeat it together.
+= Result strong, meaning careful
+- The waste fell by 30 per cent.
+- Two sizes may therefore help other colleges too.
+N: This pair comes back in week 9. Students should learn it by heart.
+#8
+= Right for all of us, wrong for me
+- "Food waste fell by 25 per cent on average."
+- The bins of the third canteen are still full
+- Is the website lying?
+N: An average puts all numbers into one. It can hide a part that did not change.
+= Read before you count @en308-table
+- Title, unit, rows and columns, notes
+- Then the main result and the exception
+N: Cover the numbers with your hand and ask what the table is about.
+= Do not read the table aloud
+- "140 and then 90, 110 and then 70 ..." :: the reader can see this
+- "In two of three canteens, the waste fell by about 36 per cent." :: this helps
+N: The job is to say what the numbers show together.
+= Four kilos are not always the same
+- From 35 to 31 kg :: minus 11 per cent
+- From 22 to 18 kg :: minus 18 per cent
+- An honest writer gives both
+N: Calculate one of them on the board: 4 ÷ 22 × 100.
+= Where does the number stop?
+- It does not say why
+- An average hides the parts
+- Somebody was not counted
+- The time was short
+N: One border in your description shows that you understand the data.
+#9
+= Two nice photos
+- College :: library, friends, coffee
+- Online :: bed, quiet room, bad connection
+- Can you compare coffee with a bed?
+N: Ask which points Dario should use for both sides.
+= Three patterns @en309-patterns
+- Look at the task word first
+- One pattern should lead
+N: Give the four questions from the notes and let students name the pattern.
+= Which way does the arrow go?
+- Large portions lead to waste
+- Waste results from large portions
+- The reason for the waste is that the plates are big
+N: Draw one arrow for each sentence. Warn about "the reason is because".
+= Does it fit, and has it been tried?
+- Problem :: how big?
+- Cause :: why?
+- Solution :: does it fit the cause?
+- Test :: what does it cost, what stays?
+N: "Solve" means that the problem is gone. "Reduce" is often the honest word.
+= A first draft is not beautiful
+- Begin with body 1
+- Write on every second line
+- Name and year at once
+- A fact is missing? Write [?] and go on
+N: Say that you read ideas in this draft, and not commas.
+#10
+= A list and a broken sentence
+- Kofi :: seven short sentences
+- Irina :: one sentence and two breaths
+- What is between the two?
+N: Read Irina's sentence without a pause. Students will feel the problem.
+= First the meaning, then the word
+- contrast :: although, however
+- reason :: because
+- result :: so, as a result
+- if not :: otherwise
+N: Ask "What is the relation?" before you ask for the word.
+= Make it shorter @en310-reduce
+- who live :: living
+- that was left :: left
+- The main verb must stay
+N: Check the subject: who does it? Then take the words out.
+= However needs a full stop
+- The plates were smaller. However, the waste was the same.
+- The plates were smaller; however, the waste was the same.
+- The plates were smaller, but the waste was the same.
+N: If you are not sure, use a full stop.
+= Walking to class, the rain began
+- Who walks here?
+- While we were walking to class, the rain began.
+N: Let students draw the rain with legs. They will not forget the error.
+#11
+= Paint the door last
+- Tomas :: two hours of commas, then he throws away the paragraph
+- Selma :: six short lines, then she changes the order
+- First repair the house
+N: Ask students which of the two they are. Be honest about yourself too.
+= Three jobs @en311-revise
+- One night between the draft and job 1
+- Big things first, small things last
+N: Ask where the citation belongs. It is part of job 2.
+= What does each paragraph say?
+- Not the topic, but the message
+- Write the evidence beside it, or [?]
+- Two lines say the same? Join them
+N: Do Text 11A together and watch how the order changes.
+= A comment that helps
+- "It is good." :: this does not help
+- "In paragraph 3, I did not understand why the price is important." :: this helps
+- One strength first, then questions
+N: The reader asks questions and does not write sentences for the writer.
+= Trick your eyes
+- Read from the last sentence to the first
+- Put a sheet of paper under the line
+- Look for your own three errors
+N: Say on which day the final copy is due and what must be behind it.
