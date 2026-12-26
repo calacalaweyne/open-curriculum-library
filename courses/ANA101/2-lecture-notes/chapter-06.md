@@ -108,11 +108,15 @@ Muscle that works becomes thicker. This is **hypertrophy**. Muscle that rests be
 
 The calf muscle is called the second heart. Each step squeezes the veins and sends blood upward. In a patient who lies still, blood moves slowly and a clot can form. Teach patients to move their ankles every hour while awake, if this is allowed.
 
+![Muscles of a real hand. The palm of a donated hand. The skin was taken away. Many small muscles move the thumb and the fingers. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hand.jpg)
+
 ## 5. Injection sites
 
 A good site has a thick muscle, few large nerves and vessels, and landmarks that are easy to find.
 
 ![Landmarks of three injection sites. Deltoid below the acromion and above the armpit line, middle third of the outer front thigh, and the ventrogluteal site in the V between two fingers.](../../../img/an06-injection.svg)
+
+![The sciatic nerve in the thigh. The back of a real thigh. The nerve is as thick as a finger. A needle in the wrong part of the buttock can hit it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-sciatic.jpg)
 
 | Site | Find it by | Danger if you miss | Often used for |
 |---|---|---|---|

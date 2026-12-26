@@ -42,6 +42,8 @@ Each day some water stays behind when blood passes the capillaries (chapter 3). 
 
 **The spleen** can become very large in malaria and other illnesses. A blow to the left side can then tear it. **Pain in the upper left abdomen after a fall, with a fast pulse, may be bleeding inside.** People without a spleen catch some infections very fast. They need extra vaccines, and help at once for any fever.
 
+![A living spleen. A view through a camera in the abdomen. A healthy spleen is purple, smooth and soft, and bleeds easily. Photograph: Hic et nunc, CC BY-SA 3.0.](../../../img/ph-spleen.jpg)
+
 ## 2. The first defence: fast, and the same for all
 
 This is **innate** immunity. You are born with it. It starts within minutes and does not remember.

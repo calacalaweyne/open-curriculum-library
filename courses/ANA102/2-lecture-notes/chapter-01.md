@@ -107,6 +107,8 @@ White cells defend the body. A healthy adult has about **4 to 11 × 10⁹ per li
 
 A high count often means infection, but stress, steroids and leukaemia also raise it. A very low neutrophil count is dangerous. **A patient after cancer treatment who has a fever needs help within the hour, even if he looks well,** because he cannot make pus or strong signs of infection. Chapter 4 explains defence fully.
 
+![Real human blood under the microscope. The many pink cells are red cells. The few cells with a dark nucleus are white cells. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-bloodfilm.jpg)
+
 ## 4. How bleeding stops
 
 **Platelets** are small pieces of large marrow cells. The normal count is about 150 to 400 × 10⁹ per litre. They live about 8 to 10 days.

@@ -74,6 +74,8 @@ The pancreas lies behind the stomach. Most of it makes digestive juice. Scattere
 | Alpha | **Glucagon** | **Raises** glucose |
 | Beta | **Insulin** | **Lowers** glucose |
 
+![An islet in the pancreas. One group of hormone cells between the cells that make digestive juice. The blue cells make insulin. Photograph: Afferent, CC BY-SA 3.0.](../../../img/ph-islet.jpg)
+
 ![Control of blood glucose. After a meal insulin lowers glucose. Between meals glucagon makes the liver release glucose, so it rises again.](../../../img/an12-glucose.svg)
 
 **After a meal** glucose rises. Beta cells release insulin. Insulin opens the doors of muscle and fat cells to glucose, and tells the liver to store it as **glycogen**. Glucose falls.

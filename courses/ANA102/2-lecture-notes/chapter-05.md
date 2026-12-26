@@ -38,6 +38,8 @@ Tiny hairs, the **cilia**, move a carpet of mucus upward to the throat. Tobacco 
 
 **The right main bronchus is wider, shorter and steeper.** A peanut, a tooth or a tube that goes too deep usually lands on the **right**.
 
+![The larynx from behind. The throat was opened from the back. The epiglottis stands behind the root of the tongue. The entrance to the airway is below it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-larynx.jpg)
+
 ### Children are different
 
 - The airway is narrow. One millimetre of swelling takes away much more than half of the space in a baby, but little in an adult.
@@ -56,9 +58,13 @@ A thin double membrane, the **pleura**, covers the lung and lines the chest. Bet
 
 If air enters between the sheets, the lung falls together: **pneumothorax**. If the air cannot leave again, the pressure rises with each breath. This **tension pneumothorax** presses on the heart and kills within minutes. Signs are severe breathlessness, one side that does not move, and falling pressure. **Shout for help.**
 
+![A real right lung. The right lung has three lobes: upper, middle and lower. The coloured lines show the ten segments. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-rightlung.jpg)
+
 ### Surfactant
 
 Water wants to pull each air sac shut. Special cells make **surfactant**, a kind of soap that lowers this pull. A baby makes enough only near the end of pregnancy, from about 34 to 36 weeks. **A baby born early may have to open the lungs again with every breath**, and becomes tired. Steroid injections for the mother before an early birth help the baby's lungs to ripen, when the conditions for safe care are met.
+
+![Chest X-ray of a healthy person. Air is dark, and bone is white. The white shape in the middle is the heart. The domes at the bottom are the diaphragm. Photograph: Mikael Häggström, CC0.](../../../img/ph-xray.jpg)
 
 ## 3. How air moves
 

@@ -154,7 +154,7 @@ Decide: anaemia, and how severe?
 
 ### Section 3. White cells
 
-#### White cells (1 of 2)
+#### White cells (1 of 3)
 
 White cells defend the body. A healthy adult has about 4 to 11 × 10⁹ per litre.
 
@@ -166,11 +166,15 @@ White cells defend the body. A healthy adult has about 4 to 11 × 10⁹ per litr
 | Eosinophil | 1–6% | Worms and allergy |
 | Basophil | Below 1% | Releases histamine |
 
-#### White cells (2 of 2)
+#### White cells (2 of 3)
 
 A high count often means infection, but stress, steroids and leukaemia also raise it. A very low neutrophil count is dangerous.
 
 **A patient after cancer treatment who has a fever needs help within the hour, even if he looks well,** because he cannot make pus or strong signs of infection. Chapter 4 explains defence fully.
+
+#### White cells (3 of 3)
+
+![Real human blood under the microscope. The many pink cells are red cells. The few cells with a dark nucleus are white cells. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-bloodfilm.jpg)
 
 ### Your turn: White cells
 
@@ -376,11 +380,11 @@ His sister, 61, had a different story last year. She had no strong pain. She was
 
 ### Section 1. Place and wall
 
-#### Place and wall (1 of 3)
+#### Place and wall (1 of 4)
 
 The heart is about the size of your closed fist. It lies behind the sternum, a little to the left, and rests on the diaphragm. The broad **base** points up and back. The **apex** points down and to the left.
 
-#### Place and wall (2 of 3)
+#### Place and wall (2 of 4)
 
 | Layer | What it is | In practice |
 | --- | --- | --- |
@@ -388,15 +392,19 @@ The heart is about the size of your closed fist. It lies behind the sternum, a l
 | Myocardium | Thick heart muscle | Works all life long and hardly grows back after damage |
 | Endocardium | Smooth lining, also over the valves | Bacteria can settle here |
 
-#### Place and wall (3 of 3)
+#### Place and wall (3 of 4)
 
 The heart lies between the sternum and the spine. **Chest compressions press it between these bones** (NUR102, chapter 1).
+
+#### Place and wall (4 of 4)
+
+![A real heart in the chest. The pericardium was opened. The heart lies between the lungs, on the diaphragm. The yellow layer is fat. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-heart.jpg)
 
 ### Your turn: Place and wall
 
 Draw the heart in the chest.
 
-*8.5 minutes*
+*5 minutes*
 
 ### Section 2. Four rooms and four valves
 
@@ -442,7 +450,7 @@ The heart is two pumps side by side. A wall, the septum, separates them.
 
 **Artery** means away from the heart, and **vein** means to the heart. It says nothing about oxygen. The pulmonary arteries carry blood that is poor in oxygen, and the pulmonary veins carry blood that is rich in it.
 
-#### Valves (1 of 2)
+#### Valves (1 of 3)
 
 Valves are doors that open one way. Thin cords hold the two valves between atria and ventricles, so that they do not turn inside out.
 
@@ -450,25 +458,29 @@ Valves are doors that open one way. Thin cords hold the two valves between atria
 
 **Leaking valve (regurgitation):** some blood flows back, and the work is done twice.
 
-#### Valves (2 of 2)
+#### Valves (2 of 3)
 
 **Rheumatic fever** can damage the valves. It follows a sore throat with certain streptococci that was not treated, mostly in children of 5 to 15 years. The knees hurt for some weeks, but the valves can be scarred for life.
 
 **Treating a bacterial sore throat with the full course of the right antibiotic protects the heart.** Children who have had rheumatic fever need regular penicillin for years.
 
+#### Valves (3 of 3)
+
+![A real aortic valve, seen from above. Three thin pockets close the way back to the heart. The two coronary arteries begin just above them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-aorticvalve.jpg)
+
 ### Your turn: Four rooms and four valves
 
 Walk it with a red or blue card, and speak each name.
 
-*11.5 minutes*
+*8 minutes*
 
 ### Section 3. The heart feeds itself first
 
-#### The heart feeds itself first (1 of 3)
+#### The heart feeds itself first (1 of 4)
 
 The blood inside the rooms does not feed the thick muscle. Two **coronary arteries** leave the aorta just above its valve and spread over the surface. They fill mainly while the heart **rests** between two beats.
 
-#### The heart feeds itself first (2 of 3)
+#### The heart feeds itself first (2 of 4)
 
 |  | Angina | Heart attack (myocardial infarction) |
 | --- | --- | --- |
@@ -477,7 +489,7 @@ The blood inside the rooms does not feed the thick muscle. Two **coronary arteri
 | Pain | With effort or cold; goes within minutes at rest | At rest too; lasts longer than about 15 minutes |
 | Action | Assessment soon | Emergency. Every minute muscle is lost |
 
-#### The heart feeds itself first (3 of 3)
+#### The heart feeds itself first (3 of 4)
 
 **Mr. Novak** may be having a heart attack. Pain signals from the heart and from the left arm enter the same parts of the spinal cord, and the brain mistakes the place. This is **referred pain**.
 
@@ -487,11 +499,15 @@ The blood inside the rooms does not feed the thick muscle. Two **coronary arteri
 
 First steps: let the person sit and rest, call emergency help, do not let him walk or drive, stay with him, and be ready to start resuscitation.
 
+#### The heart feeds itself first (4 of 4)
+
+![The coronary arteries. A metal rod lifts the heart. The right and left coronary arteries run on its surface and feed the muscle. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-coronary.jpg)
+
 ### Your turn: The heart feeds itself first
 
 List signs in men, women and people with diabetes.
 
-*10 minutes*
+*7 minutes*
 
 ### Your turn: Quick check
 
@@ -769,7 +785,7 @@ A person who stands or lies still for a long time loses the first helper. Blood 
 
 Compare artery, capillary and vein in a table.
 
-*10.5 minutes*
+*9 minutes*
 
 ### Section 2. Exchange in the capillaries
 
@@ -786,7 +802,7 @@ Oxygen and food diffuse through the thin wall. Water moves by two forces.
 
 At the start of the capillary the push is stronger, and water leaves. Toward the end the pull is stronger, and less leaves or some returns. What remains outside is carried away by **lymph vessels** (chapter 4).
 
-#### Oedema: too much water between the cells (1 of 2)
+#### Oedema: too much water between the cells (1 of 3)
 
 | Cause | Example |
 | --- | --- |
@@ -795,17 +811,21 @@ At the start of the capillary the push is stronger, and water leaves. Toward the
 | Leaking walls | Burns, infection, allergy |
 | Blocked lymph vessels | After removal of lymph nodes, some worm infections |
 
-#### Oedema: too much water between the cells (2 of 2)
+#### Oedema: too much water between the cells (2 of 3)
 
 Press with your thumb for about ten seconds over the shin. If a hole remains, it is **pitting oedema**. In a patient who lies in bed, look over the **sacrum**, because water sinks to the lowest place.
 
 A thin child with swollen feet on both sides may be severely malnourished. **The swelling hides how thin the child is. This child needs treatment by a trained team now.**
 
+#### Oedema: too much water between the cells (3 of 3)
+
+![Pitting oedema. A finger pressed on the swollen leg, and the pit stayed. The skin is also red and damaged. Photograph: James Heilman, MD, CC BY-SA 3.0.](../../../img/ph-oedema.jpg)
+
 ### Your turn: Exchange in the capillaries
 
 Explain why a child without protein swells.
 
-*10.5 minutes*
+*9 minutes*
 
 ### Section 3. What makes blood pressure?
 
@@ -858,7 +878,7 @@ You met most of them in ANA101, chapters 11 to 13. **In the long run the kidneys
 
 Predict: up or down?
 
-*10 minutes*
+*8.5 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -1063,13 +1083,13 @@ In the next room a grandfather, 71, has a red, hot, swollen lower leg after a sc
 - **Armpit:** Arm and breast
 - **Neck:** Head and throat
 
-#### The lymph system (1 of 5)
+#### The lymph system (1 of 6)
 
 Each day some water stays behind when blood passes the capillaries (chapter 3). About three litres a day would be lost to the tissues if nothing brought them back.
 
 **Lymph vessels** collect this water, now called **lymph**, and return it to large veins below the clavicles.
 
-#### The lymph system (2 of 5)
+#### The lymph system (2 of 6)
 
 | Part | Place | Work |
 | --- | --- | --- |
@@ -1080,28 +1100,32 @@ Each day some water stays behind when blood passes the capillaries (chapter 3). 
 | Tonsils | Throat | Guard the way in for food and air |
 | Bone marrow | Inside bones | Makes all white cells |
 
-#### The lymph system (3 of 5)
+#### The lymph system (3 of 6)
 
 **Swollen nodes point the way.** The nodes in the groin drain the leg. The nodes in the armpit drain the arm and most of the breast. The nodes in the neck drain the head and throat.
 
-#### The lymph system (4 of 5)
+#### The lymph system (4 of 6)
 
 | A node that is | May mean |
 | --- | --- |
 | Painful, soft, movable | Infection near it |
 | Hard, painless, fixed, growing over weeks | Cancer or tuberculosis: refer |
 
-#### The lymph system (5 of 5)
+#### The lymph system (5 of 6)
 
 **The spleen** can become very large in malaria and other illnesses. A blow to the left side can then tear it.
 
 **Pain in the upper left abdomen after a fall, with a fast pulse, may be bleeding inside.** People without a spleen catch some infections very fast. They need extra vaccines, and help at once for any fever.
 
+#### The lymph system (6 of 6)
+
+![A living spleen. A view through a camera in the abdomen. A healthy spleen is purple, smooth and soft, and bleeds easily. Photograph: Hic et nunc, CC BY-SA 3.0.](../../../img/ph-spleen.jpg)
+
 ### Your turn: The lymph system
 
 Point to the node for five wounds.
 
-*13.5 minutes*
+*12 minutes*
 
 ### Section 2. The first defence: fast, and the same for all
 
@@ -1144,13 +1168,13 @@ Warning signs are confusion, fast breathing, low pressure, little urine, cold or
 
 Find one example of each on your own body.
 
-*13 minutes*
+*12 minutes*
 
 ### Your turn: Inflammation
 
 Describe the signs in light and dark skin.
 
-*12 minutes*
+*10.5 minutes*
 
 ### Your turn: Quick check
 
@@ -1410,7 +1434,7 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 
 > **Key point:** A peanut, a tooth or a tube that goes too deep usually lands on the right.
 
-#### The way of the air (1 of 3)
+#### The way of the air (1 of 4)
 
 | Part | What it does | In practice |
 | --- | --- | --- |
@@ -1419,7 +1443,7 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 | Epiglottis | A lid that covers the airway when we swallow | It does not work well in a drowsy patient |
 | Larynx (voice box) | Voice, cough; holds the airway open | A hoarse voice for more than three weeks needs examination |
 
-#### The way of the air (2 of 3)
+#### The way of the air (2 of 4)
 
 | Part | What it does | In practice |
 | --- | --- | --- |
@@ -1427,11 +1451,15 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 | Bronchi and bronchioles | Branch about 23 times | Small ones have muscle and no cartilage, so they can close: asthma |
 | Alveoli (air sacs) | Exchange of gases | About 300 to 500 million, together about as large as a badminton court |
 
-#### The way of the air (3 of 3)
+#### The way of the air (3 of 4)
 
 Tiny hairs, the **cilia**, move a carpet of mucus upward to the throat. Tobacco smoke stops them. This is why smokers cough in the morning, and why infection comes easily.
 
 **The right main bronchus is wider, shorter and steeper.** A peanut, a tooth or a tube that goes too deep usually lands on the **right**.
+
+#### The way of the air (4 of 4)
+
+![The larynx from behind. The throat was opened from the back. The epiglottis stands behind the root of the tongue. The entrance to the airway is below it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-larynx.jpg)
 
 #### Children are different (1 of 2)
 
@@ -1449,39 +1477,47 @@ A cough that starts suddenly in a healthy child who was eating or playing **may 
 
 Label the drawing from memory.
 
-*15 minutes*
+*10.5 minutes*
 
 ### Your turn: Children are different
 
 List four differences and their use.
 
-*13.5 minutes*
+*9.5 minutes*
 
 ### Section 2. The lungs
 
-#### The lungs (1 of 2)
+#### The lungs (1 of 3)
 
 The right lung has **three** lobes, and the left lung has **two**, because the heart takes space. The top of each lung reaches above the clavicle.
 
 A thin double membrane, the **pleura**, covers the lung and lines the chest. Between the two sheets lies a film of fluid. The sheets slide, but they do not separate, like two wet glass plates.
 
-#### The lungs (2 of 2)
+#### The lungs (2 of 3)
 
 If air enters between the sheets, the lung falls together: **pneumothorax**. If the air cannot leave again, the pressure rises with each breath. This **tension pneumothorax** presses on the heart and kills within minutes.
 
 Signs are severe breathlessness, one side that does not move, and falling pressure. **Shout for help.**
 
-#### Surfactant
+#### The lungs (3 of 3)
+
+![A real right lung. The right lung has three lobes: upper, middle and lower. The coloured lines show the ten segments. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-rightlung.jpg)
+
+#### Surfactant (1 of 2)
 
 Water wants to pull each air sac shut. Special cells make **surfactant**, a kind of soap that lowers this pull. A baby makes enough only near the end of pregnancy, from about 34 to 36 weeks.
 
 **A baby born early may have to open the lungs again with every breath**, and becomes tired. Steroid injections for the mother before an early birth help the baby's lungs to ripen, when the conditions for safe care are met.
 
+#### Surfactant (2 of 2)
+
+![Chest X-ray of a healthy person. Air is dark, and bone is white. The white shape in the middle is the heart. The domes at the bottom are the diaphragm. Photograph: Mikael Häggström, CC0.](../../../img/ph-xray.jpg)
+
 ### Your turn: The lungs and their cover
 
 Explain a pneumothorax in one sentence.
 
-*13.5 minutes*
+*9 minutes*
 
 ### Your turn: Quick check
 
@@ -1741,17 +1777,21 @@ A family of four closes the windows on a cold night and carries a pot of glowing
 
 #### Gases follow the pressure
 
-![Exchange in lung and tissue. Oxygen moves from the air sac into the blood and from the blood into the cells. Carbon dioxide moves the other way.](../../../img/ap06-exchange.svg)
+![Real alveoli under the microscope. The white rooms were full of air. Their walls are very thin and carry capillaries. Oxygen crosses here. Photograph: Yale Rosen, CC BY-SA 2.0.](../../../img/ph-alveoli.jpg)
 
 - Oxygen goes into the blood
 - Carbon dioxide goes out
 - Water or pus in the air sac slows both
 
-#### Exchange in the air sacs (1 of 4)
+#### Exchange in the air sacs (1 of 5)
 
 An air sac is a balloon wrapped in a net of capillaries. Between air and blood lie only two flat cells, together less than a thousandth of a millimetre.
 
-#### Exchange in the air sacs (2 of 4)
+#### Exchange in the air sacs (2 of 5)
+
+![Exchange in lung and tissue. Oxygen moves from the air sac into the blood and from the blood into the cells. Carbon dioxide moves the other way.](../../../img/ap06-exchange.svg)
+
+#### Exchange in the air sacs (3 of 5)
 
 | Place | Oxygen | Carbon dioxide |
 | --- | --- | --- |
@@ -1760,7 +1800,7 @@ An air sac is a balloon wrapped in a net of capillaries. Between air and blood l
 | Blood that leaves for the body | About 95–100 | 40 |
 | Tissue at rest | About 40 or less | 45 or more |
 
-#### Exchange in the air sacs (3 of 4)
+#### Exchange in the air sacs (4 of 5)
 
 Good exchange needs four things.
 
@@ -1771,7 +1811,7 @@ Good exchange needs four things.
 | A thin wall | Water in the lung, scars |
 | A large surface | Emphysema from tobacco smoke; part of a lung removed |
 
-#### Exchange in the air sacs (4 of 4)
+#### Exchange in the air sacs (5 of 5)
 
 **Pneumonia** fills air sacs with pus. Blood still passes, but it finds no air. So blood without oxygen mixes into the arteries.
 
@@ -1781,7 +1821,7 @@ Good exchange needs four things.
 
 Place oxygen and carbon dioxide on the stairs.
 
-*12.5 minutes*
+*11 minutes*
 
 ### Section 2. How oxygen travels
 
@@ -1858,13 +1898,13 @@ Go in only for people who lie near the open door and can be pulled out within se
 
 Read the saturation at 100, 60 and 40 mmHg.
 
-*12.5 minutes*
+*11 minutes*
 
 ### Your turn: Carbon monoxide and safe rescue
 
 Write a warning for a family.
 
-*11.5 minutes*
+*10 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -2086,11 +2126,11 @@ The next evening he has a fever of 38.6 °C and breathes 28 times a minute.
 
 > **Key point:** What is inside the tube is still outside the body, until it passes the wall.
 
-#### A long tube with helpers (1 of 2)
+#### A long tube with helpers (1 of 3)
 
 The digestive tract is a tube of about 5 to 7 metres in a living adult, from mouth to anus. **What is inside the tube is still outside the body**, until it passes the wall.
 
-#### A long tube with helpers (2 of 2)
+#### A long tube with helpers (2 of 3)
 
 | Task | Where |
 | --- | --- |
@@ -2100,6 +2140,10 @@ The digestive tract is a tube of about 5 to 7 metres in a living adult, from mou
 | Break into small molecules (chemical, with enzymes) | Mouth, stomach, small intestine |
 | Take up (absorption) | Small intestine; water also in the large intestine |
 | Remove | Rectum and anus |
+
+#### A long tube with helpers (3 of 3)
+
+![The organs of the upper abdomen. A real abdomen. The stomach was lifted. Behind it lie the pancreas, the duodenum and the start of the small intestine. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pancreas.jpg)
 
 #### Four layers of the wall (1 of 2)
 
@@ -2120,7 +2164,7 @@ The peritoneum covers most organs of the abdomen. If the tube gets a hole, its c
 
 Hold cards of the organs in the right order.
 
-*10 minutes*
+*8.5 minutes*
 
 ### Section 2. The mouth
 
@@ -2140,7 +2184,7 @@ Many medicines, oxygen by mask and fasting dry the mouth. **Mouth care for a pat
 
 Explain what happened.
 
-*7 minutes*
+*5.5 minutes*
 
 ### Section 3. Swallowing
 
@@ -2196,7 +2240,7 @@ If a stage fails, food or saliva enters the lungs. This is aspiration. It can bl
 
 Name the three stages on your own neck.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Your turn: Quick check
 
@@ -2215,7 +2259,7 @@ Decide: safe to eat or not?
 
 ### Section 4. The stomach
 
-#### The stomach (1 of 4)
+#### The stomach (1 of 5)
 
 The stomach is a bag in the upper left abdomen. When empty it is as large as a fist. It can hold a litre or more after a meal.
 
@@ -2223,7 +2267,7 @@ It mixes food with juice into a soup, the **chyme**, and gives it to the intesti
 
 A newborn's stomach holds only about 5 to 7 mL on the first day. **Small amounts of first milk are enough**, but the baby must feed often.
 
-#### The stomach (2 of 4)
+#### The stomach (2 of 5)
 
 | Cell | Makes | Work |
 | --- | --- | --- |
@@ -2233,17 +2277,21 @@ A newborn's stomach holds only about 5 to 7 mL on the first day. **Small amounts
 | Chief cells | Pepsinogen, which acid changes into pepsin | Breaks proteins |
 | G cells | The hormone gastrin | Asks for more acid |
 
-#### The stomach (3 of 4)
+#### The stomach (3 of 5)
 
 The sight, smell and thought of food already start the juice, through the vagus nerve. **A nice smell and good company help a weak patient to eat.**
 
 **Before an anaesthetic** the stomach should be empty, because a sleeping patient cannot protect the lungs. Many guidelines allow light food until 6 hours before, and clear water until 2 hours before.
 
-#### The stomach (4 of 4)
+#### The stomach (4 of 5)
 
 **Too long without water does harm too.** Follow the order for your patient, and ask when the operation is late.
 
 A person whose stomach was removed, or who has no intrinsic factor, needs B12 by injection or in high doses for life. Without it come anaemia, tingling feet and memory problems.
+
+#### The stomach (5 of 5)
+
+![Inside a living stomach. A view through an endoscope. The lining is pink, wet and smooth. The dark hole is the pylorus, the way to the duodenum. Photograph: Ignis, CC BY-SA 3.0.](../../../img/ph-stomach.jpg)
 
 #### Ask about pills from the shop
 
@@ -2283,13 +2331,13 @@ Most ulcers come from the bacterium ***Helicobacter pylori*** or from **pain med
 
 Match cell, product and work.
 
-*9.5 minutes*
+*8.5 minutes*
 
 ### Your turn: Reflux and ulcers
 
 Write three questions for a patient with pain.
 
-*6.5 minutes*
+*5 minutes*
 
 ### Section 5. Vomiting
 
@@ -2316,7 +2364,7 @@ The **vomiting centre** in the medulla receives messages from the gut, from the 
 
 Decide what each colour means.
 
-*9.5 minutes*
+*8 minutes*
 
 #### Common errors
 
@@ -2419,7 +2467,7 @@ Mrs. Adeyemi, 44, has strong pain in the upper right abdomen since last night. I
 
 > **Key point:** Zinc for 10 to 14 days helps the lining to repair itself.
 
-#### The small intestine (1 of 4)
+#### The small intestine (1 of 5)
 
 Most digestion and nearly all absorption happen here. In a living adult it is about 3 to 5 metres long.
 
@@ -2429,18 +2477,24 @@ Most digestion and nearly all absorption happen here. In a living adult it is ab
 | Jejunum | Two fifths of the rest | Takes up most food |
 | Ileum | Three fifths of the rest | Takes up vitamin B12 and bile salts; many lymph cells |
 
-#### The small intestine (2 of 4)
+#### The small intestine (2 of 5)
 
 The wall has folds. On the folds stand fingers, the **villi**. On each cell of a villus stand even smaller fingers, the **microvilli**. Together they give a surface of about 30 square metres or more.
 
-#### The small intestine (3 of 4)
+#### The small intestine (3 of 5)
+
+![A piece of small intestine. The bowel hangs on the mesentery. Its arteries make arches and send small branches to the wall. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-bowel.jpg)
+
+#### The small intestine (4 of 5)
+
+Inside each villus lie two roads.
 
 | Road | Carries | Goes to |
 | --- | --- | --- |
 | Capillaries | Glucose, amino acids, water-soluble vitamins, minerals | The portal vein, and so first to the liver |
 | Lacteal, a lymph vessel | Most fats, vitamins A, D, E and K | Lymph, then the large veins near the heart |
 
-#### The small intestine (4 of 4)
+#### The small intestine (5 of 5)
 
 The lining is new every three to five days. It needs food in the gut to stay healthy. **After illness or surgery, early feeding through the gut protects it, when the team allows it.**
 
@@ -2602,7 +2656,7 @@ Follow starch, protein and fat.
 
 ### Section 5. The large intestine
 
-#### The large intestine
+#### The large intestine (1 of 2)
 
 It is about 1.5 metres long: caecum with **appendix**, ascending, transverse, descending and sigmoid colon, rectum and anal canal.
 
@@ -2611,6 +2665,10 @@ It takes up water and salts, and it stores stool. Trillions of **bacteria** live
 **If it is severe, with fever or blood, report it.**
 
 **When this fails, a person can lose litres within hours.**
+
+#### The large intestine (2 of 2)
+
+![The start of the large intestine, opened. The ileum enters through a valve. The thin tube at the bottom is the appendix. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-caecum.jpg)
 
 #### Going to the toilet (1 of 2)
 
@@ -2657,19 +2715,19 @@ When stool enters the rectum, stretch sensors send a message. The inner ring mus
 
 Say what happens when this task fails.
 
-*12.5 minutes*
+*11 minutes*
 
 ### Your turn: The large intestine
 
 Advise a patient with hard stool.
 
-*12.5 minutes*
+*11 minutes*
 
 ### Your turn: Read the stool, read the abdomen
 
 Choose the action for each.
 
-*12.5 minutes*
+*11 minutes*
 
 #### Common errors
 
@@ -2714,7 +2772,6 @@ He needs fluid at the same speed at which he loses it.
 
 #### Read at home
 
-- **Section 1:** The small intestine
 - **Section 2:** The pancreas and bile: back to Mrs. Adeyemi
 - **Section 4:** From the plate to the blood
 - **Section 5:** The large intestine
@@ -3112,7 +3169,7 @@ Mr. Santos, 67, takes tablets for blood pressure and diabetes. For three days he
 
 ### Section 1. Two organs behind the abdomen
 
-#### Two organs behind the abdomen (1 of 3)
+#### Two organs behind the abdomen (1 of 4)
 
 The kidneys lie on both sides of the spine, behind the peritoneum, about at the height of the lowest ribs. The right one is a little lower. Each is about 11 cm long and weighs about 150 g.
 
@@ -3126,7 +3183,7 @@ The kidneys lie on both sides of the spine, behind the peritoneum, about at the 
 | Medulla, inside | Pyramids with loops and collecting ducts |
 | Pelvis | Funnel that collects urine |
 
-#### Two organs behind the abdomen (2 of 3)
+#### Two organs behind the abdomen (2 of 4)
 
 The urine then flows through the ureter (25 to 30 cm, with waves of muscle) into the bladder, and through the urethra outside.
 
@@ -3135,9 +3192,13 @@ The urine then flows through the ureter (25 to 30 cm, with waves of muscle) into
 | Length of the urethra | About 4 cm | About 20 cm |
 | In practice | Bacteria climb up easily: infections are common | It passes the prostate, which can press on it in older men |
 
-#### Two organs behind the abdomen (3 of 3)
+#### Two organs behind the abdomen (3 of 4)
 
 A kidney **stone** in the ureter causes one of the strongest pains there is. It comes in waves, from the back to the groin, and the patient cannot lie still. (In peritonitis the patient lies very still.)
+
+#### Two organs behind the abdomen (4 of 4)
+
+![A real kidney, cut open. Outside: the cortex. Inside: the medulla with its pyramids. Urine flows through the calyces to the renal pelvis and the ureter. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-kidney.jpg)
 
 #### Emptying the bladder
 
@@ -3149,7 +3210,7 @@ The first wish comes at about 150 to 200 mL. At 400 to 500 mL it is strong. Para
 
 Follow urine from the kidney to the outside.
 
-*15 minutes*
+*14 minutes*
 
 ### Section 2. The nephron
 
@@ -3163,9 +3224,15 @@ Follow urine from the kidney to the outside.
 
 > **Key point:** Glucose stays in the urine and pulls water with it.
 
-#### The nephron (1 of 4)
+#### The nephron (1 of 6)
 
 Each kidney has about one million **nephrons**. New ones are not made after birth.
+
+#### The nephron (2 of 6)
+
+![A real glomerulus under the microscope. The round ball of capillaries lies in its capsule. The white space around it receives the filtrate. Tubules lie outside. Photograph: Ed Uthman, CC BY-SA 2.0.](../../../img/ph-corpuscle.jpg)
+
+#### The nephron (3 of 6)
 
 **Step 1. Filtration.** Blood enters a knot of capillaries, the **glomerulus**, under pressure. Water and small things pass into the capsule. Cells and proteins stay.
 
@@ -3174,7 +3241,7 @@ Each kidney has about one million **nephrons**. New ones are not made after birt
 - **Passes the filter:** Water, sodium, potassium, glucose, amino acids, urea, creatinine, many medicines
 - **Normally stays in the blood:** Red cells, white cells, platelets, albumin
 
-#### The nephron (2 of 4)
+#### The nephron (4 of 6)
 
 About **125 mL** are filtered every minute. This is the **glomerular filtration rate (GFR)**.
 
@@ -3182,7 +3249,7 @@ Calculate: 125 mL × 60 × 24 = 180,000 mL = **180 litres a day**. We pass only 
 
 **Step 2. Reabsorption.** The tubule takes back what the body needs.
 
-#### The nephron (3 of 4)
+#### The nephron (5 of 6)
 
 | Part | What it does |
 | --- | --- |
@@ -3191,7 +3258,7 @@ Calculate: 125 mL × 60 × 24 = 180,000 mL = **180 litres a day**. We pass only 
 | Distal tubule | Fine control: sodium in, potassium out (aldosterone); calcium (PTH) |
 | Collecting duct | Water, by the order of ADH |
 
-#### The nephron (4 of 4)
+#### The nephron (6 of 6)
 
 If blood glucose is above about **10 mmol/L (180 mg/dL)**, the carriers are full. Glucose stays in the urine and pulls water with it. This explains the thirst and the much urine of untreated diabetes.
 
@@ -3205,7 +3272,7 @@ Example for one substance: filtered 800 mmol, taken back 750 mmol, added 60 mmol
 
 Move beads through three steps.
 
-*15 minutes*
+*13.5 minutes*
 
 ### Your turn: Quick check
 
@@ -3830,6 +3897,10 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 
 ### Section 1. The female organs
 
+#### The female organs
+
+![Female organs inside the body. Front view of the uterus with two uterine tubes and two ovaries, the cervix and the vagina.](../../../img/ap12-female.svg)
+
 #### We speak calmly and with respect
 
 - Use the correct words
@@ -3839,7 +3910,7 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 
 #### The organs lie deep and protected
 
-![Female organs inside the body. Front view of the uterus with two uterine tubes and two ovaries, the cervix and the vagina.](../../../img/ap12-female.svg)
+![The organs in a real female pelvis. A view from above. The uterus lies between the bladder (front, bottom) and the rectum (back, top). An ovary lies on each side. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pelvis.jpg)
 
 - **Ovaries:** Eggs and hormones
 - **Uterine tube:** Fertilisation
@@ -3882,7 +3953,7 @@ A breast has 15 to 20 groups of glands, with ducts to the nipple. Two hormones m
 
 Place labels on a drawing in pairs.
 
-*15 minutes*
+*13 minutes*
 
 ### Section 2. The monthly cycle
 
@@ -3932,7 +4003,7 @@ A cycle is counted from the first day of bleeding. In adults it usually lasts **
 
 Explain day 1, 14 and 28.
 
-*15 minutes*
+*13 minutes*
 
 ### Your turn: Quick check
 
@@ -4188,13 +4259,13 @@ Ana asks, "Why was he blue? Is his heart all right? And how can I feed him? I ha
 
 > **Key point:** Mother's blood flows around small trees of vessels that belong to the baby.
 
-#### The placenta (1 of 5)
+#### The placenta (1 of 6)
 
 About a week after fertilisation the embryo settles in the lining of the uterus. From both of them grows the **placenta**. At the end it is a disc of about 500 g and 20 cm.
 
 Mother's blood flows around small trees of vessels that belong to the baby. **The two bloods do not mix.** Only a thin wall lies between them.
 
-#### The placenta (2 of 5)
+#### The placenta (2 of 6)
 
 | Passes to the baby | Does not pass, or hardly | Passes to the mother |
 | --- | --- | --- |
@@ -4202,13 +4273,13 @@ Mother's blood flows around small trees of vessels that belong to the baby. **Th
 | IgG antibodies | IgM antibodies, insulin, heparin | Hormones |
 | Harmful: alcohol, nicotine, carbon monoxide, many medicines, some viruses, syphilis, malaria can damage it |  |  |
 
-#### The placenta (3 of 5)
+#### The placenta (3 of 6)
 
 **No amount of alcohol is known to be safe in pregnancy.** Ask about medicines, herbs and tobacco without blame.
 
 **A woman should not stop medicines for epilepsy, HIV, asthma or diabetes alone**, because the illness can harm the baby more.
 
-#### The placenta (4 of 5)
+#### The placenta (4 of 6)
 
 | Hormone | Work |
 | --- | --- |
@@ -4217,9 +4288,13 @@ Mother's blood flows around small trees of vessels that belong to the baby. **Th
 | Oestrogen | Growth of uterus and breasts |
 | Placental lactogen | More glucose stays in the blood for the baby; in some women: gestational diabetes |
 
-#### The placenta (5 of 5)
+#### The placenta (5 of 6)
 
 The **cord** has **two arteries and one vein**. The vein carries oxygen **to** the baby. The baby swims in about 800 to 1,000 mL of **amniotic fluid**, which protects it and lets it move.
+
+#### The placenta (6 of 6)
+
+![A real placenta after birth. The side of the baby. The vessels meet at the cord. The midwife checks that no part is missing. Photograph: Habj, Public domain.](../../../img/ph-placenta.jpg)
 
 ### Your turn: The placenta
 

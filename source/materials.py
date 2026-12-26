@@ -10,7 +10,7 @@ def blocks(p): return {int(m[1]): (m[2], m[3].strip('\n')) for m in re.finditer(
 def part(t, h):  # text under a heading, to the next heading of the same or higher level
     m = re.search(r'^(#+) ' + h + r'.*$', t, flags=re.M); lv = len(m[1]); e = re.search(r'^#{1,%d} ' % lv, t[m.end():], flags=re.M)
     return t[m.end(): m.end()+e.start()] if e else t[m.end():]
-TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ANA102', 'ICT100'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ANA102', 'ICT100') else 9, f.parent.name))}
+TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ANA102', 'PAT201', 'ICT100'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ANA102', 'PAT201', 'ICT100') else 9, f.parent.name))}
 CHX, D = {}, []
 for code in TEACH:
     CF = TEACH[code]; ND = S/'notes'/code; NCH = len([f for f in ND.glob('*.md') if f.stem.isdigit()]); MINS = lambda n: CF.get('mins_by', {}).get(str(n), CF['mins']); LMIN = lambda n: CF.get('labmin_by', {}).get(str(n), CF['labmin']); CH = {n: (ND/f'{n:02d}.md').read_text() for n in range(1, NCH+1)}; assert NCH == len(by[code]['W']), (code, 'chapters written', NCH, 'in the outline', len(by[code]['W']))
@@ -65,7 +65,7 @@ for code in TEACH:
             assert not m[2] or m[2] in FIG; sl.append(dict(title=m[1], fig=m[2], alt=FIG[m[2]][2] if m[2] else '', items=items, note=note))
         t = deck.guard(CH[n]); qa = part(t, 'Self-test'); qs = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[0], flags=re.M); an = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[1], flags=re.M)
         cl = lambda s: re.sub(r'\*+', '', s)
-        D.append(dict(code=code, course=by[code]['name'], sess=CF.get('sess', ''), n=n, nch=NCH, nxt=name.get(n+1, ''), title=name[n], outcomes=[cl(o).rstrip(';.') for o in re.findall(r'^\d+\. (.+)$', part(t, 'Outcomes'), flags=re.M)], slides=deck.build(t, [dict(s, items=[[cl(q) for q in i] for i in s['items']]) for s in sl], FIG, code, n), alts={k: FIG[k][2] for k in re.findall(r'\{\{fig:([\w-]+)', t)}, quiz=[[cl(q), cl(a)] for q, a in zip(qs, an)], lab=blocks(S/f'materials/{code}/lab.txt')[n][0].split('|')[0] if haslab and n in blocks(S/f'materials/{code}/lab.txt') else ''))
+        D.append(dict(code=code, course=by[code]['name'], sess=CF.get('sess', ''), n=n, nch=NCH, nxt=name.get(n+1, ''), title=name[n], outcomes=[cl(o).rstrip(';.') for o in re.findall(r'^\d+\. (.+)$', part(t, 'Outcomes'), flags=re.M)], slides=deck.build(t, [dict(s, items=[[cl(q) for q in i] for i in s['items']]) for s in sl], FIG, code, n), alts={k: FIG[k][2] for k in re.findall(r'\{\{fig:([\w-]+)', t)}, credits={k: credit(k) for k in re.findall(r'\{\{fig:([\w-]+)', t) if k in PHOTO}, names={k: FIG[k][1] for k in re.findall(r'\{\{fig:([\w-]+)', t)}, quiz=[[cl(q), cl(a)] for q, a in zip(qs, an)], lab=blocks(S/f'materials/{code}/lab.txt')[n][0].split('|')[0] if haslab and n in blocks(S/f'materials/{code}/lab.txt') else ''))
         deck.clock(D[-1], PL[n], MINS(n), t, DM.get(n))
         W += [deck.free(x, True) for x in deck.page(D[-1])] + ['']; D[-1] = json.loads(deck.free(json.dumps(D[-1], ensure_ascii=False)))
 

@@ -26,6 +26,8 @@ When a vessel to the brain is blocked, close to **two million neurons die every 
 
 The adult brain weighs about 1.3 to 1.4 kg and is as soft as firm yoghurt.
 
+![A real brain, cut in the middle. 1 cerebrum, 2 thalamus, 3 hypothalamus, 4 midbrain, 5 pons, 6 cerebellum, 7 medulla, 8 spinal cord. Photograph: John A. Beal, Louisiana State University, CC BY 2.5.](../../../img/ph-brain.jpg)
+
 ![The brain from the left side. Four lobes, the cerebellum and the brainstem, with the work of each and two speech areas. The front of the head is on the left.](../../../img/an08-brain.svg)
 
 ### Cerebrum
@@ -72,6 +74,8 @@ It lies at the back, below the cerebrum. It controls **balance and smooth moveme
 | Medulla | **Centres for heart beat, blood pressure and breathing**; swallowing, coughing, vomiting |
 
 A network in the brainstem keeps us awake. Damage to the brainstem can cause coma and stop breathing.
+
+![Cerebellum and brainstem from below. The cranial nerves leave the brainstem like white threads. Find the vagus nerve. Photograph: Adrian Halga, CC BY-SA 3.0.](../../../img/ph-cerebellum.jpg)
 
 ## 2. Protection
 
@@ -122,6 +126,8 @@ There are **31 pairs** of spinal nerves.
 | Below | Weak legs; bladder and bowel affected |
 
 To remember: **C3, 4, 5 keep the diaphragm alive.**
+
+![The spinal cord in the spine. The back of the spine was opened. The dura (a strong skin) was cut and pulled to the sides. The cord lies inside, and nerves leave it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-cord.jpg)
 
 ## 4. Reflexes
 

@@ -76,6 +76,8 @@ Some joints have extra cushions. The knee has two **menisci**, which are pads of
 
 Cartilage has no blood. It is fed when movement presses fluid in and out. **A joint that does not move is a joint that starves.** After a few days without movement a joint becomes stiff. After weeks the soft tissue shortens, and the joint can stay bent. This is called a **contracture**.
 
+![A real elbow joint, opened from the front. White, smooth cartilage covers the ends of the bones. Strong ligaments hold the joint at both sides. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-elbow.jpg)
+
 ## 4. Six types of synovial joint
 
 ![Six types of synovial joint. Simple drawings of ball and socket, hinge, pivot, condyloid, saddle and gliding joints with an example and the movement of each.](../../../img/an05-joints.svg)
@@ -99,6 +101,8 @@ Compare the two ball and socket joints:
 | Dislocation | Common | Needs great force in healthy adults |
 
 This answers the case of Mr. Yusuf. The muscles are the main support of the shoulder. After a stroke they are weak, and pulling the arm draws the bone out of its shallow socket.
+
+![The socket of the hip joint. The deep cup is the acetabulum. Three bones meet here: ilium, ischium and pubis. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hip.jpg)
 
 ## 5. Words for movement
 

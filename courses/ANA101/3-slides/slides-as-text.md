@@ -137,13 +137,17 @@ Point and say in chorus, then in pairs.
 
 ### Section 4. Planes
 
-#### Planes
+#### Planes (1 of 2)
 
 A plane is an imaginary flat cut through the body. Scan pictures are seen in planes.
 
 - A **sagittal** plane divides left from right. If the two parts are equal, it is the midsagittal plane.
 - A **frontal** (coronal) plane divides front from back.
 - A **transverse** plane divides upper from lower. A computed tomography scan is usually shown as transverse pictures, seen from the feet, so the patient's right side is on the **left** of the picture.
+
+#### Planes (2 of 2)
+
+![A real transverse section of the abdomen. A thin slice through a donated body, seen from above. The belly is at the top, and the backbone is at the bottom. Find the liver, the kidneys and the aorta. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-section.jpg)
 
 ### Your turn: Region words and planes
 
@@ -487,11 +491,11 @@ Match six types with six places.
 
 ### Section 3. Connective tissue
 
-#### Connective tissue (1 of 3)
+#### Connective tissue (1 of 4)
 
 Connective tissue is the most widely spread tissue. It has cells, fibres and a ground substance that may be liquid, soft or hard. **Collagen** fibres give strength. **Elastic** fibres let tissue spring back.
 
-#### Connective tissue (2 of 3)
+#### Connective tissue (2 of 4)
 
 | Type | Special feature | Blood supply | Example |
 | --- | --- | --- | --- |
@@ -502,11 +506,15 @@ Connective tissue is the most widely spread tissue. It has cells, fibres and a g
 | Bone | Hard, with calcium salts | Rich | Skeleton |
 | Blood | The ground substance is liquid | Not applicable | In the vessels |
 
-#### Connective tissue (3 of 3)
+#### Connective tissue (3 of 4)
 
 A **tendon** joins muscle to bone. A **ligament** joins bone to bone. Both are strong and have little blood, so they heal slowly. Cartilage has no blood vessels at all, so it heals very poorly. This is the answer for Luis.
 
 **In practice:** vitamin C is needed to make strong collagen. In scurvy, which is severe lack of vitamin C, gums bleed and wounds reopen.
+
+#### Connective tissue (4 of 4)
+
+![Cartilage under the microscope. Each cell lives in a small hole (lacuna). Around it lies firm, smooth material. There are no blood vessels, so cartilage heals slowly. Photograph: Reytan, CC BY-SA 3.0.](../../../img/ph-cartilage.jpg)
 
 ### Your turn: Connective tissue
 
@@ -528,7 +536,7 @@ Decide fast, slow or poor.
 - Heart muscle is replaced by scar
 - A scar cannot contract, so time matters
 
-#### Muscle tissue (1 of 2)
+#### Muscle tissue (1 of 3)
 
 | Type | Control | Look under the microscope | Place |
 | --- | --- | --- | --- |
@@ -536,9 +544,13 @@ Decide fast, slow or poor.
 | Cardiac | Involuntary | Striped, branched, joined cell to cell | Heart only |
 | Smooth | Involuntary | No stripes | Gut, vessels, bladder, uterus, airways |
 
-#### Muscle tissue (2 of 2)
+#### Muscle tissue (2 of 3)
 
 Skeletal muscle can repair small injuries. Heart muscle repairs very poorly. Dead heart muscle is replaced by a scar that cannot contract. This is why fast treatment of a heart attack matters: **lost heart muscle does not return.**
+
+#### Muscle tissue (3 of 3)
+
+![Skeletal muscle under the microscope. Long fibres lie side by side. The fine stripes across them are the filaments that pull. Photograph: Alexander G. Cheroske, CC BY-SA 4.0.](../../../img/ph-musclemic.jpg)
 
 ### Class 2: plan for 90 minutes
 
@@ -760,11 +772,15 @@ The day-two nurse had looked for redness. In Grace's skin, early pressure damage
 
 #### Three layers do three kinds of work
 
-![Section through the skin. Epidermis, dermis with hair, glands, vessels and nerves, a fat layer and muscle below.](../../../img/an03-skin.svg)
+![Real skin under the microscope. Top: thin layers of dead, flat cells. Purple band: living epidermis. Below it: the pink dermis, with collagen and small vessels. The small dark groups at the bottom belong to a harmless mole. Photograph: Kilbad, Public domain.](../../../img/ph-skin.jpg)
 
 - Epidermis: a waterproof shield without vessels
 - Dermis: vessels, nerves, glands and hair roots
 - Fat layer: warmth, cushion and energy
+
+#### The layers
+
+![Section through the skin. Epidermis, dermis with hair, glands, vessels and nerves, a fat layer and muscle below.](../../../img/an03-skin.svg)
 
 #### Epidermis (1 of 2)
 
@@ -806,7 +822,7 @@ Below the dermis lies loose connective tissue and **fat**. It keeps heat in, cus
 
 Copy and label; add the injection routes.
 
-*10.5 minutes*
+*9.5 minutes*
 
 ### Section 2. Hair, nails and glands
 
@@ -824,7 +840,7 @@ Copy and label; add the injection routes.
 
 Match a change with its meaning.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Section 3. What the skin does
 
@@ -850,7 +866,7 @@ The skin is a barrier only while it is whole. **Every needle, cut and pressure i
 
 Name five tasks.
 
-*7.5 minutes*
+*6 minutes*
 
 ### Your turn: Quick check
 
@@ -1119,7 +1135,7 @@ The **appendicular skeleton** has 126 bones: shoulders, arms, hips and legs (cha
 
 Name the task that each bone shows.
 
-*6 minutes*
+*5 minutes*
 
 ### Section 2. Structure of a bone
 
@@ -1143,7 +1159,11 @@ Name the task that each bone shows.
 
 > **Key point:** Spongy bone has thin bars with spaces between.
 
-#### A long bone (1 of 2)
+#### A long bone (1 of 3)
+
+![A real thigh bone (femur). Above: from the front. Below: from the back. The round head on the right fits into the hip. The left end belongs to the knee. Photograph: MAKY.OREL, CC0.](../../../img/ph-femurs.jpg)
+
+#### A long bone (2 of 3)
 
 - **Diaphysis:** the shaft. It is a tube of hard, compact bone.
 - **Epiphysis:** each end. It has a thin shell of compact bone around spongy bone.
@@ -1152,15 +1172,19 @@ Name the task that each bone shows.
 - **Medullary cavity:** the space in the shaft, with yellow marrow in adults.
 - **Periosteum:** the tough outer membrane, with vessels and nerves. This is why a blow to the shin hurts so much.
 
-#### A long bone (2 of 2)
+#### A long bone (3 of 3)
 
 **Compact bone** is dense. It is built of tiny tubes called **osteons**, each around a blood vessel. **Spongy bone** has thin bars with spaces between. It is light and strong, and red marrow fills many of the spaces.
 
-#### What bone is made of
+#### What bone is made of (1 of 2)
 
 Bone is about one-third organic material, mostly **collagen**, and about two-thirds mineral salts, mostly calcium and phosphate. Collagen lets bone bend a little. Minerals make it hard.
 
 A child's bone has relatively more collagen, so it may bend and crack on one side only. This is a **greenstick** fracture, as in Amina's grandson.
+
+#### What bone is made of (2 of 2)
+
+![Compact bone under the microscope. A thin slice of bone. Each large hole is a canal for blood vessels. Bone cells lie in rings around it. Photograph: Athikhun.suw, CC BY-SA 4.0.](../../../img/ph-bone.jpg)
 
 #### The cells (1 of 2)
 
@@ -1180,7 +1204,7 @@ Building and breaking go on together all through life. This is called **remodell
 
 Label, then explain to a partner.
 
-*8.5 minutes*
+*8 minutes*
 
 ### Section 3. Growth and healing
 
@@ -1230,13 +1254,13 @@ Increasing pain in a tight cast can mean that pressure is cutting off blood. **D
 
 Put stage cards in order.
 
-*7.5 minutes*
+*7 minutes*
 
 ### Your turn: Five Ps
 
 Practise on a partner's hand.
 
-*5.5 minutes*
+*5 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -1305,7 +1329,7 @@ Plan a cheap meal for bones.
 - **Sunken:** Dehydration
 - **Bulging:** Raised pressure, refer urgently
 
-#### The skull (1 of 3)
+#### The skull (1 of 4)
 
 The skull has 22 bones: 8 around the brain and 14 in the face. Only the lower jaw (mandible) moves freely.
 
@@ -1318,17 +1342,21 @@ The skull has 22 bones: 8 around the brain and 14 in the face. Only the lower ja
 | Sphenoid, ethmoid | Floor of the skull and behind the nose |
 | Maxilla, zygomatic, nasal, mandible | Face, cheek, nose, jaw |
 
-#### The skull (2 of 3)
-
-The joints between skull bones are called **sutures**. In a baby they are open, and soft places called **fontanelles** lie between the bones. They let the head pass through the birth canal and let the brain grow.
-
-#### The skull (3 of 3)
+#### The skull (2 of 4)
 
 | Fontanelle | May mean |
 | --- | --- |
 | Flat and soft | Usual |
 | Sunken | Dehydration |
 | Bulging when the baby is quiet and held upright | Raised pressure in the skull. Refer urgently |
+
+#### The skull (3 of 4)
+
+![A human skull. Find the forehead bone, the two eye sockets, the cheekbone, the upper jaw and the lower jaw. The thin line at the side is a suture. The jaw was cut to show the roots of the teeth. Photograph: Grey Geezer and MagentaGreen, CC BY-SA 4.0.](../../../img/ph-skull.jpg)
+
+#### The skull (4 of 4)
+
+![The floor of the skull, seen from above. The brain lies here. The large hole at the bottom is the foramen magnum, where the spinal cord passes. The thin plate at the top lets the smell nerves through. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-skullbase.jpg)
 
 ### Your turn: Skull and fontanelles
 
@@ -1346,7 +1374,7 @@ Match three pictures with meanings.
 - Sacrum and coccyx are joined bones
 - After a high fall, protect the neck
 
-#### The spine (1 of 2)
+#### The spine (1 of 3)
 
 The spine has 33 vertebrae in a child. In an adult the lowest ones have joined, so 26 bones remain.
 
@@ -1358,7 +1386,7 @@ The spine has 33 vertebrae in a child. In an adult the lowest ones have joined, 
 | Sacrum | 5 joined into 1 | Back wall of the pelvis |
 | Coccyx | About 4 joined into 1 | Tail bone |
 
-#### The spine (2 of 2)
+#### The spine (2 of 3)
 
 Between the vertebrae lie **discs** with a tough ring and a soft centre. They act as cushions. If the ring tears, the centre can press on a nerve and send pain down the leg.
 
@@ -1366,17 +1394,11 @@ In the adult the spinal cord ends at about the level of the **first or second lu
 
 **In practice:** after a high fall or a road crash, treat the neck as broken until it has been checked. Do not let the person sit up or turn the head.
 
+#### The spine (3 of 3)
+
+![A lumbar vertebra from above. The thick body (top) carries the weight. Behind it is the hole for nerves. Three processes point to the sides and to the back. Photograph: MAKY.OREL, CC0.](../../../img/ph-vertebra.jpg)
+
 ### Section 7. The chest
-
-#### The chest
-
-The sternum (breastbone) has three parts: the manubrium, the body and the xiphoid process. Twelve pairs of ribs join the thoracic vertebrae behind.
-
-Pairs 1 to 7 are **true** ribs: each joins the sternum by its own cartilage.
-
-Pairs 8 to 12 are **false** ribs. Pairs 11 and 12 are **floating**, with no joining at the front.
-
-**In practice:** for chest compressions place the heel of your hand on the **lower half of the sternum**, and not on the ribs or the xiphoid process. Where the manubrium meets the body of the sternum you can feel a ridge.
 
 ### Your turn: Spine and chest
 
@@ -1501,7 +1523,7 @@ The **acromion** is the landmark for an injection in the deltoid muscle (chapter
 
 Find each landmark on your own arm.
 
-*11 minutes*
+*9.5 minutes*
 
 ### Section 2. The lower limb
 
@@ -1534,7 +1556,7 @@ Find each landmark on your own arm.
 
 Draw a simple leg and label it.
 
-*11 minutes*
+*9.5 minutes*
 
 ### Section 3. Joints by structure
 
@@ -1564,7 +1586,7 @@ A joint is a place where two or more bones meet.
 - **Synovial fluid**, which feeds the cartilage and reduces rubbing
 - **Ligaments**, which hold bone to bone.
 
-#### A synovial joint
+#### A synovial joint (1 of 2)
 
 Some joints have extra cushions. The knee has two **menisci**, which are pads of cartilage. A **bursa** is a small bag of fluid that protects a tendon near a bone.
 
@@ -1572,11 +1594,15 @@ Cartilage has no blood. It is fed when movement presses fluid in and out. **A jo
 
 After weeks the soft tissue shortens, and the joint can stay bent. This is called a **contracture**.
 
+#### A synovial joint (2 of 2)
+
+![A real elbow joint, opened from the front. White, smooth cartilage covers the ends of the bones. Strong ligaments hold the joint at both sides. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-elbow.jpg)
+
 ### Your turn: Structure of joints
 
 Label and give the work of each part.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Your turn: Quick check
 
@@ -1603,7 +1629,7 @@ Name them and the side.
 - The shape of the bone ends decides the movement
 - Find each kind on your own body
 
-#### Six types of synovial joint
+#### Six types of synovial joint (1 of 2)
 
 | Type | Movement | Example |
 | --- | --- | --- |
@@ -1623,6 +1649,10 @@ Name them and the side.
 | Movement | Very wide | Less wide |
 | Dislocation | Common | Needs great force in healthy adults |
 
+#### Six types of synovial joint (2 of 2)
+
+![The socket of the hip joint. The deep cup is the acetabulum. Three bones meet here: ilium, ischium and pubis. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hip.jpg)
+
 ### Your turn: Six types of joint
 
 Find each on your own body.
@@ -1638,7 +1668,7 @@ Find each on your own body.
 - **Pronation:** Supination
 - **Dorsiflexion:** Plantar flexion
 
-#### Words for movement (1 of 2)
+#### Words for movement
 
 | Movement | Meaning | Its opposite |
 | --- | --- | --- |
@@ -1649,12 +1679,6 @@ Find each on your own body.
 | Dorsiflexion | Foot bends up | Plantar flexion |
 | Inversion | Sole turns in | Eversion |
 | Circumduction | The end of the limb draws a circle | – |
-
-#### Words for movement (2 of 2)
-
-To remember: to ab**duct** is to take away. When you **supinate**, you could hold soup in your palm.
-
-**In practice:** a patient who lies on the back for weeks with loose feet develops **foot drop**: the foot stays pointed down (plantar flexion), and walking becomes hard.
 
 ### Your turn: Words for movement
 
@@ -1938,7 +1962,7 @@ Explain in pairs.
 
 > **Key point:** About three-quarters of the energy used in muscle becomes heat.
 
-#### Energy and tiredness (1 of 2)
+#### Energy and tiredness
 
 Muscle stores only enough ATP for a few seconds. It makes more in three ways.
 
@@ -1948,10 +1972,6 @@ Muscle stores only enough ATP for a few seconds. It makes more in three ways.
 | Glucose without oxygen | One to two minutes | No; makes lactic acid | Running up stairs |
 | Glucose and fat with oxygen | Hours | Yes | Walking to the market |
 
-#### Energy and tiredness (2 of 2)
-
-About three-quarters of the energy used in muscle becomes **heat**. This is why work warms you and why shivering helps in the cold.
-
 #### Ten days in bed can take away the power to stand
 
 - Thigh and hip muscles become thin first
@@ -1959,12 +1979,6 @@ About three-quarters of the energy used in muscle becomes **heat**. This is why 
 - Give enough protein
 
 > **Key point:** An older patient can lose enough strength in ten days to be unable to stand up alone.
-
-#### Use it or lose it
-
-Muscle that works becomes thicker. This is **hypertrophy**. Muscle that rests becomes thinner. This is **atrophy**, and it begins within days in bed.
-
-An older patient can lose enough strength in ten days to be unable to stand up alone. **Sitting out of bed, standing and walking are treatment. So is protein.**
 
 ### Your turn: Energy and tiredness
 
@@ -1989,26 +2003,19 @@ Place six activities under a source.
 
 | Region | Muscle | Main action | For the nurse |
 | --- | --- | --- | --- |
-| Back | Trapezius | Lifts and moves the shoulder blades |  |
-| Back | Erector spinae | Holds the spine straight | Often injured in lifting |
-| Shoulder | Deltoid | Lifts the arm to the side | Injection site |
-| Upper arm | Biceps | Bends the elbow |  |
-| Upper arm | Triceps | Straightens the elbow | Needed for crutches |
-| Hip | Gluteus maximus | Straightens the hip | Needed to stand up |
-
-#### Main muscle groups (3 of 4)
-
-| Region | Muscle | Main action | For the nurse |
-| --- | --- | --- | --- |
 | Hip | Gluteus medius and minimus | Lift the leg to the side, steady the pelvis | Injection site |
 | Thigh, front | Quadriceps, with vastus lateralis on the outer side | Straightens the knee | Injection site; needed to stand up |
 | Thigh, back | Hamstrings | Bend the knee |  |
 | Lower leg | Gastrocnemius | Points the foot down | Pumps blood back to the heart |
 | Pelvic floor | Levator ani | Holds up bladder, uterus and rectum | Weak after many births; can be trained |
 
-#### Main muscle groups (4 of 4)
+#### Main muscle groups (3 of 4)
 
 The calf muscle is called the second heart. Each step squeezes the veins and sends blood upward. In a patient who lies still, blood moves slowly and a clot can form.
+
+#### Main muscle groups (4 of 4)
+
+![Muscles of a real hand. The palm of a donated hand. The skin was taken away. Many small muscles move the thumb and the fingers. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hand.jpg)
 
 ### Your turn: Main muscle groups
 
@@ -2028,9 +2035,11 @@ Perform the action and name it.
 
 > **Key point:** The World Health Organization and many national guides advise the outer front of the thigh for infants, and not the buttock.
 
-#### Injection sites (1 of 2)
+#### Injection sites (1 of 3)
 
-A good site has a thick muscle, few large nerves and vessels, and landmarks that are easy to find.
+![The sciatic nerve in the thigh. The back of a real thigh. The nerve is as thick as a finger. A needle in the wrong part of the buttock can hit it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-sciatic.jpg)
+
+#### Injection sites (2 of 3)
 
 | Site | Find it by | Danger if you miss | Often used for |
 | --- | --- | --- | --- |
@@ -2038,7 +2047,7 @@ A good site has a thick muscle, few large nerves and vessels, and landmarks that
 | Vastus lateralis | Middle third of the outer front of the thigh, between hip and knee | Too far to the middle: femoral vessels and nerve | Infants and young children; also adults |
 | Ventrogluteal | Heel of the hand on the hip point, index finger to the front edge of the hip bone, middle finger spread back; inject in the V | Few large nerves or vessels here | Adults and children when a larger muscle is needed, if you are trained in this site |
 
-#### Injection sites (2 of 2)
+#### Injection sites (3 of 3)
 
 **The buttock.** The large **sciatic nerve** runs through the buttock. It is as thick as a finger. A needle in the wrong part can injure it, and this is what happened to Daniel.
 
@@ -2118,7 +2127,7 @@ Guide for number 2: quadriceps and gluteus maximus, with the arms helping. In be
 #### Read at home
 
 - **Section 2:** Contraction step by step
-- **Section 3:** Energy and tiredness
+- **Section 3:** Energy and tiredness: use it or lose it
 - **Section 4:** Main muscle groups
 - **Section 5:** Injection sites
 
@@ -2198,7 +2207,7 @@ To remember: **a**fferent **a**rrives, **e**fferent **e**xits.
 
 Sort eight actions as sensory or motor.
 
-*7.5 minutes*
+*6 minutes*
 
 ### Section 2. The neuron
 
@@ -2210,7 +2219,11 @@ Sort eight actions as sensory or motor.
 - The axon carries
 - The terminals release a chemical message
 
-#### The neuron (1 of 2)
+#### The neuron (1 of 3)
+
+![Real motor neurons. Nerve cells of the spinal cord, spread on glass. The dark points with long arms are the neurons. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-neuron.jpg)
+
+#### The neuron (2 of 3)
 
 | Part | Work |
 | --- | --- |
@@ -2221,7 +2234,7 @@ Sort eight actions as sensory or motor.
 | Nodes of Ranvier | Gaps in the myelin. The signal jumps from one to the next |
 | Axon terminals | Endings that release the chemical message |
 
-#### The neuron (2 of 2)
+#### The neuron (3 of 3)
 
 | Kind | Carries | Example |
 | --- | --- | --- |
@@ -2247,7 +2260,7 @@ The **blood–brain barrier** is a tight wall of the brain's small vessels. It l
 
 Label a blank neuron, then compare.
 
-*10.5 minutes*
+*9 minutes*
 
 ### Section 3. The resting neuron
 
@@ -2267,7 +2280,7 @@ The brain is only about 2% of body weight, but it uses about 20% of the body's o
 
 Place sodium and potassium on a drawing.
 
-*10.5 minutes*
+*9 minutes*
 
 ### Your turn: Quick check
 
@@ -2530,9 +2543,13 @@ Mr. Chen, 63, is eating breakfast. His cup falls. The right side of his face han
 - Temporal: hearing and memory
 - Cerebellum: balance. Brainstem: breathing
 
-#### The brain
+#### The brain (1 of 2)
 
 The adult brain weighs about 1.3 to 1.4 kg and is as soft as firm yoghurt.
+
+#### The brain (2 of 2)
+
+![A real brain, cut in the middle. 1 cerebrum, 2 thalamus, 3 hypothalamus, 4 midbrain, 5 pons, 6 cerebellum, 7 medulla, 8 spinal cord. Photograph: John A. Beal, Louisiana State University, CC BY 2.5.](../../../img/ph-brain.jpg)
 
 #### The sides are crossed
 
@@ -2584,7 +2601,7 @@ It lies at the back, below the cerebrum. It controls **balance and smooth moveme
 
 **Be careful:** a head injury, low glucose or a stroke can look like drunkenness.
 
-#### Brainstem (1 of 2)
+#### Brainstem (1 of 3)
 
 | Part | Work |
 | --- | --- |
@@ -2592,21 +2609,25 @@ It lies at the back, below the cerebrum. It controls **balance and smooth moveme
 | Pons | Bridge between parts; helps to set the rhythm of breathing |
 | Medulla | Centres for heart beat, blood pressure and breathing; swallowing, coughing, vomiting |
 
-#### Brainstem (2 of 2)
+#### Brainstem (2 of 3)
 
 A network in the brainstem keeps us awake. Damage to the brainstem can cause coma and stop breathing.
+
+#### Brainstem (3 of 3)
+
+![Cerebellum and brainstem from below. The cranial nerves leave the brainstem like white threads. Find the vagus nerve. Photograph: Adrian Halga, CC BY-SA 3.0.](../../../img/ph-cerebellum.jpg)
 
 ### Your turn: Parts of the brain
 
 Fill a table: part, work, loss.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Your turn: Crossed sides and speech
 
 Find the damaged side in three patients.
 
-*8.5 minutes*
+*7 minutes*
 
 ### Section 2. Protection
 
@@ -2660,7 +2681,7 @@ Two carotid arteries in front and two vertebral arteries behind join in a ring a
 
 Explain why the skull is a danger.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -2697,7 +2718,7 @@ There are **31 pairs** of spinal nerves.
 
 #### The spinal cord (3 of 3)
 
-To remember: **C3, 4, 5 keep the diaphragm alive.**
+![The spinal cord in the spine. The back of the spine was opened. The dura (a strong skin) was cut and pulled to the sides. The cord lies inside, and nerves leave it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-cord.jpg)
 
 ### Your turn: Spinal cord
 
@@ -2715,7 +2736,7 @@ Match injury level with loss.
 - Order out at the front
 - Five parts make the arc
 
-#### Reflexes (1 of 3)
+#### Reflexes (1 of 2)
 
 A **reflex** is a fast, automatic answer to a stimulus. The cord can answer before the brain knows.
 
@@ -2727,11 +2748,7 @@ A **reflex** is a fast, automatic answer to a stimulus. The cord can answer befo
 4. **Motor neuron** carries the order out.
 5. **Effector**, a muscle or gland, acts.
 
-#### Reflexes (2 of 3)
-
-The **knee reflex** is the simplest kind: the sensory neuron meets the motor neuron directly.
-
-#### Reflexes (3 of 3)
+#### Reflexes (2 of 2)
 
 | Finding | May mean |
 | --- | --- |
@@ -2746,13 +2763,6 @@ Name five parts in order.
 *7 minutes*
 
 ### Section 5. Two emergencies
-
-#### Use FAST with every person who suddenly changes
-
-- **F**ace: ask for a smile. Does one side hang?
-- **A**rms: ask the person to lift both. Does one fall?
-- **S**peech: ask for a simple sentence. Is it broken or strange?
-- **T**ime: note when the person was last seen well, and get help **now**.
 
 #### Stroke
 
@@ -2857,7 +2867,9 @@ Answers: **1.** Left temporal lobe, Wernicke's area. **2.** Cerebellum. **3.** C
 #### Read at home
 
 - **Section 2:** Protection: meninges, blood supply
+- **Section 3:** The spinal cord
 - **Section 4:** Reflexes
+- **Section 5:** Two emergencies: use FAST with every person who suddenly changes
 
 #### Check yourself
 
@@ -3027,9 +3039,13 @@ A dermatome is the area of skin that sends feeling through one spinal nerve.
 
 **In practice:** the shingles rash follows one dermatome on one side only. After a spinal anaesthetic the nurse tests with something cold to find how high the block has reached.
 
-#### Plexuses
+#### Plexuses (1 of 2)
 
 During a difficult birth, strong pulling on the baby's head can stretch the brachial plexus. The arm then hangs without moving. Report it at the first examination.
+
+#### Plexuses (2 of 2)
+
+![Three large nerves of the arm. The armpit of a donated body. The median, ulnar and radial nerves run together to the hand. Pressure from a crutch can harm them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-arm.jpg)
 
 #### Protect four nerves in every still patient
 
@@ -3038,7 +3054,7 @@ During a difficult birth, strong pulling on the baby's head can stretch the brac
 - **Sciatic:** Wrong injection site
 - **Common fibular:** Pressure at the outer knee
 
-#### Four nerves that nurses must protect (1 of 2)
+#### Four nerves that nurses must protect
 
 | Nerve | Where it is in danger | What is lost |
 | --- | --- | --- |
@@ -3046,10 +3062,6 @@ During a difficult birth, strong pulling on the baby's head can stretch the brac
 | Ulnar | Behind the inner elbow, resting on a hard surface | Weak grip, tingling in the little finger |
 | Sciatic | Buttock: wrong injection site | Pain, weak foot |
 | Common fibular | Outer side of the knee: tight cast, side rail, crossed legs | Cannot lift the foot: foot drop |
-
-#### Four nerves that nurses must protect (2 of 2)
-
-**Pad elbows and knees. Look at the position of the arms of every unconscious patient.**
 
 ### Your turn: Four nerves to protect
 
@@ -3204,7 +3216,7 @@ Answers: **1.** Sympathetic. **2.** Parasympathetic. **3.** Parasympathetic. **4
 
 #### Read at home
 
-- **Section 2:** Spinal nerves: dermatomes, plexuses
+- **Section 2:** Spinal nerves: dermatomes, plexuses, four nerves that nurses must protect
 - **Section 3:** The autonomic nervous system: the messengers, this small table explains many medicines
 - **Section 4:** The two faints explained
 
@@ -3277,7 +3289,7 @@ Receptors get used to a steady stimulus. This is **adaptation**. You stop feelin
 
 Place one example on the path.
 
-*7 minutes*
+*6 minutes*
 
 ### Section 2. The eye
 
@@ -3289,7 +3301,7 @@ Place one example on the path.
 - Rods see in dim light, cones see colour
 - The occipital lobe makes the picture
 
-#### The eye (1 of 2)
+#### The eye (1 of 3)
 
 | Part | Work | When it is ill |
 | --- | --- | --- |
@@ -3300,7 +3312,7 @@ Place one example on the path.
 | Iris and pupil | Coloured ring; opens and closes the hole | Pupils that differ after an injury |
 | Lens | Focuses near and far | Cataract: the lens becomes cloudy |
 
-#### The eye (2 of 2)
+#### The eye (2 of 3)
 
 | Part | Work | When it is ill |
 | --- | --- | --- |
@@ -3309,6 +3321,10 @@ Place one example on the path.
 | Optic nerve | Takes signals to the brain | Damage in glaucoma |
 | Aqueous humour | Clear fluid in front | Too much pressure in glaucoma |
 | Vitreous body | Jelly that fills the back |  |
+
+#### The eye (3 of 3)
+
+![The retina of a healthy eye. A photograph through the pupil. The bright disc is the start of the optic nerve. The dark spot is the macula, for sharp sight. Photograph: Mikael Häggström, CC0.](../../../img/ph-retinanormal.jpg)
 
 #### How we see (1 of 4)
 
@@ -3340,13 +3356,13 @@ Rods need **vitamin A**. A child who cannot see at dusk may lack it. Severe lack
 
 Label the eye; match part and disease.
 
-*12 minutes*
+*10.5 minutes*
 
 ### Your turn: Emergencies and focus
 
 Say what needs help the same day.
 
-*11 minutes*
+*9 minutes*
 
 ### Your turn: Quick check
 
@@ -3374,7 +3390,7 @@ Answer on small boards.
 - The cochlea makes nerve signals
 - The canals sense turning of the head
 
-#### The ear
+#### The ear (1 of 2)
 
 | Region | Parts | Work |
 | --- | --- | --- |
@@ -3382,6 +3398,10 @@ Answer on small boards.
 | Middle ear | Three small bones (hammer, anvil, stirrup), tube to the throat | Makes the sound stronger |
 | Inner ear | Cochlea | Turns sound into nerve signals |
 | Inner ear | Semicircular canals and vestibule | Balance |
+
+#### The ear (2 of 2)
+
+![A healthy eardrum. A view into the left ear. The membrane is thin, grey and shiny, and a small bone shines through. Photograph: Michael Hawke MD, CC BY-SA 4.0.](../../../img/ph-eardrum.jpg)
 
 #### Two kinds of hearing loss (1 of 3)
 
@@ -3482,7 +3502,7 @@ When you rub a painful elbow, touch signals partly close the "gate" for pain in 
 
 > **Key point:** Older people, women and people with diabetes may have a heart attack with little or no chest pain.
 
-#### Kinds of pain (1 of 2)
+#### Kinds of pain
 
 | Kind | Meaning | Example |
 | --- | --- | --- |
@@ -3490,12 +3510,6 @@ When you rub a painful elbow, touch signals partly close the "gate" for pain in 
 | Chronic | Lasts or returns for more than three months | Back pain, arthritis |
 | Neuropathic | Nerve itself is damaged: burning, shooting, tingling | Diabetes, after shingles |
 | Referred | Felt in another place than the cause | Heart attack felt in the arm, jaw or upper abdomen |
-
-#### Kinds of pain (2 of 2)
-
-**Why referred pain?** Nerves from an organ and from an area of skin may enter the cord at the same level. The brain guesses wrongly and feels it in the skin.
-
-Older people, women and people with diabetes may have a heart attack with **little or no chest pain**. Think of it when there is sudden breathlessness, sweating, sickness or great weakness.
 
 #### Beliefs about pain
 
@@ -3572,6 +3586,7 @@ Work in pairs. One closes the eyes. The other gives a cup of water, first withou
 - **Section 1:** How sensation works
 - **Section 2:** The eye: how we see
 - **Section 4:** Smell, taste and touch
+- **Section 5:** Pain: kinds of pain
 
 #### Check yourself
 
@@ -3783,11 +3798,15 @@ Say which hormone is missing or low.
 - High TSH with low T4: weak thyroid
 - Low TSH with high T4: overactive thyroid
 
-#### The thyroid
+#### The thyroid (1 of 2)
 
 The thyroid has two lobes joined by a bridge, like a butterfly at the front of the neck. It moves up when a person swallows. It makes **T4** (thyroxine) with four iodine atoms and **T3** with three.
 
 **What thyroid hormones do**
+
+#### The thyroid (2 of 2)
+
+![Thyroid tissue under the microscope. The gland is made of small round bags. They store the hormone in a pink jelly until the body needs it. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-thyroid.jpg)
 
 #### The control loop
 
@@ -4115,7 +4134,7 @@ Decide for four signs.
 
 > **Key point:** Muscles that work can also take in glucose with less insulin.
 
-#### The pancreas and blood glucose (1 of 2)
+#### The pancreas and blood glucose (1 of 3)
 
 The pancreas lies behind the stomach. Most of it makes digestive juice. Scattered in it are about one million tiny islands, the islets of Langerhans.
 
@@ -4124,7 +4143,11 @@ The pancreas lies behind the stomach. Most of it makes digestive juice. Scattere
 | Alpha | Glucagon | Raises glucose |
 | Beta | Insulin | Lowers glucose |
 
-#### The pancreas and blood glucose (2 of 2)
+#### The pancreas and blood glucose (2 of 3)
+
+![An islet in the pancreas. One group of hormone cells between the cells that make digestive juice. The blue cells make insulin. Photograph: Afferent, CC BY-SA 3.0.](../../../img/ph-islet.jpg)
+
+#### The pancreas and blood glucose (3 of 3)
 
 **Insulin is the only hormone that lowers glucose.** Several raise it: glucagon, adrenaline, cortisol and growth hormone. The brain depends on glucose, so the body has many ways to prevent a low level.
 
@@ -4189,7 +4212,7 @@ This is **diabetic ketoacidosis (DKA)**, and this is Samuel. **It is an emergenc
 
 > **Key point:** A little sugar does little harm to a person with high glucose, but low glucose can kill.
 
-#### Too low: hypoglycaemia (1 of 4)
+#### Too low: hypoglycaemia (1 of 3)
 
 A person who is treated for diabetes has hypoglycaemia when the glucose is below 4.0 mmol/L (about 70 mg/dL) and needs action, even if it is mild.
 
@@ -4197,11 +4220,7 @@ A person who is treated for diabetes has hypoglycaemia when the glucose is below
 | --- | --- |
 | Sweating, shaking, hunger, fast heart beat, pale skin | Confusion, strange behaviour, slurred speech, seizure, coma |
 
-#### Too low: hypoglycaemia (2 of 4)
-
-**If the person is awake and can swallow**
-
-#### Too low: hypoglycaemia (3 of 4)
+#### Too low: hypoglycaemia (2 of 3)
 
 1. Give **15 to 20 g of fast sugar**: about 150 to 200 mL of fruit juice or sugary soft drink, or three to four teaspoons of sugar in water. **Not a diet drink.**
 2. Wait **15 minutes** and test again.
@@ -4209,7 +4228,7 @@ A person who is treated for diabetes has hypoglycaemia when the glucose is below
 4. When it is normal, give food with starch, such as bread, or the next meal.
 5. Find the reason: a missed meal, too much medicine, hard work, alcohol, fasting, kidney disease.
 
-#### Too low: hypoglycaemia (4 of 4)
+#### Too low: hypoglycaemia (3 of 3)
 
 **If the person cannot swallow safely:** put **nothing** in the mouth. Turn the person on the side, call for urgent help, and prepare for glucose into a vein or glucagon injection, as prescribed.
 
@@ -4239,13 +4258,7 @@ Practise in pairs: awake and unconscious.
 
 ### Section 5. Pineal gland and sex hormones
 
-#### Pineal gland and sex hormones (1 of 2)
-
-The **pineal** gland makes **melatonin** in the dark. Light in the evening, also from telephones, holds it back.
-
-**Dim the ward at night, and let patients see daylight by day.** This protects sleep and helps to prevent confusion in older people.
-
-#### Pineal gland and sex hormones (2 of 2)
+#### Pineal gland and sex hormones
 
 | Hormone | Made mainly in | Main work |
 | --- | --- | --- |

@@ -92,6 +92,8 @@ A plane is an imaginary flat cut through the body. Scan pictures are seen in pla
 - A **frontal** (coronal) plane divides front from back.
 - A **transverse** plane divides upper from lower. A computed tomography scan is usually shown as transverse pictures, seen from the feet, so the patient's right side is on the **left** of the picture.
 
+![A real transverse section of the abdomen. A thin slice through a donated body, seen from above. The belly is at the top, and the backbone is at the bottom. Find the liver, the kidneys and the aorta. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-section.jpg)
+
 ## 5. Body cavities
 
 Organs lie in closed spaces that protect them and let them move and change size.

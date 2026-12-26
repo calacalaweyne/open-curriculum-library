@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-12 courses are complete, 54 have an outline, and 338 are still to be written.
+13 courses are complete, 53 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -31,7 +31,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 3 | PHA201 | Pharmacology I | 3 (3-0-0) | Outline ready |
 | 3 | NUR201 | Health Assessment | 3 (2-1-0) | Outline ready |
 | 3 | NUR202 | Adult Health Nursing I | 5 (3-0-2) | Outline ready |
-| 3 | PAT201 | Pathophysiology | 3 (3-0-0) | Outline ready |
+| 3 | PAT201 | Pathophysiology | 3 (3-0-0) | Complete |
 | 3 | ENG201 | English Language III | 2 (2-0-0) | Complete |
 | 4 | ARB101 | Arabic Language | 2 (2-0-0) | Outline ready |
 | 4 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready |

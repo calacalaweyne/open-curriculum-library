@@ -50,6 +50,8 @@ Receptors get used to a steady stimulus. This is **adaptation**. You stop feelin
 | Aqueous humour | Clear fluid in front | Too much pressure in glaucoma |
 | Vitreous body | Jelly that fills the back | |
 
+![The retina of a healthy eye. A photograph through the pupil. The bright disc is the start of the optic nerve. The dark spot is the macula, for sharp sight. Photograph: Mikael Häggström, CC0.](../../../img/ph-retinanormal.jpg)
+
 ### How we see
 
 1. Light enters through the cornea and pupil.
@@ -80,6 +82,8 @@ Rods need **vitamin A**. A child who cannot see at dusk may lack it. Severe lack
 | Middle ear | Three small bones (hammer, anvil, stirrup), tube to the throat | Makes the sound stronger |
 | Inner ear | **Cochlea** | Turns sound into nerve signals |
 | Inner ear | **Semicircular canals and vestibule** | Balance |
+
+![A healthy eardrum. A view into the left ear. The membrane is thin, grey and shiny, and a small bone shines through. Photograph: Michael Hawke MD, CC BY-SA 4.0.](../../../img/ph-eardrum.jpg)
 
 ### Two kinds of hearing loss
 

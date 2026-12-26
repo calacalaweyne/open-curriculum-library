@@ -73,6 +73,8 @@ A **tendon** joins muscle to bone. A **ligament** joins bone to bone. Both are s
 
 **In practice:** vitamin C is needed to make strong collagen. In scurvy, which is severe lack of vitamin C, gums bleed and wounds reopen.
 
+![Cartilage under the microscope. Each cell lives in a small hole (lacuna). Around it lies firm, smooth material. There are no blood vessels, so cartilage heals slowly. Photograph: Reytan, CC BY-SA 3.0.](../../../img/ph-cartilage.jpg)
+
 ## 4. Muscle tissue
 
 | Type | Control | Look under the microscope | Place |
@@ -82,6 +84,8 @@ A **tendon** joins muscle to bone. A **ligament** joins bone to bone. Both are s
 | Smooth | Involuntary | No stripes | Gut, vessels, bladder, uterus, airways |
 
 Skeletal muscle can repair small injuries. Heart muscle repairs very poorly. Dead heart muscle is replaced by a scar that cannot contract. This is why fast treatment of a heart attack matters: **lost heart muscle does not return.**
+
+![Skeletal muscle under the microscope. Long fibres lie side by side. The fine stripes across them are the filaments that pull. Photograph: Alexander G. Cheroske, CC BY-SA 4.0.](../../../img/ph-musclemic.jpg)
 
 ## 5. Nervous tissue
 
