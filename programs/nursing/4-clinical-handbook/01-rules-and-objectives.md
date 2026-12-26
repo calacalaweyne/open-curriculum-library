@@ -14,15 +14,15 @@ The program has **1,575 clinical hours**. One clinical credit is 45 hours.
 | NUR202 Adult Health Nursing I | 3 | 90 |
 | NUR203 Adult Health Nursing II | 4 | 135 |
 | NUR204 Community Health Nursing I | 4 | 90 |
-| NUR301 Maternal Health Nursing and Midwifery I | 5 | 90 |
+| NUR301 Maternal Health Nursing I | 5 | 90 |
 | NUR302 Child Health Nursing I | 5 | 90 |
-| NUR303 Maternal Health Nursing and Midwifery II | 6 | 90 |
-| NUR304 Newborn and Child Health Nursing II | 6 | 90 |
+| NUR303 Maternal Health Nursing II | 6 | 90 |
+| NUR304 Child Health Nursing II | 6 | 90 |
 | NUR305 Mental Health Nursing | 6 | 90 |
 | NUR401 Emergency and Critical Care Nursing | 7 | 90 |
 | NUR402 Community Health Nursing II | 7 | 135 |
 | NUR403 Nursing Leadership and Management | 7 | 45 |
-| NUR407 Clinical Internship | 8 | 450 |
+| NUR407 Nursing Internship | 8 | 450 |
 | **Total** | | **1,575** |
 
 Laboratory hours are separate and do not count as clinical hours.
@@ -526,7 +526,7 @@ Score each line 1, 2, 3 or 4. To pass, every line must be 3 or 4 at the end. Cou
 
 **Hours completed:** ______ **Preceptor:** _____________ **Lecturer:** _____________ **Student:** ____________
 
-### NUR301. Maternal Health Nursing and Midwifery I
+### NUR301. Maternal Health Nursing I
 
 **Semester:** 5. **Hours:** 90. **Places and work:** antenatal clinic, labour ward and postnatal ward, 90 hours: antenatal assessments, labour support, observed and assisted births, mother and baby checks.
 
@@ -632,7 +632,7 @@ Score each line 1, 2, 3 or 4. To pass, every line must be 3 or 4 at the end. Cou
 
 **Hours completed:** ______ **Preceptor:** _____________ **Lecturer:** _____________ **Student:** ____________
 
-### NUR303. Maternal Health Nursing and Midwifery II
+### NUR303. Maternal Health Nursing II
 
 **Semester:** 6. **Hours:** 90. **Places and work:** labour ward, theatre and gynaecology ward, 90 hours: high-risk monitoring, assisted emergencies, care after caesarean.
 
@@ -685,7 +685,7 @@ Score each line 1, 2, 3 or 4. To pass, every line must be 3 or 4 at the end. Cou
 
 **Hours completed:** ______ **Preceptor:** _____________ **Lecturer:** _____________ **Student:** ____________
 
-### NUR304. Newborn and Child Health Nursing II
+### NUR304. Child Health Nursing II
 
 **Semester:** 6. **Hours:** 90. **Places and work:** newborn unit and children's wards, 90 hours: small baby care, feeding, phototherapy, long-term illness teaching.
 
@@ -742,7 +742,7 @@ Score each line 1, 2, 3 or 4. To pass, every line must be 3 or 4 at the end. Cou
 
 **Semester:** 6. **Hours:** 90. **Places and work:** mental health unit, clinic and community, 90 hours: conversations, mental state assessments, group activity and family teaching.
 
-**Before you start:** PSY101 and PHA202 passed. Preparation class on safety, boundaries and calming skills completed.
+**Before you start:** PSY201 and PHA202 passed. Preparation class on safety, boundaries and calming skills completed.
 
 **Objectives.** By the end of the placement you will be able to:
 
@@ -848,7 +848,7 @@ Score each line 1, 2, 3 or 4. To pass, every line must be 3 or 4 at the end. Cou
 
 **Semester:** 7. **Hours:** 135. **Places and work:** health centre and community project, 135 hours: program delivery, follow-up clinics, outreach and supervision.
 
-**Before you start:** NUR204 and EPI301 passed. Written agreement with the health centre and community.
+**Before you start:** NUR204, EPI201 and EPI304 passed. Written agreement with the health centre and community.
 
 **Objectives.** By the end of the placement you will be able to:
 
@@ -950,7 +950,7 @@ Score each line 1, 2, 3 or 4. To pass, every line must be 3 or 4 at the end. Cou
 
 **Hours completed:** ______ **Preceptor:** _____________ **Lecturer:** _____________ **Student:** ____________
 
-### NUR407. Clinical Internship
+### NUR407. Nursing Internship
 
 **Semester:** 8. **Hours:** 450. **Places and work:** rotations totalling 450 hours: adult medical 90, surgical 90, maternity and newborn 90, child 45, emergency 45, community 45 and chosen area 45.
 

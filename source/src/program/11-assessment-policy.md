@@ -24,7 +24,7 @@ This policy covers every course in the program. It tells students how marks are 
 
 Two courses have their own division, because they have no midterm or written final:
 
-| Clinical Internship (NUR407) | Mark |
+| Nursing Internship (NUR407) | Mark |
 |---|---|
 | Clinical evaluation at the midpoint and end | 50 |
 | Skills logbook | 15 |
@@ -32,7 +32,7 @@ Two courses have their own division, because they have no midterm or written fin
 | Final practical examination | 20 |
 | **Total** | **100** |
 
-| Nursing Research Project (RES401) | Mark |
+| Graduation Project (RES401) | Mark |
 |---|---|
 | Process and ethics record | 20 |
 | Written report | 60 |

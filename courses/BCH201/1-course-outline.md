@@ -1,8 +1,8 @@
-# BCH201. Biochemistry for Nurses
+# BCH201. Biochemistry
 
 | Item | Detail |
 |---|---|
-| Other titles | Biochemistry; Medical Biochemistry; Clinical Biochemistry for Nurses; Biological Chemistry |
+| Other titles | Biochemistry for Nurses; Medical Biochemistry; Clinical Biochemistry for Nurses; Biological Chemistry |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 2, semester 3 |
 | Credits | 2 (2-0-0) |
@@ -13,7 +13,7 @@
 
 ## Course description
 
-Explains the chemistry of life at the level a nurse needs to interpret common blood tests and understand diabetes, malnutrition, liver disease and kidney disease.
+Explains the chemistry of life at the level that health students need to interpret common blood tests and understand diabetes, malnutrition, liver disease and kidney disease.
 
 ## Learning outcomes
 
@@ -45,6 +45,15 @@ The course has 9 chapters. The schedule fits a 15-week semester, with a midterm 
 | 12 | 9 | Fasting and refeeding | Ramadan, starvation and refeeding risk in severe malnutrition |
 | 13–14 | – | Presentations and quizzes | Student presentations; quiz on the chapters after the midterm; work returned with feedback |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 1. Chemistry of the cell and enzymes | [BIO101 General Biology for Health Sciences](../../courses/BIO101/1-course-outline.md), chapter 5: Enzymes and metabolism (ready) | Enzymes in blood tests |
+| 8. Kidney and liver tests, fluid and acid-base chemistry | [CHM101 Chemistry for Health Sciences](../../courses/CHM101/1-course-outline.md), chapter 7: Acids, bases and buffers (ready) | Reading a blood result |
 
 ## Assessment
 

@@ -30,7 +30,7 @@ This is the main document of the program. It tells the university what the nursi
 
 | Word | Plain meaning | Example |
 |---|---|---|
-| Curriculum | The whole plan for teaching a degree | This document with its 44 course outlines |
+| Curriculum | The whole plan for teaching a degree | This document with its 49 course outlines |
 | Outcome | Something a student can do after learning, which can be checked | "Measures blood pressure accurately" |
 | PLO | Program learning outcome. One of ten things every graduate can do | PLO2 is safe clinical skills |
 | Credit | A unit of study. One credit is 15 hours of theory, 30 hours of laboratory or 45 hours of clinical practice | A course of 3 credits |

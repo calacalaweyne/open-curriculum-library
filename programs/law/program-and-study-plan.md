@@ -9,8 +9,8 @@ Prepares graduates who know the law, reason clearly and serve justice.
 | Faculty | Law and Social Sciences |
 | Award | Bachelor of Laws |
 | Length | 4 years, 8 semesters of 15 weeks |
-| Credits | 123 |
-| Theory, laboratory, field | 94, 7 and 4 credits; 18 credits of electives |
+| Credits | 129 |
+| Theory, laboratory, field | 100, 7 and 4 credits; 18 credits of electives |
 | Possible work | Lawyer after national licensing, legal officer, court officer, legal aid or human rights worker |
 | Compare with | UK QAA subject benchmark statement for Law, and the rules of your bar or ministry of justice |
 
@@ -27,32 +27,33 @@ Prepares graduates who know the law, reason clearly and serve justice.
 
 One credit is 15 hours of theory, 30 hours of laboratory or practice, or 45 hours of field work. The three numbers show the credits of theory, laboratory and field work.
 
-### Year 1, semester 1: 16 credits
+### Year 1, semester 1: 15 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
-| ENG101 | English for Academic Study I | 3 (3‑0‑0) | Builds the reading, listening, vocabulary and sentence skills that students need to follow lectures and textbooks in English | None |
-| ICT100 | Computer Skills | 3 (2‑1‑0) | Files, internet, word processing, spreadsheets, presentations and online safety | None |
+| ENG101 | English Language I | 3 (3‑0‑0) | Builds the reading, listening, vocabulary and sentence skills that students of every faculty need to follow lectures and textbooks in English | None |
+| HIS301 | National History, Society and Citizenship | 2 (2‑0‑0) | Studies the history, institutions, constitution and civic duties of the country where the university works | None |
 | LAW101 | Introduction to Law | 3 (3‑0‑0) | Sources of law, courts, legal systems and legal reasoning | None |
 | POL101 | Introduction to Political Science | 3 (3‑0‑0) | State, power, government, parties and citizens | None |
 | LAN100 | Communication in the Local Language | 2 (2‑0‑0) | Clear writing, letters, reports and public speaking in your national or regional language | None |
 | ETH100 | Faith, Ethics and Society | 2 (2‑0‑0) | Moral reasoning, religious and social values, honesty and respect; replace with your required course | None |
 
-### Year 1, semester 2: 17 credits
+### Year 1, semester 2: 18 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
-| ENG102 | English for Academic Study II | 3 (3‑0‑0) | Moves from paragraphs to essays, professional communication and reading of simple research articles | ENG101 |
+| ENG102 | English Language II | 3 (3‑0‑0) | Continues English Language I | ENG101 |
 | LAW102 | Legal Research and Writing | 3 (3‑0‑0) | Finding law, reading cases, citing and writing memoranda | ENG101 |
 | LAW103 | Constitutional Law | 3 (3‑0‑0) | State powers, rights, federal and unitary systems, and review | LAW101 |
 | LAW206 | Introduction to Islamic Law | 3 (3‑0‑0) | Sources, schools, methods and main fields | None |
 | SOC110 | Introduction to Sociology | 3 (3‑0‑0) | Family, culture, class, institutions and social change | None |
-| HIS301 | National History, Society and Citizenship | 2 (2‑0‑0) | Studies the history, institutions, constitution and civic duties of the country where the university works | None |
+| ICT100 | Computer Skills | 3 (2‑1‑0) | Teaches the computer skills that every student and worker needs: files, documents, spreadsheets, presentations, the internet, email and online safety | None |
 
-### Year 2, semester 3: 17 credits
+### Year 2, semester 3: 19 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
+| ENG201 | English Language III | 2 (2‑0‑0) | Prepares students to read and write for university study | ENG102 |
 | LAW202 | Law of Contract | 3 (3‑0‑0) | Agreement, terms, breach and remedies | LAW101 |
 | LAW203 | Criminal Law | 3 (3‑0‑0) | Elements of crime, defences, offences and punishment | LAW101 |
 | LAW204 | Law of Torts | 3 (3‑0‑0) | Negligence, nuisance, defamation and compensation | LAW101 |
@@ -60,15 +61,17 @@ One credit is 15 hours of theory, 30 hours of laboratory or practice, or 45 hour
 | LAW207 | Customary Law and Dispute Resolution | 3 (3‑0‑0) | Elders, mediation, arbitration and links with courts | LAW101 |
 | CRT101 | Critical Thinking and Study Skills | 2 (2‑0‑0) | Teaches students to reason carefully, find weaknesses in arguments, make sound decisions under uncertainty and learn effectively | ENG102 |
 
-### Year 2, semester 4: 15 credits
+### Year 2, semester 4: 19 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
+| ENG202 | English Language IV | 2 (2‑0‑0) | The last English course | ENG201 |
 | LAW302 | Criminal Procedure | 3 (3‑0‑0) | Arrest, bail, trial, appeal and rights of the accused | LAW203 |
 | LAW303 | Law of Evidence | 3 (3‑0‑0) | Relevance, witnesses, documents, proof and digital evidence | LAW203 |
 | LAW304 | Property and Land Law | 3 (3‑0‑0) | Ownership, registration, tenancy, pastoral land and disputes | LAW202 |
 | LAW306 | Human Rights | 3 (3‑0‑0) | Main rights, treaties, protection bodies and local practice | None |
 | LAW307 | Administrative Law | 3 (3‑0‑0) | Public bodies, fair decisions, review and remedies | LAW103 |
+| ARB101 | Arabic Language | 2 (2‑0‑0) | Gives students of every faculty practical Arabic for conversation, reading and short writing | None |
 
 ### Year 3, semester 5: 15 credits
 
@@ -104,7 +107,7 @@ One credit is 15 hours of theory, 30 hours of laboratory or practice, or 45 hour
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
-| SSC490 | Final Research Project | 4 (1‑3‑0) | A supervised study or dissertation, with report and defence | RES300 |
+| SSC490 | Graduation Project | 4 (1‑3‑0) | A supervised study or dissertation, with report and defence | RES300 |
 | – | Elective | 3 | Chosen by the faculty | – |
 | – | Elective | 3 | Chosen by the faculty | – |
 | – | Elective | 3 | Chosen by the faculty | – |

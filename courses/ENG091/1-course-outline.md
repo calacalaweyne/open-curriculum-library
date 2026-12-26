@@ -2,7 +2,7 @@
 
 | Item | Detail |
 |---|---|
-| Other titles | English I; Foundation English I; Basic English; English for Beginners; Elementary English; Preparatory English; Communication Skills in English I |
+| Other titles | Foundation English I; Basic English; English for Beginners; Elementary English; Preparatory English; Communication Skills in English I |
 | Used in | Any program that needs it |
 | Suggested time | Year 1 |
 | Credits | 3 (3-0-0) |
@@ -13,7 +13,7 @@
 
 ## Course description
 
-A first semester of everyday English for students who studied school subjects in another language. It builds listening, speaking, reading and writing together, with the grammar that beginners need. No earlier university course is expected. Students are placed by an entry test.
+A foundation course before the first semester. It teaches everyday English for students who studied school subjects in another language. It builds listening, speaking, reading and writing together, with the grammar that beginners need. No earlier university course is expected. Students are placed by an entry test.
 
 ## Learning outcomes
 
@@ -34,10 +34,12 @@ Universities teach English in one course, in a chain over several semesters, or 
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| **ENG091 General English I** (this course) | 3 | Students need everyday English from the beginning |
-| [ENG092 General English II](../../courses/ENG092/1-course-outline.md) | 3 | Students finished General English I and are not yet ready for academic texts |
-| [ENG101 English for Academic Study I](../../courses/ENG101/1-course-outline.md) | 3 | Students begin academic English, with two semesters planned. The texts are about health |
-| [ENG102 English for Academic Study II](../../courses/ENG102/1-course-outline.md) | 3 | Students finished English for Academic Study I |
+| **ENG091 General English I** (this course) | 3 | Students cannot yet begin English Language I. It is taught before the first semester |
+| [ENG092 General English II](../../courses/ENG092/1-course-outline.md) | 3 | Students finished General English I and still need help before English Language I |
+| [ENG101 English Language I](../../courses/ENG101/1-course-outline.md) | 3 | The first of four courses. Students of every faculty begin here |
+| [ENG102 English Language II](../../courses/ENG102/1-course-outline.md) | 3 | Students finished English Language I |
+| [ENG201 English Language III](../../courses/ENG201/1-course-outline.md) | 2 | Students finished English Language II and must read and write for university study |
+| [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md) | 2 | Students finished English Language III and prepare for research and work |
 | [ENG103 Academic English](../../courses/ENG103/1-course-outline.md) | 3 | The program has room for only one English course |
 | EGL101 English Grammar in Use | 3 | Students need grammar only |
 | [ENG104 Reading and Vocabulary](../../courses/ENG104/1-course-outline.md) | 2 | Students need textbooks and new words most |
@@ -53,9 +55,9 @@ Universities teach English in one course, in a chain over several semesters, or 
 | Way to teach | Courses | Note |
 |---|---|---|
 | All together in one semester | ENG103 | One course joins reading, listening, writing and speaking |
-| Two semesters | ENG101, ENG102 | The usual plan for health programs |
-| Three semesters | ENG101, ENG102, ENG110 | Academic English first, then English for work with patients |
-| Four semesters from the beginning | ENG091, ENG092, ENG101, ENG102 | For students with little English at entry |
+| Four semesters | ENG101, ENG102, ENG201, ENG202 | English Language I to IV. All example programs use this plan |
+| Two semesters | ENG101, ENG102 | For a program with little space |
+| Foundation first | ENG091, ENG092, ENG101, ENG102, ENG201, ENG202 | For students with very little English at entry |
 | Skill by skill, one each semester | EGL101, ENG104, ENG105, ENG106 | Grammar, reading, listening and speaking, writing |
 | Skills together in one semester | ENG104, ENG105, ENG106 | 7 credits side by side, for an intensive English semester |
 | English for the subject | ENG103, ENG112 | One general academic course, then technical English. Use ENG110 for health or BUS110 for business |
@@ -80,6 +82,17 @@ The course has 11 chapters. The schedule fits a 15-week semester, with a midterm
 | 12 | 11 | Writing a first paragraph | Sentence order; capital letters and full stops; and, but, because and so; checking your own work |
 | 13–14 | – | Presentations and quizzes | Short talks: two-minute talks about a person, a place or a plan, with questions from the class; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 3. Daily life | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 3: Sentences that work (ready) | Slower steps; shorter texts; more speaking |
+| 6. The past | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 4: Talking about the past (ready) | Past simple only |
+| 9. Comparing things | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 11: Comparing and explaining causes (ready) | Comparatives and superlatives only |
+| 11. Writing a first paragraph | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 7: The paragraph (ready) | Paragraphs of 60 to 80 words |
 
 ## Assessment
 

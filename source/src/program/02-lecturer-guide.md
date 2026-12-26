@@ -19,7 +19,7 @@ A question bank with answers is kept **for lecturers only**, for real examinatio
 
 The slides hold more than one class needs. The speaker notes mark the main idea slides. Show those, the case, one activity and the check at the end. Hide the rest if time is short.
 
-NUR101, ANA101, BIO101, CHM101 and NUR102 are complete sets. Use them as a pattern for other courses.
+NUR101, ANA101, BIO101, CHM101, NUR102, ENG101 and ICT100 are complete sets. Use them as a pattern for other courses.
 
 ### Weeks and chapters
 

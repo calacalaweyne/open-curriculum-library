@@ -105,6 +105,12 @@ def status(L):
         if f['later']: m += ['Planned later: ' + ', '.join(f['later']) + '.', '']
     m += ['## Library courses', '', 'These courses belong to no example program. Any university can use them.', '', '| Code | Course | Credits | Status |', '|---|---|---|---|'] + [f'| {k} | {q["title"]} | {cr(q["tlc"])} ({q["tlc"]}) | {STAT[q["status"]]} |' for k, q in L['courses'].items() if q.get('lib')] + ['']
     return '\n'.join(m)
+def shared(L, SH):
+    """Every chapter that two courses share, in one list."""
+    m = ['# Chapters that courses share', '', f'Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has {len(SH)} chapters. "Ready" means that the chapter to copy is already written.', '', 'The list is made from `source/src/shared.txt`. The build checks every course code and every chapter title.', '']
+    for k in dict.fromkeys(s['to'] for s in sorted(SH, key=lambda s: (s['to'], s['n']))):
+        m += [f'## {k} {L["courses"][k]["title"]}', '', '| Chapter here | Take it from | Ready | Add or change |', '|---|---|---|---|'] + [f'| {s["n"]}. {s["title"]} | {s["src"]} {L["courses"][s["src"]]["title"]}, chapter {s["m"]}: {s["stitle"]} | {"Yes" if s["done"] else "Not yet"} | {s["add"]} |' for s in sorted(SH, key=lambda s: s['n']) if s['to'] == k] + ['']
+    return '\n'.join(m)
 def titles(L):
     """Every title in one alphabetical list: course titles and the other names universities use."""
     r = sorted([(q['title'], k) for k, q in L['courses'].items()] + [(a, k) for k, q in L['courses'].items() for a in q['also']], key=lambda x: (x[0].lower(), x[1]))
@@ -116,6 +122,8 @@ def readme(L, by, TEACH, BOOKS):
 A free library of university courses for every faculty. **First edition, December 2026.**
 
 It is not the curriculum of one university. Universities use different names for the same course, so every course here lists its other titles. Find yours in [TITLES.md](TITLES.md), or write it in the search box of the website.
+
+Courses that teach the same topic share one chapter. See [SHARED.md](SHARED.md).
 
 A lecturer gives students the lecture notes and teaches with the slides. Lesson plans, assignments and course manuals complete the set.
 

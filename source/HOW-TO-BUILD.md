@@ -53,6 +53,16 @@ The library serves every university, so a course does not need a program. Put it
 
 For an internship write `I:` lines and no `W:` lines: `I: 1–5|Area|Content|hours`. The build checks the weeks and the hours.
 
+### Shared chapters: write once, then reuse
+
+Many courses teach the same topic. Do not write such a chapter again from the beginning.
+
+1. Before you write a chapter, look for it in `SHARED.md` or in the outline of your course, under "Chapters shared with another course".
+2. If the other chapter is ready, copy `src/notes/<OTHER>/NN.md` into your course. Change the examples to your field, and add only what the list says is different. Copy its pictures, slides lines and lesson plan rows in the same way.
+3. If it is not written yet, write it in the other course first.
+4. If you find a new overlap, add one line to `src/shared.txt`: `COURSE|its chapter|COURSE THAT HAS IT|chapter there|what to add or change`. The build stops if a code or a chapter title is wrong.
+5. If you correct a mistake in a shared chapter, correct it in every course of the list.
+
 ### Other titles and versions
 
 - `src/names.txt` has one line for each course: `CODE|other title; other title`. Every course must have one. Add each real title that a university uses.

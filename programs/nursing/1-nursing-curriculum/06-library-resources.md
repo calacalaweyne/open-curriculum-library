@@ -1,6 +1,6 @@
 # Library and learning resources
 
-This list helps a university build a useful nursing library with little money. It has three parts: a free core collection, books to buy if possible, and all the reading named in the 44 course outlines.
+This list helps a university build a useful nursing library with little money. It has three parts: a free core collection, books to buy if possible, and all the reading named in the 49 course outlines.
 
 ## 1. What the library needs
 
@@ -75,7 +75,8 @@ The table is made from the course outlines, so it always matches them.
 
 | Course | Reading |
 |---|---|
-| ENG101 | Purdue Online Writing Lab, free at owl.purdue.edu. British Council LearnEnglish, free at learnenglish.britishcouncil.org. Open RN, Medical Terminology, free online. Glendinning EH, Howard R. Professional English in Use: Medicine. Cambridge University Press. |
+| ENG101 | Purdue Online Writing Lab, free at owl.purdue.edu. British Council LearnEnglish, free at learnenglish.britishcouncil.org. McCarthy M, O'Dell F. English Vocabulary in Use. Cambridge University Press. |
+| ENG111 | Open RN, Medical Terminology, free online. Institute for Safe Medication Practices. List of Error-Prone Abbreviations, free at ismp.org. |
 | LAN101 | Dictionary and grammar approved by the university. Ministry of health posters and radio messages, collected by the lecturer. WHO health messages in the local language, where available. |
 | BIO101 | OpenStax, Concepts of Biology or Biology 2e, free at openstax.org. Urry LA and others. Campbell Biology. Pearson. |
 | CHM101 | OpenStax, Chemistry 2e, free at openstax.org. Timberlake KC. Chemistry: An Introduction to General, Organic, and Biological Chemistry. Pearson. |
@@ -86,51 +87,54 @@ The table is made from the course outlines, so it always matches them.
 
 | Course | Reading |
 |---|---|
-| ENG102 | Purdue Online Writing Lab, free at owl.purdue.edu. OpenStax, Writing Guide with Handbook, free at openstax.org. Swales JM, Feak CB. Academic Writing for Graduate Students. University of Michigan Press. |
-| ISL101 | Qur'an and recognised hadith collections, chosen by the lecturer. Islamic Organization for Medical Sciences, published recommendations. Al-Bar MA, Chamsi-Pasha H. Contemporary Bioethics: Islamic Perspective. Springer, open access. |
-| ICT101 | GCFGlobal computer lessons, free at edu.gcfglobal.org. LibreOffice guides, free at documentation.libreoffice.org. DHIS2 documentation, free at docs.dhis2.org. |
+| ENG102 | British Council LearnEnglish, free practice by level at learnenglish.britishcouncil.org. Purdue Online Writing Lab, free at owl.purdue.edu. Murphy R. English Grammar in Use. Cambridge University Press. |
+| ICT100 | LibreOffice, Getting Started, Writer, Calc and Impress guides, free at documentation.libreoffice.org. GCFGlobal, computer, office and internet lessons, free at edu.gcfglobal.org. CISA, Secure Our World, free at cisa.gov. UNESCO, Guidance for generative AI in education and research, 2023, free at unesco.org. OpenStax, Introductory Statistics 2e, chapters 1 and 2, free at openstax.org. |
+| MAT103 | OpenStax, Prealgebra 2e, free at openstax.org. Ernstmeyer K, Christman E (eds). Nursing Skills, chapter on mathematics calculations. Open RN, free online. |
 | ANA102 | OpenStax, Anatomy and Physiology 2e, free at openstax.org. Waugh A, Grant A. Ross and Wilson Anatomy and Physiology in Health and Illness. Elsevier. |
-| PSY101 | OpenStax, Psychology 2e, free at openstax.org. WHO. Psychological First Aid: Guide for Field Workers, 2011, free at who.int. |
+| PSY201 | OpenStax, Psychology 2e, chapter on stress, lifestyle and health, free at openstax.org. Ogden J. Health Psychology. McGraw Hill. WHO. Psychological First Aid: Guide for Field Workers, 2011, free at who.int. |
 | NUR102 | OpenStax, Clinical Nursing Skills, free at openstax.org. American Heart Association. Guidelines for CPR and Emergency Cardiovascular Care, 2025, free at cpr.heart.org; or European Resuscitation Council. Guidelines, 2025. Open RN, Nursing Skills 2e and Nursing Advanced Skills, free online. WHO. Best Practices for Injections and Related Procedures Toolkit, 2010, free at who.int. |
+| SOC101 | OpenStax, Introduction to Sociology 3e, free at openstax.org. WHO. Commission on Social Determinants of Health, Closing the Gap in a Generation, 2008. One anthropological study of a community in your country, read critically. |
 
 ### Semester 3
 
 | Course | Reading |
 |---|---|
-| SOC101 | OpenStax, Introduction to Sociology 3e, free at openstax.org. WHO. Commission on Social Determinants of Health, Closing the Gap in a Generation, 2008. One anthropological study of a community in your country, read critically. |
 | MIC201 | OpenStax, Microbiology, free at openstax.org. Cheesbrough M. District Laboratory Practice in Tropical Countries. Cambridge University Press. |
 | BCH201 | Betts JG and others. Anatomy and Physiology 2e, metabolism chapters. OpenStax, free. Ferrier DR. Lippincott Illustrated Reviews: Biochemistry. Wolters Kluwer. |
 | PHA201 | OpenStax, Pharmacology for Nurses, free at openstax.org. Open RN, Nursing Pharmacology 2e, free online. Current national essential medicines list and treatment guidelines. Médecins Sans Frontières. Essential Drugs, free at medicalguidelines.msf.org. |
 | NUR201 | OpenStax, Clinical Nursing Skills, assessment chapters, free. Open RN, Nursing Skills 2e, free online. Bickley LS. Bates' Guide to Physical Examination and History Taking. Wolters Kluwer. |
 | NUR202 | OpenStax, Medical-Surgical Nursing, free at openstax.org. Hinkle JL, Cheever KH. Brunner and Suddarth's Textbook of Medical-Surgical Nursing. Wolters Kluwer. Current national treatment guidelines. |
 | PAT201 | OpenStax, Medical-Surgical Nursing, free at openstax.org. McCance KL, Huether SE. Pathophysiology. Elsevier. |
+| ENG201 | OpenStax, Writing Guide with Handbook, free at openstax.org. Purdue Online Writing Lab, free at owl.purdue.edu. British Council LearnEnglish, free reading and writing practice at learnenglish.britishcouncil.org. |
 
 ### Semester 4
 
 | Course | Reading |
 |---|---|
-| NUT201 | OpenStax, Nutrition for Nurses, free at openstax.org. WHO. Guideline on Prevention and Management of Wasting and Nutritional Oedema, 2023, free at who.int. WHO and UNICEF breastfeeding counselling materials. |
-| ARB101 | Beginner Arabic course book chosen by the language department. WHO Eastern Mediterranean Region health messages in Arabic, free at emro.who.int. |
+| ARB101 | Beginner Arabic course book chosen by the language department. WHO Eastern Mediterranean Region health messages in Arabic, for health students, free at emro.who.int. |
 | CRT101 | Open textbooks on critical thinking from the Open Textbook Library, free at open.umn.edu. Kahneman D. Thinking, Fast and Slow. |
 | PHA202 | OpenStax, Pharmacology for Nurses, free at openstax.org. Médecins Sans Frontières. Essential Drugs, free at medicalguidelines.msf.org. WHO. Medical Eligibility Criteria for Contraceptive Use, free at who.int. |
 | NUR203 | OpenStax, Medical-Surgical Nursing, free at openstax.org. WHO. Surgical Safety Checklist and implementation manual, 2009, free at who.int. WHO. Surgical Care at the District Hospital, 2003, free at who.int. |
 | NUR204 | OpenStax, Population Health for Nurses, free at openstax.org. WHO. Immunization in Practice, free at who.int. The country's essential package of health services or primary care guideline. |
+| ENG202 | OpenStax, Writing Guide with Handbook, free at openstax.org. Purdue Online Writing Lab, free at owl.purdue.edu. Glasman-Deal H. Science Research Writing. World Scientific. |
+| STA201 | OpenStax, Introductory Statistics 2e, free at openstax.org. Çetinkaya-Rundel M, Diez D, Barr C. OpenIntro Statistics, free at openintro.org. Rosner B. Fundamentals of Biostatistics. Cengage. CDC Epi Info, free software and guide. |
 
 ### Semester 5
 
 | Course | Reading |
 |---|---|
-| STA301 | OpenStax, Introductory Statistics 2e, free at openstax.org. CDC Epi Info, free software and guide. |
-| EPI301 | CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov. Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int. Current Ministry of Health surveillance guidelines. |
-| ETH301 | International Council of Nurses. ICN Code of Ethics for Nurses, 2021, free at icn.ch. Beauchamp TL, Childress JF. Principles of Biomedical Ethics. Oxford University Press. Current national health professional laws and codes. |
+| NUT201 | OpenStax, Nutrition for Nurses, free at openstax.org. WHO. Guideline on Prevention and Management of Wasting and Nutritional Oedema, 2023, free at who.int. WHO and UNICEF breastfeeding counselling materials. |
+| EPI201 | CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov. Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int. Celentano DD, Szklo M. Gordis Epidemiology. Elsevier. |
+| EPI304 | WHO. Managing Epidemics: Key Facts About Major Deadly Diseases, second edition, 2023, free at who.int. WHO. Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care, 2020, free at who.int. Current national treatment and surveillance guidelines. |
 | NUR301 | OpenStax, Maternal-Newborn Nursing, free at openstax.org. WHO. Recommendations on Antenatal Care, 2016; Intrapartum Care, 2018; Postnatal Care, 2022, free at who.int. WHO. Labour Care Guide User's Manual, 2020, free at who.int. WHO. Care of Girls and Women Living with Female Genital Mutilation: A Clinical Handbook, 2018, free. |
 | NUR302 | Ernstmeyer K, Christman E (eds). Nursing Health Promotion. Open RN, 2025, chapters 12 to 17 on newborns and children, free online. Hockenberry MJ, Gibbs KD, Duffy EA. Wong's Essentials of Pediatric Nursing, 12th edition. Elsevier, 2025. WHO. Pocket Book of Hospital Care for Children, 2nd edition, 2013, free at who.int; check for later updates. WHO. Integrated Management of Childhood Illness Chart Booklet, 2014, free at who.int. |
-| NUR405 | Open RN, Nursing Fundamentals 2e, chapters on ageing, grief and loss, free online. WHO. Integrated Care for Older People, free at who.int. Worldwide Hospice Palliative Care Alliance. Palliative Care Toolkit, free online. |
+| NUR306 | Open RN, Nursing Fundamentals 2e, chapters on ageing, grief and loss, free online. WHO. Integrated Care for Older People, free at who.int. Worldwide Hospice Palliative Care Alliance. Palliative Care Toolkit, free online. |
 
 ### Semester 6
 
 | Course | Reading |
 |---|---|
+| ETH301 | International Council of Nurses. ICN Code of Ethics for Nurses, 2021, free at icn.ch. Beauchamp TL, Childress JF. Principles of Biomedical Ethics. Oxford University Press. Current national health professional laws and codes. |
 | HIS301 | Two national histories by authors with different views, chosen by the lecturer. Current constitution, from an official government source. Archives, museums and recorded interviews. |
 | RES301 | Open textbooks on research methods from the Open Textbook Library, free at open.umn.edu. Polit DF, Beck CT. Nursing Research. Wolters Kluwer. CIOMS. International Ethical Guidelines for Health-related Research Involving Humans, 2016, free at cioms.ch. |
 | NUR303 | WHO. Managing Complications in Pregnancy and Childbirth, 2nd edition, 2017, free at who.int. WHO, FIGO and ICM. Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage, 2025, free at who.int. OpenStax, Maternal-Newborn Nursing, free at openstax.org. |
@@ -152,6 +156,7 @@ The table is made from the course outlines, so it always matches them.
 
 | Course | Reading |
 |---|---|
+| ISL101 | Qur'an and recognised hadith collections, chosen by the lecturer. Islamic Organization for Medical Sciences, published recommendations. Al-Bar MA, Chamsi-Pasha H. Contemporary Bioethics: Islamic Perspective. Springer, open access. |
 | RES401 | Students' own literature from RES301. EQUATOR Network reporting guidelines, free at equator-network.org. |
 | NUR407 | National treatment guidelines and hospital policies. All previous course materials. |
 

@@ -7,9 +7,9 @@
 | Award | Bachelor of Science in Nursing (BScN) |
 | Faculty | Health Sciences |
 | Length | 4 years, 8 semesters of 15 teaching weeks |
-| Total credits | 154 |
-| General education credits | 36 |
-| Theory, laboratory, clinical | 103, 16 and 35 credits |
+| Total credits | 162 |
+| General education credits | 40 |
+| Theory, laboratory, clinical | 111, 16 and 35 credits |
 | Clinical practice | 1,575 hours |
 | Language | English, with the patients' own language used for communication practice |
 | Mode | Full time, on campus and in clinical sites |
@@ -76,71 +76,75 @@ The [graduate profile](../../../programs/nursing/1-nursing-curriculum/02-graduat
 
 ## 8. Program structure
 
-### Year 1, semester 1: 19 credits
+### Year 1, semester 1: 21 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
-| ENG101 | English for Academic Study I | 3 | 3-0-0 | None |
+| ENG101 | English Language I | 3 | 3-0-0 | None |
+| ENG111 | Medical Terminology | 2 | 2-0-0 | None |
 | LAN101 | Professional Communication in the Local Language | 2 | 2-0-0 | None |
 | BIO101 | General Biology for Health Sciences | 3 | 2-1-0 | None |
 | CHM101 | Chemistry for Health Sciences | 3 | 2-1-0 | None |
 | ANA101 | Anatomy and Physiology I | 4 | 3-1-0 | None |
 | NUR101 | Fundamentals of Nursing I | 4 | 2-2-0 | None |
 
-### Year 1, semester 2: 20 credits
+### Year 1, semester 2: 21 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
-| ENG102 | English for Academic Study II | 3 | 3-0-0 | ENG101 |
-| ISL101 | Islamic Studies and Ethics | 2 | 2-0-0 | None |
-| ICT101 | Computer Skills and Digital Health | 3 | 2-1-0 | None |
+| ENG102 | English Language II | 3 | 3-0-0 | ENG101 |
+| ICT100 | Computer Skills | 3 | 2-1-0 | None |
+| MAT103 | Mathematics for Health Sciences | 2 | 2-0-0 | None |
 | ANA102 | Anatomy and Physiology II | 4 | 3-1-0 | ANA101 |
-| PSY101 | Psychology for Health Professionals | 3 | 3-0-0 | None |
-| NUR102 | Fundamentals of Nursing II | 5 | 2-1-2 | NUR101 |
+| PSY201 | Health Psychology | 2 | 2-0-0 | None |
+| NUR102 | Fundamentals of Nursing II | 5 | 2-1-2 | NUR101, MAT103 (same semester) |
+| SOC101 | Medical Sociology | 2 | 2-0-0 | None |
 
 ### Year 2, semester 3: 21 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
-| SOC101 | Sociology and Anthropology of Health | 2 | 2-0-0 | None |
 | MIC201 | Microbiology and Parasitology | 3 | 2-1-0 | BIO101 |
-| BCH201 | Biochemistry for Nurses | 2 | 2-0-0 | CHM101 |
-| PHA201 | Pharmacology I | 3 | 3-0-0 | ANA102 |
+| BCH201 | Biochemistry | 2 | 2-0-0 | CHM101 |
+| PHA201 | Pharmacology I | 3 | 3-0-0 | ANA102, MAT103 |
 | NUR201 | Health Assessment | 3 | 2-1-0 | NUR101, ANA102 |
 | NUR202 | Adult Health Nursing I | 5 | 3-0-2 | NUR102, ANA102, PAT201 (same semester) |
 | PAT201 | Pathophysiology | 3 | 3-0-0 | ANA102, MIC201 (same semester) |
+| ENG201 | English Language III | 2 | 2-0-0 | ENG102 |
 
-### Year 2, semester 4: 20 credits
+### Year 2, semester 4: 21 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
-| NUT201 | Nutrition and Dietetics | 3 | 3-0-0 | ANA102 |
-| ARB101 | Arabic for Health Professionals | 2 | 2-0-0 | None |
+| ARB101 | Arabic Language | 2 | 2-0-0 | None |
 | CRT101 | Critical Thinking and Study Skills | 2 | 2-0-0 | ENG102 |
 | PHA202 | Pharmacology II | 3 | 3-0-0 | PHA201 |
 | NUR203 | Adult Health Nursing II | 6 | 3-0-3 | NUR202 |
 | NUR204 | Community Health Nursing I | 4 | 2-0-2 | NUR101, SOC101 |
+| ENG202 | English Language IV | 2 | 2-0-0 | ENG201 |
+| STA201 | Probability and Biostatistics | 2 | 2-0-0 | ICT100, MAT103 |
 
 ### Year 3, semester 5: 21 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
-| STA301 | Mathematics and Biostatistics | 3 | 3-0-0 | ICT101 |
-| EPI301 | Epidemiology and Communicable Disease Control | 3 | 3-0-0 | MIC201 |
-| ETH301 | Nursing Ethics and Health Law | 2 | 2-0-0 | NUR101 |
-| NUR301 | Maternal Health Nursing and Midwifery I | 6 | 3-1-2 | NUR201, NUR202 |
+| NUT201 | Nutrition and Dietetics | 3 | 3-0-0 | ANA102 |
+| EPI201 | Epidemiology | 2 | 2-0-0 | STA201 |
+| EPI304 | Communicable and Non-communicable Diseases | 3 | 3-0-0 | MIC201, EPI201 (same semester) |
+| NUR301 | Maternal Health Nursing I | 6 | 3-1-2 | NUR201, NUR202 |
 | NUR302 | Child Health Nursing I | 5 | 3-0-2 | NUR201, PHA202 |
-| NUR405 | Older Adult, Rehabilitation and Palliative Nursing | 2 | 2-0-0 | NUR203 |
+| NUR306 | Older Adult, Rehabilitation and Palliative Nursing | 2 | 2-0-0 | NUR203 |
 
-### Year 3, semester 6: 19 credits
+### Year 3, semester 6: 21 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
+| ETH301 | Nursing Ethics and Health Law | 2 | 2-0-0 | NUR101 |
 | HIS301 | National History, Society and Citizenship | 2 | 2-0-0 | None |
-| RES301 | Research Methods in Nursing | 3 | 3-0-0 | STA301 |
-| NUR303 | Maternal Health Nursing and Midwifery II | 5 | 2-1-2 | NUR301 |
-| NUR304 | Newborn and Child Health Nursing II | 4 | 2-0-2 | NUR302 |
-| NUR305 | Mental Health Nursing | 5 | 3-0-2 | PSY101, PHA202 |
+| RES301 | Research Methods in Nursing | 3 | 3-0-0 | STA201 |
+| NUR303 | Maternal Health Nursing II | 5 | 2-1-2 | NUR301 |
+| NUR304 | Child Health Nursing II | 4 | 2-0-2 | NUR302 |
+| NUR305 | Mental Health Nursing | 5 | 3-0-2 | PSY201, PHA202 |
 
 ### Year 4, semester 7: 21 credits
 
@@ -148,17 +152,18 @@ The [graduate profile](../../../programs/nursing/1-nursing-curriculum/02-graduat
 |---|---|---|---|---|
 | ENT401 | Entrepreneurship and Innovation in Health | 3 | 3-0-0 | None |
 | NUR401 | Emergency and Critical Care Nursing | 5 | 2-1-2 | NUR203, PHA202 |
-| NUR402 | Community Health Nursing II | 5 | 2-0-3 | NUR204, EPI301 |
+| NUR402 | Community Health Nursing II | 5 | 2-0-3 | NUR204, EPI201, EPI304 |
 | NUR403 | Nursing Leadership and Management | 3 | 2-0-1 | NUR203, ETH301 |
-| NUR404 | Humanitarian and Disaster Nursing | 3 | 2-1-0 | EPI301, NUR302 |
+| NUR404 | Humanitarian and Disaster Nursing | 3 | 2-1-0 | EPI201, EPI304, NUR302 |
 | NUR406 | Health Education and Clinical Teaching | 2 | 2-0-0 | NUR204 |
 
-### Year 4, semester 8: 13 credits
+### Year 4, semester 8: 15 credits
 
 | Code | Course | Credits | Theory–Lab–Clinical | Before this course |
 |---|---|---|---|---|
-| RES401 | Nursing Research Project | 3 | 1-2-0 | RES301 |
-| NUR407 | Clinical Internship | 10 | 0-0-10 | All Year 1 to Year 3 nursing courses, NUR401, NUR402, NUR403 |
+| ISL101 | Islamic Studies and Ethics | 2 | 2-0-0 | None |
+| RES401 | Graduation Project | 3 | 1-2-0 | RES301 |
+| NUR407 | Nursing Internship | 10 | 0-0-10 | All Year 1 to Year 3 nursing courses, NUR401, NUR402, NUR403 |
 
 
 ### Courses to replace with your own
@@ -169,17 +174,17 @@ Four general education courses depend on local rules, language and faith. Keep t
 |---|---|---|
 | LAN101 | Clear communication in the language of patients | Your national or regional language |
 | ISL101 | Faith and ethics in care, written for universities that require Islamic studies | Your required religious studies, ethics or humanities course |
-| ARB101 | A second language used by patients | Any second language spoken in your clinical sites |
+| ARB101 | A second language for students of every faculty | Any second language spoken where your graduates work |
 | HIS301 | National history and citizenship | Your required national studies course |
 
 ### Credits by category
 
 | Category | Courses | Credits | Share |
 |---|---|---|---|
-| General education | 14 | 36 | 23% |
-| Basic medical sciences | 9 | 28 | 18% |
-| Nursing | 21 | 90 | 58% |
-| **Total** | **44** | **154** | **100%** |
+| General education | 17 | 40 | 25% |
+| Basic medical sciences | 11 | 32 | 20% |
+| Nursing | 21 | 90 | 56% |
+| **Total** | **49** | **162** | **100%** |
 
 ## 9. Curriculum map
 
@@ -190,16 +195,17 @@ Columns 1 to 10 are PLO1 to PLO10.
 | Course | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | ENG101 |  |  |  | I |  |  |  | I |  |  |
+| ENG111 |  |  | I | I |  |  |  |  |  |  |
 | LAN101 |  |  |  | I | I |  |  |  |  |  |
 | BIO101 |  |  | I |  |  |  |  |  |  |  |
 | CHM101 |  | I | I |  |  |  |  |  |  |  |
 | ANA101 |  |  | I |  |  |  |  |  |  |  |
 | NUR101 | I | I |  | I | I |  |  |  |  |  |
 | ENG102 |  |  |  | D |  |  |  | I |  |  |
-| ISL101 |  |  |  |  | I |  |  |  |  |  |
-| ICT101 |  |  |  | I |  |  |  | I |  |  |
+| ICT100 |  |  |  | I |  |  |  | I |  |  |
+| MAT103 |  | I | I |  |  |  |  |  |  |  |
 | ANA102 |  |  | I |  |  |  | I |  |  |  |
-| PSY101 |  |  | I | I |  |  |  |  |  |  |
+| PSY201 |  |  | I | I |  |  |  |  |  |  |
 | NUR102 | I | D |  | I | I |  |  |  |  |  |
 | SOC101 |  |  | I |  | I | I |  |  |  |  |
 | MIC201 |  | I | I |  |  |  |  |  |  |  |
@@ -208,18 +214,21 @@ Columns 1 to 10 are PLO1 to PLO10.
 | NUR201 | D | D |  | D |  |  |  |  |  |  |
 | NUR202 | D | D | D | D |  |  |  |  |  |  |
 | PAT201 |  |  | D |  |  |  |  |  |  |  |
-| NUT201 | I |  | I |  |  | I | I |  |  |  |
+| ENG201 |  |  |  | D |  |  |  | I |  |  |
 | ARB101 |  |  |  | I |  |  |  |  |  |  |
 | CRT101 | I |  |  |  |  |  |  | I |  |  |
 | PHA202 |  | D | D |  |  |  |  |  |  |  |
 | NUR203 | D | D | D |  |  |  |  |  | I |  |
 | NUR204 |  |  |  | D | D | D |  |  |  |  |
-| STA301 |  |  | D |  |  |  |  | I |  |  |
-| EPI301 |  |  | D |  |  | D |  |  |  | I |
-| ETH301 |  |  |  |  | D |  |  |  | I |  |
+| ENG202 |  |  |  | D |  |  |  | D |  |  |
+| STA201 |  |  | D |  |  |  |  | I |  |  |
+| NUT201 | I |  | I |  |  | I | I |  |  |  |
+| EPI201 |  |  | D |  |  | D |  |  |  | I |
+| EPI304 |  |  | D |  |  | D |  |  |  | D |
 | NUR301 | D | D | D |  |  |  | D |  |  |  |
 | NUR302 | D | D | D |  |  |  | D |  |  |  |
-| NUR405 | D |  |  | D | D |  |  |  |  |  |
+| NUR306 | D |  |  | D | D |  |  |  |  |  |
+| ETH301 |  |  |  |  | D |  |  |  | I |  |
 | HIS301 |  |  |  |  | D | D |  |  |  |  |
 | RES301 |  |  |  |  |  |  |  | D |  |  |
 | NUR303 | M | D |  |  |  |  | M |  |  | D |
@@ -231,6 +240,7 @@ Columns 1 to 10 are PLO1 to PLO10.
 | NUR403 |  |  |  | D | M |  |  |  | M |  |
 | NUR404 |  |  |  |  | M | M |  |  |  | M |
 | NUR406 |  |  |  | M |  | M |  |  | D |  |
+| ISL101 |  |  |  |  | I |  |  |  |  |  |
 | RES401 |  |  |  | M |  |  |  | M |  |  |
 | NUR407 | M | M | M | M | M |  | M |  | M | M |
 
@@ -288,7 +298,7 @@ This section is a summary. The full rules for pass marks, late work, missed exam
 
 ### Requirements for graduation
 
-1. All 154 credits passed, with a cumulative average of at least 2.0.
+1. All 162 credits passed, with a cumulative average of at least 2.0.
 2. All 1,575 clinical hours completed and signed.
 3. Skills logbook complete.
 4. Research project passed.

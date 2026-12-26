@@ -4,7 +4,7 @@
 |---|---|
 | Other titles | Islamic Studies; Islamic Culture; Islamic Ethics; Islamic Education; Islamic Medical Ethics |
 | Example program | Bachelor of Science in Nursing |
-| Year and semester in that program | Year 1, semester 2 |
+| Year and semester in that program | Year 4, semester 8 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |

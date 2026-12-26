@@ -12,8 +12,8 @@ ENR301|Engineering Economics and Management|3-0-0||Cost, time value of money, ch
 ENR302|Numerical Methods|2-1-0|MAT202,ENR103|Roots, systems, interpolation, integration and errors by computer
 ENR401|Professional Practice and Safety|2-0-0||Ethics, contracts, standards, site safety and public duty
 ENR480|Industrial Training|0-0-4||Supervised work on a site, plant or office, with a logbook and report
-ENR490|Design Project I|1-2-0||Problem, options, calculations, drawings and proposal
-ENR491|Design Project II|0-4-0|ENR490|Detailed design, model or prototype, report and defence
+ENR490|Graduation Project I|1-2-0||Problem, options, calculations, drawings and proposal
+ENR491|Graduation Project II|0-4-0|ENR490|Detailed design, model or prototype, report and defence
 CIV201|Surveying|2-2-0|MAT101|Distance, level, angles, maps, satellite positioning and setting out
 CIV203|Construction Materials|2-1-0||Cement, aggregate, concrete, masonry, timber, steel and tests
 CIV204|Engineering Geology|2-1-0||Rocks, soils, water, slopes and site investigation
@@ -67,10 +67,10 @@ O|Plan the cost, time, quality and safety of construction
 O|Judge the effect of a project on people and the environment
 O|Work honestly within professional limits and ask for review
 1|ENG101 MAT101 PHY101 ENR101 LAN100 ETH100
-2|ENG102 MAT102 PHY102 ENR102 ENR104 HIS301
-3|MAT202 ENR201 ENR103 CIV203 CIV204 CRT101
-4|ENR205 ENR203 CIV201 MAT201 STA101
-5|CIV301 CIV302 CIV303 CIV306 ENR302
+2|ENG102 MAT102 PHY102 ENR102 ENR104 ICT100 HIS301
+3|ENG201 MAT202 ENR201 ENR103 CIV203 CIV204 CRT101
+4|ENG202 ENR205 ENR203 CIV201 MAT201 STA101
+5|CIV301 CIV302 CIV303 CIV306 ENR302 ARB101
 6|CIV304 CIV305 CIV402 CIV405 RES300
 7|ENR480 ENR490 CIV401 CIV403 ENR401
 8|ENR491 CIV404 ENR301 ENT301 E3
@@ -82,10 +82,10 @@ O|Plan safe electrical installations, including solar systems
 O|Use software and programming for engineering problems
 O|Put public safety before cost and time
 1|ENG101 MAT101 PHY101 ENR101 LAN100 ETH100
-2|ENG102 MAT102 PHY102 ENR102 ENR104 HIS301
-3|MAT202 MAT201 EEE201 ENR103 ENR202 CRT101
-4|EEE202 EEE203 EEE204 EEE205 STA101
-5|EEE301 EEE302 EEE303 EEE304 ENR302
+2|ENG102 MAT102 PHY102 ENR102 ENR104 ICT100 HIS301
+3|ENG201 MAT202 MAT201 EEE201 ENR103 ENR202 CRT101
+4|ENG202 EEE202 EEE203 EEE204 EEE205 STA101
+5|EEE301 EEE302 EEE303 EEE304 ENR302 ARB101
 6|EEE305 EEE306 EEE307 EEE405 RES300
 7|ENR480 ENR490 EEE401 EEE402 ENR401
 8|ENR491 EEE403 EEE404 ENR301 ENT301
@@ -97,9 +97,9 @@ O|Test engines, pumps and cooling systems and explain the results
 O|Plan maintenance that prevents breakdown
 O|Work safely and protect workers, users and the environment
 1|ENG101 MAT101 PHY101 ENR101 LAN100 ETH100
-2|ENG102 MAT102 PHY102 ENR102 ENR104 HIS301
-3|MAT202 ENR201 ENR204 ENR103 ENR202 CRT101
-4|MEC201 ENR205 ENR203 MEC202 MAT201
+2|ENG102 MAT102 PHY102 ENR102 ENR104 ICT100 HIS301
+3|ENG201 MAT202 ENR201 ENR204 ENR103 ENR202 CRT101
+4|ENG202 MEC201 ENR205 ENR203 MEC202 MAT201 ARB101
 5|MEC301 MEC302 MEC304 MEC307 ENR302
 6|MEC303 MEC305 MEC306 MEC404 STA101
 7|ENR480 ENR490 MEC402 MEC406 ENR401

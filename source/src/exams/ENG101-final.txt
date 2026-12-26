@@ -1,0 +1,40 @@
+A|R|What is the text mainly about?|A radio programme that gives short, useful facts to a town|A storm that broke two electricity lines near a lake|A nurse who wants to work for a radio station|Farmers who listen to music in the fields|The programme appears in every paragraph from the first to the last.
+A|R|Where is the radio station?|In a room above the post office|In a house beside the lake|In the school of the town|In a shop near the fields|See paragraph 1.
+A|R|Why could the station work when the town was dark?|It has a small generator|It is outside the town|It used the telephone line|It has lamps with oil|See paragraph 2.
+A|R|What did Idris do during the storm?|He read out short messages until two in the morning|He repaired the two broken electricity lines|He visited old neighbours in their houses|He played music so that people could sleep|See paragraph 2.
+A|R|What did the volunteers learn from that night?|People want short facts that they can use at once|People want longer talks about the weather|People do not listen to the radio in the evening|People prefer music to every other programme|See paragraph 3.
+A|R|How long is the time for questions by telephone?|Eight minutes|Seven minutes|One minute|Fifteen minutes|Seven minutes for the facts and eight for the questions make fifteen.
+A|R|What is the topic of the facts on Wednesday?|Health at home|The roads|Safe water|New music|A nurse called Mei speaks on this day.
+A|R|Who checks the words before the programme?|A pupil of twelve|Mei's uncle|The farmers|The post office worker|If she does not understand a word, it goes out.
+A|R|Why does the station repeat the facts in the morning?|Farmers are still in the fields at seven in the evening|The electricity often fails in the evening|The pupil has no time in the evening|Nobody listens to the evening programme|See paragraph 5.
+A|R|What does the word "volunteers" mean in this text?|People who do the work without being paid|People who sell radios in a small shop|People who live beside a lake or a river|People who phone the station every evening|The station has no money, and people such as Idris give their time.
+B|R|How many people used the path on Thursday evening?|40|15|55|42|Find the row for Thursday and the column for the evening.
+B|R|On which day was the total the highest?|Friday|Monday|Wednesday|Tuesday|The total for Friday is 75.
+B|R|What must you do before you use the cream?|Wash and dry the skin|Open a wound|Ask a child of three|Put it in the sun|See "How to use".
+B|R|What does "Do not use after 11/2028" mean?|After the end of November 2028 you must not use it|You must use it eleven times before 2028|You may use it only from November 2028|You must wait eleven days before you use it|It is the last month in which the product may be used.
+C|R|"She speaks softly to the children." What is the class of "softly"?|Adverb|Adjective|Noun|Preposition|It says how she speaks.
+C|R|"We waited because the door was locked." What is the class of "because"?|Conjunction|Pronoun|Verb|Determiner|It joins two parts of the sentence.
+C|R|Choose the correct sentence.|The people in this street are friendly.|The people in this street is friendly.|The people in this street be friendly.|The people in this street has friendly.|"People" takes a plural verb.
+C|R|There ... some milk in the glass.|is|are|have|be|"Milk" is uncountable, so the verb is singular.
+C|R|Listen! Somebody ... at the door.|is knocking|knocks|knock|knocked|It is happening now.
+C|R|He ... his leg last winter, but he walks well now.|broke|has broken|breaks|was break|"Last winter" is a finished time.
+C|R|I have known her ... 2021.|since|for|ago|during|"Since" stands before the starting point.
+C|R|Which question is correct?|Were you at home yesterday?|Did you be at home yesterday?|Did you were at home yesterday?|You was at home yesterday?|With "be" as the main verb there is no "did".
+C|R|"Rana phoned me." Which question asks about Rana?|Who phoned you?|Who did you phone?|Who did phoned you?|Whom you phoned?|"Who" is the subject, so there is no "did".
+C|R|"Do you mind if I sit here?" It is no problem. What is the friendly answer?|No, not at all.|Yes, I do.|Yes, I mind.|No, you may not.|"Mind" asks if it is a problem.
+D|R|What does "inter-" mean?|Between|Many|After|Too little|"International" means between countries.
+D|R|Which prefix means "too little"?|under-|over-|mis-|pre-|An underpaid person is paid too little.
+D|R|"I ... a mistake in the first line." Which verb is right?|made|did|had|took|We say "make a mistake".
+D|R|What is the noun from "strong"?|strength|strengthen|strongly|strongness|"Strengthen" is the verb, and "strongly" is the adverb.
+D|R|What does "approx." mean?|About|Exactly|At least|For example|It is the short form of "approximately".
+D|R|What is the clearest way to write the time of lunch on an invitation?|noon|12 a.m.|12 p.m.|12.00 a.m.|People do not agree about 12 a.m. and 12 p.m., so use the word.
+D|A|A shop "undercharged" a customer. What happened?|The customer paid too little|The customer paid too much|The customer paid twice|The customer paid too late|"Under-" is too little, and "charge" is to ask for money.
+D|A|What is a "wall clock"?|A clock for a wall|A wall with a clock|A wall that is old|A clock made of stone|The last word is the main one.
+D|A|A note says, "Bring a drink, i.e. water." What can you bring?|Only water|Water or juice|Any cold drink|Any drink, but not water|"I.e." says the same thing again, more exactly. It does not give examples.
+D|A|Choose the correct sentence.|The new form will simplify the work.|The new form will simple the work.|The new form will simply the work.|The new form will simplicity the work.|After "will" we need a verb, and "-ify" makes a verb.
+F|R|This road is ... than the old one.|safer|more safer|safe|safest|Use the comparative for two things.
+F|R|We stayed at home ... the storm.|because of|because|therefore|although|"Because of" stands before a noun.
+F|R|Choose the correct sentence.|Although it was cold, we went out.|Although it was cold, but we went out.|Although it was cold. We went out.|It was cold, although but we went out.|Use "although" or "but", not both.
+F|R|What is the work of a topic sentence?|It gives the topic and one clear point|It lists all the examples|It tells the reader your name|It brings a new idea at the end|The rest of the paragraph supports it.
+F|R|Which is a full sentence?|The shop was closed.|Because the shop was closed.|When the shop closed.|The shop near the closed bridge.|It has a subject, a verb and a complete idea.
+F|R|What do you look at first when you edit?|Ideas and order|Spelling|Capital letters|The length of words|If you remove a sentence later, the work on its spelling is lost.

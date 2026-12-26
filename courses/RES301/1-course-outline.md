@@ -8,7 +8,7 @@
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Nursing |
-| Courses needed first | STA301 |
+| Courses needed first | STA201 |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description
@@ -36,7 +36,7 @@ The method course comes before the project.
 | **RES301 Research Methods in Nursing** (this course) | 3 | Nursing and other health students |
 | RES300 Research Methods | 3 | Any other program |
 | EDU304 Action Research for Teachers | 3 | Future teachers who study their own classroom |
-| [RES401 Nursing Research Project](../../courses/RES401/1-course-outline.md) | 3 | The nursing research project |
+| [RES401 Graduation Project](../../courses/RES401/1-course-outline.md) | 3 | The nursing research project |
 
 ## Chapters and weekly schedule
 
@@ -58,6 +58,14 @@ The course has 11 chapters. The schedule fits a 15-week semester, with a midterm
 | 12 | 11 | Quality improvement | Plan, do, study, act; audit; difference from research |
 | 13–14 | – | Presentations and quizzes | Proposal defence: student presentations with panel questions; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 3. Finding literature | [ICT100 Computer Skills](../../courses/ICT100/1-course-outline.md), chapter 10: Searching, judging information and using AI tools (ready) | Research databases; search strategy |
 
 ## Assessment
 

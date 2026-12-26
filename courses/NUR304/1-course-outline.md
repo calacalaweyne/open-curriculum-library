@@ -1,8 +1,8 @@
-# NUR304. Newborn and Child Health Nursing II
+# NUR304. Child Health Nursing II
 
 | Item | Detail |
 |---|---|
-| Other titles | Neonatal Nursing; Paediatric Nursing II; Pediatric Nursing II; Newborn Care; Neonatology for Nurses |
+| Other titles | Neonatal Nursing; Paediatric Nursing II; Pediatric Nursing II; Newborn Care; Neonatology for Nurses; Newborn and Child Health Nursing II |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 3, semester 6 |
 | Credits | 4 (2-0-2) |

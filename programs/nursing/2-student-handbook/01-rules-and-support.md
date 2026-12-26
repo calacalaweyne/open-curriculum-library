@@ -18,10 +18,10 @@ Welcome to nursing. This handbook explains how the program works, what we expect
 
 ## 2. Your degree in one page
 
-- 4 years, 8 semesters, 154 credits
-- 44 courses in general education, medical sciences and nursing
+- 4 years, 8 semesters, 162 credits
+- 49 courses in general education, medical sciences and nursing
 - 1,575 clinical hours, including a 450-hour internship in the final semester
-- A research project
+- A graduation project
 - A skills logbook, which you keep for the whole program
 
 One theory credit is 15 hours in class, one laboratory credit is 30 hours and one clinical credit is 45 hours. For each hour of theory, plan about two hours of your own study.

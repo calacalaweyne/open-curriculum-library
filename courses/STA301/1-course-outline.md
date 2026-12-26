@@ -3,12 +3,12 @@
 | Item | Detail |
 |---|---|
 | Other titles | Mathematics and Biostatistics for Nurses; Health Statistics; Medical Statistics; Biostatistics; Statistics for Health Sciences |
-| Example program | Bachelor of Science in Nursing |
-| Year and semester in that program | Year 3, semester 5 |
+| Used in | Any program that needs it |
+| Suggested time | Year 1 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | General education |
-| Courses needed first | ICT101 |
+| Courses needed first | None |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description
@@ -26,7 +26,7 @@ By the end of the course the student will be able to:
 5. select and carry out basic tests with software;
 6. identify misleading statistics.
 
-**Contribution to program outcomes:** PLO8 (introduced), PLO3 (developed).
+**Program outcomes:** each university links these outcomes with its own program.
 
 ## Which version do you need?
 
@@ -34,9 +34,10 @@ Mathematics and statistics can be joined or separate. Engineering, computing and
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| **STA301 Mathematics and Biostatistics** (this course) | 3 | You want a short review of mathematics and then biostatistics |
-| [MAT105 Mathematics](../../courses/MAT105/1-course-outline.md) | 3 | You want mathematics only, without statistics |
-| [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md) | 3 | You want more probability before biostatistics, and mathematics is already covered |
+| [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md) | 2 | You teach health students and need doses, dilution and rates |
+| [MAT105 College Mathematics](../../courses/MAT105/1-course-outline.md) | 3 | You teach any other program and want mathematics without statistics |
+| **STA301 Mathematics and Biostatistics** (this course) | 3 | You have room for only one course: mathematics and biostatistics together |
+| [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md) | 2 | You want probability and biostatistics, and mathematics is already covered |
 | STA101 Introduction to Statistics | 3 | You want general statistics for any program |
 | MAT100 Algebra and Trigonometry | 3 | You want algebra and trigonometry before calculus |
 | MAT110 Business Mathematics | 3 | You teach business students |
@@ -44,7 +45,7 @@ Mathematics and statistics can be joined or separate. Engineering, computing and
 | Way to teach | Courses | Note |
 |---|---|---|
 | One course | STA301 | Mathematics review and biostatistics together |
-| Two courses | MAT105, STA201 | Mathematics first, then probability and biostatistics |
+| Two courses | MAT103, STA201 | The plan of the example nursing program: mathematics first, then probability and biostatistics |
 
 ## Chapters and weekly schedule
 
@@ -67,6 +68,22 @@ The course has 11 chapters. The schedule fits a 15-week semester, with a midterm
 | 13–14 | – | Presentations and quizzes | Data project: analyse a sample dataset from start to finish; present the result; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 1. Mathematics review | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages | Fractions, ratios and equations from MAT103, in one week |
+| 2. Data and variables | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 1: Data in health | Coding and cleaning |
+| 4. Averages and spread | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 2: Describing data | Growth z-scores |
+| 6. Probability | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 3: Rules of probability | Screening tests from STA201 Diagnostic and screening tests |
+| 7. Normal distribution and sampling | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 8: Normal distribution | Sampling from STA201 Sampling and standard error |
+| 8. Confidence intervals | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 10: Confidence intervals | Shorter examples |
+| 9. Hypothesis testing | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 11: Testing a hypothesis | Shorter examples |
+| 10. Comparing means and proportions | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 12: Comparing groups | t-test and chi-square test only |
+| 11. Correlation and regression | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 13: Relationships | Shorter examples |
+
 ## Assessment
 
 | Component | Weight |
@@ -79,7 +96,7 @@ The course has 11 chapters. The schedule fits a 15-week semester, with a midterm
 
 **Main tasks:** Weekly problems; data project; calculation tests; short quizzes through the semester.
 
-The pass mark is 50%. See the [assessment policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md).
+The pass mark is 50%. Follow the assessment policy of your university. The [nursing policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md) is an example.
 
 ## Learning resources
 

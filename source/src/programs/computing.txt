@@ -22,8 +22,8 @@ CSC403|Cloud and Distributed Systems|2-1-0|CSC303|Virtual machines, containers, 
 CSC404|Human and Computer Interaction|3-0-0||Users, prototypes, usability tests, language and accessibility
 CSC410|Professional Practice in Computing|2-0-0||Ethics, law, privacy, licences, teamwork and career planning
 CSC480|Computing Internship|0-0-4||Supervised work in an organisation, with a logbook and report
-CSC490|Final Project I|1-2-0|RES300|Problem, literature, requirements, design and proposal
-CSC491|Final Project II|0-4-0|CSC490|Building, testing, documenting and presenting the project
+CSC490|Graduation Project I|1-2-0|RES300|Problem, literature, requirements, design and proposal
+CSC491|Graduation Project II|0-4-0|CSC490|Building, testing, documenting and presenting the project
 INT201|Computer Hardware and Support|2-1-0|CSC100|Assembly, installation, faults, maintenance and user support
 INT202|Network Administration|2-1-0|CSC303|Switches, routers, wireless, monitoring and troubleshooting
 INT301|Systems Administration|2-1-0|CSC204|Servers, users, scripts, backup and updates
@@ -50,9 +50,9 @@ O|Apply mathematics, statistics and machine learning to data
 O|Work in a team on a software project from idea to delivery
 O|Judge the ethical, legal and security effects of computing
 1|ENG101 MAT101 CSC100 CSC101 LAN100 ETH100
-2|ENG102 MAT102 CSC102 CSC110 STA101 HIS301
-3|CSC201 CSC202 CSC203 CSC205 MAT201 CRT101
-4|CSC204 CSC301 CSC302 CSC304 CSC305
+2|ENG102 MAT102 CSC102 CSC110 STA101 ICT100 HIS301
+3|ENG201 CSC201 CSC202 CSC203 CSC205 MAT201 CRT101
+4|ENG202 CSC204 CSC301 CSC302 CSC304 CSC305 ARB101
 5|CSC303 CSC306 CSC307 CSC308 RES300
 6|CSC401 CSC402 CSC403 CSC404 ENT301
 7|CSC480 CSC490 CSC410 E3 E3
@@ -65,9 +65,9 @@ O|Support users with patience and clear explanations
 O|Detect, report and recover from security incidents
 O|Plan and manage technology projects within time and budget
 1|ENG101 MAT100 CSC100 CSC101 LAN100 ETH100
-2|ENG102 STA101 CSC102 INT201 INT304 HIS301
-3|CSC202 CSC203 CSC110 CSC404 BUS101 CRT101
-4|CSC204 CSC303 CSC305 INT302 INT303
+2|ENG102 STA101 CSC102 INT201 INT304 ICT100 HIS301
+3|ENG201 CSC202 CSC203 CSC110 CSC404 BUS101 CRT101
+4|ENG202 CSC204 CSC303 CSC305 INT302 INT303 ARB101
 5|INT202 INT301 INT401 CSC307 RES300
 6|CSC402 CSC403 INT402 INT404 ENT301
 7|CSC480 CSC490 INT403 CSC410 E3
@@ -80,9 +80,9 @@ O|Use version control, automation and deployment tools
 O|Plan and lead software work in a team
 O|Protect users' privacy, safety and rights
 1|ENG101 MAT101 CSC100 CSC101 LAN100 ETH100
-2|ENG102 CSC102 CSC110 STA101 SWE201 HIS301
-3|CSC201 CSC202 CSC203 CSC205 MAT201 CRT101
-4|CSC204 CSC304 CSC305 SWE303 SWE304
+2|ENG102 CSC102 CSC110 STA101 SWE201 ICT100 HIS301
+3|ENG201 CSC201 CSC202 CSC203 CSC205 MAT201 CRT101
+4|ENG202 CSC204 CSC304 CSC305 SWE303 SWE304 ARB101
 5|CSC303 CSC307 SWE301 SWE302 RES300
 6|CSC402 SWE401 SWE402 SWE403 ENT301
 7|CSC480 CSC490 CSC410 CSC306 E3

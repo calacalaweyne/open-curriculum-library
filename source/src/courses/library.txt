@@ -1,5 +1,5 @@
 @ENG091|General English I|1|3-0-0|G|None|
-D: A first semester of everyday English for students who studied school subjects in another language. It builds listening, speaking, reading and writing together, with the grammar that beginners need. No earlier university course is expected. Students are placed by an entry test.
+D: A foundation course before the first semester. It teaches everyday English for students who studied school subjects in another language. It builds listening, speaking, reading and writing together, with the grammar that beginners need. No earlier university course is expected. Students are placed by an entry test.
 O: Introduce themselves and other people, and ask and answer simple questions
 O: Understand slow, clear speech about daily life
 O: Read short notices, messages and simple stories
@@ -24,7 +24,7 @@ R: Council of Europe. Common European Framework of Reference for Languages: Comp
 R: Murphy R. Essential Grammar in Use. Cambridge University Press
 
 @ENG092|General English II|2|3-0-0|G|ENG091|
-D: A second semester of everyday English. Students move from single sentences to longer talk and connected writing, and prepare for a course in academic English.
+D: The second foundation course, before English Language I. Students move from single sentences to longer talk and connected writing, and prepare for a course in academic English.
 O: Take part in a conversation about familiar topics without long pauses
 O: Understand the main points of clear speech on known subjects
 O: Read a one-page text and find its main idea and details
@@ -49,7 +49,7 @@ R: Council of Europe. Common European Framework of Reference for Languages: Comp
 R: Murphy R. English Grammar in Use. Cambridge University Press
 
 @ENG103|Academic English|1|3-0-0|G|None|
-D: One semester that joins the main parts of English for Academic Study I and II, for programs with room for only one English course. It moves quickly from the paragraph to the short essay, and from lecture notes to a talk. Students who find the entry test difficult should take a general or two-semester course instead.
+D: One semester that joins the main parts of English Language I, II and III, for programs with room for only one English course. It moves quickly from the paragraph to the short essay, and from lecture notes to a talk. Students who find the entry test difficult should take a general or two-semester course instead.
 O: Read an academic text of two pages and explain its argument
 O: Take organised notes from a 15-minute lecture
 O: Write a clear paragraph and a 500-word essay
@@ -170,29 +170,6 @@ R: Open RN, Medical Terminology, free online
 R: Allum V, McGarr P. Cambridge English for Nursing. Cambridge University Press
 R: Glendinning EH, Howard R. Professional English in Use: Medicine. Cambridge University Press
 
-@ENG111|Medical Terminology|1|2-0-0|G|None|
-D: Teaches a system for understanding thousands of health words from a small number of parts. Words are learned by body system, together with safe abbreviations, spelling and pronunciation.
-O: Divide a medical term into prefix, root, combining vowel and suffix
-O: Give the meaning of at least 150 word parts
-O: Build, spell and pronounce common terms for each body system
-O: Explain medical terms to a patient in plain words
-O: Use accepted abbreviations and replace unsafe ones
-W: How medical words are built|Greek and Latin origins; prefix, root, vowel and suffix; plural forms; pronunciation
-W: Prefixes|Number, size, place, time and negation; pairs that are easily confused
-W: Suffixes|Conditions, procedures, specialists and instruments
-W: The body as a whole|Position, direction, regions, cavities and planes; levels of organisation
-W: Skin, bones, joints and muscles|Roots; common conditions; fractures; tests and procedures
-W: Heart, vessels and blood|Roots; common conditions; blood tests; pressure terms
-W: Breathing and digestion|Roots; symptoms; common conditions; examinations with a tube or image
-W: Kidneys, reproduction and birth|Urinary terms; male and female systems; pregnancy and birth terms
-W: Nerves, mind and senses|Brain and nerve terms; mental health words used with respect; eye and ear
-W: Hormones, infection and cancer|Glands and diabetes; infection and immunity; tumour names and stages
-W: Medicines, tests and abbreviations|Routes and forms; laboratory and imaging terms; abbreviations that must not be used
-X: Patient words: Students translate a real type of report into plain language
-A: Word part quiz each week; one plain-language translation; final word list
-R: Open RN, Medical Terminology, free online
-R: Institute for Safe Medication Practices. List of Error-Prone Abbreviations, free at ismp.org
-
 @ENG112|Technical English for Science and Engineering|3|3-0-0|G|None|
 D: Teaches the English of manuals, laboratories, designs and technical reports for students of science, engineering, computing and agriculture. Lecturers choose examples from the students' own field.
 O: Describe an object, its parts, its materials and its function
@@ -265,7 +242,7 @@ A: Two full practice tests; four timed essays; recorded speaking test; study pla
 R: Official website and free practice material of the chosen test
 R: Council of Europe. Common European Framework of Reference for Languages: Companion Volume, 2020, free at coe.int
 
-@MAT105|Mathematics|1|3-0-0|G|None|
+@MAT105|College Mathematics|1|3-0-0|G|None|
 D: A mathematics course without statistics, for health, social science, education and other programs that need sound calculation. It starts from numbers and ends with functions and simple geometry. Every topic has work examples: doses, money, land and measurement. Dose figures are for practice only.
 O: Calculate correctly with whole numbers, fractions, decimals and negative numbers
 O: Use ratio, proportion and percentage in practical problems
@@ -290,62 +267,6 @@ X: Mathematics at work: Groups solve and present one real problem from their fie
 A: Weekly problem sheets; three calculation tests; group problem
 R: OpenStax, Prealgebra 2e and College Algebra 2e, free at openstax.org
 R: Khan Academy, mathematics, free at khanacademy.org
-
-@STA201|Probability and Biostatistics|3|3-0-0|G|None|
-D: Gives more time to probability than Mathematics and Biostatistics does, and then uses it to estimate and test with health data. It suits medicine, nursing, public health, laboratory science and other life science programs. Students should be confident with percentages and simple algebra.
-O: Summarise health data with suitable tables, graphs and measures
-O: Apply the rules of probability, including conditional probability and Bayes' theorem
-O: Use the binomial, Poisson and normal distributions in health problems
-O: Calculate and explain confidence intervals
-O: Choose, carry out and interpret common tests
-O: Judge the statistics in a short health article
-W: Data in health|Population and sample; types of variable; sources and quality of data
-W: Describing data|Tables and graphs; mean, median, range, quartiles and standard deviation
-W: Rules of probability|Events; addition and multiplication; independence; tables and tree diagrams
-W: Conditional probability and Bayes' theorem|Given that; reversing a condition; common mistakes
-W: Diagnostic and screening tests|Sensitivity, specificity and predictive values; effect of prevalence
-W: Counting and the binomial distribution|Combinations; repeated trials; expected number; treatment success
-W: Poisson distribution|Rare events in time and space; hospital arrivals; when it fits
-W: Normal distribution|Shape; z-scores; reference ranges; checking normality
-W: Sampling and standard error|Random sampling; sampling distribution; central limit theorem by simulation
-W: Confidence intervals|Means and proportions; meaning; width and sample size
-W: Testing a hypothesis|Null hypothesis; p-value; two types of error; power; importance and significance
-W: Comparing groups|t-tests, paired data, analysis of variance and chi-square; assumptions; rank tests
-W: Relationships|Correlation; simple regression; risk ratio and odds ratio; confounding
-X: Data project: Groups analyse one free health dataset and defend their choices
-A: Weekly problems; probability test; data project; review of one article
-R: OpenStax, Introductory Statistics 2e, free at openstax.org
-R: Çetinkaya-Rundel M, Diez D, Barr C. OpenIntro Statistics, free at openintro.org
-R: Rosner B. Fundamentals of Biostatistics. Cengage
-R: CDC Epi Info, free software and guide
-
-@EPI201|Epidemiology|3|3-0-0|B|None|
-D: A full course in the method of epidemiology only: how to measure disease, compare groups, find causes and judge evidence. Diseases appear as examples and are not taught one by one. Control of single diseases is in the communicable and non-communicable disease courses.
-O: Describe a health problem by person, place and time
-O: Calculate and interpret measures of frequency, association and impact
-O: Compare study designs and choose one for a given question
-O: Identify chance, bias and confounding in a study
-O: Judge whether an association is likely to be causal
-O: Investigate an outbreak in ordered steps
-O: Evaluate a surveillance system and a screening program
-W: What epidemiology does|Definition; history; uses; population thinking; levels of prevention
-W: Causes and natural history of disease|Agent, host and environment; web of causes; stages of disease
-W: Measuring frequency|Ratio, proportion and rate; prevalence, cumulative incidence and incidence rate
-W: Measuring death and disability|Crude and specific rates; case fatality; standardisation; healthy life years
-W: Person, place and time|Descriptive studies; maps; trends and seasons; making a hypothesis
-W: Cross-sectional and ecological studies|Design; uses; limits; ecological fallacy
-W: Case-control studies|Choosing cases and controls; odds ratio; recall bias
-W: Cohort studies|Follow-up; risk ratio and rate ratio; loss to follow-up; risk difference
-W: Trials|Randomisation; blinding; intention to treat; ethics; community trials
-W: Chance, bias and confounding|Selection and information bias; confounding; ways to control it; effect modification
-W: From association to cause|Bradford Hill viewpoints; attributable risk; number needed to treat
-W: Screening|Validity and predictive values; benefits and harms; when a program is justified
-W: Surveillance and outbreak investigation|Case definition; line list; epidemic curve; attack rates; control and communication
-X: Reading evidence: Groups present and criticise one published study
-A: Calculation exercises; outbreak report; critique of a published study
-R: CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov
-R: Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int
-R: Celentano DD, Szklo M. Gordis Epidemiology. Elsevier
 
 @EPI302|Communicable Diseases|5|3-0-0|B|None|
 D: A full course on infections that spread between people, or from animals, water, food and insects. Each disease follows the same order: cause, spread, signs, diagnosis, care, prevention and reporting. Treatment is taught as principles, and students use the current national guideline for medicines. It helps to have studied microbiology first.
@@ -403,62 +324,7 @@ R: WHO. Package of Essential Noncommunicable (PEN) Disease Interventions for Pri
 R: WHO. Tackling NCDs: Best Buys and Other Recommended Interventions, second edition, 2024, free at who.int
 R: Current national guidelines for hypertension, diabetes, asthma and cancer
 
-@EPI304|Communicable and Non-communicable Diseases|5|3-0-0|B|None|
-D: One semester that covers both groups of disease, for programs that cannot give each a course. The first half studies infections and the second half long-lasting diseases. It goes less deep than the two separate courses, and it does not teach epidemiological methods.
-O: Compare communicable and non-communicable diseases in cause, course and control
-O: Explain the spread, signs, prevention and reporting of priority infections
-O: Explain the risks, signs, early detection and long-term care of priority non-communicable diseases
-O: Recognise danger signs and refer in time
-O: Plan health education for one disease of each group
-O: Describe how a health centre can care for both groups together
-W: Two groups of disease|Definitions; double burden; levels of prevention; roles of the health worker
-W: How infections spread and are stopped|Chain of infection; precautions; vaccination; notification
-W: Diseases from water and food|Cholera, typhoid, hepatitis A and E, and worms; rehydration; safe water
-W: Diseases through the air|Tuberculosis, pneumonia, influenza, COVID-19 and measles; ventilation; contacts
-W: Diseases from insects and animals|Malaria, dengue, leishmaniasis, rabies and brucellosis
-W: HIV, hepatitis B and C, and sexually transmitted infections|Prevention; testing; treatment support; mother to child; stigma
-W: Outbreaks|Early warning; reporting; response; talking with the community
-W: Risk factors of non-communicable disease|Tobacco, alcohol, food, inactivity and polluted air; short advice
-W: Blood pressure, heart disease and stroke|Measurement; warning signs; first actions; long-term care
-W: Diabetes|Detection; self-care; emergencies; foot care; pregnancy
-W: Asthma, chronic lung disease and cancer|Triggers; inhalers; early signs; screening; palliative care
-W: Mental health, epilepsy and injury|Recognition; first help; stigma; prevention of injury
-W: One health centre for all|When infections and long-term disease meet; registers; follow-up; home visits
-X: Health education session: Groups teach the class about one disease of each group
-A: Comparison table; two case reports; health education session
-R: WHO. Managing Epidemics: Key Facts About Major Deadly Diseases, second edition, 2023, free at who.int
-R: WHO. Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care, 2020, free at who.int
-R: Current national treatment and surveillance guidelines
-
-@PSY201|Health Psychology|3|3-0-0|G|None|
-D: Studies how thoughts, feelings, behaviour and society affect health and illness. It goes deeper than an introduction to psychology into health behaviour, stress, pain and living with disease. It suits nursing, medicine, public health, nutrition and psychology.
-O: Explain health and illness with the biopsychosocial model
-O: Use theories of health behaviour to explain a real behaviour
-O: Plan a small behaviour change and measure its result
-O: Describe how stress affects the body and how people cope
-O: Explain psychological factors in pain, long-term illness and dying
-O: Communicate in ways that improve understanding and adherence
-O: Recognise when a person needs a mental health specialist
-W: What health psychology is|History; biopsychosocial model; health and culture; roles; research methods
-W: Beliefs about health and illness|How people explain illness; faith, family and tradition; seeking care late or early
-W: Theories of health behaviour|Health belief model; planned behaviour; social learning; stages of change; limits of theories
-W: Helping people change|Goals; habits; rewards; motivational interviewing; relapse; group and community methods
-W: Behaviour that harms or protects|Tobacco, other substances, food, activity, sleep and safety; vaccination decisions
-W: Stress and the body|Stress response; long-term stress; immunity and heart; measuring stress
-W: Coping and support|Problem and emotion focused coping; social support; faith; resilience
-W: Pain|Gate control idea; fear, attention and mood; assessment; psychological methods beside medicine
-W: Living with long-term illness|Adjustment; identity; self-management; depression; carers
-W: Patients and health workers|Communication; trust; remembering advice; adherence; stay in hospital; preparation for procedures
-W: Children, adolescents and older people|Understanding of illness at different ages; family; ageing
-W: Loss, dying and grief|Reactions to serious news; grief; support for families; when to refer
-W: The health of health workers|Burnout; moral distress; second victim; peer support; healthy workplaces
-X: Behaviour change projects: Each student reports a four-week change in one own habit
-A: Behaviour change diary and report; case analysis; communication role play
-R: OpenStax, Psychology 2e, chapter on stress, lifestyle and health, free at openstax.org
-R: Ogden J. Health Psychology. McGraw Hill
-R: WHO. Psychological First Aid: Guide for Field Workers, 2011, free at who.int
-
-@NUR480|Nursing Internship|8|0-0-20|N|All courses of the nursing program|
+@NUR480|Nursing Internship Year|8|0-0-20|N|All courses of the nursing program|
 D: A full-time internship after all nursing courses are finished, for countries and universities that ask for a period of supervised work before registration or before the certificate is given. It has 900 hours in 25 weeks of 36 hours. A country that asks for a year can repeat the rotations with more responsibility. The rules of the national regulator on length, pay, insurance and required areas always come first.
 O: Care for a full patient load with supervision that becomes less close over time
 O: Make, explain and record clinical decisions, and ask for help early
@@ -501,3 +367,53 @@ C: Rotations totalling 360 hours: orientation 24, main service areas 216, midpoi
 A: Clinical evaluation at midpoint and end 50%; skills logbook 15%; case or project presentation 15%; final practical examination 20%
 R: Rules for internship of the national regulator of the profession
 R: National guidelines and policies of the training site
+
+@STA301|Mathematics and Biostatistics|2|3-0-0|G|None|
+D: Refreshes essential mathematics and teaches students to summarise, interpret and question health data. Work is done by hand first and then in a spreadsheet.
+O: Calculate rates, ratios, proportions and percentages
+O: Choose suitable tables, graphs and averages
+O: Explain probability, the normal curve and sampling
+O: Interpret confidence intervals and p-values correctly
+O: Select and carry out basic tests with software
+O: Identify misleading statistics
+W: Mathematics review|Fractions, decimals, percentages, ratios and equations; diagnostic test
+W: Data and variables|Types; scales; coding; cleaning
+W: Tables and graphs|Frequency, bar, histogram and line; honest scales
+W: Averages and spread|Mean, median, range and standard deviation; growth z-scores
+W: Rates in health|Births, deaths, maternal and under-five mortality; worked national examples
+W: Probability|Rules; conditional probability; screening tests, sensitivity and specificity
+W: Normal distribution and sampling|Standard error; sample size ideas; sampling methods
+W: Confidence intervals|Meaning; calculation for means and proportions
+W: Hypothesis testing|Null hypothesis; p-value; types of error; common misunderstandings
+W: Comparing means and proportions|t-tests; paired data; assumptions; chi-square test; risk ratio and odds ratio
+W: Correlation and regression|Scatter plot; association and cause; simple linear regression
+X: Data project: Analyse a sample dataset from start to finish; present the result
+A: Weekly problems; data project; calculation tests
+R: OpenStax, Introductory Statistics 2e, free at openstax.org
+R: CDC Epi Info, free software and guide
+
+@EPI301|Epidemiology and Communicable Disease Control|5|3-0-0|B|None|
+D: Studies patterns of disease and the control of priority infections. Students practise surveillance, outbreak investigation and program planning.
+O: Calculate and interpret measures of disease frequency
+O: Compare study designs and explain bias and confounding
+O: Describe national surveillance and mandatory reporting
+O: Investigate an outbreak in ten steps
+O: Plan prevention and control of priority infections
+O: Interpret surveillance data for local action
+W: Epidemiology|History; person, place and time; causes of disease
+W: Measuring disease|Incidence, prevalence, attack rate and case fatality
+W: Study designs|Cross-sectional, case-control, cohort and trial; bias and confounding
+W: Screening and surveillance|Case definitions; reporting; early warning; confidentiality
+W: Outbreak investigation|Ten steps; epidemic curve; line list; communication
+W: Cholera and other diarrhoeal disease|Transmission; treatment centre; water; vaccine
+W: Measles, polio and other vaccine-preventable disease|Reporting; campaigns; vitamin A; paralysis surveillance
+W: Tuberculosis|Case finding; contact tracing; treatment support; resistance
+W: Malaria and mosquito-borne disease|Nets; testing; treatment; dengue and chikungunya
+W: HIV, hepatitis and sexually transmitted infections|Testing; treatment; mother to child transmission; stigma
+W: Neglected and animal-related diseases|Schistosomiasis, leishmaniasis, brucellosis and rabies
+W: Epidemic preparedness|Triage; isolation; risk communication; border health
+W: Non-communicable disease epidemiology|Hypertension, diabetes, injury and cancer; prevention
+A: Outbreak simulation report; surveillance data exercise; quizzes
+R: CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov
+R: Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int
+R: Current Ministry of Health surveillance guidelines

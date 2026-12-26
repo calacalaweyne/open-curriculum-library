@@ -101,15 +101,15 @@ Complete the minimum number shown. Add pages if needed.
 | NUR202 Adult Health Nursing I | 3 | 90 | | |
 | NUR203 Adult Health Nursing II | 4 | 135 | | |
 | NUR204 Community Health Nursing I | 4 | 90 | | |
-| NUR301 Maternal Health Nursing and Midwifery I | 5 | 90 | | |
+| NUR301 Maternal Health Nursing I | 5 | 90 | | |
 | NUR302 Child Health Nursing I | 5 | 90 | | |
-| NUR303 Maternal Health Nursing and Midwifery II | 6 | 90 | | |
-| NUR304 Newborn and Child Health Nursing II | 6 | 90 | | |
+| NUR303 Maternal Health Nursing II | 6 | 90 | | |
+| NUR304 Child Health Nursing II | 6 | 90 | | |
 | NUR305 Mental Health Nursing | 6 | 90 | | |
 | NUR401 Emergency and Critical Care Nursing | 7 | 90 | | |
 | NUR402 Community Health Nursing II | 7 | 135 | | |
 | NUR403 Nursing Leadership and Management | 7 | 45 | | |
-| NUR407 Clinical Internship | 8 | 450 | | |
+| NUR407 Nursing Internship | 8 | 450 | | |
 | **Total** | | **1,575** | | |
 
 ### Shift record

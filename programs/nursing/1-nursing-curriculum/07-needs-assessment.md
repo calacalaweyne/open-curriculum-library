@@ -44,11 +44,11 @@ Health systems differ, but most have community services, primary care facilities
 
 The World Health Organization asks nursing programs to show a balance between theory and practice, to provide supervised clinical learning and to assess performance as well as knowledge ([WHO, 2009](https://medbox.org/index.php/dl/61d56d253954dd083a5dc942)). It does not set a number of clinical hours; each country decides.
 
-This program has 154 credits, including 36 of general education, and 1,575 clinical hours. **Some countries and regions require more clinical hours, or count credits in another way. Check your regulator's rules before you apply for approval.**
+This program has 162 credits, including 40 of general education, and 1,575 clinical hours. **Some countries and regions require more clinical hours, or count credits in another way. Check your regulator's rules before you apply for approval.**
 
 ## 5. Needs of students
 
-Entrants bring different amounts of laboratory science, English and computer use. The first two semesters therefore include biology, chemistry, academic English and computing. Give new students a short entry test and offer support classes to those who need them.
+Entrants bring different amounts of laboratory science, English and computer use. The first two semesters therefore include biology, chemistry, mathematics, English, medical terminology and computing. Give new students a short entry test and offer support classes to those who need them.
 
 ## 6. Problem and response summary
 
@@ -56,12 +56,12 @@ Entrants bring different amounts of laboratory science, English and computer use
 |---|---|
 | Maternal and newborn deaths | NUR301, NUR303, NUR304 |
 | Child illness, malnutrition and missed vaccination | NUR302, NUT201, NUR204 |
-| Infectious disease and outbreaks | MIC201, EPI301, NUR101, NUR402 |
-| Diabetes, hypertension and other long-term illness | NUR202, NUR203, NUR405 |
-| Mental health, including after conflict or displacement | PSY101, NUR305, NUR404 |
+| Infectious disease and outbreaks | MIC201, EPI201, EPI304, NUR101, NUR402 |
+| Diabetes, hypertension and other long-term illness | NUR202, NUR203, NUR306 |
+| Mental health, including after conflict or displacement | PSY201, NUR305, NUR404 |
 | Injury and emergencies | NUR401, NUR404 |
 | Few senior staff to supervise new graduates | NUR403, NUR407 |
-| Little local research | STA301, RES301, RES401 |
+| Little local research | STA201, RES301, RES401 |
 | Unsafe medicine use and unregulated practice | PHA201, PHA202, ETH301 |
 
 ## 7. Your country worksheet

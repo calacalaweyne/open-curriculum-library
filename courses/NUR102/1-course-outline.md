@@ -8,7 +8,7 @@
 | Credits | 5 (2-1-2) |
 | Contact hours | 150: 30 theory, 30 laboratory or practical, 90 clinical or field |
 | Category | Nursing |
-| Courses needed first | NUR101 |
+| Courses needed first | NUR101, MAT103 (same semester) |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description

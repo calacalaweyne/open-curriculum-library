@@ -18,7 +18,7 @@ LAW201|Business Law|3-0-0||Contracts, agency, companies, employment and disputes
 BUS401|Business Ethics and Governance|3-0-0||Fair dealing, corruption, boards, reporting and social duty
 BUS402|Small Business Management|3-0-0|ENT301|Starting, financing, running and growing a small firm
 BUS480|Business Internship|0-0-4||Supervised work in an organisation, with a logbook and report
-BUS490|Final Research Project|1-3-0|RES300|A supervised study of a real question, with report and defence
+BUS490|Graduation Project|1-3-0|RES300|A supervised study of a real question, with report and defence
 ACC101|Principles of Accounting I|3-0-0||Double entry, journals, ledgers, trial balance and simple statements
 ACC102|Principles of Accounting II|3-0-0|ACC101|Partnerships, companies, cash flow and statement analysis
 ACC201|Intermediate Accounting I|3-0-0|ACC102|Framework, cash, receivables, stock and fixed assets
@@ -59,10 +59,10 @@ O|Study a market and prepare a marketing plan
 O|Use data and information systems to solve business problems
 O|Communicate clearly in reports, meetings and negotiation
 O|Act honestly towards customers, workers, owners and society
-1|ENG101 ICT100 MAT110 BUS101 LAN100 ETH100
-2|ENG102 ACC101 ECO101 MGT101 STA101 HIS301
-3|ACC102 ECO102 MKT201 MGT202 BUS110 CRT101
-4|FIN201 HRM201 LAW201 MIS201 MGT303
+1|ENG101 HIS301 MAT110 BUS101 LAN100 ETH100
+2|ENG102 ACC101 ECO101 MGT101 STA101 ICT100
+3|ENG201 ACC102 ECO102 MKT201 MGT202 BUS110 CRT101
+4|ENG202 FIN201 HRM201 LAW201 MIS201 MGT303 ARB101
 5|MGT301 MGT302 MKT302 ENT301 RES300
 6|MKT301 ECO301 BUS401 MGT402 FIN302
 7|BUS480 MGT401 BUS402 E3 E3
@@ -74,10 +74,10 @@ O|Plan and carry out an audit under supervision
 O|Advise on investment, borrowing and risk
 O|Use accounting software and spreadsheets with proper controls
 O|Refuse and report fraud, and keep client information private
-1|ENG101 ICT100 MAT110 BUS101 LAN100 ETH100
-2|ENG102 ACC101 ECO101 MGT101 STA101 HIS301
-3|ACC102 ECO102 LAW201 MIS201 BUS110 CRT101
-4|ACC201 ACC203 ACC303 FIN201 MGT303
+1|ENG101 HIS301 MAT110 BUS101 LAN100 ETH100
+2|ENG102 ACC101 ECO101 MGT101 STA101 ICT100
+3|ENG201 ACC102 ECO102 LAW201 MIS201 BUS110 CRT101
+4|ENG202 ACC201 ACC203 ACC303 FIN201 MGT303 ARB101
 5|ACC202 ACC301 ACC304 FIN301 RES300
 6|ACC302 ACC401 FIN302 FIN303 ENT301
 7|BUS480 ACC402 FIN402 BUS401 E3
@@ -89,10 +89,10 @@ O|Test an economic idea with statistical methods
 O|Compare policies by their costs, benefits and fairness
 O|Write a short policy report for people who are not economists
 O|State the limits of a model and of the data
-1|ENG101 MAT101 ECO101 ICT100 LAN100 ETH100
-2|ENG102 MAT102 ECO102 STA101 ACC101 HIS301
-3|ECO201 ECO203 MAT201 MGT101 BUS110 CRT101
-4|ECO202 ECO302 ECO303 ECO305 LAW201
+1|ENG101 MAT101 ECO101 HIS301 LAN100 ETH100
+2|ENG102 MAT102 ECO102 STA101 ACC101 ICT100
+3|ENG201 ECO201 ECO203 MAT201 MGT101 BUS110 CRT101
+4|ENG202 ECO202 ECO302 ECO303 ECO305 LAW201 ARB101
 5|ECO301 ECO304 ECO306 ECO307 RES300
 6|ECO401 ECO402 ECO404 MGT302 ENT301
 7|BUS480 ECO403 BUS401 E3 E3

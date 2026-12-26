@@ -19,7 +19,7 @@ AGR403|Farm Management|3-0-0|AGR203|Records, budgets, labour, risk and planning
 AGR404|Climate and Agriculture|3-0-0||Climate change, adaptation, early warning and lower emissions
 AGR405|Agricultural Policy and Food Security|3-0-0|AGR203|Hunger, land, trade, aid and national policy
 AGR480|Field Attachment|0-0-4||Supervised work on a farm, project or agency, with a logbook and report
-AGR490|Final Research Project|1-3-0|RES300|A supervised field or laboratory study, with report and defence
+AGR490|Graduation Project|1-3-0|RES300|A supervised field or laboratory study, with report and defence
 ANS101|Introduction to Animal Science|2-1-0||Livestock species, breeds, products and care
 ANS201|Anatomy and Physiology of Farm Animals|3-1-0|BIO110|Structure and work of the body in cattle, camels, sheep, goats and poultry
 ANS202|Animal Nutrition|2-1-0|ANS201|Nutrients, digestion, feeds and balanced rations
@@ -64,8 +64,8 @@ O|Prepare a farm budget and business plan
 O|Use methods that suit a dry and changing climate
 1|ENG101 BIO110 AGR101 MAT100 LAN100 ETH100
 2|ENG102 CHM110 AGR102 ICT100 HIS301
-3|AGR201 AGR202 AGR203 STA101 CRT101
-4|AGR204 AGR301 AGR302 AGR304 AGR307
+3|ENG201 AGR201 AGR202 AGR203 STA101 CRT101
+4|ENG202 AGR204 AGR301 AGR302 AGR304 AGR307 ARB101
 5|AGR303 AGR305 AGR306 AGR309 RES300
 6|AGR401 AGR402 AGR403 AGR404 ENT301
 7|AGR480 ENV301 ANS101 E3 E3
@@ -79,8 +79,8 @@ O|Improve milk, meat and egg quality and marketing
 O|Support herders in drought and in normal seasons
 1|ENG101 BIO110 ANS101 MAT100 LAN100 ETH100
 2|ENG102 CHM110 ANS201 ICT100 HIS301
-3|ANS202 ANS203 ANS403 AGR203 STA101 CRT101
-4|ANS204 ANS301 ANS305 ANS306 AGR305
+3|ENG201 ANS202 ANS203 ANS403 AGR203 STA101 CRT101
+4|ENG202 ANS204 ANS301 ANS305 ANS306 AGR305 ARB101
 5|ANS302 ANS303 ANS304 ANS307 RES300
 6|ANS401 ANS402 ANS404 ANS405 ENT301
 7|AGR480 AGR403 AGR404 E3 E3
@@ -94,8 +94,8 @@ O|Plan restoration and risk reduction with communities
 O|Present evidence fairly to the public and to decision makers
 1|ENG101 BIO110 ENV101 MAT100 LAN100 ETH100
 2|ENG102 CHM110 ENV102 ICT100 HIS301
-3|ENV201 ENV202 ENV203 STA101 CRT101
-4|ENV301 ENV303 ENV304 ENV305 AGR201
+3|ENG201 ENV201 ENV202 ENV203 STA101 CRT101
+4|ENG202 ENV301 ENV303 ENV304 ENV305 AGR201 ARB101
 5|ENV302 ENV306 ENV402 ENV403 RES300
 6|ENV401 ENV404 ENV405 ENV406 ENT301
 7|AGR480 AGR305 MGT302 E3 E3

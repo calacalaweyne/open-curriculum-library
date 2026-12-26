@@ -1,10 +1,10 @@
-# SOC101. Sociology and Anthropology of Health
+# SOC101. Medical Sociology
 
 | Item | Detail |
 |---|---|
-| Other titles | Medical Sociology; Sociology for Nurses; Medical Anthropology; Sociology of Health and Illness; Sociology |
+| Other titles | Sociology and Anthropology of Health; Medical Sociology and Anthropology; Sociology for Nurses; Medical Anthropology; Sociology of Health and Illness; Sociology |
 | Example program | Bachelor of Science in Nursing |
-| Year and semester in that program | Year 2, semester 3 |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |
@@ -34,7 +34,7 @@ The course has 9 chapters. The schedule fits a 15-week semester, with a midterm 
 | Week | Chapter | Topic | Content |
 |---|---|---|---|
 | 1 | 1 | Society and health | Social institutions; sociological imagination; social determinants |
-| 2 | 2 | Culture | Values, norms and change; avoiding stereotypes; the nurse's own culture |
+| 2 | 2 | Culture | Values, norms and change; avoiding stereotypes; the health worker's own culture |
 | 3 | 3 | Family, kinship and gender | Kinship, support and decision making; when to involve elders; roles, access to care and consent; men's health and responsibility |
 | 4 | 4 | Rural, mobile and town life | Farming, livestock, work, food and distance; design of services for remote and mobile families |
 | 5–6 | 5 | Poverty, inequality and displacement | Minority and marginalised groups; cost of care; equity; camps, host communities, refugees and return; diaspora |

@@ -86,7 +86,7 @@ Four general education courses depend on local rules, language and faith. Keep t
 |---|---|---|
 | LAN101 | Clear communication in the language of patients | Your national or regional language |
 | ISL101 | Faith and ethics in care, written for universities that require Islamic studies | Your required religious studies, ethics or humanities course |
-| ARB101 | A second language used by patients | Any second language spoken in your clinical sites |
+| ARB101 | A second language for students of every faculty | Any second language spoken where your graduates work |
 | HIS301 | National history and citizenship | Your required national studies course |
 
 ### Credits by category

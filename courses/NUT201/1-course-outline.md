@@ -4,7 +4,7 @@
 |---|---|
 | Other titles | Human Nutrition; Clinical Nutrition; Nutrition; Nutrition for Nurses; Applied Nutrition; Diet Therapy; Nutrition and Health |
 | Example program | Bachelor of Science in Nursing |
-| Year and semester in that program | Year 2, semester 4 |
+| Year and semester in that program | Year 3, semester 5 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |

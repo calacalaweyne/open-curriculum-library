@@ -15,7 +15,7 @@ EDU402|Guidance and Counselling|3-0-0|EDU201|Listening, support, careers, child 
 EDU403|Education in Emergencies|3-0-0|EDU101|Teaching during conflict, drought and displacement
 EDU404|The Professional Teacher|2-0-0||Code of conduct, law, portfolio and first year of work
 EDU480|Teaching Practice II|0-0-8|EDU380|A long school placement with full lessons, records and reflection
-EDU490|Final Education Project|1-2-0|EDU304|A small classroom study, with report and presentation
+EDU490|Graduation Project|1-2-0|EDU304|A small classroom study, with report and presentation
 PRI101|Science for Primary Teachers|2-1-0||Living things, materials, energy and Earth, with simple experiments
 PRI102|Mathematics for Primary Teachers|3-0-0||Numbers, fractions, measurement, shapes and data understood in depth
 PRI201|Teaching Early Reading|2-1-0|EDU202|Sounds, letters, words, fluency and understanding
@@ -56,10 +56,10 @@ O|Check learning often and use the results to teach better
 O|Keep a safe, kind and orderly classroom
 O|Include children with disabilities and children who learn slowly
 O|Work with parents and protect children from harm
-1|ENG101 ICT100 EDU101 EDU102 LAN100 ETH100
-2|ENG102 PRI101 PRI102 EDU201 EDU202 HIS301
-3|PRI201 PRI202 PRI305 EDU203 EDU204 CRT101
-4|PRI203 PRI302 PRI303 EDU301 STA101
+1|ENG101 HIS301 EDU101 EDU102 LAN100 ETH100
+2|ENG102 PRI101 PRI102 EDU201 EDU202 ICT100
+3|ENG201 PRI201 PRI202 PRI305 EDU203 EDU204 CRT101
+4|ENG202 PRI203 PRI302 PRI303 EDU301 STA101 ARB101
 5|PRI301 PRI304 EDU302 EDU303 EDU304
 6|EDU380 PRI306 PRI401 EDU403 ENT301
 7|EDU490 EDU401 EDU402 E3 E3
@@ -71,10 +71,10 @@ O|Teach the four skills with lively, well-planned lessons
 O|Choose and enjoy literature with young readers
 O|Test language fairly and give useful feedback
 O|Respect the languages that learners bring to school
-1|ENG101 ICT100 EDU101 EDU102 LAN100 ETH100
-2|ENG102 EGL101 EGL203 EDU201 EDU202 HIS301
-3|EGL201 EGL202 EGL204 EDU203 EDU204 CRT101
-4|EGL301 EGL302 EGL303 EDU301 STA101
+1|ENG101 HIS301 EDU101 EDU102 LAN100 ETH100
+2|ENG102 EGL101 EGL203 EDU201 EDU202 ICT100
+3|ENG201 EGL201 EGL202 EGL204 EDU203 EDU204 CRT101
+4|ENG202 EGL301 EGL302 EGL303 EDU301 STA101 ARB101
 5|EGL304 EGL305 EDU302 EDU303 EDU304
 6|EDU380 EGL306 EGL401 EGL403 ENT301
 7|EDU490 EDU401 EDU402 EGL402 E3
@@ -88,8 +88,8 @@ O|Assess problem solving as well as memory
 O|Encourage girls and boys equally to study science
 1|ENG101 MAT101 PHY101 EDU101 LAN100 ETH100
 2|ENG102 MAT102 PHY102 EDU102 ICT100 HIS301
-3|MAT201 CHM110 EDU201 EDU202 CRT101
-4|BIO110 SCE301 EDU203 EDU204 STA101
+3|ENG201 MAT201 CHM110 EDU201 EDU202 CRT101
+4|ENG202 BIO110 SCE301 EDU203 EDU204 STA101 ARB101
 5|SCE302 MAT203 EDU301 EDU303 EDU304
 6|EDU380 SCE303 MAT202 MAT301 EDU302
 7|EDU490 EDU402 SCE401 SCE402 ENT301

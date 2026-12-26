@@ -1,29 +1,51 @@
-@ENG101|English for Academic Study I|1|3-0-0|G|None|PLO4:I,PLO8:I
-D: Builds the reading, listening, vocabulary and sentence skills that students need to follow lectures and textbooks in English. All texts are about health, so students learn subject vocabulary and language together. Students are placed in groups by an entry test.
-O: Identify the main idea and supporting details in a one-page health text
+@ENG101|English Language I|1|3-0-0|G|None|PLO4:I,PLO8:I
+D: Builds the reading, listening, vocabulary and sentence skills that students of every faculty need to follow lectures and textbooks in English. Texts come from study, work and daily life. Students are placed in groups by an entry test. Medical words are taught in a separate course, Medical Terminology.
+O: Identify the main idea and supporting details in a one-page text
 O: Write correct simple, compound and complex sentences
 O: Write an organised paragraph with a topic sentence, support and conclusion
 O: Take useful notes from a ten-minute talk
-O: Use common medical word parts to work out the meaning of new terms
-O: Speak for three minutes on a familiar health topic
+O: Use common prefixes, suffixes and word families to work out the meaning of new words
+O: Speak for three minutes on a familiar topic
 W: Learning in a second language|Entry test and learning goals; dictionaries and vocabulary notebooks; classroom language; parts of speech
-W: Reading for the main idea|Previewing, skimming and scanning; finding topic sentences; text: a day in a health centre
+W: Reading for the main idea|Previewing, skimming and scanning; finding topic sentences; guessing words from context
 W: Sentences that work|Subject and verb agreement; present simple and present continuous; describing routines and observations
-W: Talking about the past|Past simple and present perfect; reporting what happened to a patient; irregular verbs
-W: Medical word parts I|Prefixes, roots and suffixes; plural forms; words for the heart, lungs, blood and digestion
+W: Talking about the past|Past simple and present perfect; reporting what happened; irregular verbs
+W: Word building I|Prefixes and suffixes in everyday English; opposites; how a suffix changes the word class; spelling changes
 W: Listening and note taking|Signal words; abbreviations; Cornell method; comparing notes in pairs
 W: The paragraph|Topic sentence, support and conclusion; unity; linking words
-W: Reading charts and instructions|Tables, bar charts and medicine labels; imperatives; language of quantity
-W: Medical word parts II|Terms for nerves, bones, kidneys, hormones and skin; common abbreviations and those that should be avoided
-W: Asking questions|Question forms; polite requests; interviewing a classmate about health habits
+W: Reading charts and instructions|Tables, bar charts and labels; imperatives; language of quantity
+W: Word building II|Word families; words that go together; compound words; common abbreviations and those that can confuse a reader
+W: Asking questions|Question forms; polite requests; interviewing a classmate
 W: Comparing and explaining causes|Comparatives; because, therefore and as a result; paragraph of cause and effect
 W: Editing your own work|Punctuation, spelling and common errors linked with the students' first language
 X: Short presentation: Planning, opening, pronunciation, eye contact; student talks with peer feedback
 A: Entry diagnostic (not graded); four vocabulary quizzes; three paragraphs; three-minute talk
 R: Purdue Online Writing Lab, free at owl.purdue.edu
 R: British Council LearnEnglish, free at learnenglish.britishcouncil.org
+R: McCarthy M, O'Dell F. English Vocabulary in Use. Cambridge University Press
+
+@ENG111|Medical Terminology|1|2-0-0|B|None|PLO3:I,PLO4:I
+D: Teaches a system for understanding thousands of health words from a small number of parts. Words are learned by body system, together with safe abbreviations, spelling and pronunciation.
+O: Divide a medical term into prefix, root, combining vowel and suffix
+O: Give the meaning of at least 150 word parts
+O: Build, spell and pronounce common terms for each body system
+O: Explain medical terms to a patient in plain words
+O: Use accepted abbreviations and replace unsafe ones
+W: How medical words are built|Greek and Latin origins; prefix, root, vowel and suffix; plural forms; pronunciation
+W: Prefixes|Number, size, place, time and negation; pairs that are easily confused
+W: Suffixes|Conditions, procedures, specialists and instruments
+W: The body as a whole|Position, direction, regions, cavities and planes; levels of organisation
+W: Skin, bones, joints and muscles|Roots; common conditions; fractures; tests and procedures
+W: Heart, vessels and blood|Roots; common conditions; blood tests; pressure terms
+W: Breathing and digestion|Roots; symptoms; common conditions; examinations with a tube or image
+W: Kidneys, reproduction and birth|Urinary terms; male and female systems; pregnancy and birth terms
+W: Nerves, mind and senses|Brain and nerve terms; mental health words used with respect; eye and ear
+W: Hormones, infection and cancer|Glands and diabetes; infection and immunity; tumour names and stages
+W: Medicines, tests and abbreviations|Routes and forms; laboratory and imaging terms; abbreviations that must not be used
+X: Patient words: Students translate a real type of report into plain language
+A: Word part quiz each week; one plain-language translation; final word list
 R: Open RN, Medical Terminology, free online
-R: Glendinning EH, Howard R. Professional English in Use: Medicine. Cambridge University Press
+R: Institute for Safe Medication Practices. List of Error-Prone Abbreviations, free at ismp.org
 
 @LAN101|Professional Communication in the Local Language|1|2-0-0|G|None|PLO4:I,PLO5:I
 D: Develops accurate written and spoken use of the language that patients speak. Students learn to explain health ideas in plain words that people from different regions understand, and to write letters, reports and health messages. Each university teaches the course in its own national or regional language.
@@ -154,75 +176,86 @@ R: Ernstmeyer K, Christman E (eds). Nursing Fundamentals 2e. Open RN, free onlin
 R: Potter PA, Perry AG and others. Fundamentals of Nursing. Elsevier
 R: WHO. Guidelines on Hand Hygiene in Health Care, 2009, free at who.int
 
-@ENG102|English for Academic Study II|2|3-0-0|G|ENG101|PLO4:D,PLO8:I
-D: Moves from paragraphs to essays, professional communication and reading of simple research articles. Students learn to use sources honestly.
-O: Read a short research article and state its question, method and finding
-O: Write a 600-word essay with an introduction, body and conclusion
-O: Summarise and paraphrase without copying
-O: Cite and list sources in one consistent style
-O: Write a clear professional email and patient summary
-O: Give a five-minute presentation with visual support
-W: From paragraph to essay|Essay structure; thesis statement; outline
-W: Reading longer texts|Active reading; questions in the margin; identifying argument and evidence
-W: Paraphrase, summary and citing sources|Changing structure and words; keeping meaning; practice with health texts; why we cite; in-text citation and reference list; plagiarism; honest use of artificial intelligence
-W: Language of evidence|May, suggests and proves; reporting verbs; careful claims
-W: Reading a research article|Title, abstract, methods, results and discussion; reading in a useful order
-W: Describing data|Trends, percentages and comparisons; describing a national health chart
-W: Professional writing|Emails, referral letters and requests; tone
-W: Patient communication and advice in English|Taking a history; explaining a procedure; working with international colleagues; if, unless, should and must; writing instructions
-W: Argument|Presenting both sides; counter-argument; persuasive health writing
-W: Revising an essay|Coherence, grammar and style; peer review with a checklist
-X: Presentations: Slides with few words; answering questions; student presentations
-A: Two essays with drafts; annotated reference list; five-minute presentation
+@ENG102|English Language II|2|3-0-0|G|ENG101|PLO4:D,PLO8:I
+D: Continues English Language I. Students read texts of two pages, use the grammar of plans, rules, conditions and processes, and move from one paragraph to a short essay. Texts come from study, work and daily life in every field.
+O: Read a two-page text and explain its main points
+O: Use future, modal, conditional, passive and relative forms correctly in common situations
+O: Take notes from a 15-minute talk and write a summary from them
+O: Describe changes and percentages in a simple chart
+O: Write a clear formal email
+O: Write a short essay of 250 to 300 words
+O: Give an opinion with reasons in a group discussion
+W: Ready for longer texts|Short review of English Language I; questions in the margin; finding the plan of a text; new word goals
+W: Talking about the future|Will, going to and present continuous; plans, timetables and predictions
+W: Advice, rules and possibility|Must, have to, should, may and might; rules at college and at work
+W: Conditions and results|If, unless and when; zero, first and second conditionals; advice and warnings
+W: How things are done|Passive in present and past; describing a process; writing instructions in order
+W: Describing people and things exactly|Relative clauses; explaining a word you do not know; definitions
+W: Listening to longer talks|Predicting; signal words; two speakers; a summary from notes
+W: Describing changes and percentages|Rise, fall and stay the same; per cent and fractions in words; one chart in four sentences
+W: Email and formal letters|Opening and closing; requests, apologies and thanks; tone
+W: Stronger paragraphs|Two linked paragraphs; problem and solution; examples and reasons; linking words
+W: The short essay|Plan; introduction, body and conclusion; first draft and correction
+W: Opinion and discussion|Agreeing and disagreeing politely; giving reasons; leading a small group
+X: Group talks: Each group explains one process or problem from its field, with one chart
+A: Two linked paragraphs; one short essay with a draft; one formal email; listening test; group talk
+R: British Council LearnEnglish, free practice by level at learnenglish.britishcouncil.org
 R: Purdue Online Writing Lab, free at owl.purdue.edu
-R: OpenStax, Writing Guide with Handbook, free at openstax.org
-R: Swales JM, Feak CB. Academic Writing for Graduate Students. University of Michigan Press
+R: Murphy R. English Grammar in Use. Cambridge University Press
 
-@ISL101|Islamic Studies and Ethics|2|2-0-0|G|None|PLO5:I
-D: Explores Islamic teaching on life, health, illness, honesty and service, and how it guides the daily conduct of a health worker. The course should be reviewed by a qualified scholar at each university, because rulings on some medical questions differ.
-O: Explain the objectives of Islamic law and their relation to health care
-O: Explain the duty to seek treatment and to care for the sick, with one example of each
-O: Describe the concessions for prayer and fasting during illness, and when to refer a patient to a scholar
-O: Apply trust, justice and modesty to work in health care
-O: Compare scholarly views on selected medical questions with respect
-W: Foundations and human dignity|Sources of guidance; objectives of the law: protection of faith, life, intellect, family and property; honour of every person; body as a trust; respect for the dead
-W: Health, cleanliness and treatment|Purification, food, moderation and prevention of harm; patience and seeking treatment; visiting the sick; hope
-W: Worship and fasting during illness|Purification with a wound or cast; prayer while seated or lying; combining prayers; whom to ask; who may delay or break the fast; diabetes, pregnancy and breastfeeding; planning with doctor and scholar before Ramadan
-W: Character of the health worker|Sincerity, trust, humility, truthfulness and keeping secrets
-W: Modesty and care across sexes|Necessity; permission; chaperones; privacy in crowded facilities
-W: Family|Rights and duties; birth spacing; breastfeeding; scholarly statements about harm from female genital mutilation
-W: Beginning and end of life|Fertility treatment, miscarriage and end-of-life care; range of scholarly views
-W: Justice and social responsibility|Charity, care for the poor and orphans; honesty in pay and work
-W: Living with difference|Respect for patients and colleagues of other faiths and views; avoiding extremism
-X: Case discussions: Student groups analyse cases with a scholar and a clinician
-A: Reflective essay; group case presentation; two quizzes
-R: Qur'an and recognised hadith collections, chosen by the lecturer
-R: Islamic Organization for Medical Sciences, published recommendations
-R: Al-Bar MA, Chamsi-Pasha H. Contemporary Bioethics: Islamic Perspective. Springer, open access
+@ICT100|Computer Skills|2|2-1-0|G|None|PLO4:I,PLO8:I
+D: Teaches the computer skills that every student and worker needs: files, documents, spreadsheets, presentations, the internet, email and online safety. Students practise in every chapter with free software, and learn to judge information and to protect people as well as machines. The course needs no earlier knowledge of computers.
+O: Use a computer or phone correctly, and explain its main parts and programs
+O: Organise, name, back up and find files
+O: Produce a clear letter and a structured report with styles, tables, pictures and sources
+O: Calculate, sort and check data in a spreadsheet, and show it in an honest chart
+O: Plan and give a short presentation with clear slides
+O: Search for information, judge its quality and use artificial intelligence tools honestly
+O: Communicate and work together politely with email, shared files and online meetings
+O: Protect accounts, devices and private data, and act correctly after an attack
+W: Computers, phones and how they work|Input, processing, storage and output; hardware; operating systems and applications; choosing a device; healthy sitting; accessibility
+W: Files, folders and backup|File types; folder trees; good names; copy, move and restore; units of storage; the 3-2-1 rule
+W: Word processing I: a clean document|Typing rules; correcting; styles; page settings; formal letters; PDF
+W: Word processing II: long documents and working with others|Tables; pictures and licences; captions and contents; sources and plagiarism; tracked changes; mail merge
+W: Spreadsheets I: cells and formulas|Addresses; formulas; fixed addresses; SUM and percentages; finding errors
+W: Spreadsheets II: functions, sorting and filtering|AVERAGE, COUNT and IF; COUNTIF and SUMIF; sort and filter; looking up values; control of input
+W: Spreadsheets III: charts and honest data|Choosing a chart; misleading charts and averages; cleaning data; personal data
+W: Presentations that help people listen|One message; readable slides; master slides; notes; practice; answering questions
+W: The internet, browsers and the cost of data|How a page travels; reading an address; browsers; speed and price of data; connection problems
+W: Searching, judging information and using AI tools|Search words; the SIFT method; lateral reading; artificial intelligence as a helper; honest use
+W: Email, the cloud and working together|Professional email; sharing and permissions; forms and calendars; video meetings; choosing a channel
+W: Safety and privacy online|Passwords; second factor; false messages; safe devices; privacy; the first hour after an attack
+X: Group project: each group presents a digital product made for a real group of people
+P: Practice at the computer in every chapter; folder tree and tested backup; formal letter; report with contents and sources; sales table; class list with functions; honest chart from a cleaned list; six slides and a short talk; reading of web addresses; search and check of claims; shared file and form; security check
+A: Assignment on data and an honest report; group project with presentation; laboratory notebook; practical test in week 8; practical examination at the computer
+R: LibreOffice, Getting Started, Writer, Calc and Impress guides, free at documentation.libreoffice.org
+R: GCFGlobal, computer, office and internet lessons, free at edu.gcfglobal.org
+R: CISA, Secure Our World, free at cisa.gov
+R: UNESCO, Guidance for generative AI in education and research, 2023, free at unesco.org
+R: OpenStax, Introductory Statistics 2e, chapters 1 and 2, free at openstax.org
 
-@ICT101|Computer Skills and Digital Health|2|2-1-0|G|None|PLO4:I,PLO8:I
-D: Teaches practical computer skills and introduces health information systems, safe searching and patient data protection. Practical work can be completed with free software and limited internet.
-O: Create, organise, back up and protect files
-O: Produce a formatted report, a spreadsheet and a presentation
-O: Use formulas and charts to summarise health data
-O: Search for reliable health information and judge its quality
-O: Explain how digital records and DHIS2 support health services
-O: Protect passwords, devices and patient information
-W: Computers and phones at work|Hardware, software and operating systems; files and folders
-W: Word processing|Typing, styles, headings and page layout; tables, references, tracked changes and saving as PDF
-W: Spreadsheets|Cells, formats, sums, averages and percentages; sorting, filtering, charts and checking for errors
-W: Presentations|Clear slides, images with permission and speaker notes
-W: Searching and judging health information|Search terms; PubMed, HINARI and Google Scholar; offline resources; author, date, evidence and purpose; health rumours on social media
-W: Digital safety|Strong passwords, two-step login, phishing, viruses and backup
-W: Patient data|Confidentiality; why patient details do not belong in personal chat groups; lost phones
-W: Health information systems|Registers, monthly reports, DHIS2 and quality of data
-W: Digital health tools|Telehealth, reminders, clinical decision tools and artificial intelligence; benefits and limits
-X: Project presentation: Students present a report produced from sample clinic data
-P: File management; report; reference list; clinic register in a spreadsheet; charts; slides; database search; security check; mock monthly report
-A: Portfolio of five digital products; practical test at the computer
-R: GCFGlobal computer lessons, free at edu.gcfglobal.org
-R: LibreOffice guides, free at documentation.libreoffice.org
-R: DHIS2 documentation, free at docs.dhis2.org
+@MAT103|Mathematics for Health Sciences|2|2-0-0|G|None|PLO2:I,PLO3:I
+D: Refreshes the mathematics that every health program needs before pharmacology, laboratory work and biostatistics. Students work by hand first, estimate every answer, and then check with a calculator.
+O: Calculate accurately with fractions, decimals, percentages, ratios and powers
+O: Convert between units of mass, volume, length, temperature and time
+O: Solve proportions and simple equations in health problems
+O: Calculate doses, dilutions and infusion rates in written exercises
+O: Read and draw straight-line and curved graphs
+O: Estimate an answer and recognise a result that cannot be right
+W: Numbers and order of operations|Diagnostic test; whole numbers, negative numbers and place value; estimating
+W: Fractions and decimals|Comparing, adding, multiplying and dividing; rounding; zeros and decimal points in doses
+W: Percentages|Percentage of an amount; increase and decrease; percentage strength of a solution
+W: Ratio and proportion|Equal ratios; the unitary method; mixing and sharing
+W: Units and conversion|Metric units; grams to micrograms; litres to millilitres; temperature; household measures
+W: Powers and scientific notation|Very large and very small numbers; bacteria and cell counts; idea of a logarithm and pH
+W: Equations and formulas|Changing the subject; body mass index; body surface area
+W: Dose calculations|Tablets, liquids and injections; dose by body weight; checking against a safe range
+W: Concentration, dilution and infusion rates|Mass in volume; diluting a solution; millilitres an hour and drops a minute
+W: Graphs and rates of change|Axes and scales; slope; growth charts; how a medicine level falls with time
+X: Problem workshop: Groups solve and explain a set of mixed health problems
+A: Weekly problems; two calculation tests; mixed problem set explained in class
+R: OpenStax, Prealgebra 2e, free at openstax.org
+R: Ernstmeyer K, Christman E (eds). Nursing Skills, chapter on mathematics calculations. Open RN, free online
 
 @ANA102|Anatomy and Physiology II|2|3-1-0|B|ANA101|PLO3:I,PLO7:I
 D: Continues with blood, circulation, immunity, breathing, digestion, kidneys, fluid balance and reproduction. It prepares students for pathophysiology and adult health nursing.
@@ -250,30 +283,35 @@ A: Laboratory identification tests in weeks 6 and 12; case on dehydration
 R: OpenStax, Anatomy and Physiology 2e, free at openstax.org
 R: Waugh A, Grant A. Ross and Wilson Anatomy and Physiology in Health and Illness. Elsevier
 
-@PSY101|Psychology for Health Professionals|2|3-0-0|G|None|PLO3:I,PLO4:I
-D: Applies psychology to patients, families and health workers. Students examine development, learning, stress, trauma and behaviour change, and practise supporting people in distress.
-O: Describe major approaches to human behaviour
-O: Explain development from infancy to old age
-O: Apply learning and motivation theories to health behaviour
-O: Identify common responses to stress, loss and trauma in written cases, and state when to refer
-O: Demonstrate psychological first aid
-O: Identify personal stress and plan healthy responses
-W: What psychology offers health care|History; approaches; evidence and common myths
-W: Brain, perception and memory|Nerves, hormones, sleep and consciousness; attention; why patients forget instructions; aids to memory
-W: Learning|Conditioning, observation and reinforcement; teaching a patient a skill
-W: Motivation and emotion|Needs; emotion and body; adherence to treatment
-W: Child development|Attachment, play, language and thinking; effects of hospital stay
-W: Adolescents and adults|Identity, risk and relationships; ageing and memory
-W: Personality and individual difference|Traits; coping styles; avoiding labels
-W: Social influence|Groups, norms, prejudice and stigma; family and community influence on decisions
-W: Stress and coping|Body response; problem and emotion focused coping; social support and faith
-W: Trauma, loss and psychological first aid|War, displacement and bereavement; normal reactions; signs that specialist help is needed; look, listen and link; limits of the helper; burnout
-W: Changing health behaviour|Stages of change; motivational interviewing; tobacco, alcohol, other substances and exercise
-A: Observation report on a child or older adult; group case; reflection on personal coping
-R: OpenStax, Psychology 2e, free at openstax.org
+@PSY201|Health Psychology|2|2-0-0|G|None|PLO3:I,PLO4:I
+D: Studies how thoughts, feelings, behaviour and society affect health and illness. It goes deeper than an introduction to psychology into health behaviour, stress, pain and living with disease. It suits nursing, medicine, public health, nutrition and psychology.
+O: Explain health and illness with the biopsychosocial model
+O: Use theories of health behaviour to explain a real behaviour
+O: Plan a small behaviour change and measure its result
+O: Describe how stress affects the body and how people cope
+O: Explain psychological factors in pain, long-term illness and dying
+O: Communicate in ways that improve understanding and adherence
+O: Recognise when a person needs a mental health specialist
+W: What health psychology is|History; biopsychosocial model; health and culture; roles; research methods
+W: Beliefs about health and illness|How people explain illness; faith, family and tradition; seeking care late or early
+W: Theories of health behaviour|Health belief model; planned behaviour; social learning; stages of change; limits of theories
+W: Helping people change|Goals; habits; rewards; motivational interviewing; relapse; group and community methods
+W: Behaviour that harms or protects|Tobacco, other substances, food, activity, sleep and safety; vaccination decisions
+W: Stress and the body|Stress response; long-term stress; immunity and heart; measuring stress
+W: Coping and support|Problem and emotion focused coping; social support; faith; resilience
+W: Pain|Gate control idea; fear, attention and mood; assessment; psychological methods beside medicine
+W: Living with long-term illness|Adjustment; identity; self-management; depression; carers
+W: Patients and health workers|Communication; trust; remembering advice; adherence; stay in hospital; preparation for procedures
+W: Children, adolescents and older people|Understanding of illness at different ages; family; ageing
+W: Loss, dying and grief|Reactions to serious news; grief; support for families; when to refer
+W: The health of health workers|Burnout; moral distress; second victim; peer support; healthy workplaces
+X: Behaviour change projects: Each student reports a four-week change in one own habit
+A: Behaviour change diary and report; case analysis; communication role play
+R: OpenStax, Psychology 2e, chapter on stress, lifestyle and health, free at openstax.org
+R: Ogden J. Health Psychology. McGraw Hill
 R: WHO. Psychological First Aid: Guide for Field Workers, 2011, free at who.int
 
-@NUR102|Fundamentals of Nursing II|2|2-1-2|N|NUR101|PLO1:I,PLO2:D,PLO4:I,PLO5:I
+@NUR102|Fundamentals of Nursing II|2|2-1-2|N|NUR101,MAT103 (same semester)|PLO1:I,PLO2:D,PLO4:I,PLO5:I
 D: Continues basic skills with medicines, injections, wounds, oxygen, tubes and elimination, and introduces students to real patients in a hospital. Clinical practice begins only after the basic life support test and the laboratory skills are passed. Students meet medicines here before Pharmacology I, so there are limits: a student gives medicine only at supervision Level 2 of the clinical handbook, with the supervisor checking each dose before it is given, and only after passing the dose calculation test at 90%.
 O: Give basic life support and first aid for choking to an adult manikin, to the standard in the checklist
 O: Calculate doses and give oral, topical and injected medicines safely under supervision

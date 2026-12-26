@@ -1,4 +1,4 @@
-# NUR480. Nursing Internship
+# NUR480. Nursing Internship Year
 
 | Item | Detail |
 |---|---|
@@ -35,8 +35,8 @@ Universities use these names in different ways. Look at the hours and the timing
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| [NUR407 Clinical Internship](../../courses/NUR407/1-course-outline.md) | 10 | A nursing internship inside the final semester: 450 hours in 15 weeks |
-| **NUR480 Nursing Internship** (this course) | 20 | A nursing internship after all courses: 900 hours in 25 weeks |
+| [NUR407 Nursing Internship](../../courses/NUR407/1-course-outline.md) | 10 | A nursing internship inside the final semester: 450 hours in 15 weeks |
+| **NUR480 Nursing Internship Year** (this course) | 20 | A nursing internship after all courses: 900 hours in 25 weeks |
 | [HSC480 Clinical Internship for Health Professions](../../courses/HSC480/1-course-outline.md) | 8 | An internship for any other health profession: 360 hours in 15 weeks |
 
 ## Schedule

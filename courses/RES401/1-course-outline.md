@@ -1,8 +1,8 @@
-# RES401. Nursing Research Project
+# RES401. Graduation Project
 
 | Item | Detail |
 |---|---|
-| Other titles | Graduation Project; Nursing Thesis; Research Project; Dissertation; Senior Research Project; Capstone Project |
+| Other titles | Nursing Research Project; Nursing Thesis; Research Project; Dissertation; Senior Research Project; Capstone Project |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 4, semester 8 |
 | Credits | 3 (1-2-0) |
@@ -13,7 +13,7 @@
 
 ## Course description
 
-Students carry out the approved proposal from RES301, individually or in groups of no more than three. Data collection begins only after written ethical approval.
+Every student of the university completes a graduation project in their own field. Nursing students carry out the approved proposal from RES301, individually or in groups of no more than three. Data collection begins only after written ethical approval.
 
 ## Learning outcomes
 
@@ -36,7 +36,7 @@ The method course comes before the project.
 | [RES301 Research Methods in Nursing](../../courses/RES301/1-course-outline.md) | 3 | Nursing and other health students |
 | RES300 Research Methods | 3 | Any other program |
 | EDU304 Action Research for Teachers | 3 | Future teachers who study their own classroom |
-| **RES401 Nursing Research Project** (this course) | 3 | The nursing research project |
+| **RES401 Graduation Project** (this course) | 3 | The nursing research project |
 
 ## Schedule
 

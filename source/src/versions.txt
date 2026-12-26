@@ -1,10 +1,12 @@
 # Groups of courses that universities combine or name differently.
 # @id|Group title|One sentence of advice     CODE|Choose it when     W|Way to teach|CODES|Note
 @english|English courses|Universities teach English in one course, in a chain over several semesters, or skill by skill. Choose one way, then change it to suit your entry test.
-ENG091|Students need everyday English from the beginning
-ENG092|Students finished General English I and are not yet ready for academic texts
-ENG101|Students begin academic English, with two semesters planned. The texts are about health
-ENG102|Students finished English for Academic Study I
+ENG091|Students cannot yet begin English Language I. It is taught before the first semester
+ENG092|Students finished General English I and still need help before English Language I
+ENG101|The first of four courses. Students of every faculty begin here
+ENG102|Students finished English Language I
+ENG201|Students finished English Language II and must read and write for university study
+ENG202|Students finished English Language III and prepare for research and work
 ENG103|The program has room for only one English course
 EGL101|Students need grammar only
 ENG104|Students need textbooks and new words most
@@ -17,9 +19,9 @@ BUS110|Students of business and office work
 ENG114|Students must present and speak to groups
 ENG115|Students plan to take an English test for study abroad or work
 W|All together in one semester|ENG103|One course joins reading, listening, writing and speaking
-W|Two semesters|ENG101 ENG102|The usual plan for health programs
-W|Three semesters|ENG101 ENG102 ENG110|Academic English first, then English for work with patients
-W|Four semesters from the beginning|ENG091 ENG092 ENG101 ENG102|For students with little English at entry
+W|Four semesters|ENG101 ENG102 ENG201 ENG202|English Language I to IV. All example programs use this plan
+W|Two semesters|ENG101 ENG102|For a program with little space
+W|Foundation first|ENG091 ENG092 ENG101 ENG102 ENG201 ENG202|For students with very little English at entry
 W|Skill by skill, one each semester|EGL101 ENG104 ENG105 ENG106|Grammar, reading, listening and speaking, writing
 W|Skills together in one semester|ENG104 ENG105 ENG106|7 credits side by side, for an intensive English semester
 W|English for the subject|ENG103 ENG112|One general academic course, then technical English. Use ENG110 for health or BUS110 for business
@@ -30,24 +32,24 @@ EPI302|You want infections only, disease by disease
 EPI303|You want long-lasting diseases only
 EPI304|You want both groups of disease in one course, without epidemiology
 W|All in one semester|EPI301|The method and the main infections, with one chapter on non-communicable disease
-W|Two courses|EPI201 EPI304|The method first, then both groups of disease
+W|Two courses|EPI201 EPI304|The plan of the example nursing program: the method, then both groups of disease
 W|Three courses|EPI201 EPI302 EPI303|The fullest choice, for public health and nursing programs with space
 @maths|Mathematics and statistics for health and other programs|Mathematics and statistics can be joined or separate. Engineering, computing and economics have their own mathematics courses.
-STA301|You want a short review of mathematics and then biostatistics
-MAT105|You want mathematics only, without statistics
-STA201|You want more probability before biostatistics, and mathematics is already covered
+MAT103|You teach health students and need doses, dilution and rates
+MAT105|You teach any other program and want mathematics without statistics
+STA301|You have room for only one course: mathematics and biostatistics together
+STA201|You want probability and biostatistics, and mathematics is already covered
 STA101|You want general statistics for any program
 MAT100|You want algebra and trigonometry before calculus
 MAT110|You teach business students
 W|One course|STA301|Mathematics review and biostatistics together
-W|Two courses|MAT105 STA201|Mathematics first, then probability and biostatistics
+W|Two courses|MAT103 STA201|The plan of the example nursing program: mathematics first, then probability and biostatistics
 @psychology|Psychology courses|An introduction can stand alone, or lead to health psychology.
-PSY101|You want an introduction for health students
 PSY110|You want a general introduction for any program
-PSY201|You want health behaviour, stress, pain and illness in depth
+PSY201|You teach health students. It covers health behaviour, stress, pain and illness
 EDU201|You teach future teachers
-W|One course|PSY101|Introduction with health examples
-W|Two courses|PSY101 PSY201|Introduction, then health psychology
+W|One course|PSY201|The plan of the example nursing program
+W|Two courses|PSY110 PSY201|Introduction, then health psychology
 @internship|Internships in health programs|Universities use these names in different ways. Look at the hours and the timing, not only at the title.
 NUR407|A nursing internship inside the final semester: 450 hours in 15 weeks
 NUR480|A nursing internship after all courses: 900 hours in 25 weeks
@@ -62,8 +64,7 @@ BIO110|Science, agriculture and environment students
 CHM101|Health students
 CHM110|Science, engineering, agriculture and environment students
 @computer|Computer skills|Choose by program.
-ICT101|Health students: computer skills with digital health
-ICT100|Any program
+ICT100|Students of every program
 CSC100|Students of computing
 @research|Research methods and projects|The method course comes before the project.
 RES301|Nursing and other health students

@@ -13,13 +13,28 @@ The first public release of the Open Curriculum Library.
 
 - Every course lists the other titles that universities use for it. The website and `TITLES.md` find a course by any of them.
 - The Versions page compares courses that universities join or divide, for example English, epidemiology, mathematics with biostatistics, and internships.
-- 20 library courses belong to no program and can be used by any university. They have an outline: General English I and II, Academic English, Reading and Vocabulary, Listening and Speaking, Academic Writing, English for Health Professions, Medical Terminology, Technical English, Public Speaking, English Test Preparation, Mathematics, Probability and Biostatistics, Epidemiology, Communicable Diseases, Non-communicable Diseases, Communicable and Non-communicable Diseases, Health Psychology, Nursing Internship, and Clinical Internship for Health Professions.
+- 17 library courses belong to no program and can be used by any university. They have an outline: General English I, General English II, Academic English, Reading and Vocabulary, Listening and Speaking, Academic Writing, English for Health Professions, Technical English for Science and Engineering, Public Speaking and Presentation, English Test Preparation, College Mathematics, Communicable Diseases, Non-communicable Diseases, Nursing Internship Year, Clinical Internship for Health Professions, Mathematics and Biostatistics, and Epidemiology and Communicable Disease Control.
 - The programs are examples, and not the curriculum of one university.
 
 **Complete courses**
 
-- NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I, BIO101 General Biology for Health Sciences, CHM101 Chemistry for Health Sciences, NUR102 Fundamentals of Nursing II and ICT100 Computer Skills. Each has a course outline, lecture notes, slides, lesson plans, assignments and a laboratory or skills manual.
-- The other 39 nursing courses have a course outline.
+- NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I, BIO101 General Biology for Health Sciences, CHM101 Chemistry for Health Sciences, NUR102 Fundamentals of Nursing II, ICT100 Computer Skills and ENG101 English Language I. Each has a course outline, lecture notes, slides, lesson plans and assignments. All except ENG101 also have a laboratory or skills manual. ENG101 has talk scripts, a sample entry test and sample quizzes.
+- The other 42 nursing courses have a course outline.
+
+**Course names and divisions**
+
+- English Language I, II, III and IV run through the first four semesters of all 19 programs. ENG101 is complete. The other three have an outline.
+- Every student also takes Computer Skills, Arabic Language and a Graduation Project.
+- Medical Terminology is a course of its own. It is no longer a part of the English course.
+- Mathematics has four courses: Mathematics for Health Sciences, College Mathematics, Probability and Biostatistics, and Mathematics and Biostatistics for programs with room for one course.
+- The nursing program now has Health Psychology, Medical Sociology, Epidemiology, and Communicable and Non-communicable Diseases.
+- New names: Biochemistry, Maternal Health Nursing I and II, Child Health Nursing II, Nursing Internship, and Nursing Internship Year.
+- Older Adult, Rehabilitation and Palliative Nursing has the code NUR306, because it is taught in year 3.
+- The nursing program now has 49 courses and 162 credits.
+
+**Shared chapters**
+
+- Courses that teach the same topic share one chapter. `SHARED.md` lists them, and each course outline shows its own.
 
 **Slides**
 

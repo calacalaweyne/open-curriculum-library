@@ -1,0 +1,98 @@
+# Chapters that two courses share. Write the chapter once, in the first course that needs it. The other course copies it and adds only what is different.
+# COURSE|its chapter|COURSE THAT HAS IT|chapter there|what to add or change. The build checks every code and every chapter title.
+ENG102|Listening to longer talks|ENG101|Listening and note taking|Talks of 15 minutes; two speakers; a summary from notes
+ENG102|Describing changes and percentages|ENG101|Reading charts and instructions|Verbs for rise and fall; writing two sentences about each chart
+ENG102|Stronger paragraphs|ENG101|The paragraph|Two linked paragraphs; problem and solution
+ENG102|Opinion and discussion|ENG101|Asking questions|Giving an opinion with a reason; group discussion
+ENG201|From short essay to academic essay|ENG102|The short essay|Thesis statement; essays of 500 to 600 words
+ENG201|Finding and judging sources|ICT100|Searching, judging information and using AI tools|Reading the abstract; a record of each source
+ENG201|Describing data in academic texts|ENG102|Describing changes and percentages|Tables and graphs from research; careful claims
+ENG201|Revising an essay|ENG101|Editing your own work|Order of ideas; peer review with a checklist
+ENG202|Email, letters and meetings at work|ENG102|Email and formal letters|Difficult requests; minutes of a meeting
+ENG202|Presenting to an audience|ICT100|Presentations that help people listen|Language for opening, linking and answering
+ENG091|Daily life|ENG101|Sentences that work|Slower steps; shorter texts; more speaking
+ENG091|The past|ENG101|Talking about the past|Past simple only
+ENG091|Comparing things|ENG101|Comparing and explaining causes|Comparatives and superlatives only
+ENG091|Writing a first paragraph|ENG101|The paragraph|Paragraphs of 60 to 80 words
+ENG092|Rules, advice and possibility|ENG102|Advice, rules and possibility|Everyday examples
+ENG092|If|ENG102|Conditions and results|Everyday examples
+ENG092|How things are done|ENG102|How things are done|Everyday examples
+ENG092|People and things in detail|ENG102|Describing people and things exactly|Everyday examples
+ENG092|Letters and email|ENG102|Email and formal letters|Personal letters
+ENG103|Reading with a purpose|ENG101|Reading for the main idea|Reading speed; textbook chapters
+ENG103|The paragraph|ENG101|The paragraph|One week in place of two
+ENG103|Listening and notes|ENG101|Listening and note taking|Turning notes into a summary
+ENG103|From paragraph to essay|ENG201|From short essay to academic essay|One essay of 500 words
+ENG103|Paraphrase, summary and citation|ENG201|Paraphrase and summary|Citation in the same chapter
+ENG103|Tables, graphs and careful claims|ENG201|Describing data in academic texts|Nothing new; choose tables from the student's field
+ENG103|Revising|ENG101|Editing your own work|Peer review
+ENG104|Preview, skim and scan|ENG101|Reading for the main idea|More practice with textbook chapters
+ENG104|Word parts and word families|ENG101|Word building I|Word families from ENG101 Word building II
+ENG104|Tables, charts and diagrams in texts|ENG101|Reading charts and instructions|Checking a claim against its data
+ENG105|Listening to lectures|ENG101|Listening and note taking|Longer lectures
+ENG105|Asking and answering|ENG101|Asking questions|Intonation; clarifying
+ENG106|Paragraphs|ENG101|The paragraph|More paragraph practice
+ENG106|The essay|ENG201|From short essay to academic essay|Essays of 800 words
+ENG106|Using sources honestly|ENG201|Paraphrase and summary|Quotation
+ENG106|Citation and reference lists|ENG201|Citing sources|More types of source
+ENG106|Reports|ENG202|Writing a report|A report with two tables
+ENG106|Editing and proofreading|ENG101|Editing your own work|Final layout
+ENG110|The body and its parts|ENG111|The body as a whole|Everyday words; saying where it hurts
+ENG110|Medicines|ENG111|Medicines, tests and abbreviations|Speaking about side effects
+ENG110|Letters and reports|ENG102|Email and formal letters|Referral and discharge letters
+ENG112|Graphs and results|ENG102|Describing changes and percentages|Exact and approximate values; limits of data
+ENG112|The technical report|ENG202|Writing a report|Method and results of a technical test
+ENG112|Email, meetings and site talk|ENG202|Email, letters and meetings at work|Progress and delays on a site
+ENG114|Visual aids|ICT100|Presentations that help people listen|Board, poster and talks without equipment
+CRT101|Judging sources|ICT100|Searching, judging information and using AI tools|Expertise and interests; health rumours
+RES301|Finding literature|ICT100|Searching, judging information and using AI tools|Research databases; search strategy
+MAT105|Numbers and order of operations|MAT103|Numbers and order of operations|Examples from business, land and building
+MAT105|Fractions and decimals|MAT103|Fractions and decimals|Examples from business, land and building
+MAT105|Percentage|MAT103|Percentages|Reverse percentage; simple and compound interest
+MAT105|Ratio and proportion|MAT103|Ratio and proportion|Inverse proportion; scale
+MAT105|Powers, roots and scientific notation|MAT103|Powers and scientific notation|Roots; rules of powers
+MAT105|Measurement and units|MAT103|Units and conversion|Speed, flow and other compound units
+MAT105|Linear equations and formulas|MAT103|Equations and formulas|Inequalities; equations from words
+MAT105|Graphs of straight lines|MAT103|Graphs and rates of change|Slope and intercept in detail
+STA301|Mathematics review|MAT103|Percentages|Fractions, ratios and equations from MAT103, in one week
+STA301|Data and variables|STA201|Data in health|Coding and cleaning
+STA301|Averages and spread|STA201|Describing data|Growth z-scores
+STA301|Probability|STA201|Rules of probability|Screening tests from STA201 Diagnostic and screening tests
+STA301|Normal distribution and sampling|STA201|Normal distribution|Sampling from STA201 Sampling and standard error
+STA301|Confidence intervals|STA201|Confidence intervals|Shorter examples
+STA301|Hypothesis testing|STA201|Testing a hypothesis|Shorter examples
+STA301|Comparing means and proportions|STA201|Comparing groups|t-test and chi-square test only
+STA301|Correlation and regression|STA201|Relationships|Shorter examples
+EPI201|Screening|STA201|Diagnostic and screening tests|When a screening program is justified; harms
+EPI201|Measuring death and disability|STA201|Data in health|Rates, standardisation and healthy life years
+EPI304|Diseases from water and food|MIC201|Intestinal infections|Public health control; rehydration at home
+EPI304|Diseases through the air|MIC201|Respiratory infections|Contacts; ventilation; reporting
+EPI304|Diseases from insects and animals|MIC201|Animal-related and emerging infections|Nets, vector control and animal bites
+EPI304|HIV, hepatitis B and C, and sexually transmitted infections|MIC201|Blood-borne and sexually transmitted infections|Treatment support; stigma
+EPI304|Outbreaks|EPI201|Surveillance and outbreak investigation|The role of the health worker; talking with the community
+EPI302|Principles of communicable disease|EPI304|How infections spread and are stopped|Reservoir, carrier and herd immunity
+EPI302|Diarrhoeal disease and cholera|EPI304|Diseases from water and food|Treatment points; one full week for cholera
+EPI302|HIV and sexually transmitted infections|EPI304|HIV, hepatitis B and C, and sexually transmitted infections|Partners; lifelong treatment
+EPI303|Shared risk factors|EPI304|Risk factors of non-communicable disease|Risk surveys; body measures
+EPI303|High blood pressure|EPI304|Blood pressure, heart disease and stroke|Long-term treatment and follow-up
+EPI303|Diabetes|EPI304|Diabetes|Eyes and kidneys; low glucose
+EPI303|Chronic respiratory disease|EPI304|Asthma, chronic lung disease and cancer|Smoke at home and at work
+EPI303|Mental health and neurological conditions|EPI304|Mental health, epilepsy and injury|Anxiety and dementia
+EPI301|Measuring disease|EPI201|Measuring frequency|Attack rate and case fatality
+EPI301|Screening and surveillance|EPI201|Screening|Surveillance from EPI201 Surveillance and outbreak investigation
+EPI301|Outbreak investigation|EPI201|Surveillance and outbreak investigation|Ten steps in order
+EPI301|Cholera and other diarrhoeal disease|EPI304|Diseases from water and food|One full week for cholera
+EPI301|HIV, hepatitis and sexually transmitted infections|EPI304|HIV, hepatitis B and C, and sexually transmitted infections|Nothing new
+EPI301|Neglected and animal-related diseases|EPI304|Diseases from insects and animals|Schistosomiasis
+EPI301|Non-communicable disease epidemiology|EPI304|Risk factors of non-communicable disease|Burden in numbers
+BCH201|Chemistry of the cell and enzymes|BIO101|Enzymes and metabolism|Enzymes in blood tests
+BCH201|Kidney and liver tests, fluid and acid-base chemistry|CHM101|Acids, bases and buffers|Reading a blood result
+PHA201|Calculations I|NUR102|Dose calculation|Children and body weight; review of MAT103 Dose calculations
+PHA201|Tuberculosis, HIV and malaria medicines|MIC201|Antimicrobials and resistance|The medicines and their side effects
+PAT201|Fluid, electrolyte and acid-base disorders|ANA102|Fluids, electrolytes and acid-base balance|What happens when the balance fails
+PAT201|Inflammation, fever and healing|NUR102|Wounds|Inflammation and fever
+PAT201|Disorders of immunity|ANA102|Lymph and immunity|Allergy, autoimmunity and immune deficiency
+NUR306|Dying, grief and supporting caregivers|NUR102|End-of-life care|Long illness; support after death
+PSY201|Loss, dying and grief|NUR102|End-of-life care|Grief of the family; when to refer
+NUR204|Immunisation|MIC201|Host defence and immunisation|National schedule; missed children
+NUR402|Long-term illness in the community|EPI304|One health centre for all|Home visits; registers

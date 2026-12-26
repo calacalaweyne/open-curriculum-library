@@ -1,8 +1,8 @@
-# MAT105. Mathematics
+# MAT105. College Mathematics
 
 | Item | Detail |
 |---|---|
-| Other titles | Mathematics for Health Sciences; Mathematics for Nurses; General Mathematics; Basic Mathematics; Maths; Foundation Mathematics; Elementary Mathematics; Fundamentals of Mathematics |
+| Other titles | Mathematics; General Mathematics; Basic Mathematics; Maths; Foundation Mathematics; Elementary Mathematics; Fundamentals of Mathematics |
 | Used in | Any program that needs it |
 | Suggested time | Year 1 |
 | Credits | 3 (3-0-0) |
@@ -34,9 +34,10 @@ Mathematics and statistics can be joined or separate. Engineering, computing and
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| [STA301 Mathematics and Biostatistics](../../courses/STA301/1-course-outline.md) | 3 | You want a short review of mathematics and then biostatistics |
-| **MAT105 Mathematics** (this course) | 3 | You want mathematics only, without statistics |
-| [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md) | 3 | You want more probability before biostatistics, and mathematics is already covered |
+| [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md) | 2 | You teach health students and need doses, dilution and rates |
+| **MAT105 College Mathematics** (this course) | 3 | You teach any other program and want mathematics without statistics |
+| [STA301 Mathematics and Biostatistics](../../courses/STA301/1-course-outline.md) | 3 | You have room for only one course: mathematics and biostatistics together |
+| [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md) | 2 | You want probability and biostatistics, and mathematics is already covered |
 | STA101 Introduction to Statistics | 3 | You want general statistics for any program |
 | MAT100 Algebra and Trigonometry | 3 | You want algebra and trigonometry before calculus |
 | MAT110 Business Mathematics | 3 | You teach business students |
@@ -44,7 +45,7 @@ Mathematics and statistics can be joined or separate. Engineering, computing and
 | Way to teach | Courses | Note |
 |---|---|---|
 | One course | STA301 | Mathematics review and biostatistics together |
-| Two courses | MAT105, STA201 | Mathematics first, then probability and biostatistics |
+| Two courses | MAT103, STA201 | The plan of the example nursing program: mathematics first, then probability and biostatistics |
 
 ## Chapters and weekly schedule
 
@@ -69,6 +70,21 @@ The course has 13 chapters. The schedule fits a 15-week semester, with a midterm
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
 In a week with two chapters, teach the case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 1. Numbers and order of operations | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 1: Numbers and order of operations | Examples from business, land and building |
+| 2. Fractions and decimals | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 2: Fractions and decimals | Examples from business, land and building |
+| 3. Ratio and proportion | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 4: Ratio and proportion | Inverse proportion; scale |
+| 4. Percentage | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages | Reverse percentage; simple and compound interest |
+| 5. Powers, roots and scientific notation | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 6: Powers and scientific notation | Roots; rules of powers |
+| 6. Measurement and units | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 5: Units and conversion | Speed, flow and other compound units |
+| 8. Linear equations and formulas | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 7: Equations and formulas | Inequalities; equations from words |
+| 9. Graphs of straight lines | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 10: Graphs and rates of change | Slope and intercept in detail |
 
 ## Assessment
 

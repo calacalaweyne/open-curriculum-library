@@ -2,9 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Other titles | Introduction to Computers; Computer Literacy; Basic Computer Skills; Computer Applications; Information Technology Skills; Digital Literacy |
-| Example program | Bachelor of Business Administration |
-| Year and semester in that program | Year 1, semester 1 |
+| Other titles | Introduction to Computers; Computer Literacy; Basic Computer Skills; Computer Applications; Information Technology Skills; Digital Literacy; Computer Skills for Nurses; Computer Applications in Health; Computer Skills and Digital Health |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 3 (2-1-0) |
 | Contact hours | 60: 30 theory, 30 laboratory or practical |
 | Category | General education |
@@ -28,7 +28,7 @@ By the end of the course the student will be able to:
 7. communicate and work together politely with email, shared files and online meetings;
 8. protect accounts, devices and private data, and act correctly after an attack.
 
-**Program outcomes:** each university links these outcomes with its own program.
+**Contribution to program outcomes:** PLO4 (introduced), PLO8 (introduced).
 
 ## Which version do you need?
 
@@ -36,8 +36,7 @@ Choose by program.
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| [ICT101 Computer Skills and Digital Health](../../courses/ICT101/1-course-outline.md) | 3 | Health students: computer skills with digital health |
-| **ICT100 Computer Skills** (this course) | 3 | Any program |
+| **ICT100 Computer Skills** (this course) | 3 | Students of every program |
 | CSC100 Introduction to Computing | 3 | Students of computing |
 
 ## Chapters and weekly schedule
@@ -90,7 +89,7 @@ The course has 12 chapters. The schedule fits a 15-week semester, with a midterm
 
 **Main tasks:** Assignment on data and an honest report; group project with presentation; laboratory notebook; practical test in week 8; practical examination at the computer; short quizzes through the semester.
 
-The pass mark is 50%. The practical or clinical part must be passed separately. Follow the assessment policy of your university. The [nursing policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md) is an example.
+The pass mark is 50%. The practical or clinical part must be passed separately. See the [assessment policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md).
 
 ## Learning resources
 

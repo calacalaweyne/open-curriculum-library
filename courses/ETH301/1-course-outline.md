@@ -4,7 +4,7 @@
 |---|---|
 | Other titles | Nursing Ethics; Medical Ethics; Bioethics; Health Law; Nursing Law and Ethics; Professional Nursing Ethics; Medical Law |
 | Example program | Bachelor of Science in Nursing |
-| Year and semester in that program | Year 3, semester 5 |
+| Year and semester in that program | Year 3, semester 6 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | Nursing |

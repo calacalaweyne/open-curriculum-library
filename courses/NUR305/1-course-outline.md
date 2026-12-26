@@ -8,7 +8,7 @@
 | Credits | 5 (3-0-2) |
 | Contact hours | 135: 45 theory, 90 clinical or field |
 | Category | Nursing |
-| Courses needed first | PSY101, PHA202 |
+| Courses needed first | PSY201, PHA202 |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description

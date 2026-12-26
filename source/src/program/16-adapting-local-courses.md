@@ -6,7 +6,7 @@ Four courses in this program depend on the place where they are taught: its lang
 |---|---|---|
 | LAN101 Professional Communication in the Local Language | The language, its spelling rules, its regional words | Clear health messages, letters, reports and interviews |
 | ISL101 Islamic Studies and Ethics | The scholars and schools consulted; or another faith or a general ethics course | Dignity, trust, justice, modesty, care during illness |
-| ARB101 Arabic for Health Professionals | The second language that patients need | Greeting, asking about symptoms, instructions, reading labels |
+| ARB101 Arabic Language | The second language used where students will work | Conversation, questions, instructions, reading notices, words from the student's field |
 | HIS301 National History, Society and Citizenship | The country, its periods, its constitution | Using evidence, fair treatment of every group, health history |
 
 Each of these courses will also receive **one full worked example** when its turn comes in the building order. An example shows the level of detail. It is never a version to teach unchanged.
@@ -26,7 +26,7 @@ Each of these courses will also receive **one full worked example** when its tur
 |---|---|---|---|
 | LAN101 | Lecturer in the language | Language academy, department or experienced editor | Speakers from at least three regions; a nurse; a person who reads little |
 | ISL101 | Lecturer in Islamic studies | A qualified scholar, and a clinician for the medical parts | Women and men; students of other faiths |
-| ARB101 | Lecturer in the language | A fluent health worker | Patients who speak the language |
+| ARB101 | Lecturer in the language | A fluent speaker from each field, for example a health worker | People who speak the language, including patients |
 | HIS301 | Lecturer in history or civics | A historian who did not write it | People from different communities; an older nurse |
 
 ## 3. Eight steps
@@ -74,12 +74,13 @@ Use the same parts as every other course in the library:
 - A university that serves mainly another faith, or several faiths, may teach "Faith, Ethics and Health Care" in the same place, with the same credits. Use the same nine chapters: foundations and dignity; health, cleanliness and treatment; worship and fasting during illness; character; modesty; family; beginning and end of life; justice; and difference. Students discuss cases in the presentation weeks.
 - Students of another faith must be able to pass without stating a belief.
 
-### ARB101 or another patient language
+### ARB101 or another second language
 
-- First ask which second language patients use most. It may not be Arabic.
+- Students of every faculty take this course. First ask which second language people use most where your graduates work. It may not be Arabic.
 - Give an entry test and teach at two levels.
-- Teach the spoken form that patients use and the written form found on labels.
-- Every phrase must be safe if misunderstood. Practise "Please show me" and "I will call an interpreter".
+- Teach the spoken form that people use and the written form found on notices and labels.
+- Keep one chapter for the words of each student's own field.
+- For health students, every phrase must be safe if misunderstood. Practise "Please show me" and "I will call an interpreter".
 - A student with basic language skills does **not** interpret for consent, bad news or medicines.
 
 ### HIS301 in your country

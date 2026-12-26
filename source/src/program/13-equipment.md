@@ -179,7 +179,7 @@ Used in CHM101.
 
 ## 7. Computer laboratory
 
-Used in ICT101 and STA301, and for research.
+Used in ICT100 and STA201, and for research.
 
 | Item | Number | Priority | Low-cost choice |
 |---|---|---|---|

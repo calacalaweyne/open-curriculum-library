@@ -9,8 +9,8 @@ Prepares graduates who can start, manage and improve a business or public organi
 | Faculty | Business and Economics |
 | Award | Bachelor of Business Administration |
 | Length | 4 years, 8 semesters of 15 weeks |
-| Credits | 124 |
-| Theory, laboratory, field | 99, 6 and 4 credits; 15 credits of electives |
+| Credits | 130 |
+| Theory, laboratory, field | 105, 6 and 4 credits; 15 credits of electives |
 | Possible work | Business owner, office or branch manager, marketing or human resource officer, project coordinator |
 | Compare with | UK QAA subject benchmark statement for Business and Management |
 
@@ -27,32 +27,33 @@ Prepares graduates who can start, manage and improve a business or public organi
 
 One credit is 15 hours of theory, 30 hours of laboratory or practice, or 45 hours of field work. The three numbers show the credits of theory, laboratory and field work.
 
-### Year 1, semester 1: 16 credits
+### Year 1, semester 1: 15 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
-| ENG101 | English for Academic Study I | 3 (3‑0‑0) | Builds the reading, listening, vocabulary and sentence skills that students need to follow lectures and textbooks in English | None |
-| ICT100 | Computer Skills | 3 (2‑1‑0) | Files, internet, word processing, spreadsheets, presentations and online safety | None |
+| ENG101 | English Language I | 3 (3‑0‑0) | Builds the reading, listening, vocabulary and sentence skills that students of every faculty need to follow lectures and textbooks in English | None |
+| HIS301 | National History, Society and Citizenship | 2 (2‑0‑0) | Studies the history, institutions, constitution and civic duties of the country where the university works | None |
 | MAT110 | Business Mathematics | 3 (3‑0‑0) | Percentages, interest, functions, break-even and simple optimisation | None |
 | BUS101 | Introduction to Business | 3 (3‑0‑0) | Types of business, functions, markets, money and responsibility | None |
 | LAN100 | Communication in the Local Language | 2 (2‑0‑0) | Clear writing, letters, reports and public speaking in your national or regional language | None |
 | ETH100 | Faith, Ethics and Society | 2 (2‑0‑0) | Moral reasoning, religious and social values, honesty and respect; replace with your required course | None |
 
-### Year 1, semester 2: 17 credits
+### Year 1, semester 2: 18 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
-| ENG102 | English for Academic Study II | 3 (3‑0‑0) | Moves from paragraphs to essays, professional communication and reading of simple research articles | ENG101 |
+| ENG102 | English Language II | 3 (3‑0‑0) | Continues English Language I | ENG101 |
 | ACC101 | Principles of Accounting I | 3 (3‑0‑0) | Double entry, journals, ledgers, trial balance and simple statements | None |
 | ECO101 | Microeconomics | 3 (3‑0‑0) | Demand, supply, firms, markets and market failure | None |
 | MGT101 | Principles of Management | 3 (3‑0‑0) | Planning, organising, leading, controlling and decision making | None |
 | STA101 | Introduction to Statistics | 3 (3‑0‑0) | Describing data, probability, estimation, testing and simple regression | None |
-| HIS301 | National History, Society and Citizenship | 2 (2‑0‑0) | Studies the history, institutions, constitution and civic duties of the country where the university works | None |
+| ICT100 | Computer Skills | 3 (2‑1‑0) | Teaches the computer skills that every student and worker needs: files, documents, spreadsheets, presentations, the internet, email and online safety | None |
 
-### Year 2, semester 3: 17 credits
+### Year 2, semester 3: 19 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
+| ENG201 | English Language III | 2 (2‑0‑0) | Prepares students to read and write for university study | ENG102 |
 | ACC102 | Principles of Accounting II | 3 (3‑0‑0) | Partnerships, companies, cash flow and statement analysis | ACC101 |
 | ECO102 | Macroeconomics | 3 (3‑0‑0) | National income, inflation, unemployment, money and policy | ECO101 |
 | MKT201 | Principles of Marketing | 3 (3‑0‑0) | Customers, segments, product, price, place and promotion | BUS101 |
@@ -60,15 +61,17 @@ One credit is 15 hours of theory, 30 hours of laboratory or practice, or 45 hour
 | BUS110 | Business Communication | 3 (3‑0‑0) | Letters, reports, meetings, presentations and negotiation | ENG102 |
 | CRT101 | Critical Thinking and Study Skills | 2 (2‑0‑0) | Teaches students to reason carefully, find weaknesses in arguments, make sound decisions under uncertainty and learn effectively | ENG102 |
 
-### Year 2, semester 4: 15 credits
+### Year 2, semester 4: 19 credits
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
+| ENG202 | English Language IV | 2 (2‑0‑0) | The last English course | ENG201 |
 | FIN201 | Financial Management | 3 (3‑0‑0) | Time value of money, working capital, cost of capital and investment choices | ACC102 |
 | HRM201 | Human Resource Management | 3 (3‑0‑0) | Recruitment, training, pay, performance and labour relations | MGT101 |
 | LAW201 | Business Law | 3 (3‑0‑0) | Contracts, agency, companies, employment and disputes | None |
 | MIS201 | Management Information Systems | 3 (2‑1‑0) | Information for decisions, business systems, data and security | ICT100 |
 | MGT303 | Quantitative Methods for Decisions | 3 (3‑0‑0) | Forecasting, linear programming, decision trees and simulation | STA101 |
+| ARB101 | Arabic Language | 2 (2‑0‑0) | Gives students of every faculty practical Arabic for conversation, reading and short writing | None |
 
 ### Year 3, semester 5: 15 credits
 
@@ -104,7 +107,7 @@ One credit is 15 hours of theory, 30 hours of laboratory or practice, or 45 hour
 
 | Code | Course | Credits | What it covers | Before this course |
 |---|---|---|---|---|
-| BUS490 | Final Research Project | 4 (1‑3‑0) | A supervised study of a real question, with report and defence | RES300 |
+| BUS490 | Graduation Project | 4 (1‑3‑0) | A supervised study of a real question, with report and defence | RES300 |
 | – | Elective | 3 | Chosen by the faculty | – |
 | – | Elective | 3 | Chosen by the faculty | – |
 | – | Elective | 3 | Chosen by the faculty | – |

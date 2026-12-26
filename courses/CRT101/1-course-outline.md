@@ -56,6 +56,14 @@ The course has 9 chapters. The schedule fits a 15-week semester, with a midterm 
 | 13–14 | – | Presentations and quizzes | Debate: prepared debate on a health policy question; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 5. Judging sources | [ICT100 Computer Skills](../../courses/ICT100/1-course-outline.md), chapter 10: Searching, judging information and using AI tools (ready) | Expertise and interests; health rumours |
+
 ## Assessment
 
 | Component | Weight |

@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":50,"A":35,"N":15},"seed":1012,
+"top":[["A","Reading a one-page text","2",10,4,0],["B","Charts, labels and instructions","8",4,4,0],["C","Sentences, tenses and questions","1, 3, 4 and 10",10,8,0],["D","Word building and abbreviations","5 and 9",10,6,0],["E","Listening and notes","6",0,12,0],["F","Comparing, causes, paragraph and editing","7, 11 and 12",6,6,20]],
+"wr":{"41":["A",{"R":4}],"42":["B",{"R":2,"A":2}],"43":["C",{"A":4}],"44":["C",{"A":4}],"45":["D",{"A":6}],"46":["E",{"R":8,"A":4}],"47":["F",{"A":3,"N":3}]},"cases":{"48":{"A":8,"N":12}},
+"note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks. In this course the case is a writing task."}

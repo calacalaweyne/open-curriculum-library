@@ -35,9 +35,9 @@ for f in sorted((S/'courses').glob('*.txt'), key=lambda f: (f.stem not in ('y1',
         c['cr'] = sum(c['tlc']); (C if f.stem in ('y1', 'y2', 'y34') else EX).append(c)
 C.sort(key=lambda c: c['sem'])
 by = {c['code']: c for c in C}
-assert len(by) == 44
+assert len(by) == 49
 import programs                                   # faculties, programs and study plans
-PROG = programs.load(S, C, [c for c in EX if c['lib']]); CATG = PROG['courses']; by |= {c['code']: c for c in EX}; assert len(by) == 44+len(EX), 'a course code is used twice'
+PROG = programs.load(S, C, [c for c in EX if c['lib']]); CATG = PROG['courses']; by |= {c['code']: c for c in EX}; assert len(by) == 49+len(EX), 'a course code is used twice'
 
 # ---------- checks ----------
 for c in EX:                                      # a course of another program must match its place in the study plan
@@ -127,6 +127,23 @@ def versions(code):
         out += ['## Which version do you need?', '', g['advice'], '', '| Course | Credits | Choose it when |', '|---|---|---|'] + [f'| {nm(k)} | {programs.cr(CATG[k]["tlc"])} | {w} |' for k, w in g['items']] + ['']
         if g['ways']: out += ['| Way to teach | Courses | Note |', '|---|---|---|'] + [f'| {a} | {", ".join(b)} | {n} |' for a, b, n in g['ways']] + ['']
     return out
+SHARED = []                                       # chapters that two courses share: src/shared.txt
+for l in (S/'shared.txt').read_text().splitlines():
+    if not l or l[0] == '#': continue
+    x = l.split('|'); assert len(x) == 5, ('src/shared.txt', l)
+    n = []
+    for k, t in ((x[0], x[1]), (x[2], x[3])): ts = [w.split('|')[0] for w in by[k]['W']] if k in by else []; assert t in ts, ('src/shared.txt', k, t); n.append(ts.index(t)+1)
+    SHARED.append(dict(to=x[0], n=n[0], title=x[1], src=x[2], m=n[1], stitle=x[3], add=x[4], done=(S/'notes'/x[2]).exists()))
+assert len({(s['to'], s['n']) for s in SHARED}) == len(SHARED), 'src/shared.txt names a chapter twice'
+def chain(k, seen=()):
+    assert k not in seen, ('src/shared.txt goes in a circle', *seen, k)
+    for q in {s['src'] for s in SHARED if s['to'] == k}: chain(q, (*seen, k))
+for k in {s['to'] for s in SHARED}: chain(k)
+def shared(code):
+    """The table 'Chapters shared with another course'."""
+    r = sorted((s for s in SHARED if s['to'] == code), key=lambda s: s['n'])
+    if not r: return []
+    return ['## Chapters shared with another course', '', 'Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.', '', '| Chapter here | Take it from | Add or change |', '|---|---|---|'] + [f'| {s["n"]}. {s["title"]} | [{s["src"]} {CATG[s["src"]]["title"]}](#{s["src"].lower()}), chapter {s["m"]}: {s["stitle"]}{" (ready)" if s["done"] else ""} | {s["add"]} |' for s in r] + ['']
 def course_md(c):
     t, l, k = c['tlc']; h = [t*15, l*30, k*45]
     parts = [f'{h[0]} theory' if t else '', f'{h[1]} laboratory or practical' if l else '', f'{h[2]} clinical or field' if k else '']
@@ -161,6 +178,7 @@ def course_md(c):
     if c['P']: m += ['## Laboratory and practical work', ''] + [f'- {x.strip()[0].upper()+x.strip()[1:]}' for x in c['P'].split(';')] + ['']
     if c['C'] and c['prog'] != 'nursing': m += ['## Field practice', '', c['C'][0].upper()+c['C'][1:].rstrip('.') + '. Before the placement starts, agree the tasks, the hours, the safety rules and the evaluation form with the work place.', '']
     elif c['C']: m += ['## Clinical or field practice', '', c['C'][0].upper()+c['C'][1:] + '. Students must first complete the checklist in the [clinical handbook](#clinical). The objectives and evaluation form for this placement are in Part 1, section 19, of the handbook.', '']
+    m += shared(c['code'])
     m += ['## Assessment', '']
     s = scheme(c)
     if s:
@@ -277,7 +295,7 @@ for c in C + EX:
     if notes:
         (R/'n.md').write_text(f'---\ntitle: "{c["code"]}. {c["name"]}"\nsubtitle: "Lecture notes, skills checklists and examinations"\nauthor: "Open Curriculum Library"\ndate: "{VER}"\n---\n\n' + contents(figs('\n\n'.join(notes), str(PNG)+'/', 'png', '{width=15cm}'), '#'))
         subprocess.run(['pandoc', '-f', 'markdown-fancy_lists', R/'n.md', '-o', WORD/f'{c["code"]} Lecture notes.docx'], check=True)
-(R/'n.md').write_text(f'---\ntitle: "Course outlines"\nsubtitle: "Bachelor of Science in Nursing: all 44 courses"\nauthor: "Open Curriculum Library"\ndate: "{VER}"\n---\n\n' + contents('\n\n'.join(allmd).replace(f'---\n\n{VER}', ''), '#'))
+(R/'n.md').write_text(f'---\ntitle: "Course outlines"\nsubtitle: "Bachelor of Science in Nursing: all 49 courses"\nauthor: "Open Curriculum Library"\ndate: "{VER}"\n---\n\n' + contents('\n\n'.join(allmd).replace(f'---\n\n{VER}', ''), '#'))
 subprocess.run(['pandoc', '-f', 'markdown-fancy_lists', R/'n.md', '-o', WORD/'All course outlines.docx'], check=True)
 LO = [c for c in EX if c['lib']]
 (R/'n.md').write_text(f'---\ntitle: "Library course outlines"\nsubtitle: "{len(LO)} courses that any university can use"\nauthor: "Open Curriculum Library"\ndate: "{VER}"\n---\n\n' + contents('\n\n'.join(plainlinks(course_md(c)) for c in LO).replace(f'---\n\n{VER}', ''), '#'))
@@ -312,7 +330,7 @@ for f in WORD.glob('*.docx'):
     m = re.match(r'([A-Z]{3}\d{3}) (.+)', f.stem); bk = next((b for b in BOOKS if b[2] == f.stem), None); pr = next((i for i, p in PROG['programs'].items() if f.stem == p['name']+' program'), None)
     shutil.copy(f, REPO/'courses'/m[1]/f'{NO.get(m[2], 6)} {m[2]}.docx' if m else REPO/'programs/nursing'/bk[1]/f.name if bk else REPO/'programs'/pr/f.name if pr else REPO/'courses'/f.name)
 for f in (R/'slides').glob('*.pptx'): q = REPO/'courses'/f.stem[:6]/'3-slides'; q.mkdir(exist_ok=True); shutil.copy(f, q/f.name)
-(REPO/'README.md').write_text(programs.readme(PROG, by, TEACH, BOOKS)); (REPO/'STATUS.md').write_text(programs.status(PROG)); (REPO/'TITLES.md').write_text(programs.titles(PROG))
+(REPO/'README.md').write_text(programs.readme(PROG, by, TEACH, BOOKS)); (REPO/'STATUS.md').write_text(programs.status(PROG)); (REPO/'TITLES.md').write_text(programs.titles(PROG)); (REPO/'SHARED.md').write_text(programs.shared(PROG, SHARED))
 shutil.copy(S/'CHANGELOG.md', REPO/'CHANGELOG.md')
 (REPO/'LICENSE-CONTENT.md').write_text('# Content licence\n\nThe teaching content is licensed under the Creative Commons Attribution 4.0 International licence.\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nCredit: Open Curriculum Library, first edition, 2026. State any changes you make.\n')
 (REPO/'LICENSE-CODE.txt').write_text('''MIT License

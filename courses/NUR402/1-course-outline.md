@@ -8,7 +8,7 @@
 | Credits | 5 (2-0-3) |
 | Contact hours | 165: 30 theory, 135 clinical or field |
 | Category | Nursing |
-| Courses needed first | NUR204, EPI301 |
+| Courses needed first | NUR204, EPI201, EPI304 |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description
@@ -57,13 +57,21 @@ The course has 12 chapters. The schedule fits a 15-week semester, with a midterm
 | 10 | 9 | Rehabilitation and older people | Home care; disability; caregivers |
 | 11 | 10 | Reducing harmful practices | Dialogue; local leaders; evaluation; avoiding harm to advocates |
 | 12 | 11 | Supervising community workers | Selection; training; supportive supervision; incentives |
-| 13 | 12 | Monitoring and evaluation | Data quality; charts; use of findings; learning |
+| 13 | 12 | Monitoring and evaluation | Registers, monthly reports and DHIS2; data quality; charts; use of findings |
 | 14 | – | Presentations and quizzes | Project presentation: presentation to community and health authority; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
 ## Clinical or field practice
 
 Health centre and community project, 135 hours: program delivery, follow-up clinics, outreach and supervision. Students must first complete the checklist in the [clinical handbook](../../programs/nursing/4-clinical-handbook/01-rules-and-objectives.md). The objectives and evaluation form for this placement are in Part 1, section 19, of the handbook.
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 5. Long-term illness in the community | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 13: One health centre for all | Home visits; registers |
 
 ## Assessment
 

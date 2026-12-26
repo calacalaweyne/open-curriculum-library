@@ -2,18 +2,18 @@
 
 | Item | Detail |
 |---|---|
-| Other titles | Biostatistics; Probability and Statistics; Probability and Statistics for Health Sciences; Medical Statistics; Introduction to Biostatistics; Probability; Applied Biostatistics |
-| Used in | Any program that needs it |
-| Suggested time | Year 2 |
-| Credits | 3 (3-0-0) |
-| Contact hours | 45: 45 theory |
+| Other titles | Biostatistics; Probability and Statistics; Probability and Statistics for Health Sciences; Medical Statistics; Introduction to Biostatistics; Probability; Applied Biostatistics; Biostatistics for Nurses |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 4 |
+| Credits | 2 (2-0-0) |
+| Contact hours | 30: 30 theory |
 | Category | General education |
-| Courses needed first | None |
+| Courses needed first | ICT100, MAT103 |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description
 
-Gives more time to probability than Mathematics and Biostatistics does, and then uses it to estimate and test with health data. It suits medicine, nursing, public health, laboratory science and other life science programs. Students should be confident with percentages and simple algebra.
+Studies probability first, and then uses it to estimate and test with health data. It suits medicine, nursing, public health, laboratory science and other life science programs. Students should be confident with percentages and simple algebra.
 
 ## Learning outcomes
 
@@ -26,7 +26,7 @@ By the end of the course the student will be able to:
 5. choose, carry out and interpret common tests;
 6. judge the statistics in a short health article.
 
-**Program outcomes:** each university links these outcomes with its own program.
+**Contribution to program outcomes:** PLO3 (developed), PLO8 (introduced).
 
 ## Which version do you need?
 
@@ -34,9 +34,10 @@ Mathematics and statistics can be joined or separate. Engineering, computing and
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| [STA301 Mathematics and Biostatistics](../../courses/STA301/1-course-outline.md) | 3 | You want a short review of mathematics and then biostatistics |
-| [MAT105 Mathematics](../../courses/MAT105/1-course-outline.md) | 3 | You want mathematics only, without statistics |
-| **STA201 Probability and Biostatistics** (this course) | 3 | You want more probability before biostatistics, and mathematics is already covered |
+| [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md) | 2 | You teach health students and need doses, dilution and rates |
+| [MAT105 College Mathematics](../../courses/MAT105/1-course-outline.md) | 3 | You teach any other program and want mathematics without statistics |
+| [STA301 Mathematics and Biostatistics](../../courses/STA301/1-course-outline.md) | 3 | You have room for only one course: mathematics and biostatistics together |
+| **STA201 Probability and Biostatistics** (this course) | 2 | You want probability and biostatistics, and mathematics is already covered |
 | STA101 Introduction to Statistics | 3 | You want general statistics for any program |
 | MAT100 Algebra and Trigonometry | 3 | You want algebra and trigonometry before calculus |
 | MAT110 Business Mathematics | 3 | You teach business students |
@@ -44,7 +45,7 @@ Mathematics and statistics can be joined or separate. Engineering, computing and
 | Way to teach | Courses | Note |
 |---|---|---|
 | One course | STA301 | Mathematics review and biostatistics together |
-| Two courses | MAT105, STA201 | Mathematics first, then probability and biostatistics |
+| Two courses | MAT103, STA201 | The plan of the example nursing program: mathematics first, then probability and biostatistics |
 
 ## Chapters and weekly schedule
 
@@ -82,7 +83,7 @@ In a week with two chapters, teach the case, the main activity and the check of 
 
 **Main tasks:** Weekly problems; probability test; data project; review of one article; short quizzes through the semester.
 
-The pass mark is 50%. Follow the assessment policy of your university. The [nursing policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md) is an example.
+The pass mark is 50%. See the [assessment policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md).
 
 ## Learning resources
 

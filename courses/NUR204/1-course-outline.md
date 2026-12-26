@@ -64,6 +64,14 @@ The course has 11 chapters. The schedule fits a 15-week semester, with a midterm
 
 Health centre and community, 90 hours: community assessment, five home visits, immunisation sessions, group education. Students must first complete the checklist in the [clinical handbook](../../programs/nursing/4-clinical-handbook/01-rules-and-objectives.md). The objectives and evaluation form for this placement are in Part 1, section 19, of the handbook.
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 7. Immunisation | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 4: Host defence and immunisation | National schedule; missed children |
+
 ## Assessment
 
 | Component | Weight |

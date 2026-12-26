@@ -1,8 +1,8 @@
-# NUR407. Clinical Internship
+# NUR407. Nursing Internship
 
 | Item | Detail |
 |---|---|
-| Other titles | Nursing Internship; Nursing Clinical Internship; Final Clinical Placement; Pre-Registration Practice; Consolidation of Clinical Practice; Nursing Practicum; Final Practicum; Clinical Practicum |
+| Other titles | Clinical Internship; Nursing Clinical Internship; Final Clinical Placement; Pre-Registration Practice; Consolidation of Clinical Practice; Nursing Practicum; Final Practicum; Clinical Practicum |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 4, semester 8 |
 | Credits | 10 (0-0-10) |
@@ -34,8 +34,8 @@ Universities use these names in different ways. Look at the hours and the timing
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| **NUR407 Clinical Internship** (this course) | 10 | A nursing internship inside the final semester: 450 hours in 15 weeks |
-| [NUR480 Nursing Internship](../../courses/NUR480/1-course-outline.md) | 20 | A nursing internship after all courses: 900 hours in 25 weeks |
+| **NUR407 Nursing Internship** (this course) | 10 | A nursing internship inside the final semester: 450 hours in 15 weeks |
+| [NUR480 Nursing Internship Year](../../courses/NUR480/1-course-outline.md) | 20 | A nursing internship after all courses: 900 hours in 25 weeks |
 | [HSC480 Clinical Internship for Health Professions](../../courses/HSC480/1-course-outline.md) | 8 | An internship for any other health profession: 360 hours in 15 weeks |
 
 ## Schedule

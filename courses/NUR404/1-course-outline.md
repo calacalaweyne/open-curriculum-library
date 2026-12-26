@@ -8,7 +8,7 @@
 | Credits | 3 (2-1-0) |
 | Contact hours | 60: 30 theory, 30 laboratory or practical |
 | Category | Nursing |
-| Courses needed first | EPI301, NUR302 |
+| Courses needed first | EPI201, EPI304, NUR302 |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description

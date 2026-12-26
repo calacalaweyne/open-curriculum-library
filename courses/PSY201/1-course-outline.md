@@ -2,11 +2,11 @@
 
 | Item | Detail |
 |---|---|
-| Other titles | Psychology of Health and Illness; Behavioural Medicine; Health Behaviour; Psychosocial Aspects of Health; Medical Psychology; Health Behavior and Behavior Change |
-| Used in | Any program that needs it |
-| Suggested time | Year 2 |
-| Credits | 3 (3-0-0) |
-| Contact hours | 45: 45 theory |
+| Other titles | Psychology of Health and Illness; Behavioural Medicine; Health Behaviour; Psychosocial Aspects of Health; Medical Psychology; Health Behavior and Behavior Change; Psychology for Health Professionals; Psychology for Nurses; Behavioural Science; Behavioral Sciences |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
+| Credits | 2 (2-0-0) |
+| Contact hours | 30: 30 theory |
 | Category | General education |
 | Courses needed first | None |
 | Lecturer and contact | To be completed by the university |
@@ -27,7 +27,7 @@ By the end of the course the student will be able to:
 6. communicate in ways that improve understanding and adherence;
 7. recognise when a person needs a mental health specialist.
 
-**Program outcomes:** each university links these outcomes with its own program.
+**Contribution to program outcomes:** PLO3 (introduced), PLO4 (introduced).
 
 ## Which version do you need?
 
@@ -35,15 +35,14 @@ An introduction can stand alone, or lead to health psychology.
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| [PSY101 Psychology for Health Professionals](../../courses/PSY101/1-course-outline.md) | 3 | You want an introduction for health students |
 | PSY110 Introduction to Psychology | 3 | You want a general introduction for any program |
-| **PSY201 Health Psychology** (this course) | 3 | You want health behaviour, stress, pain and illness in depth |
+| **PSY201 Health Psychology** (this course) | 2 | You teach health students. It covers health behaviour, stress, pain and illness |
 | EDU201 Educational Psychology | 3 | You teach future teachers |
 
 | Way to teach | Courses | Note |
 |---|---|---|
-| One course | PSY101 | Introduction with health examples |
-| Two courses | PSY101, PSY201 | Introduction, then health psychology |
+| One course | PSY201 | The plan of the example nursing program |
+| Two courses | PSY110, PSY201 | Introduction, then health psychology |
 
 ## Chapters and weekly schedule
 
@@ -69,6 +68,14 @@ The course has 13 chapters. The schedule fits a 15-week semester, with a midterm
 
 In a week with two chapters, teach the case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 12. Loss, dying and grief | [NUR102 Fundamentals of Nursing II](../../courses/NUR102/1-course-outline.md), chapter 14: End-of-life care (ready) | Grief of the family; when to refer |
+
 ## Assessment
 
 | Component | Weight |
@@ -81,7 +88,7 @@ In a week with two chapters, teach the case, the main activity and the check of 
 
 **Main tasks:** Behaviour change diary and report; case analysis; communication role play; short quizzes through the semester.
 
-The pass mark is 50%. Follow the assessment policy of your university. The [nursing policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md) is an example.
+The pass mark is 50%. See the [assessment policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md).
 
 ## Learning resources
 

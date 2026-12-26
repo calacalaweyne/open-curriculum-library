@@ -3,12 +3,12 @@
 | Item | Detail |
 |---|---|
 | Other titles | Epidemiology and Disease Control; Epidemiology and Communicable Diseases; Communicable Disease Epidemiology; Infectious Disease Epidemiology |
-| Example program | Bachelor of Science in Nursing |
-| Year and semester in that program | Year 3, semester 5 |
+| Used in | Any program that needs it |
+| Suggested time | Year 3 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |
-| Courses needed first | MIC201 |
+| Courses needed first | None |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description
@@ -26,7 +26,7 @@ By the end of the course the student will be able to:
 5. plan prevention and control of priority infections;
 6. interpret surveillance data for local action.
 
-**Contribution to program outcomes:** PLO3 (developed), PLO6 (developed), PLO10 (introduced).
+**Program outcomes:** each university links these outcomes with its own program.
 
 ## Which version do you need?
 
@@ -35,7 +35,7 @@ The method of epidemiology and the control of diseases can be one course or seve
 | Course | Credits | Choose it when |
 |---|---|---|
 | **EPI301 Epidemiology and Communicable Disease Control** (this course) | 3 | You want both in one course: the method, then priority infections |
-| [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md) | 3 | You want the method of epidemiology only |
+| [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md) | 2 | You want the method of epidemiology only |
 | [EPI302 Communicable Diseases](../../courses/EPI302/1-course-outline.md) | 3 | You want infections only, disease by disease |
 | [EPI303 Non-communicable Diseases](../../courses/EPI303/1-course-outline.md) | 3 | You want long-lasting diseases only |
 | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md) | 3 | You want both groups of disease in one course, without epidemiology |
@@ -43,7 +43,7 @@ The method of epidemiology and the control of diseases can be one course or seve
 | Way to teach | Courses | Note |
 |---|---|---|
 | All in one semester | EPI301 | The method and the main infections, with one chapter on non-communicable disease |
-| Two courses | EPI201, EPI304 | The method first, then both groups of disease |
+| Two courses | EPI201, EPI304 | The plan of the example nursing program: the method, then both groups of disease |
 | Three courses | EPI201, EPI302, EPI303 | The fullest choice, for public health and nursing programs with space |
 
 ## Chapters and weekly schedule
@@ -70,6 +70,20 @@ The course has 13 chapters. The schedule fits a 15-week semester, with a midterm
 
 In a week with two chapters, teach the case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 2. Measuring disease | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 3: Measuring frequency | Attack rate and case fatality |
+| 4. Screening and surveillance | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 12: Screening | Surveillance from EPI201 Surveillance and outbreak investigation |
+| 5. Outbreak investigation | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 13: Surveillance and outbreak investigation | Ten steps in order |
+| 6. Cholera and other diarrhoeal disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 3: Diseases from water and food | One full week for cholera |
+| 10. HIV, hepatitis and sexually transmitted infections | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Nothing new |
+| 11. Neglected and animal-related diseases | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 5: Diseases from insects and animals | Schistosomiasis |
+| 13. Non-communicable disease epidemiology | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 8: Risk factors of non-communicable disease | Burden in numbers |
+
 ## Assessment
 
 | Component | Weight |
@@ -82,7 +96,7 @@ In a week with two chapters, teach the case, the main activity and the check of 
 
 **Main tasks:** Outbreak simulation report; surveillance data exercise; quizzes.
 
-The pass mark is 60%. See the [assessment policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md).
+The pass mark is 60%. Follow the assessment policy of your university. The [nursing policy](../../programs/nursing/1-nursing-curriculum/04-assessment-policy.md) is an example.
 
 ## Learning resources
 

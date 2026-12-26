@@ -1,8 +1,8 @@
-# NUR301. Maternal Health Nursing and Midwifery I
+# NUR301. Maternal Health Nursing I
 
 | Item | Detail |
 |---|---|
-| Other titles | Obstetric Nursing; Maternity Nursing; Midwifery I; Maternal and Child Health I; Obstetrics and Gynaecology Nursing; Reproductive Health Nursing; Maternal-Newborn Nursing |
+| Other titles | Obstetric Nursing; Maternity Nursing; Midwifery I; Maternal and Child Health I; Obstetrics and Gynaecology Nursing; Reproductive Health Nursing; Maternal-Newborn Nursing; Maternal Health Nursing and Midwifery I |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 3, semester 5 |
 | Credits | 6 (3-1-2) |

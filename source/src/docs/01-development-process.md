@@ -10,7 +10,7 @@ This library follows a seven-stage curriculum development cycle. The cycle combi
 | 2. Graduate profile and competencies | What must a graduate be able to do? | Graduate profile and ten program outcomes | Done |
 | 3. Program design | Which courses, in what order, with how many credits? | Eight-semester plan and curriculum map | Done |
 | 4. Course design | What does each course teach and assess? | Outline for every nursing course | Done |
-| 5. Materials development | What does the lecturer use in class? | Lecture notes, skills checklists, question banks | NUR101, ANA101, BIO101, CHM101 and NUR102 done; other courses to follow |
+| 5. Materials development | What does the lecturer use in class? | Lecture notes, skills checklists, question banks | NUR101, ANA101, BIO101, CHM101, NUR102, ENG101 and ICT100 done; other courses to follow |
 | 6. Validation and approval | Do experts, employers and regulators agree? | Validation report, senate and regulator approval | To be done by the university |
 | 7. Implementation and evaluation | Does it work, and what should change? | Annual course review, five-year program review | Tools supplied; to be done by the university |
 
@@ -30,8 +30,8 @@ Include the dean, the head of nursing, at least two experienced clinical nurses,
 
 | Requirement | Source to obtain | Our provision | Gap found | Action | Person | Date |
 |---|---|---|---|---|---|---|
-| Minimum credits for a bachelor's degree | Higher education authority | 154 credits | | | | |
-| General education credits | Higher education authority | 36 credits | | | | |
+| Minimum credits for a bachelor's degree | Higher education authority | 162 credits | | | | |
+| General education credits | Higher education authority | 40 credits | | | | |
 | National nursing competencies | National nursing curriculum or competency list | Ten program outcomes | | | | |
 | Minimum clinical hours | Nursing regulator | 1,575 hours | | | | |
 | Staff qualifications | Both regulators | See program document | | | | |

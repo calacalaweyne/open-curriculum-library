@@ -8,7 +8,7 @@
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |
-| Courses needed first | ANA102 |
+| Courses needed first | ANA102, MAT103 |
 | Lecturer and contact | To be completed by the university |
 
 ## Course description
@@ -49,6 +49,15 @@ The course has 12 chapters. The schedule fits a 15-week semester, with a midterm
 | 13 | 12 | Vaccines and other biological products | Storage; schedule; reactions; communication |
 | 14 | – | Presentations and quizzes | Student presentations; quiz on the chapters after the midterm; work returned with feedback |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 3. Calculations I | [NUR102 Fundamentals of Nursing II](../../courses/NUR102/1-course-outline.md), chapter 4: Dose calculation (ready) | Children and body weight; review of MAT103 Dose calculations |
+| 8. Tuberculosis, HIV and malaria medicines | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 5: Antimicrobials and resistance | The medicines and their side effects |
 
 ## Assessment
 

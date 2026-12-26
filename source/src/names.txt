@@ -50,8 +50,8 @@ ANS402|Livestock Economics; Pastoral Economics; Pastoralism
 ANS403|Animal Behaviour and Welfare; Livestock Handling
 ANS404|Veterinary Epidemiology; Livestock Disease Surveillance
 ANS405|Aquaculture; Fish Farming; Fisheries Science
-ARB101|Medical Arabic; Arabic for Nurses; Arabic Language
-BCH201|Biochemistry; Medical Biochemistry; Clinical Biochemistry for Nurses; Biological Chemistry
+ARB101|Arabic for Health Professionals; Medical Arabic; Arabic for Nurses
+BCH201|Biochemistry for Nurses; Medical Biochemistry; Clinical Biochemistry for Nurses; Biological Chemistry
 BIO101|General Biology; Biology for Nurses; Introduction to Biology; Cell Biology; Human Biology
 BIO110|Biology I; Principles of Biology; Introduction to Biology; Life Sciences
 BUS101|Introduction to Business Administration; Principles of Business; Business Environment
@@ -100,8 +100,8 @@ CSC403|Cloud Computing; Distributed Systems
 CSC404|Human-Computer Interaction; Usability; Interaction Design
 CSC410|Computing Ethics; Professional Issues in Computing; Ethics in Information Technology
 CSC480|Computer Science Internship; Information Technology Attachment; Industrial Training in Computing
-CSC490|Graduation Project I; Senior Project I; Capstone Project I
-CSC491|Graduation Project II; Senior Project II; Capstone Project II
+CSC490|Senior Project I; Capstone Project I
+CSC491|Senior Project II; Capstone Project II
 ECO101|Principles of Microeconomics; Introduction to Economics; Principles of Economics I
 ECO102|Principles of Macroeconomics; Principles of Economics II
 ECO201|Microeconomic Theory; Microeconomics II
@@ -134,7 +134,7 @@ EDU402|School Counselling; Guidance Services; Counselling in Schools
 EDU403|Emergency Education; Education for Refugees; Education in Crisis
 EDU404|Teacher Professional Ethics; Professional Development of Teachers; Teaching as a Profession
 EDU480|Teaching Practicum II; Teaching Internship; Practice Teaching II; Student Teaching
-EDU490|Educational Research Project; Thesis; Graduation Project
+EDU490|Educational Research Project; Thesis
 EEE201|Circuit Theory I; Circuit Analysis I; Basic Electrical Engineering
 EEE202|Circuit Theory II; Circuit Analysis II; Alternating Current Circuits
 EEE203|Digital Electronics; Digital Systems; Logic Design
@@ -166,8 +166,10 @@ EGL306|Language Testing; Materials Development in English Teaching; Language Ass
 EGL401|Drama; Oral Communication; Drama in English Teaching
 EGL402|Translation Studies; Theory and Practice of Translation; Introduction to Translation
 EGL403|Discourse Analysis; Stylistics; Text Analysis
-ENG101|English I; Freshman English I; Communicative English I; Academic English I; English Language I; English Composition I; English for Nurses I
-ENG102|English II; Freshman English II; Communicative English II; Academic English II; English Language II; English Composition II; English for Nurses II
+ENG101|English I; English for Academic Study I; Freshman English I; Communicative English I; Academic English I; English Composition I; English for Nurses I
+ENG102|English II; English for Academic Study II; Freshman English II; Communicative English II; Academic English II; English Composition II; English for Nurses II
+ENG201|English III; Freshman English III; Communicative English III; Intermediate Academic English
+ENG202|English IV; Freshman English IV; Communicative English IV; Advanced Academic English; Professional English
 ENR101|Engineering Fundamentals; Engineering Orientation; Engineering Profession
 ENR102|Technical Drawing; Engineering Graphics; Computer-Aided Drafting; Engineering Drawing; AutoCAD
 ENR103|Computer Programming for Engineers; Engineering Computing
@@ -181,8 +183,8 @@ ENR301|Engineering Economy; Engineering Management; Engineering Economics
 ENR302|Numerical Analysis; Computational Methods; Numerical Methods for Engineers
 ENR401|Engineering Ethics; Professional Ethics for Engineers; Health and Safety Engineering
 ENR480|Engineering Internship; Industrial Attachment; Industrial Practice
-ENR490|Senior Design Project I; Final Year Project I; Capstone Design I; Graduation Project I
-ENR491|Senior Design Project II; Final Year Project II; Capstone Design II; Graduation Project II
+ENR490|Senior Design Project I; Final Year Project I; Capstone Design I
+ENR491|Senior Design Project II; Final Year Project II; Capstone Design II
 ENT301|Entrepreneurship; Entrepreneurship Development; New Venture Creation; Business Start-Up
 ENT401|Health Entrepreneurship; Entrepreneurship for Nurses; Health Innovation
 ENV101|Environmental Science; Introduction to Environmental Studies; Environmental Studies
@@ -214,8 +216,7 @@ FIN401|Islamic Finance; Islamic Banking; Islamic Economics and Finance
 FIN402|Insurance; Risk Management; Principles of Insurance
 HIS301|National History; Citizenship Education; Civics; History and Citizenship; Civic Education
 HRM201|Personnel Management; Human Resources; HRM; Human Resources Management
-ICT100|Introduction to Computers; Computer Literacy; Basic Computer Skills; Computer Applications; Information Technology Skills; Digital Literacy
-ICT101|Computer Skills for Nurses; Health Informatics; Nursing Informatics; Introduction to Computers; Digital Health; Computer Applications in Health
+ICT100|Introduction to Computers; Computer Literacy; Basic Computer Skills; Computer Applications; Information Technology Skills; Digital Literacy; Computer Skills for Nurses; Computer Applications in Health; Computer Skills and Digital Health
 INT201|Computer Maintenance; Computer Hardware; Hardware and Technical Support; Computer Repair
 INT202|Network Management; Networking II; Routing and Switching
 INT301|System Administration; Server Administration; Linux Administration
@@ -256,6 +257,7 @@ LAW480|Legal Internship; Law Clinic; Judicial Attachment; Legal Externship
 MAT100|College Algebra; Pre-Calculus; Algebra; Basic Mathematics; General Mathematics; Mathematics I
 MAT101|Calculus; Differential Calculus; Engineering Mathematics I; Mathematical Analysis I
 MAT102|Integral Calculus; Engineering Mathematics II; Mathematical Analysis II
+MAT103|Mathematics for Nurses; Health Mathematics; Medical Mathematics; Dosage Calculations; Applied Mathematics for Health
 MAT110|Mathematics for Business; Mathematics for Economists; Commercial Mathematics; Business Maths
 MAT201|Matrix Algebra; Linear Algebra and Matrices; Vectors and Matrices
 MAT202|Ordinary Differential Equations; Engineering Mathematics III; Applied Differential Equations
@@ -293,18 +295,18 @@ NUR201|Physical Assessment; Health Assessment and Physical Examination; Physical
 NUR202|Medical-Surgical Nursing I; Medical Nursing; Med-Surg Nursing I; Adult Nursing I; Medical and Surgical Nursing I
 NUR203|Medical-Surgical Nursing II; Surgical Nursing; Med-Surg Nursing II; Adult Nursing II; Medical and Surgical Nursing II
 NUR204|Public Health Nursing I; Community Nursing; Primary Health Care; Community Health; Family Health Nursing
-NUR301|Obstetric Nursing; Maternity Nursing; Midwifery I; Maternal and Child Health I; Obstetrics and Gynaecology Nursing; Reproductive Health Nursing; Maternal-Newborn Nursing
+NUR301|Obstetric Nursing; Maternity Nursing; Midwifery I; Maternal and Child Health I; Obstetrics and Gynaecology Nursing; Reproductive Health Nursing; Maternal-Newborn Nursing; Maternal Health Nursing and Midwifery I
 NUR302|Paediatric Nursing; Pediatric Nursing; Paediatrics I; Child Health; Integrated Management of Childhood Illness; IMCI
-NUR303|Obstetric Nursing II; Midwifery II; Complicated Obstetrics; High-Risk Pregnancy; Gynaecological Nursing; Emergency Obstetric Care
-NUR304|Neonatal Nursing; Paediatric Nursing II; Pediatric Nursing II; Newborn Care; Neonatology for Nurses
+NUR303|Obstetric Nursing II; Midwifery II; Complicated Obstetrics; High-Risk Pregnancy; Gynaecological Nursing; Emergency Obstetric Care; Maternal Health Nursing and Midwifery II
+NUR304|Neonatal Nursing; Paediatric Nursing II; Pediatric Nursing II; Newborn Care; Neonatology for Nurses; Newborn and Child Health Nursing II
 NUR305|Psychiatric Nursing; Mental Health; Psychiatric and Mental Health Nursing; Psychiatry for Nurses
 NUR401|Critical Care Nursing; Emergency Nursing; Intensive Care Nursing; Accident and Emergency Nursing; ICU Nursing; Trauma Nursing
 NUR402|Public Health Nursing II; Primary Health Care II; District Nursing; Community Health Practice
 NUR403|Nursing Management; Nursing Administration; Leadership in Nursing; Ward Management; Health Services Management; Nursing Leadership
 NUR404|Disaster Nursing; Humanitarian Nursing; Emergency Preparedness; Nursing in Crisis; Disaster Management for Nurses; Refugee Health
-NUR405|Geriatric Nursing; Gerontological Nursing; Palliative Care; Rehabilitation Nursing; Care of Older People; Gerontology
+NUR306|Geriatric Nursing; Gerontological Nursing; Palliative Care; Rehabilitation Nursing; Care of Older People; Gerontology
 NUR406|Health Education; Health Promotion; Patient Education; Clinical Teaching; Teaching Methods in Nursing; Nursing Education; Health Education and Promotion
-NUR407|Nursing Internship; Nursing Clinical Internship; Final Clinical Placement; Pre-Registration Practice; Consolidation of Clinical Practice; Nursing Practicum; Final Practicum; Clinical Practicum
+NUR407|Clinical Internship; Nursing Clinical Internship; Final Clinical Placement; Pre-Registration Practice; Consolidation of Clinical Practice; Nursing Practicum; Final Practicum; Clinical Practicum
 NUT201|Human Nutrition; Clinical Nutrition; Nutrition; Nutrition for Nurses; Applied Nutrition; Diet Therapy; Nutrition and Health
 PAD101|Public Administration; Principles of Public Administration; Government and Administration
 PAD201|Public Management; Management in Government; New Public Management
@@ -339,20 +341,19 @@ PRI304|Creative Arts; Physical Education; Arts and Physical Education Methods
 PRI305|Children's Literature; Storytelling
 PRI306|School Health; First Aid in Schools; School Health Education
 PRI401|Multigrade Teaching; Teaching Large Classes
-PSY101|Psychology for Nurses; General Psychology; Psychology; Behavioural Science; Medical Psychology; Introduction to Psychology; Behavioral Sciences
 PSY110|General Psychology; Psychology; Principles of Psychology; Psychology I
 RES300|Research Methodology; Introduction to Research; Research Skills; Scientific Research Methods
 RES301|Nursing Research; Research Methodology in Nursing; Introduction to Nursing Research; Evidence-Based Practice; Health Research Methods
-RES401|Graduation Project; Nursing Thesis; Research Project; Dissertation; Senior Research Project; Capstone Project
+RES401|Nursing Research Project; Nursing Thesis; Research Project; Dissertation; Senior Research Project; Capstone Project
 SCE301|Mathematics Teaching Methods; Methods of Teaching Mathematics; Mathematics Pedagogy
 SCE302|Science Teaching Methods; Methods of Teaching Science; Science Pedagogy
 SCE303|School Laboratory Management; Laboratory Techniques for Teachers; Practical Science
 SCE401|Earth Science for Teachers; Environmental Science for Teachers
 SCE402|History of Science; History of Mathematics; Nature of Science
-SOC101|Medical Sociology; Sociology for Nurses; Medical Anthropology; Sociology of Health and Illness; Sociology
+SOC101|Sociology and Anthropology of Health; Medical Sociology and Anthropology; Sociology for Nurses; Medical Anthropology; Sociology of Health and Illness; Sociology
 SOC110|Sociology; General Sociology; Principles of Sociology
 SSC480|Public Service Internship; Practicum in Public Administration; Administrative Attachment
-SSC490|Research Project in Social Sciences; Thesis; Dissertation; Graduation Project
+SSC490|Research Project in Social Sciences; Thesis; Dissertation
 STA101|Statistics; Basic Statistics; Probability and Statistics; Elementary Statistics; General Statistics; Descriptive Statistics
 STA301|Mathematics and Biostatistics for Nurses; Health Statistics; Medical Statistics; Biostatistics; Statistics for Health Sciences
 SWE201|Software Requirements; Requirements Analysis; Software Requirements Specification
@@ -382,9 +383,9 @@ SWK404|Counselling; Introduction to Counselling; Helping Skills; Counseling Skil
 SWK405|Gerontological Social Work; Ageing and Social Work; Social Gerontology
 SWK406|Social Work Seminar; Professional Seminar
 SWK480|Field Practicum II; Social Work Internship II; Field Education II
-ENG091|English I; Foundation English I; Basic English; English for Beginners; Elementary English; Preparatory English; Communication Skills in English I
-ENG092|English II; Foundation English II; Intermediate English; Pre-Intermediate English; Communication Skills in English II
-ENG103|English; English for Academic Purposes; EAP; University English; English Language; English in One Semester; Freshman English
+ENG091|Foundation English I; Basic English; English for Beginners; Elementary English; Preparatory English; Communication Skills in English I
+ENG092|Foundation English II; Intermediate English; Pre-Intermediate English; Communication Skills in English II
+ENG103|English; English for Academic Purposes; EAP; University English; English in One Semester; Freshman English
 ENG104|Reading Skills; Academic Reading; English Vocabulary; Reading Comprehension; Extensive Reading
 ENG105|Spoken English; Oral Communication Skills; English Conversation; Listening Skills; Speaking Skills; Communication Skills
 ENG106|English Composition; Composition; Writing Skills; Essay and Report Writing; Freshman Composition; Scientific Writing; Sophomore English
@@ -393,12 +394,12 @@ ENG111|Medical Terms; Medical Vocabulary; Language of Medicine; Healthcare Termi
 ENG112|Technical English; Technical Writing; Technical Report Writing; English for Engineers; Scientific English; English for Science and Technology; English for Computing
 ENG114|Public Speaking; Presentation Skills; Speech Communication; Speech; Effective Communication
 ENG115|English Proficiency; IELTS Preparation; TOEFL Preparation; English Exam Preparation; Study Abroad English
-MAT105|Mathematics for Health Sciences; Mathematics for Nurses; General Mathematics; Basic Mathematics; Maths; Foundation Mathematics; Elementary Mathematics; Fundamentals of Mathematics
-STA201|Biostatistics; Probability and Statistics; Probability and Statistics for Health Sciences; Medical Statistics; Introduction to Biostatistics; Probability; Applied Biostatistics
+MAT105|Mathematics; General Mathematics; Basic Mathematics; Maths; Foundation Mathematics; Elementary Mathematics; Fundamentals of Mathematics
+STA201|Biostatistics; Probability and Statistics; Probability and Statistics for Health Sciences; Medical Statistics; Introduction to Biostatistics; Probability; Applied Biostatistics; Biostatistics for Nurses
 EPI201|Principles of Epidemiology; Introduction to Epidemiology; Basic Epidemiology; General Epidemiology; Epidemiological Methods; Field Epidemiology; Clinical Epidemiology
 EPI302|Communicable Disease Control; Infectious Diseases; Control of Communicable Diseases; Infectious Disease Nursing; Tropical Medicine; Tropical Diseases
 EPI303|Chronic Diseases; NCDs; Noncommunicable Diseases; Non-communicable Disease Control; Chronic Disease Epidemiology; Lifestyle Diseases; Chronic Illness Care
 EPI304|Communicable and Noncommunicable Diseases; Disease Control; Disease Prevention and Control; Control of Diseases; Public Health Problems; Diseases of Public Health Importance
-PSY201|Psychology of Health and Illness; Behavioural Medicine; Health Behaviour; Psychosocial Aspects of Health; Medical Psychology; Health Behavior and Behavior Change
+PSY201|Psychology of Health and Illness; Behavioural Medicine; Health Behaviour; Psychosocial Aspects of Health; Medical Psychology; Health Behavior and Behavior Change; Psychology for Health Professionals; Psychology for Nurses; Behavioural Science; Behavioral Sciences
 NUR480|Internship Year; Internship in Nursing; Nurse Internship; Pre-Registration Internship; Post-Graduate Nursing Internship; Hospital Internship; Clinical Internship
 HSC480|Clinical Internship; Clinical Attachment; Health Sciences Internship; Hospital Attachment; Midwifery Internship; Laboratory Internship; Public Health Internship; Clinical Practicum; Industrial Attachment in Health

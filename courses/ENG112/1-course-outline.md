@@ -34,10 +34,12 @@ Universities teach English in one course, in a chain over several semesters, or 
 
 | Course | Credits | Choose it when |
 |---|---|---|
-| [ENG091 General English I](../../courses/ENG091/1-course-outline.md) | 3 | Students need everyday English from the beginning |
-| [ENG092 General English II](../../courses/ENG092/1-course-outline.md) | 3 | Students finished General English I and are not yet ready for academic texts |
-| [ENG101 English for Academic Study I](../../courses/ENG101/1-course-outline.md) | 3 | Students begin academic English, with two semesters planned. The texts are about health |
-| [ENG102 English for Academic Study II](../../courses/ENG102/1-course-outline.md) | 3 | Students finished English for Academic Study I |
+| [ENG091 General English I](../../courses/ENG091/1-course-outline.md) | 3 | Students cannot yet begin English Language I. It is taught before the first semester |
+| [ENG092 General English II](../../courses/ENG092/1-course-outline.md) | 3 | Students finished General English I and still need help before English Language I |
+| [ENG101 English Language I](../../courses/ENG101/1-course-outline.md) | 3 | The first of four courses. Students of every faculty begin here |
+| [ENG102 English Language II](../../courses/ENG102/1-course-outline.md) | 3 | Students finished English Language I |
+| [ENG201 English Language III](../../courses/ENG201/1-course-outline.md) | 2 | Students finished English Language II and must read and write for university study |
+| [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md) | 2 | Students finished English Language III and prepare for research and work |
 | [ENG103 Academic English](../../courses/ENG103/1-course-outline.md) | 3 | The program has room for only one English course |
 | EGL101 English Grammar in Use | 3 | Students need grammar only |
 | [ENG104 Reading and Vocabulary](../../courses/ENG104/1-course-outline.md) | 2 | Students need textbooks and new words most |
@@ -53,9 +55,9 @@ Universities teach English in one course, in a chain over several semesters, or 
 | Way to teach | Courses | Note |
 |---|---|---|
 | All together in one semester | ENG103 | One course joins reading, listening, writing and speaking |
-| Two semesters | ENG101, ENG102 | The usual plan for health programs |
-| Three semesters | ENG101, ENG102, ENG110 | Academic English first, then English for work with patients |
-| Four semesters from the beginning | ENG091, ENG092, ENG101, ENG102 | For students with little English at entry |
+| Four semesters | ENG101, ENG102, ENG201, ENG202 | English Language I to IV. All example programs use this plan |
+| Two semesters | ENG101, ENG102 | For a program with little space |
+| Foundation first | ENG091, ENG092, ENG101, ENG102, ENG201, ENG202 | For students with very little English at entry |
 | Skill by skill, one each semester | EGL101, ENG104, ENG105, ENG106 | Grammar, reading, listening and speaking, writing |
 | Skills together in one semester | ENG104, ENG105, ENG106 | 7 credits side by side, for an intensive English semester |
 | English for the subject | ENG103, ENG112 | One general academic course, then technical English. Use ENG110 for health or BUS110 for business |
@@ -81,6 +83,16 @@ The course has 12 chapters. The schedule fits a 15-week semester, with a midterm
 | 13 | 12 | Proposals | Need, solution, cost, time and risk; persuading honestly |
 | 14 | – | Presentations and quizzes | Technical presentation: a design or result explained to non-specialists in five minutes; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 8. Graphs and results | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 8: Describing changes and percentages | Exact and approximate values; limits of data |
+| 10. The technical report | [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md), chapter 4: Writing a report | Method and results of a technical test |
+| 11. Email, meetings and site talk | [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md), chapter 6: Email, letters and meetings at work | Progress and delays on a site |
 
 ## Assessment
 

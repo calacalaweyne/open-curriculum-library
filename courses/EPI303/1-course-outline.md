@@ -35,7 +35,7 @@ The method of epidemiology and the control of diseases can be one course or seve
 | Course | Credits | Choose it when |
 |---|---|---|
 | [EPI301 Epidemiology and Communicable Disease Control](../../courses/EPI301/1-course-outline.md) | 3 | You want both in one course: the method, then priority infections |
-| [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md) | 3 | You want the method of epidemiology only |
+| [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md) | 2 | You want the method of epidemiology only |
 | [EPI302 Communicable Diseases](../../courses/EPI302/1-course-outline.md) | 3 | You want infections only, disease by disease |
 | **EPI303 Non-communicable Diseases** (this course) | 3 | You want long-lasting diseases only |
 | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md) | 3 | You want both groups of disease in one course, without epidemiology |
@@ -43,7 +43,7 @@ The method of epidemiology and the control of diseases can be one course or seve
 | Way to teach | Courses | Note |
 |---|---|---|
 | All in one semester | EPI301 | The method and the main infections, with one chapter on non-communicable disease |
-| Two courses | EPI201, EPI304 | The method first, then both groups of disease |
+| Two courses | EPI201, EPI304 | The plan of the example nursing program: the method, then both groups of disease |
 | Three courses | EPI201, EPI302, EPI303 | The fullest choice, for public health and nursing programs with space |
 
 ## Chapters and weekly schedule
@@ -69,6 +69,18 @@ The course has 13 chapters. The schedule fits a 15-week semester, with a midterm
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
 In a week with two chapters, teach the case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.
+
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 2. Shared risk factors | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 8: Risk factors of non-communicable disease | Risk surveys; body measures |
+| 4. High blood pressure | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 9: Blood pressure, heart disease and stroke | Long-term treatment and follow-up |
+| 6. Diabetes | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 10: Diabetes | Eyes and kidneys; low glucose |
+| 7. Chronic respiratory disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 11: Asthma, chronic lung disease and cancer | Smoke at home and at work |
+| 10. Mental health and neurological conditions | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 12: Mental health, epilepsy and injury | Anxiety and dementia |
 
 ## Assessment
 

@@ -1,8 +1,8 @@
-# NUR303. Maternal Health Nursing and Midwifery II
+# NUR303. Maternal Health Nursing II
 
 | Item | Detail |
 |---|---|
-| Other titles | Obstetric Nursing II; Midwifery II; Complicated Obstetrics; High-Risk Pregnancy; Gynaecological Nursing; Emergency Obstetric Care |
+| Other titles | Obstetric Nursing II; Midwifery II; Complicated Obstetrics; High-Risk Pregnancy; Gynaecological Nursing; Emergency Obstetric Care; Maternal Health Nursing and Midwifery II |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 3, semester 6 |
 | Credits | 5 (2-1-2) |

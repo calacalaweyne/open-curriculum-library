@@ -1,5 +1,7 @@
 ENG101 4 Three-minute talk; three paragraphs
 ENG101 8 Reading and note-taking questions in the midterm and final
+ENG111 3 Word part quizzes; written examinations
+ENG111 4 Report translated into plain language
 LAN101 4 Leaflet or radio script tested with three listeners
 LAN101 5 Glossary of 60 health terms, marked for respectful words
 BIO101 3 Practical examination of eight stations; written examinations
@@ -10,15 +12,21 @@ NUR101 1 Care plan for one case
 NUR101 2 Hand hygiene test; practical examination of six stations
 NUR101 4 Ten-minute patient interview; interview station in the practical examination
 NUR101 5 Ethics questions in the midterm and final; permission and privacy steps in the practical examination
-ENG102 4 Two essays; five-minute presentation
-ENG102 8 Annotated reference list
+ENG102 4 Short essay; formal email; group talk
+ENG102 8 Summary written from lecture notes
+ENG201 4 Essay with two drafts; three-minute talk
+ENG201 8 List of five sources with notes on their quality
+ENG202 4 Short report; final presentation
+ENG202 8 Reading report on one research article
 ISL101 5 Reflective essay; group case presentation
-ICT101 4 Portfolio: formatted report and presentation
-ICT101 8 Portfolio: database search and judgement of sources
+ICT100 4 Structured report; group project with presentation
+ICT100 8 Laboratory notebook: search and check of claims
+MAT103 2 Calculation tests; written exercises on doses and infusion rates
+MAT103 3 Weekly problems; written examinations
 ANA102 3 Laboratory identification tests; case on dehydration
 ANA102 7 Final examination questions on reproduction, pregnancy and newborn circulation
-PSY101 3 Observation report; written examinations
-PSY101 4 Group case about supporting a person in distress
+PSY201 3 Case analysis; written examinations
+PSY201 4 Communication role play
 NUR102 1 Care plan for one hospital patient
 NUR102 2 Basic life support test; dose calculation test; injection and dressing assessment
 NUR102 4 Placement evaluation: communication and records
@@ -55,11 +63,14 @@ NUR204 6 Community assessment report
 CRT101 1 Examination questions on clinical reasoning
 CRT101 8 Analysis of a viral health claim
 ARB101 4 Recorded conversation; role play
-STA301 3 Weekly problems; calculation tests
-STA301 8 Data project
-EPI301 3 Written examinations on causes and spread of disease
-EPI301 6 Surveillance data exercise
-EPI301 10 Outbreak simulation report
+STA201 3 Probability test; written examinations
+STA201 8 Data project; review of one article
+EPI201 3 Critique of a published study; written examinations
+EPI201 6 Calculation exercises on the health of a population
+EPI201 10 Outbreak report
+EPI304 3 Comparison table; two case reports
+EPI304 6 Health education session
+EPI304 10 Examination questions on outbreaks
 ETH301 5 Case analysis
 ETH301 9 Ethics committee simulation: leading a fair decision
 NUR301 1 Antenatal case
@@ -70,9 +81,9 @@ NUR302 1 Child assessment case
 NUR302 2 Dose calculation test with 90% pass mark
 NUR302 3 Child assessment case: explains each sign by growth and disease process
 NUR302 7 Caregiver teaching; placement evaluation
-NUR405 1 Older person assessment; care plan
-NUR405 4 Reflective essay on a conversation in serious illness
-NUR405 5 Examination questions on truth telling, decisions and dignity
+NUR306 1 Older person assessment; care plan
+NUR306 4 Reflective essay on a conversation in serious illness
+NUR306 5 Examination questions on truth telling, decisions and dignity
 RES301 8 Literature review; full proposal; defence
 NUR303 1 Case study
 NUR303 2 Emergency drill examination

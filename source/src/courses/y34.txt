@@ -1,54 +1,59 @@
-@STA301|Mathematics and Biostatistics|5|3-0-0|G|ICT101|PLO8:I,PLO3:D
-D: Refreshes essential mathematics and teaches students to summarise, interpret and question health data. Work is done by hand first and then in a spreadsheet.
-O: Calculate rates, ratios, proportions and percentages
-O: Choose suitable tables, graphs and averages
-O: Explain probability, the normal curve and sampling
-O: Interpret confidence intervals and p-values correctly
-O: Select and carry out basic tests with software
-O: Identify misleading statistics
-W: Mathematics review|Fractions, decimals, percentages, ratios and equations; diagnostic test
-W: Data and variables|Types; scales; coding; cleaning
-W: Tables and graphs|Frequency, bar, histogram and line; honest scales
-W: Averages and spread|Mean, median, range and standard deviation; growth z-scores
-W: Rates in health|Births, deaths, maternal and under-five mortality; worked national examples
-W: Probability|Rules; conditional probability; screening tests, sensitivity and specificity
-W: Normal distribution and sampling|Standard error; sample size ideas; sampling methods
-W: Confidence intervals|Meaning; calculation for means and proportions
-W: Hypothesis testing|Null hypothesis; p-value; types of error; common misunderstandings
-W: Comparing means and proportions|t-tests; paired data; assumptions; chi-square test; risk ratio and odds ratio
-W: Correlation and regression|Scatter plot; association and cause; simple linear regression
-X: Data project: Analyse a sample dataset from start to finish; present the result
-A: Weekly problems; data project; calculation tests
-R: OpenStax, Introductory Statistics 2e, free at openstax.org
-R: CDC Epi Info, free software and guide
-
-@EPI301|Epidemiology and Communicable Disease Control|5|3-0-0|B|MIC201|PLO3:D,PLO6:D,PLO10:I
-D: Studies patterns of disease and the control of priority infections. Students practise surveillance, outbreak investigation and program planning.
-O: Calculate and interpret measures of disease frequency
-O: Compare study designs and explain bias and confounding
-O: Describe national surveillance and mandatory reporting
-O: Investigate an outbreak in ten steps
-O: Plan prevention and control of priority infections
-O: Interpret surveillance data for local action
-W: Epidemiology|History; person, place and time; causes of disease
-W: Measuring disease|Incidence, prevalence, attack rate and case fatality
-W: Study designs|Cross-sectional, case-control, cohort and trial; bias and confounding
-W: Screening and surveillance|Case definitions; reporting; early warning; confidentiality
-W: Outbreak investigation|Ten steps; epidemic curve; line list; communication
-W: Cholera and other diarrhoeal disease|Transmission; treatment centre; water; vaccine
-W: Measles, polio and other vaccine-preventable disease|Reporting; campaigns; vitamin A; paralysis surveillance
-W: Tuberculosis|Case finding; contact tracing; treatment support; resistance
-W: Malaria and mosquito-borne disease|Nets; testing; treatment; dengue and chikungunya
-W: HIV, hepatitis and sexually transmitted infections|Testing; treatment; mother to child transmission; stigma
-W: Neglected and animal-related diseases|Schistosomiasis, leishmaniasis, brucellosis and rabies
-W: Epidemic preparedness|Triage; isolation; risk communication; border health
-W: Non-communicable disease epidemiology|Hypertension, diabetes, injury and cancer; prevention
-A: Outbreak simulation report; surveillance data exercise; quizzes
+@EPI201|Epidemiology|5|2-0-0|B|STA201|PLO3:D,PLO6:D,PLO10:I
+D: A full course in the method of epidemiology only: how to measure disease, compare groups, find causes and judge evidence. Diseases appear as examples and are not taught one by one. Control of single diseases is in the communicable and non-communicable disease courses.
+O: Describe a health problem by person, place and time
+O: Calculate and interpret measures of frequency, association and impact
+O: Compare study designs and choose one for a given question
+O: Identify chance, bias and confounding in a study
+O: Judge whether an association is likely to be causal
+O: Investigate an outbreak in ordered steps
+O: Evaluate a surveillance system and a screening program
+W: What epidemiology does|Definition; history; uses; population thinking; levels of prevention
+W: Causes and natural history of disease|Agent, host and environment; web of causes; stages of disease
+W: Measuring frequency|Ratio, proportion and rate; prevalence, cumulative incidence and incidence rate
+W: Measuring death and disability|Crude and specific rates; case fatality; standardisation; healthy life years
+W: Person, place and time|Descriptive studies; maps; trends and seasons; making a hypothesis
+W: Cross-sectional and ecological studies|Design; uses; limits; ecological fallacy
+W: Case-control studies|Choosing cases and controls; odds ratio; recall bias
+W: Cohort studies|Follow-up; risk ratio and rate ratio; loss to follow-up; risk difference
+W: Trials|Randomisation; blinding; intention to treat; ethics; community trials
+W: Chance, bias and confounding|Selection and information bias; confounding; ways to control it; effect modification
+W: From association to cause|Bradford Hill viewpoints; attributable risk; number needed to treat
+W: Screening|Validity and predictive values; benefits and harms; when a program is justified
+W: Surveillance and outbreak investigation|Case definition; line list; epidemic curve; attack rates; control and communication
+X: Reading evidence: Groups present and criticise one published study
+A: Calculation exercises; outbreak report; critique of a published study
 R: CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov
 R: Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int
-R: Current Ministry of Health surveillance guidelines
+R: Celentano DD, Szklo M. Gordis Epidemiology. Elsevier
 
-@ETH301|Nursing Ethics and Health Law|5|2-0-0|N|NUR101|PLO5:D,PLO9:I
+@EPI304|Communicable and Non-communicable Diseases|5|3-0-0|B|MIC201,EPI201 (same semester)|PLO3:D,PLO6:D,PLO10:D
+D: One semester that covers both groups of disease, for programs that cannot give each a course. The first half studies infections and the second half long-lasting diseases. It goes less deep than the two separate courses, and it does not teach epidemiological methods.
+O: Compare communicable and non-communicable diseases in cause, course and control
+O: Explain the spread, signs, prevention and reporting of priority infections
+O: Explain the risks, signs, early detection and long-term care of priority non-communicable diseases
+O: Recognise danger signs and refer in time
+O: Plan health education for one disease of each group
+O: Describe how a health centre can care for both groups together
+W: Two groups of disease|Definitions; double burden; levels of prevention; roles of the health worker
+W: How infections spread and are stopped|Chain of infection; precautions; vaccination; notification
+W: Diseases from water and food|Cholera, typhoid, hepatitis A and E, and worms; rehydration; safe water
+W: Diseases through the air|Tuberculosis, pneumonia, influenza, COVID-19 and measles; ventilation; contacts
+W: Diseases from insects and animals|Malaria, dengue, leishmaniasis, rabies and brucellosis
+W: HIV, hepatitis B and C, and sexually transmitted infections|Prevention; testing; treatment support; mother to child; stigma
+W: Outbreaks|Early warning; reporting; response; talking with the community
+W: Risk factors of non-communicable disease|Tobacco, alcohol, food, inactivity and polluted air; short advice
+W: Blood pressure, heart disease and stroke|Measurement; warning signs; first actions; long-term care
+W: Diabetes|Detection; self-care; emergencies; foot care; pregnancy
+W: Asthma, chronic lung disease and cancer|Triggers; inhalers; early signs; screening; palliative care
+W: Mental health, epilepsy and injury|Recognition; first help; stigma; prevention of injury
+W: One health centre for all|When infections and long-term disease meet; registers; follow-up; home visits
+X: Health education session: Groups teach the class about one disease of each group
+A: Comparison table; two case reports; health education session
+R: WHO. Managing Epidemics: Key Facts About Major Deadly Diseases, second edition, 2023, free at who.int
+R: WHO. Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care, 2020, free at who.int
+R: Current national treatment and surveillance guidelines
+
+@ETH301|Nursing Ethics and Health Law|6|2-0-0|N|NUR101|PLO5:D,PLO9:I
 D: Deepens ethical reasoning and introduces the legal duties of nurses. Law differs between countries, so the lecturer must teach the current national texts and invite a legal expert.
 O: Apply ethical theories and principles to complex cases
 O: Explain duty of care, negligence, consent and confidentiality
@@ -70,7 +75,7 @@ R: International Council of Nurses. ICN Code of Ethics for Nurses, 2021, free at
 R: Beauchamp TL, Childress JF. Principles of Biomedical Ethics. Oxford University Press
 R: Current national health professional laws and codes
 
-@NUR301|Maternal Health Nursing and Midwifery I|5|3-1-2|N|NUR201,NUR202|PLO1:D,PLO2:D,PLO3:D,PLO7:D
+@NUR301|Maternal Health Nursing I|5|3-1-2|N|NUR201,NUR202|PLO1:D,PLO2:D,PLO3:D,PLO7:D
 D: Covers normal pregnancy, labour, birth, the weeks after birth, newborn care and birth spacing. Students practise in the laboratory before entering antenatal clinics and labour wards. Male and female students take the course; privacy and consent guide placement.
 O: Provide antenatal care and birth planning
 O: Monitor labour and use the WHO Labour Care Guide
@@ -150,7 +155,29 @@ R: Two national histories by authors with different views, chosen by the lecture
 R: Current constitution, from an official government source
 R: Archives, museums and recorded interviews
 
-@RES301|Research Methods in Nursing|6|3-0-0|N|STA301|PLO8:D
+@ISL101|Islamic Studies and Ethics|8|2-0-0|G|None|PLO5:I
+D: Explores Islamic teaching on life, health, illness, honesty and service, and how it guides the daily conduct of a health worker. The course should be reviewed by a qualified scholar at each university, because rulings on some medical questions differ.
+O: Explain the objectives of Islamic law and their relation to health care
+O: Explain the duty to seek treatment and to care for the sick, with one example of each
+O: Describe the concessions for prayer and fasting during illness, and when to refer a patient to a scholar
+O: Apply trust, justice and modesty to work in health care
+O: Compare scholarly views on selected medical questions with respect
+W: Foundations and human dignity|Sources of guidance; objectives of the law: protection of faith, life, intellect, family and property; honour of every person; body as a trust; respect for the dead
+W: Health, cleanliness and treatment|Purification, food, moderation and prevention of harm; patience and seeking treatment; visiting the sick; hope
+W: Worship and fasting during illness|Purification with a wound or cast; prayer while seated or lying; combining prayers; whom to ask; who may delay or break the fast; diabetes, pregnancy and breastfeeding; planning with doctor and scholar before Ramadan
+W: Character of the health worker|Sincerity, trust, humility, truthfulness and keeping secrets
+W: Modesty and care across sexes|Necessity; permission; chaperones; privacy in crowded facilities
+W: Family|Rights and duties; birth spacing; breastfeeding; scholarly statements about harm from female genital mutilation
+W: Beginning and end of life|Fertility treatment, miscarriage and end-of-life care; range of scholarly views
+W: Justice and social responsibility|Charity, care for the poor and orphans; honesty in pay and work
+W: Living with difference|Respect for patients and colleagues of other faiths and views; avoiding extremism
+X: Case discussions: Student groups analyse cases with a scholar and a clinician
+A: Reflective essay; group case presentation; two quizzes
+R: Qur'an and recognised hadith collections, chosen by the lecturer
+R: Islamic Organization for Medical Sciences, published recommendations
+R: Al-Bar MA, Chamsi-Pasha H. Contemporary Bioethics: Islamic Perspective. Springer, open access
+
+@RES301|Research Methods in Nursing|6|3-0-0|N|STA201|PLO8:D
 D: Guides students from a clinical question to an ethical research proposal. The finished proposal is used in RES401.
 O: Write a clear research question and objectives
 O: Search for and critically review literature
@@ -174,7 +201,7 @@ R: Open textbooks on research methods from the Open Textbook Library, free at op
 R: Polit DF, Beck CT. Nursing Research. Wolters Kluwer
 R: CIOMS. International Ethical Guidelines for Health-related Research Involving Humans, 2016, free at cioms.ch
 
-@NUR303|Maternal Health Nursing and Midwifery II|6|2-1-2|N|NUR301|PLO1:M,PLO2:D,PLO7:M,PLO10:D
+@NUR303|Maternal Health Nursing II|6|2-1-2|N|NUR301|PLO1:M,PLO2:D,PLO7:M,PLO10:D
 D: Prepares students to recognise complications of pregnancy and birth, give first treatment and refer without delay. Emergency drills are repeated until the team responds correctly.
 O: Recognise danger signs in pregnancy, labour and after birth
 O: Start first treatment for bleeding, severe pre-eclampsia, eclampsia and sepsis under protocol
@@ -202,7 +229,7 @@ R: WHO. Managing Complications in Pregnancy and Childbirth, 2nd edition, 2017, f
 R: WHO, FIGO and ICM. Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage, 2025, free at who.int
 R: OpenStax, Maternal-Newborn Nursing, free at openstax.org
 
-@NUR304|Newborn and Child Health Nursing II|6|2-0-2|N|NUR302|PLO1:M,PLO2:D,PLO7:M
+@NUR304|Child Health Nursing II|6|2-0-2|N|NUR302|PLO1:M,PLO2:D,PLO7:M
 D: Covers sick and small newborns, long-term childhood conditions, children's surgery, emergencies and adolescents.
 O: Resuscitate a newborn in simulation using current guidance
 O: Care for small, premature and sick newborns, including skin-to-skin care
@@ -229,7 +256,7 @@ R: WHO. Essential Newborn Care Course, 2nd edition, 2023, with the provider guid
 R: Ernstmeyer K, Christman E (eds). Nursing Health Promotion. Open RN, 2025, chapters on newborns, ill children and high-risk newborns, free online
 R: WHO. Pocket Book of Hospital Care for Children, 2nd edition, 2013, free at who.int
 
-@NUR305|Mental Health Nursing|6|3-0-2|N|PSY101,PHA202|PLO1:D,PLO4:M,PLO5:D
+@NUR305|Mental Health Nursing|6|3-0-2|N|PSY201,PHA202|PLO1:D,PLO4:M,PLO5:D
 D: Develops skill in caring for people with mental illness in hospital and community. It addresses war, displacement, substance use, stigma and the harmful practice of chaining.
 O: Assess mental state and risk
 O: Build and end a therapeutic relationship
@@ -307,7 +334,7 @@ R: WHO and ICRC. Basic Emergency Care: Approach to the Acutely Ill and Injured, 
 R: American Heart Association, 2025; European Resuscitation Council, 2025; or Resuscitation Council UK, 2025. Use the one your country has adopted, for the whole course
 R: OpenStax, Medical-Surgical Nursing, free at openstax.org
 
-@NUR402|Community Health Nursing II|7|2-0-3|N|NUR204,EPI301|PLO4:M,PLO6:M,PLO9:D
+@NUR402|Community Health Nursing II|7|2-0-3|N|NUR204,EPI201,EPI304|PLO4:M,PLO6:M,PLO9:D
 D: Advances from single households to whole programs. Students plan, deliver and evaluate a community project and manage care in a health centre.
 O: Plan a public health program with measurable indicators
 O: Manage community care for long-term illness
@@ -326,7 +353,7 @@ W: Work, road and home safety|Farm, port and market workers; road injury; burns
 W: Rehabilitation and older people|Home care; disability; caregivers
 W: Reducing harmful practices|Dialogue; local leaders; evaluation; avoiding harm to advocates
 W: Supervising community workers|Selection; training; supportive supervision; incentives
-W: Monitoring and evaluation|Data quality; charts; use of findings; learning
+W: Monitoring and evaluation|Registers, monthly reports and DHIS2; data quality; charts; use of findings
 X: Project presentation: Presentation to community and health authority
 C: Health centre and community project, 135 hours: program delivery, follow-up clinics, outreach and supervision
 A: Community project plan and evaluation; data review; clinical evaluation
@@ -359,7 +386,7 @@ R: Open RN, Nursing Management and Professional Concepts, free online
 R: Marquis BL, Huston CJ. Leadership Roles and Management Functions in Nursing. Wolters Kluwer
 R: WHO. Patient Safety Curriculum Guide: Multi-professional Edition, 2011, free at who.int
 
-@NUR404|Humanitarian and Disaster Nursing|7|2-1-0|N|EPI301,NUR302|PLO5:M,PLO6:M,PLO10:M
+@NUR404|Humanitarian and Disaster Nursing|7|2-1-0|N|EPI201,EPI304,NUR302|PLO5:M,PLO6:M,PLO10:M
 D: Prepares nurses for drought, flood, conflict, displacement and outbreaks. It covers humanitarian principles, rapid assessment, essential services in camps and protection.
 O: Apply humanitarian principles and Sphere standards
 O: Conduct a rapid health assessment
@@ -386,8 +413,8 @@ R: Sphere Association. The Sphere Handbook, 2018, free at spherestandards.org
 R: Inter-Agency Working Group. Inter-Agency Field Manual on Reproductive Health in Humanitarian Settings, 2018, free at iawgfieldmanual.com
 R: WHO. Emergency medical and outbreak toolkits, free at who.int
 
-@RES401|Nursing Research Project|8|1-2-0|N|RES301|PLO8:M,PLO4:M
-D: Students carry out the approved proposal from RES301, individually or in groups of no more than three. Data collection begins only after written ethical approval.
+@RES401|Graduation Project|8|1-2-0|N|RES301|PLO8:M,PLO4:M
+D: Every student of the university completes a graduation project in their own field. Nursing students carry out the approved proposal from RES301, individually or in groups of no more than three. Data collection begins only after written ethical approval.
 O: Conduct a small study according to an approved protocol
 O: Protect participants and data
 O: Analyse findings by the approved plan, and report all results, including unexpected ones
@@ -411,7 +438,7 @@ A: Process and ethics record 20%; written report 60%; oral defence 20%
 R: Students' own literature from RES301
 R: EQUATOR Network reporting guidelines, free at equator-network.org
 
-@NUR405|Older Adult, Rehabilitation and Palliative Nursing|5|2-0-0|N|NUR203|PLO1:D,PLO4:D,PLO5:D
+@NUR306|Older Adult, Rehabilitation and Palliative Nursing|5|2-0-0|N|NUR203|PLO1:D,PLO4:D,PLO5:D
 D: Addresses ageing, disability, serious long-term illness and dying, in homes as well as hospitals.
 O: Conduct a full assessment of an older person
 O: Plan care for falls, confusion, frailty and incontinence
@@ -455,7 +482,7 @@ R: WHO. Nurse Educator Core Competencies, 2016, free at who.int
 R: Billings DM, Halstead JA. Teaching in Nursing. Elsevier
 R: This library's development process and lecture note pattern
 
-@NUR407|Clinical Internship|8|0-0-10|N|All Year 1 to Year 3 nursing courses,NUR401,NUR402,NUR403|PLO1:M,PLO2:M,PLO3:M,PLO4:M,PLO5:M,PLO7:M,PLO9:M,PLO10:M
+@NUR407|Nursing Internship|8|0-0-10|N|All Year 1 to Year 3 nursing courses,NUR401,NUR402,NUR403|PLO1:M,PLO2:M,PLO3:M,PLO4:M,PLO5:M,PLO7:M,PLO9:M,PLO10:M
 D: Final supervised practice of 450 hours. The student moves gradually to the responsibility of a new graduate, while a registered professional remains accountable and available. In weeks 14 and 15 the student works 45 hours in a chosen area: mental health, wherever a supervised unit exists, or any other rotation area.
 O: Manage care for a group of patients with indirect supervision
 O: State each clinical decision, its reason and its urgency for assigned patients, and act or call for help as the local protocol requires

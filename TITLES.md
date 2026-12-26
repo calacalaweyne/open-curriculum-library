@@ -1,13 +1,13 @@
 # Find a course by its title
 
-Universities use different names for the same course. This list has 1763 titles for 403 courses. Find your title, then open the course with that code.
+Universities use different names for the same course. This list has 1767 titles for 404 courses. Find your title, then open the course with that code.
 
 | Title | Course in this library | Status |
 |---|---|---|
 | Abstract Algebra | MAT301 Algebra and Number Theory | To be written |
 | Academic English | ENG103 Academic English | Outline ready |
-| Academic English I | ENG101 English for Academic Study I | Outline ready |
-| Academic English II | ENG102 English for Academic Study II | Outline ready |
+| Academic English I | ENG101 English Language I | Complete |
+| Academic English II | ENG102 English Language II | Outline ready |
 | Academic Reading | ENG104 Reading and Vocabulary | Outline ready |
 | Academic Writing | ENG106 Academic Writing | Outline ready |
 | Accident and Emergency Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
@@ -21,6 +21,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Adult Health Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Adult Nursing I | NUR202 Adult Health Nursing I | Outline ready |
 | Adult Nursing II | NUR203 Adult Health Nursing II | Outline ready |
+| Advanced Academic English | ENG202 English Language IV | Outline ready |
 | Advanced Accounting | ACC402 Advanced Financial Reporting | To be written |
 | Advanced Algorithms | CSC301 Design and Analysis of Algorithms | To be written |
 | Advanced Composition | EGL204 Advanced Writing | To be written |
@@ -92,14 +93,15 @@ Universities use different names for the same course. This list has 1763 titles 
 | Applied Economic Analysis | ECO402 Applied Econometrics | To be written |
 | Applied Economic Policy | ECO401 Economic Policy and Planning | To be written |
 | Applied Linguistics | EGL305 Second Language Learning | To be written |
+| Applied Mathematics for Health | MAT103 Mathematics for Health Sciences | Outline ready |
 | Applied Mechanics | ENR201 Statics | To be written |
 | Applied Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Applied Thermal Engineering | MEC304 Applied Thermodynamics | To be written |
 | Applied Thermodynamics | MEC304 Applied Thermodynamics | To be written |
 | Aquaculture | ANS405 Fisheries and Aquaculture | To be written |
-| Arabic for Health Professionals | ARB101 Arabic for Health Professionals | Outline ready |
-| Arabic for Nurses | ARB101 Arabic for Health Professionals | Outline ready |
-| Arabic Language | ARB101 Arabic for Health Professionals | Outline ready |
+| Arabic for Health Professionals | ARB101 Arabic Language | Outline ready |
+| Arabic for Nurses | ARB101 Arabic Language | Outline ready |
+| Arabic Language | ARB101 Arabic Language | Outline ready |
 | Arid Zone Agriculture | AGR306 Dryland Farming | To be written |
 | Artificial Insemination | ANS306 Animal Reproduction | To be written |
 | Artificial Intelligence | CSC306 Artificial Intelligence | To be written |
@@ -125,30 +127,31 @@ Universities use different names for the same course. This list has 1763 titles 
 | Basic English Grammar | EGL101 English Grammar in Use | To be written |
 | Basic Epidemiology | EPI201 Epidemiology | Outline ready |
 | Basic Mathematics | MAT100 Algebra and Trigonometry | To be written |
-| Basic Mathematics | MAT105 Mathematics | Outline ready |
+| Basic Mathematics | MAT105 College Mathematics | Outline ready |
 | Basic Nursing | NUR101 Fundamentals of Nursing I | Complete |
 | Basic Nursing II | NUR102 Fundamentals of Nursing II | Complete |
 | Basic Nursing Procedures | NUR102 Fundamentals of Nursing II | Complete |
 | Basic Nursing Skills | NUR101 Fundamentals of Nursing I | Complete |
 | Basic Science for Teachers | PRI101 Science for Primary Teachers | To be written |
 | Basic Statistics | STA101 Introduction to Statistics | To be written |
-| Behavioral Sciences | PSY101 Psychology for Health Professionals | Outline ready |
+| Behavioral Sciences | PSY201 Health Psychology | Outline ready |
 | Behaviour in Organisations | MGT202 Organisational Behaviour | To be written |
 | Behaviour Management in Class | EDU302 Classroom Management | To be written |
 | Behavioural Medicine | PSY201 Health Psychology | Outline ready |
-| Behavioural Science | PSY101 Psychology for Health Professionals | Outline ready |
+| Behavioural Science | PSY201 Health Psychology | Outline ready |
 | Big Data Analytics | INT404 Data Analytics | To be written |
 | Bills of Quantities | CIV405 Quantity Surveying | To be written |
-| Biochemistry | BCH201 Biochemistry for Nurses | Outline ready |
-| Biochemistry for Nurses | BCH201 Biochemistry for Nurses | Outline ready |
+| Biochemistry | BCH201 Biochemistry | Outline ready |
+| Biochemistry for Nurses | BCH201 Biochemistry | Outline ready |
 | Biodiversity | ENV304 Biodiversity and Conservation | To be written |
 | Biodiversity and Conservation | ENV304 Biodiversity and Conservation | To be written |
 | Bioethics | ETH301 Nursing Ethics and Health Law | Outline ready |
-| Biological Chemistry | BCH201 Biochemistry for Nurses | Outline ready |
+| Biological Chemistry | BCH201 Biochemistry | Outline ready |
 | Biology for Nurses | BIO101 General Biology for Health Sciences | Complete |
 | Biology I | BIO110 General Biology | To be written |
 | Biostatistics | STA201 Probability and Biostatistics | Outline ready |
 | Biostatistics | STA301 Mathematics and Biostatistics | Outline ready |
+| Biostatistics for Nurses | STA201 Probability and Biostatistics | Outline ready |
 | Building Construction | CIV306 Building Construction | To be written |
 | Building Materials | CIV203 Construction Materials | To be written |
 | Building Technology | CIV306 Building Construction | To be written |
@@ -167,7 +170,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Business Mathematics | MAT110 Business Mathematics | To be written |
 | Business Maths | MAT110 Business Mathematics | To be written |
 | Business Policy | MGT401 Strategic Management | To be written |
-| Business Research Project | BUS490 Final Research Project | To be written |
+| Business Research Project | BUS490 Graduation Project | To be written |
 | Business Start-Up | ENT301 Entrepreneurship and Innovation | To be written |
 | Business Statistics | ECO203 Statistics for Economists | To be written |
 | Business Strategy | MGT401 Strategic Management | To be written |
@@ -181,13 +184,13 @@ Universities use different names for the same course. This list has 1763 titles 
 | Camel Production | ANS302 Camel Production | To be written |
 | Camel Science | ANS302 Camel Production | To be written |
 | Camelid Production | ANS302 Camel Production | To be written |
-| Capstone Design I | ENR490 Design Project I | To be written |
-| Capstone Design II | ENR491 Design Project II | To be written |
-| Capstone Project | BUS490 Final Research Project | To be written |
-| Capstone Project | RES401 Nursing Research Project | Outline ready |
-| Capstone Project I | CSC490 Final Project I | To be written |
-| Capstone Project II | CSC491 Final Project II | To be written |
-| Care of Older People | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Capstone Design I | ENR490 Graduation Project I | To be written |
+| Capstone Design II | ENR491 Graduation Project II | To be written |
+| Capstone Project | BUS490 Graduation Project | To be written |
+| Capstone Project | RES401 Graduation Project | Outline ready |
+| Capstone Project I | CSC490 Graduation Project I | To be written |
+| Capstone Project II | CSC491 Graduation Project II | To be written |
+| Care of Older People | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | Case Management | SWK401 Case Management | To be written |
 | Case Management in Social Work | SWK401 Case Management | To be written |
 | Case Work Management | SWK401 Case Management | To be written |
@@ -203,6 +206,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Child Development | EDU102 Child and Adolescent Development | To be written |
 | Child Health | NUR302 Child Health Nursing I | Outline ready |
 | Child Health Nursing I | NUR302 Child Health Nursing I | Outline ready |
+| Child Health Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Child Protection | SWK302 Child Protection | To be written |
 | Child Protection and Welfare | SWK302 Child Protection | To be written |
 | Child Rights | SWK302 Child Protection | To be written |
@@ -237,11 +241,11 @@ Universities use different names for the same course. This list has 1763 titles 
 | Climatology and Meteorology | ENV203 Weather and Climate | To be written |
 | Clinical Assessment | NUR201 Health Assessment | Outline ready |
 | Clinical Attachment | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Clinical Biochemistry for Nurses | BCH201 Biochemistry for Nurses | Outline ready |
+| Clinical Biochemistry for Nurses | BCH201 Biochemistry | Outline ready |
 | Clinical Epidemiology | EPI201 Epidemiology | Outline ready |
 | Clinical Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Clinical Internship | NUR407 Clinical Internship | Outline ready |
-| Clinical Internship | NUR480 Nursing Internship | Outline ready |
+| Clinical Internship | NUR407 Nursing Internship | Outline ready |
+| Clinical Internship | NUR480 Nursing Internship Year | Outline ready |
 | Clinical Internship for Health Professions | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
 | Clinical Nursing Skills | NUR102 Fundamentals of Nursing II | Complete |
@@ -250,13 +254,14 @@ Universities use different names for the same course. This list has 1763 titles 
 | Clinical Pharmacology I | PHA201 Pharmacology I | Outline ready |
 | Clinical Pharmacology II | PHA202 Pharmacology II | Outline ready |
 | Clinical Practicum | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Clinical Practicum | NUR407 Clinical Internship | Outline ready |
+| Clinical Practicum | NUR407 Nursing Internship | Outline ready |
 | Clinical Teaching | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Cloud and Distributed Systems | CSC403 Cloud and Distributed Systems | To be written |
 | Cloud Computing | CSC403 Cloud and Distributed Systems | To be written |
 | Coastal and Marine Environment | ENV406 Coastal and Marine Environment | To be written |
 | Coastal Zone Management | ENV406 Coastal and Marine Environment | To be written |
 | College Algebra | MAT100 Algebra and Trigonometry | To be written |
+| College Mathematics | MAT105 College Mathematics | Outline ready |
 | Commercial Correspondence | BUS110 Business Communication | To be written |
 | Commercial Law | LAW201 Business Law | To be written |
 | Commercial Mathematics | MAT110 Business Mathematics | To be written |
@@ -271,8 +276,10 @@ Universities use different names for the same course. This list has 1763 titles 
 | Communication Skills in English I | ENG091 General English I | Outline ready |
 | Communication Skills in English II | ENG092 General English II | Outline ready |
 | Communication Systems | EEE307 Communication Systems | To be written |
-| Communicative English I | ENG101 English for Academic Study I | Outline ready |
-| Communicative English II | ENG102 English for Academic Study II | Outline ready |
+| Communicative English I | ENG101 English Language I | Complete |
+| Communicative English II | ENG102 English Language II | Outline ready |
+| Communicative English III | ENG201 English Language III | Outline ready |
+| Communicative English IV | ENG202 English Language IV | Outline ready |
 | Community Development | SWK301 Community Development | To be written |
 | Community Health | NUR204 Community Health Nursing I | Outline ready |
 | Community Health Nursing I | NUR204 Community Health Nursing I | Outline ready |
@@ -287,12 +294,12 @@ Universities use different names for the same course. This list has 1763 titles 
 | Comparative Government | POL201 Comparative Politics | To be written |
 | Comparative Government and Politics | POL201 Comparative Politics | To be written |
 | Comparative Politics | POL201 Comparative Politics | To be written |
-| Complicated Obstetrics | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
+| Complicated Obstetrics | NUR303 Maternal Health Nursing II | Outline ready |
 | Composition | ENG106 Academic Writing | Outline ready |
 | Computability | CSC302 Theory of Computation | To be written |
 | Computational Methods | ENR302 Numerical Methods | To be written |
 | Computer Applications | ICT100 Computer Skills | Complete |
-| Computer Applications in Health | ICT101 Computer Skills and Digital Health | Outline ready |
+| Computer Applications in Health | ICT100 Computer Skills | Complete |
 | Computer Architecture | CSC202 Computer Organisation and Architecture | To be written |
 | Computer Hardware | INT201 Computer Hardware and Support | To be written |
 | Computer Hardware and Support | INT201 Computer Hardware and Support | To be written |
@@ -308,8 +315,8 @@ Universities use different names for the same course. This list has 1763 titles 
 | Computer Science Internship | CSC480 Computing Internship | To be written |
 | Computer Security | CSC402 Information Security | To be written |
 | Computer Skills | ICT100 Computer Skills | Complete |
-| Computer Skills and Digital Health | ICT101 Computer Skills and Digital Health | Outline ready |
-| Computer Skills for Nurses | ICT101 Computer Skills and Digital Health | Outline ready |
+| Computer Skills and Digital Health | ICT100 Computer Skills | Complete |
+| Computer Skills for Nurses | ICT100 Computer Skills | Complete |
 | Computer Systems | CSC202 Computer Organisation and Architecture | To be written |
 | Computer-Aided Design | MEC306 Computer-Aided Design and Manufacturing | To be written |
 | Computer-Aided Design and Manufacturing | MEC306 Computer-Aided Design and Manufacturing | To be written |
@@ -325,7 +332,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Conflict Resolution | POL301 Peace and Conflict Studies | To be written |
 | Conservation Biology | ENV304 Biodiversity and Conservation | To be written |
 | Consolidated Accounts | ACC402 Advanced Financial Reporting | To be written |
-| Consolidation of Clinical Practice | NUR407 Clinical Internship | Outline ready |
+| Consolidation of Clinical Practice | NUR407 Nursing Internship | Outline ready |
 | Constitution and Government | LAW103 Constitutional Law | To be written |
 | Constitutional and Administrative Law | LAW103 Constitutional Law | To be written |
 | Constitutional Law | LAW103 Constitutional Law | To be written |
@@ -406,8 +413,6 @@ Universities use different names for the same course. This list has 1763 titles 
 | Design of Machine Elements II | MEC404 Machine Design II | To be written |
 | Design of Steel Structures | CIV403 Steel Structures | To be written |
 | Design Patterns | CSC205 Object-Oriented Design | To be written |
-| Design Project I | ENR490 Design Project I | To be written |
-| Design Project II | ENR491 Design Project II | To be written |
 | Development Economics | ECO303 Development Economics | To be written |
 | Development Planning | PAD304 Development Planning | To be written |
 | Development Planning and Administration | PAD304 Development Planning | To be written |
@@ -418,7 +423,6 @@ Universities use different names for the same course. This list has 1763 titles 
 | Differential Equations | MAT202 Differential Equations | To be written |
 | Digital Electronics | EEE203 Digital Logic Design | To be written |
 | Digital Government | PAD303 Digital Government | To be written |
-| Digital Health | ICT101 Computer Skills and Digital Health | Outline ready |
 | Digital Literacy | ICT100 Computer Skills | Complete |
 | Digital Logic Design | EEE203 Digital Logic Design | To be written |
 | Digital Marketing | MKT301 Digital Marketing | To be written |
@@ -445,12 +449,13 @@ Universities use different names for the same course. This list has 1763 titles 
 | Disease Control | EPI304 Communicable and Non-communicable Diseases | Outline ready |
 | Disease Prevention and Control | EPI304 Communicable and Non-communicable Diseases | Outline ready |
 | Diseases of Public Health Importance | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Dissertation | AGR490 Final Research Project | To be written |
-| Dissertation | BUS490 Final Research Project | To be written |
-| Dissertation | RES401 Nursing Research Project | Outline ready |
-| Dissertation | SSC490 Final Research Project | To be written |
+| Dissertation | AGR490 Graduation Project | To be written |
+| Dissertation | BUS490 Graduation Project | To be written |
+| Dissertation | RES401 Graduation Project | Outline ready |
+| Dissertation | SSC490 Graduation Project | To be written |
 | Distributed Systems | CSC403 Cloud and Distributed Systems | To be written |
 | District Nursing | NUR402 Community Health Nursing II | Outline ready |
+| Dosage Calculations | MAT103 Mathematics for Health Sciences | Outline ready |
 | Drafting | LAW404 Legal Drafting | To be written |
 | Drafting of Legal Documents | LAW404 Legal Drafting | To be written |
 | Drama | EGL401 Drama and Oral Skills | To be written |
@@ -493,7 +498,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Educational Media | EDU204 Educational Technology | To be written |
 | Educational Psychology | EDU201 Educational Psychology | To be written |
 | Educational Research | EDU304 Action Research for Teachers | To be written |
-| Educational Research Project | EDU490 Final Education Project | To be written |
+| Educational Research Project | EDU490 Graduation Project | To be written |
 | Educational Technology | EDU204 Educational Technology | To be written |
 | Effective Communication | ENG114 Public Speaking and Presentation | Outline ready |
 | EIA | ENV401 Environmental Impact Assessment | To be written |
@@ -522,7 +527,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Electronics II | EEE301 Electronics II | To be written |
 | Electrotechnology | MEC307 Electrical Technology | To be written |
 | Elementary English | ENG091 General English I | Outline ready |
-| Elementary Mathematics | MAT105 Mathematics | Outline ready |
+| Elementary Mathematics | MAT105 College Mathematics | Outline ready |
 | Elementary Mathematics for Teachers | PRI102 Mathematics for Primary Teachers | To be written |
 | Elementary Statistics | STA101 Introduction to Statistics | To be written |
 | Embedded Systems | EEE304 Microprocessors and Embedded Systems | To be written |
@@ -530,7 +535,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Emergency Education | EDU403 Education in Emergencies | To be written |
 | Emergency Management | ENV403 Disaster Risk Reduction | To be written |
 | Emergency Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
-| Emergency Obstetric Care | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
+| Emergency Obstetric Care | NUR303 Maternal Health Nursing II | Outline ready |
 | Emergency Preparedness | NUR404 Humanitarian and Disaster Nursing | Outline ready |
 | Employment Law | LAW308 Labour Law | To be written |
 | Energy and Environment | ENV405 Energy and Environment | To be written |
@@ -566,13 +571,13 @@ Universities use different names for the same course. This list has 1763 titles 
 | Engines and Vehicles | MEC402 Engines and Vehicles | To be written |
 | English | ENG103 Academic English | Outline ready |
 | English Composition | ENG106 Academic Writing | Outline ready |
-| English Composition I | ENG101 English for Academic Study I | Outline ready |
-| English Composition II | ENG102 English for Academic Study II | Outline ready |
+| English Composition I | ENG101 English Language I | Complete |
+| English Composition II | ENG102 English Language II | Outline ready |
 | English Conversation | ENG105 Listening and Speaking | Outline ready |
 | English Exam Preparation | ENG115 English Test Preparation | Outline ready |
 | English for Academic Purposes | ENG103 Academic English | Outline ready |
-| English for Academic Study I | ENG101 English for Academic Study I | Outline ready |
-| English for Academic Study II | ENG102 English for Academic Study II | Outline ready |
+| English for Academic Study I | ENG101 English Language I | Complete |
+| English for Academic Study II | ENG102 English Language II | Outline ready |
 | English for Beginners | ENG091 General English I | Outline ready |
 | English for Computing | ENG112 Technical English for Science and Engineering | Outline ready |
 | English for Engineers | ENG112 Technical English for Science and Engineering | Outline ready |
@@ -580,21 +585,22 @@ Universities use different names for the same course. This list has 1763 titles 
 | English for Health Sciences | ENG110 English for Health Professions | Outline ready |
 | English for Medical Purposes | ENG110 English for Health Professions | Outline ready |
 | English for Nurses | ENG110 English for Health Professions | Outline ready |
-| English for Nurses I | ENG101 English for Academic Study I | Outline ready |
-| English for Nurses II | ENG102 English for Academic Study II | Outline ready |
+| English for Nurses I | ENG101 English Language I | Complete |
+| English for Nurses II | ENG102 English Language II | Outline ready |
 | English for Nursing | ENG110 English for Health Professions | Outline ready |
 | English for Science and Technology | ENG112 Technical English for Science and Engineering | Outline ready |
 | English for Specific Purposes: Health | ENG110 English for Health Professions | Outline ready |
 | English Grammar | EGL101 English Grammar in Use | To be written |
 | English Grammar in Use | EGL101 English Grammar in Use | To be written |
-| English I | ENG091 General English I | Outline ready |
-| English I | ENG101 English for Academic Study I | Outline ready |
-| English II | ENG092 General English II | Outline ready |
-| English II | ENG102 English for Academic Study II | Outline ready |
+| English I | ENG101 English Language I | Complete |
+| English II | ENG102 English Language II | Outline ready |
+| English III | ENG201 English Language III | Outline ready |
 | English in One Semester | ENG103 Academic English | Outline ready |
-| English Language | ENG103 Academic English | Outline ready |
-| English Language I | ENG101 English for Academic Study I | Outline ready |
-| English Language II | ENG102 English for Academic Study II | Outline ready |
+| English IV | ENG202 English Language IV | Outline ready |
+| English Language I | ENG101 English Language I | Complete |
+| English Language II | ENG102 English Language II | Outline ready |
+| English Language III | ENG201 English Language III | Outline ready |
+| English Language IV | ENG202 English Language IV | Outline ready |
 | English Phonetics and Phonology | EGL201 Phonetics and Pronunciation | To be written |
 | English Proficiency | ENG115 English Test Preparation | Outline ready |
 | English Structure | EGL202 English Structure | To be written |
@@ -670,16 +676,10 @@ Universities use different names for the same course. This list has 1763 titles 
 | Field Practicum I | SWK380 Field Practice I | To be written |
 | Field Practicum II | SWK480 Field Practice II | To be written |
 | Field Theory | EEE205 Electromagnetic Fields | To be written |
-| Final Clinical Placement | NUR407 Clinical Internship | Outline ready |
-| Final Education Project | EDU490 Final Education Project | To be written |
-| Final Practicum | NUR407 Clinical Internship | Outline ready |
-| Final Project I | CSC490 Final Project I | To be written |
-| Final Project II | CSC491 Final Project II | To be written |
-| Final Research Project | AGR490 Final Research Project | To be written |
-| Final Research Project | BUS490 Final Research Project | To be written |
-| Final Research Project | SSC490 Final Research Project | To be written |
-| Final Year Project I | ENR490 Design Project I | To be written |
-| Final Year Project II | ENR491 Design Project II | To be written |
+| Final Clinical Placement | NUR407 Nursing Internship | Outline ready |
+| Final Practicum | NUR407 Nursing Internship | Outline ready |
+| Final Year Project I | ENR490 Graduation Project I | To be written |
+| Final Year Project II | ENR491 Graduation Project II | To be written |
 | Financial Accounting I | ACC101 Principles of Accounting I | To be written |
 | Financial Accounting II | ACC102 Principles of Accounting II | To be written |
 | Financial Institutions and Markets | FIN302 Banking and Financial Institutions | To be written |
@@ -705,21 +705,23 @@ Universities use different names for the same course. This list has 1763 titles 
 | Foundation Engineering | CIV401 Foundation Engineering | To be written |
 | Foundation English I | ENG091 General English I | Outline ready |
 | Foundation English II | ENG092 General English II | Outline ready |
-| Foundation Mathematics | MAT105 Mathematics | Outline ready |
+| Foundation Mathematics | MAT105 College Mathematics | Outline ready |
 | Foundations of Education | EDU101 Foundations of Education | To be written |
 | Foundations of Nursing I | NUR101 Fundamentals of Nursing I | Complete |
 | Foundations of Nursing II | NUR102 Fundamentals of Nursing II | Complete |
 | Freshman Composition | ENG106 Academic Writing | Outline ready |
 | Freshman English | ENG103 Academic English | Outline ready |
-| Freshman English I | ENG101 English for Academic Study I | Outline ready |
-| Freshman English II | ENG102 English for Academic Study II | Outline ready |
+| Freshman English I | ENG101 English Language I | Complete |
+| Freshman English II | ENG102 English Language II | Outline ready |
+| Freshman English III | ENG201 English Language III | Outline ready |
+| Freshman English IV | ENG202 English Language IV | Outline ready |
 | Fruit and Vegetable Production | AGR303 Horticulture | To be written |
 | Full Stack Development | CSC305 Web Development | To be written |
 | Functional Grammar | EGL101 English Grammar in Use | To be written |
 | Fundamentals of Accounting I | ACC101 Principles of Accounting I | To be written |
 | Fundamentals of Accounting II | ACC102 Principles of Accounting II | To be written |
 | Fundamentals of Computing | CSC100 Introduction to Computing | To be written |
-| Fundamentals of Mathematics | MAT105 Mathematics | Outline ready |
+| Fundamentals of Mathematics | MAT105 College Mathematics | Outline ready |
 | Fundamentals of Nursing | NUR101 Fundamentals of Nursing I | Complete |
 | Fundamentals of Nursing I | NUR101 Fundamentals of Nursing I | Complete |
 | Fundamentals of Nursing II | NUR102 Fundamentals of Nursing II | Complete |
@@ -739,13 +741,12 @@ Universities use different names for the same course. This list has 1763 titles 
 | General Epidemiology | EPI201 Epidemiology | Outline ready |
 | General Linguistics | EGL301 Introduction to Linguistics | To be written |
 | General Mathematics | MAT100 Algebra and Trigonometry | To be written |
-| General Mathematics | MAT105 Mathematics | Outline ready |
+| General Mathematics | MAT105 College Mathematics | Outline ready |
 | General Methods of Teaching | EDU202 General Teaching Methods | To be written |
 | General Pathology | PAT201 Pathophysiology | Outline ready |
 | General Pharmacology | PHA201 Pharmacology I | Outline ready |
 | General Physics I | PHY101 Physics I | To be written |
 | General Physics II | PHY102 Physics II | To be written |
-| General Psychology | PSY101 Psychology for Health Professionals | Outline ready |
 | General Psychology | PSY110 Introduction to Psychology | To be written |
 | General Sociology | SOC110 Introduction to Sociology | To be written |
 | General Statistics | STA101 Introduction to Statistics | To be written |
@@ -760,30 +761,32 @@ Universities use different names for the same course. This list has 1763 titles 
 | Geometry for Teachers | MAT203 Geometry | To be written |
 | Geotechnical Engineering I | CIV302 Soil Mechanics | To be written |
 | Geotechnical Engineering II | CIV401 Foundation Engineering | To be written |
-| Geriatric Nursing | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
-| Gerontological Nursing | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Geriatric Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Gerontological Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | Gerontological Social Work | SWK405 Social Work with Older People | To be written |
-| Gerontology | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Gerontology | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | GIS | ENV301 Geographic Information Systems | To be written |
 | Government Accounting | ACC401 Public Sector Accounting | To be written |
 | Government and Administration | PAD101 Introduction to Public Administration | To be written |
 | Government Budgeting | PAD203 Public Finance and Budgeting | To be written |
 | Government Procurement | PAD402 Public Procurement | To be written |
 | Governmental and Not-for-Profit Accounting | ACC401 Public Sector Accounting | To be written |
-| Graduation Project | EDU490 Final Education Project | To be written |
-| Graduation Project | RES401 Nursing Research Project | Outline ready |
-| Graduation Project | SSC490 Final Research Project | To be written |
-| Graduation Project I | CSC490 Final Project I | To be written |
-| Graduation Project I | ENR490 Design Project I | To be written |
-| Graduation Project II | CSC491 Final Project II | To be written |
-| Graduation Project II | ENR491 Design Project II | To be written |
+| Graduation Project | AGR490 Graduation Project | To be written |
+| Graduation Project | BUS490 Graduation Project | To be written |
+| Graduation Project | EDU490 Graduation Project | To be written |
+| Graduation Project | RES401 Graduation Project | Outline ready |
+| Graduation Project | SSC490 Graduation Project | To be written |
+| Graduation Project I | CSC490 Graduation Project I | To be written |
+| Graduation Project I | ENR490 Graduation Project I | To be written |
+| Graduation Project II | CSC491 Graduation Project II | To be written |
+| Graduation Project II | ENR491 Graduation Project II | To be written |
 | Grammar I | EGL101 English Grammar in Use | To be written |
 | Grammar II | EGL202 English Structure | To be written |
 | Graphic Design | INT304 Digital Media | To be written |
 | Group Work | SWK203 Social Work with Groups | To be written |
 | Guidance and Counselling | EDU402 Guidance and Counselling | To be written |
 | Guidance Services | EDU402 Guidance and Counselling | To be written |
-| Gynaecological Nursing | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
+| Gynaecological Nursing | NUR303 Maternal Health Nursing II | Outline ready |
 | Hardware and Technical Support | INT201 Computer Hardware and Support | To be written |
 | Health and Safety at School | PRI306 Health and Safety at School | To be written |
 | Health and Safety Engineering | ENR401 Professional Practice and Safety | To be written |
@@ -795,9 +798,9 @@ Universities use different names for the same course. This list has 1763 titles 
 | Health Education and Clinical Teaching | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Education and Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Entrepreneurship | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
-| Health Informatics | ICT101 Computer Skills and Digital Health | Outline ready |
 | Health Innovation | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
 | Health Law | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Health Mathematics | MAT103 Mathematics for Health Sciences | Outline ready |
 | Health Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Psychology | PSY201 Health Psychology | Outline ready |
 | Health Research Methods | RES301 Research Methods in Nursing | Outline ready |
@@ -809,7 +812,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Heat Transfer | MEC303 Heat Transfer | To be written |
 | Heating, Ventilation and Air Conditioning | MEC401 Refrigeration and Air Conditioning | To be written |
 | Helping Skills | SWK404 Counselling Skills | To be written |
-| High-Risk Pregnancy | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
+| High-Risk Pregnancy | NUR303 Maternal Health Nursing II | Outline ready |
 | Highway and Transport Engineering | CIV305 Highway and Transport Engineering | To be written |
 | Highway Engineering | CIV305 Highway and Transport Engineering | To be written |
 | History and Citizenship | HIS301 National History, Society and Citizenship | Outline ready |
@@ -821,7 +824,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | History of Science | SCE402 History of Mathematics and Science | To be written |
 | Horticulture | AGR303 Horticulture | To be written |
 | Hospital Attachment | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Hospital Internship | NUR480 Nursing Internship | Outline ready |
+| Hospital Internship | NUR480 Nursing Internship Year | Outline ready |
 | HRM | HRM201 Human Resource Management | To be written |
 | Human Anatomy | ANA101 Anatomy and Physiology I | Complete |
 | Human Anatomy and Physiology I | ANA101 Anatomy and Physiology I | Complete |
@@ -890,6 +893,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Intensive Care Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
 | Interaction Design | CSC404 Human and Computer Interaction | To be written |
 | Interface Design | SWE304 User Interface Design | To be written |
+| Intermediate Academic English | ENG201 English Language III | Outline ready |
 | Intermediate Accounting I | ACC201 Intermediate Accounting I | To be written |
 | Intermediate Accounting II | ACC202 Intermediate Accounting II | To be written |
 | Intermediate English | ENG092 General English II | Outline ready |
@@ -909,8 +913,8 @@ Universities use different names for the same course. This list has 1763 titles 
 | International Trade Theory and Policy | ECO301 International Trade | To be written |
 | Internet Marketing | MKT301 Digital Marketing | To be written |
 | Internet Programming | CSC305 Web Development | To be written |
-| Internship in Nursing | NUR480 Nursing Internship | Outline ready |
-| Internship Year | NUR480 Nursing Internship | Outline ready |
+| Internship in Nursing | NUR480 Nursing Internship Year | Outline ready |
+| Internship Year | NUR480 Nursing Internship Year | Outline ready |
 | Introduction to Accounting | ACC101 Principles of Accounting I | To be written |
 | Introduction to Agriculture | AGR101 Introduction to Agriculture | To be written |
 | Introduction to Animal Husbandry | ANS101 Introduction to Animal Science | To be written |
@@ -924,7 +928,6 @@ Universities use different names for the same course. This list has 1763 titles 
 | Introduction to Chemistry | CHM101 Chemistry for Health Sciences | Complete |
 | Introduction to Computer Science | CSC100 Introduction to Computing | To be written |
 | Introduction to Computers | ICT100 Computer Skills | Complete |
-| Introduction to Computers | ICT101 Computer Skills and Digital Health | Outline ready |
 | Introduction to Computing | CSC100 Introduction to Computing | To be written |
 | Introduction to Counselling | SWK404 Counselling Skills | To be written |
 | Introduction to Data Science | INT404 Data Analytics | To be written |
@@ -958,7 +961,6 @@ Universities use different names for the same course. This list has 1763 titles 
 | Introduction to Political Science | POL101 Introduction to Political Science | To be written |
 | Introduction to Politics | POL101 Introduction to Political Science | To be written |
 | Introduction to Programming | CSC101 Programming I | To be written |
-| Introduction to Psychology | PSY101 Psychology for Health Professionals | Outline ready |
 | Introduction to Psychology | PSY110 Introduction to Psychology | To be written |
 | Introduction to Public Administration | PAD101 Introduction to Public Administration | To be written |
 | Introduction to Research | RES300 Research Methods | To be written |
@@ -1105,27 +1107,29 @@ Universities use different names for the same course. This list has 1763 titles 
 | Materials Development in English Teaching | EGL306 English Tests and Materials | To be written |
 | Materials Science | ENR202 Engineering Materials | To be written |
 | Materials Science and Engineering | ENR202 Engineering Materials | To be written |
-| Maternal and Child Health I | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
-| Maternal Health Nursing and Midwifery I | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
-| Maternal Health Nursing and Midwifery II | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
-| Maternal-Newborn Nursing | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
-| Maternity Nursing | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
+| Maternal and Child Health I | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternal Health Nursing and Midwifery I | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternal Health Nursing and Midwifery II | NUR303 Maternal Health Nursing II | Outline ready |
+| Maternal Health Nursing I | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternal Health Nursing II | NUR303 Maternal Health Nursing II | Outline ready |
+| Maternal-Newborn Nursing | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternity Nursing | NUR301 Maternal Health Nursing I | Outline ready |
 | Mathematical Analysis I | MAT101 Calculus I | To be written |
 | Mathematical Analysis II | MAT102 Calculus II | To be written |
-| Mathematics | MAT105 Mathematics | Outline ready |
+| Mathematics | MAT105 College Mathematics | Outline ready |
 | Mathematics and Biostatistics | STA301 Mathematics and Biostatistics | Outline ready |
 | Mathematics and Biostatistics for Nurses | STA301 Mathematics and Biostatistics | Outline ready |
 | Mathematics Content for Primary School | PRI102 Mathematics for Primary Teachers | To be written |
 | Mathematics for Business | MAT110 Business Mathematics | To be written |
 | Mathematics for Computer Science | CSC110 Discrete Mathematics | To be written |
 | Mathematics for Economists | MAT110 Business Mathematics | To be written |
-| Mathematics for Health Sciences | MAT105 Mathematics | Outline ready |
-| Mathematics for Nurses | MAT105 Mathematics | Outline ready |
+| Mathematics for Health Sciences | MAT103 Mathematics for Health Sciences | Outline ready |
+| Mathematics for Nurses | MAT103 Mathematics for Health Sciences | Outline ready |
 | Mathematics for Primary Teachers | PRI102 Mathematics for Primary Teachers | To be written |
 | Mathematics I | MAT100 Algebra and Trigonometry | To be written |
 | Mathematics Pedagogy | SCE301 Teaching Mathematics | To be written |
 | Mathematics Teaching Methods | SCE301 Teaching Mathematics | To be written |
-| Maths | MAT105 Mathematics | Outline ready |
+| Maths | MAT105 College Mathematics | Outline ready |
 | Matrix Algebra | MAT201 Linear Algebra | To be written |
 | Measurement and Evaluation | EDU301 Assessment for Learning | To be written |
 | Measurement and Instrumentation | EEE405 Instrumentation and Measurement | To be written |
@@ -1148,19 +1152,20 @@ Universities use different names for the same course. This list has 1763 titles 
 | Mediation and Arbitration | LAW207 Customary Law and Dispute Resolution | To be written |
 | Medical and Surgical Nursing I | NUR202 Adult Health Nursing I | Outline ready |
 | Medical and Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
-| Medical Anthropology | SOC101 Sociology and Anthropology of Health | Outline ready |
-| Medical Arabic | ARB101 Arabic for Health Professionals | Outline ready |
-| Medical Biochemistry | BCH201 Biochemistry for Nurses | Outline ready |
+| Medical Anthropology | SOC101 Medical Sociology | Outline ready |
+| Medical Arabic | ARB101 Arabic Language | Outline ready |
+| Medical Biochemistry | BCH201 Biochemistry | Outline ready |
 | Medical Chemistry | CHM101 Chemistry for Health Sciences | Complete |
 | Medical English | ENG110 English for Health Professions | Outline ready |
 | Medical Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Medical Law | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Medical Mathematics | MAT103 Mathematics for Health Sciences | Outline ready |
 | Medical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
 | Medical Nursing | NUR202 Adult Health Nursing I | Outline ready |
 | Medical Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
-| Medical Psychology | PSY101 Psychology for Health Professionals | Outline ready |
 | Medical Psychology | PSY201 Health Psychology | Outline ready |
-| Medical Sociology | SOC101 Sociology and Anthropology of Health | Outline ready |
+| Medical Sociology | SOC101 Medical Sociology | Outline ready |
+| Medical Sociology and Anthropology | SOC101 Medical Sociology | Outline ready |
 | Medical Statistics | STA201 Probability and Biostatistics | Outline ready |
 | Medical Statistics | STA301 Mathematics and Biostatistics | Outline ready |
 | Medical Terminology | ENG111 Medical Terminology | Outline ready |
@@ -1187,8 +1192,8 @@ Universities use different names for the same course. This list has 1763 titles 
 | Microeconomics II | ECO201 Intermediate Microeconomics | To be written |
 | Microprocessors | EEE304 Microprocessors and Embedded Systems | To be written |
 | Microprocessors and Embedded Systems | EEE304 Microprocessors and Embedded Systems | To be written |
-| Midwifery I | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
-| Midwifery II | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
+| Midwifery I | NUR301 Maternal Health Nursing I | Outline ready |
+| Midwifery II | NUR303 Maternal Health Nursing II | Outline ready |
 | Midwifery Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Migration and Displacement | SWK307 Migration and Displacement | To be written |
 | Migration Studies | SWK307 Migration and Displacement | To be written |
@@ -1218,8 +1223,8 @@ Universities use different names for the same course. This list has 1763 titles 
 | Natural Resource Economics | ECO306 Agricultural and Resource Economics | To be written |
 | Nature of Science | SCE402 History of Mathematics and Science | To be written |
 | NCDs | EPI303 Non-communicable Diseases | Outline ready |
-| Neonatal Nursing | NUR304 Newborn and Child Health Nursing II | Outline ready |
-| Neonatology for Nurses | NUR304 Newborn and Child Health Nursing II | Outline ready |
+| Neonatal Nursing | NUR304 Child Health Nursing II | Outline ready |
+| Neonatology for Nurses | NUR304 Child Health Nursing II | Outline ready |
 | Network Administration | INT202 Network Administration | To be written |
 | Network Management | INT202 Network Administration | To be written |
 | Network Security | CSC402 Information Security | To be written |
@@ -1228,8 +1233,8 @@ Universities use different names for the same course. This list has 1763 titles 
 | Networking II | INT202 Network Administration | To be written |
 | New Public Management | PAD201 Public Sector Management | To be written |
 | New Venture Creation | ENT301 Entrepreneurship and Innovation | To be written |
-| Newborn and Child Health Nursing II | NUR304 Newborn and Child Health Nursing II | Outline ready |
-| Newborn Care | NUR304 Newborn and Child Health Nursing II | Outline ready |
+| Newborn and Child Health Nursing II | NUR304 Child Health Nursing II | Outline ready |
+| Newborn Care | NUR304 Child Health Nursing II | Outline ready |
 | Non-communicable Disease Control | EPI303 Non-communicable Diseases | Outline ready |
 | Non-communicable Diseases | EPI303 Non-communicable Diseases | Outline ready |
 | Non-Profit Accounting | ACC401 Public Sector Accounting | To be written |
@@ -1238,28 +1243,27 @@ Universities use different names for the same course. This list has 1763 titles 
 | Numerical Analysis | ENR302 Numerical Methods | To be written |
 | Numerical Methods | ENR302 Numerical Methods | To be written |
 | Numerical Methods for Engineers | ENR302 Numerical Methods | To be written |
-| Nurse Internship | NUR480 Nursing Internship | Outline ready |
+| Nurse Internship | NUR480 Nursing Internship Year | Outline ready |
 | Nursing Administration | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Arts I | NUR101 Fundamentals of Nursing I | Complete |
 | Nursing Arts II | NUR102 Fundamentals of Nursing II | Complete |
 | Nursing Assessment | NUR201 Health Assessment | Outline ready |
-| Nursing Clinical Internship | NUR407 Clinical Internship | Outline ready |
+| Nursing Clinical Internship | NUR407 Nursing Internship | Outline ready |
 | Nursing Education | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Nursing Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Nursing Ethics and Health Law | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Nursing in Crisis | NUR404 Humanitarian and Disaster Nursing | Outline ready |
-| Nursing Informatics | ICT101 Computer Skills and Digital Health | Outline ready |
-| Nursing Internship | NUR407 Clinical Internship | Outline ready |
-| Nursing Internship | NUR480 Nursing Internship | Outline ready |
+| Nursing Internship | NUR407 Nursing Internship | Outline ready |
+| Nursing Internship Year | NUR480 Nursing Internship Year | Outline ready |
 | Nursing Law and Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Nursing Leadership | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Leadership and Management | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Management | NUR403 Nursing Leadership and Management | Outline ready |
-| Nursing Practicum | NUR407 Clinical Internship | Outline ready |
+| Nursing Practicum | NUR407 Nursing Internship | Outline ready |
 | Nursing Procedures | NUR102 Fundamentals of Nursing II | Complete |
 | Nursing Research | RES301 Research Methods in Nursing | Outline ready |
-| Nursing Research Project | RES401 Nursing Research Project | Outline ready |
-| Nursing Thesis | RES401 Nursing Research Project | Outline ready |
+| Nursing Research Project | RES401 Graduation Project | Outline ready |
+| Nursing Thesis | RES401 Graduation Project | Outline ready |
 | Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Nutrition and Dietetics | NUT201 Nutrition and Dietetics | Outline ready |
 | Nutrition and Health | NUT201 Nutrition and Dietetics | Outline ready |
@@ -1268,12 +1272,12 @@ Universities use different names for the same course. This list has 1763 titles 
 | Object-Oriented Design | CSC205 Object-Oriented Design | To be written |
 | Object-Oriented Programming | CSC102 Programming II | To be written |
 | Object-Oriented Programming II | CSC205 Object-Oriented Design | To be written |
-| Obstetric Nursing | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
-| Obstetric Nursing II | NUR303 Maternal Health Nursing and Midwifery II | Outline ready |
-| Obstetrics and Gynaecology Nursing | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
+| Obstetric Nursing | NUR301 Maternal Health Nursing I | Outline ready |
+| Obstetric Nursing II | NUR303 Maternal Health Nursing II | Outline ready |
+| Obstetrics and Gynaecology Nursing | NUR301 Maternal Health Nursing I | Outline ready |
 | Occupational Health | ENV404 Environmental Health | To be written |
 | Oceanography | ENV406 Coastal and Marine Environment | To be written |
-| Older Adult, Rehabilitation and Palliative Nursing | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Older Adult, Rehabilitation and Palliative Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | Olericulture and Pomology | AGR303 Horticulture | To be written |
 | Online Marketing | MKT301 Digital Marketing | To be written |
 | Open Channel Hydraulics | CIV303 Hydraulics and Hydrology | To be written |
@@ -1290,9 +1294,9 @@ Universities use different names for the same course. This list has 1763 titles 
 | Organisational Theory and Behaviour | MGT202 Organisational Behaviour | To be written |
 | Organizational Behavior | MGT202 Organisational Behaviour | To be written |
 | Paediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
-| Paediatric Nursing II | NUR304 Newborn and Child Health Nursing II | Outline ready |
+| Paediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Paediatrics I | NUR302 Child Health Nursing I | Outline ready |
-| Palliative Care | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
 | Pastoral Economics | ANS402 Livestock Marketing and Pastoral Economy | To be written |
 | Pastoralism | ANS402 Livestock Marketing and Pastoral Economy | To be written |
@@ -1306,7 +1310,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Peacebuilding | POL301 Peace and Conflict Studies | To be written |
 | Pedagogy | EDU202 General Teaching Methods | To be written |
 | Pediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
-| Pediatric Nursing II | NUR304 Newborn and Child Health Nursing II | Outline ready |
+| Pediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Pedology | AGR201 Soil Science | To be written |
 | Penal Law | LAW203 Criminal Law | To be written |
 | Personal Status Law | LAW205 Family Law | To be written |
@@ -1340,7 +1344,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Political Systems | POL201 Comparative Politics | To be written |
 | Pollution and Waste Management | ENV303 Pollution and Waste Management | To be written |
 | Pollution Control | ENV303 Pollution and Waste Management | To be written |
-| Post-Graduate Nursing Internship | NUR480 Nursing Internship | Outline ready |
+| Post-Graduate Nursing Internship | NUR480 Nursing Internship Year | Outline ready |
 | Post-Harvest and Food Technology | AGR402 Post-Harvest and Food Technology | To be written |
 | Post-Harvest Technology | AGR402 Post-Harvest and Food Technology | To be written |
 | Poultry Husbandry | ANS303 Poultry Production | To be written |
@@ -1361,8 +1365,8 @@ Universities use different names for the same course. This list has 1763 titles 
 | Practicum in Public Administration | SSC480 Public Service Placement | To be written |
 | Pre-Calculus | MAT100 Algebra and Trigonometry | To be written |
 | Pre-Intermediate English | ENG092 General English II | Outline ready |
-| Pre-Registration Internship | NUR480 Nursing Internship | Outline ready |
-| Pre-Registration Practice | NUR407 Clinical Internship | Outline ready |
+| Pre-Registration Internship | NUR480 Nursing Internship Year | Outline ready |
+| Pre-Registration Practice | NUR407 Nursing Internship | Outline ready |
 | Preparatory English | ENG091 General English I | Outline ready |
 | Presentation Skills | ENG114 Public Speaking and Presentation | Outline ready |
 | Primary Health Care | NUR204 Community Health Nursing I | Outline ready |
@@ -1419,6 +1423,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Professional Communication | BUS110 Business Communication | To be written |
 | Professional Communication in the Local Language | LAN101 Professional Communication in the Local Language | Outline ready |
 | Professional Development of Teachers | EDU404 The Professional Teacher | To be written |
+| Professional English | ENG202 English Language IV | Outline ready |
 | Professional Ethics for Engineers | ENR401 Professional Practice and Safety | To be written |
 | Professional Ethics for Lawyers | LAW403 Legal Ethics | To be written |
 | Professional Issues in Computing | CSC410 Professional Practice in Computing | To be written |
@@ -1447,10 +1452,9 @@ Universities use different names for the same course. This list has 1763 titles 
 | Psychiatric and Mental Health Nursing | NUR305 Mental Health Nursing | Outline ready |
 | Psychiatric Nursing | NUR305 Mental Health Nursing | Outline ready |
 | Psychiatry for Nurses | NUR305 Mental Health Nursing | Outline ready |
-| Psychology | PSY101 Psychology for Health Professionals | Outline ready |
 | Psychology | PSY110 Introduction to Psychology | To be written |
-| Psychology for Health Professionals | PSY101 Psychology for Health Professionals | Outline ready |
-| Psychology for Nurses | PSY101 Psychology for Health Professionals | Outline ready |
+| Psychology for Health Professionals | PSY201 Health Psychology | Outline ready |
+| Psychology for Nurses | PSY201 Health Psychology | Outline ready |
 | Psychology I | PSY110 Introduction to Psychology | To be written |
 | Psychology of Education | EDU201 Educational Psychology | To be written |
 | Psychology of Health and Illness | PSY201 Health Psychology | Outline ready |
@@ -1500,7 +1504,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Refrigeration and Air Conditioning | MEC401 Refrigeration and Air Conditioning | To be written |
 | Refugee Health | NUR404 Humanitarian and Disaster Nursing | Outline ready |
 | Refugee Studies | SWK307 Migration and Displacement | To be written |
-| Rehabilitation Nursing | NUR405 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Rehabilitation Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | Reinforced Concrete | CIV304 Reinforced Concrete Design | To be written |
 | Reinforced Concrete Design | CIV304 Reinforced Concrete Design | To be written |
 | Reliability Engineering | MEC403 Maintenance Engineering | To be written |
@@ -1509,7 +1513,7 @@ Universities use different names for the same course. This list has 1763 titles 
 | Remote Sensing | ENV301 Geographic Information Systems | To be written |
 | Renewable Energy | EEE402 Renewable Energy Systems | To be written |
 | Renewable Energy Systems | EEE402 Renewable Energy Systems | To be written |
-| Reproductive Health Nursing | NUR301 Maternal Health Nursing and Midwifery I | Outline ready |
+| Reproductive Health Nursing | NUR301 Maternal Health Nursing I | Outline ready |
 | Reproductive Physiology of Farm Animals | ANS306 Animal Reproduction | To be written |
 | Requirements Analysis | SWE201 Requirements Engineering | To be written |
 | Requirements Engineering | SWE201 Requirements Engineering | To be written |
@@ -1517,9 +1521,9 @@ Universities use different names for the same course. This list has 1763 titles 
 | Research Methodology in Nursing | RES301 Research Methods in Nursing | Outline ready |
 | Research Methods | RES300 Research Methods | To be written |
 | Research Methods in Nursing | RES301 Research Methods in Nursing | Outline ready |
-| Research Project | RES401 Nursing Research Project | Outline ready |
-| Research Project in Agriculture | AGR490 Final Research Project | To be written |
-| Research Project in Social Sciences | SSC490 Final Research Project | To be written |
+| Research Project | RES401 Graduation Project | Outline ready |
+| Research Project in Agriculture | AGR490 Graduation Project | To be written |
+| Research Project in Social Sciences | SSC490 Graduation Project | To be written |
 | Research Skills | RES300 Research Methods | To be written |
 | Restoration Ecology | ENV306 Land Restoration | To be written |
 | Risk Management | FIN402 Risk Management and Insurance | To be written |
@@ -1552,12 +1556,12 @@ Universities use different names for the same course. This list has 1763 titles 
 | Seed Production and Technology | AGR401 Seed Technology | To be written |
 | Seed Science | AGR401 Seed Technology | To be written |
 | Seed Technology | AGR401 Seed Technology | To be written |
-| Senior Design Project I | ENR490 Design Project I | To be written |
-| Senior Design Project II | ENR491 Design Project II | To be written |
-| Senior Project | AGR490 Final Research Project | To be written |
-| Senior Project I | CSC490 Final Project I | To be written |
-| Senior Project II | CSC491 Final Project II | To be written |
-| Senior Research Project | RES401 Nursing Research Project | Outline ready |
+| Senior Design Project I | ENR490 Graduation Project I | To be written |
+| Senior Design Project II | ENR491 Graduation Project II | To be written |
+| Senior Project | AGR490 Graduation Project | To be written |
+| Senior Project I | CSC490 Graduation Project I | To be written |
+| Senior Project II | CSC491 Graduation Project II | To be written |
+| Senior Research Project | RES401 Graduation Project | Outline ready |
 | Server Administration | INT301 Systems Administration | To be written |
 | Sharia Law | LAW206 Introduction to Islamic Law | To be written |
 | Sheep and Goat Husbandry | ANS301 Cattle, Sheep and Goat Production | To be written |
@@ -1588,11 +1592,11 @@ Universities use different names for the same course. This list has 1763 titles 
 | Social Work with Groups | SWK203 Social Work with Groups | To be written |
 | Social Work with Individuals and Families | SWK202 Social Work with Individuals and Families | To be written |
 | Social Work with Older People | SWK405 Social Work with Older People | To be written |
-| Sociology | SOC101 Sociology and Anthropology of Health | Outline ready |
+| Sociology | SOC101 Medical Sociology | Outline ready |
 | Sociology | SOC110 Introduction to Sociology | To be written |
-| Sociology and Anthropology of Health | SOC101 Sociology and Anthropology of Health | Outline ready |
-| Sociology for Nurses | SOC101 Sociology and Anthropology of Health | Outline ready |
-| Sociology of Health and Illness | SOC101 Sociology and Anthropology of Health | Outline ready |
+| Sociology and Anthropology of Health | SOC101 Medical Sociology | Outline ready |
+| Sociology for Nurses | SOC101 Medical Sociology | Outline ready |
+| Sociology of Health and Illness | SOC101 Medical Sociology | Outline ready |
 | Software Architecture | SWE301 Software Architecture | To be written |
 | Software Architecture and Design | SWE301 Software Architecture | To be written |
 | Software Construction | SWE303 Software Construction | To be written |
@@ -1713,10 +1717,10 @@ Universities use different names for the same course. This list has 1763 titles 
 | Thermodynamics | ENR204 Thermodynamics | To be written |
 | Thermodynamics I | ENR204 Thermodynamics | To be written |
 | Thermodynamics II | MEC304 Applied Thermodynamics | To be written |
-| Thesis | AGR490 Final Research Project | To be written |
-| Thesis | BUS490 Final Research Project | To be written |
-| Thesis | EDU490 Final Education Project | To be written |
-| Thesis | SSC490 Final Research Project | To be written |
+| Thesis | AGR490 Graduation Project | To be written |
+| Thesis | BUS490 Graduation Project | To be written |
+| Thesis | EDU490 Graduation Project | To be written |
+| Thesis | SSC490 Graduation Project | To be written |
 | TOEFL Preparation | ENG115 English Test Preparation | Outline ready |
 | Tort Law | LAW204 Law of Torts | To be written |
 | Translation | EGL402 Translation | To be written |

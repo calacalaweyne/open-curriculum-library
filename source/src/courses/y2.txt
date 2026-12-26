@@ -1,4 +1,4 @@
-@SOC101|Sociology and Anthropology of Health|3|2-0-0|G|None|PLO3:I,PLO5:I,PLO6:I
+@SOC101|Medical Sociology|2|2-0-0|G|None|PLO3:I,PLO5:I,PLO6:I
 D: Examines how family, gender, poverty, migration and belief shape health. Students learn to understand before they advise.
 O: Use sociological ideas to explain differences in health
 O: Describe how families make health decisions
@@ -6,7 +6,7 @@ O: Analyse effects of displacement, poverty and gender on access to care
 O: Compare biomedical, traditional and religious healing
 O: Plan respectful care that takes culture into account
 W: Society and health|Social institutions; sociological imagination; social determinants
-W: Culture|Values, norms and change; avoiding stereotypes; the nurse's own culture
+W: Culture|Values, norms and change; avoiding stereotypes; the health worker's own culture
 W: Family, kinship and gender|Kinship, support and decision making; when to involve elders; roles, access to care and consent; men's health and responsibility
 W: Rural, mobile and town life|Farming, livestock, work, food and distance; design of services for remote and mobile families
 W: Poverty, inequality and displacement|Minority and marginalised groups; cost of care; equity; camps, host communities, refugees and return; diaspora
@@ -45,8 +45,8 @@ A: Laboratory notebook; identification test; poster on one local infection
 R: OpenStax, Microbiology, free at openstax.org
 R: Cheesbrough M. District Laboratory Practice in Tropical Countries. Cambridge University Press
 
-@BCH201|Biochemistry for Nurses|3|2-0-0|B|CHM101|PLO3:I
-D: Explains the chemistry of life at the level a nurse needs to interpret common blood tests and understand diabetes, malnutrition, liver disease and kidney disease.
+@BCH201|Biochemistry|3|2-0-0|B|CHM101|PLO3:I
+D: Explains the chemistry of life at the level that health students need to interpret common blood tests and understand diabetes, malnutrition, liver disease and kidney disease.
 O: Explain how the body uses carbohydrates, fats and proteins
 O: Describe the role of enzymes, vitamins and hormones in metabolism
 O: Interpret common biochemical results in simple cases
@@ -65,7 +65,7 @@ A: Case interpretation assignment; metabolic pathway poster; two quizzes
 R: Betts JG and others. Anatomy and Physiology 2e, metabolism chapters. OpenStax, free
 R: Ferrier DR. Lippincott Illustrated Reviews: Biochemistry. Wolters Kluwer
 
-@NUT201|Nutrition and Dietetics|4|3-0-0|B|ANA102|PLO1:I,PLO3:I,PLO6:I,PLO7:I
+@NUT201|Nutrition and Dietetics|5|3-0-0|B|ANA102|PLO1:I,PLO3:I,PLO6:I,PLO7:I
 D: Covers nutrition through life, nutrition in illness and management of acute malnutrition. Menus use foods sold in local markets.
 O: Explain the functions and food sources of nutrients
 O: Assess nutritional status using measurements, history and signs
@@ -90,7 +90,7 @@ R: OpenStax, Nutrition for Nurses, free at openstax.org
 R: WHO. Guideline on Prevention and Management of Wasting and Nutritional Oedema, 2023, free at who.int
 R: WHO and UNICEF breastfeeding counselling materials
 
-@PHA201|Pharmacology I|3|3-0-0|B|ANA102|PLO2:I,PLO3:I
+@PHA201|Pharmacology I|3|3-0-0|B|ANA102,MAT103|PLO2:I,PLO3:I
 D: Introduces how medicines work and how nurses use them safely. It covers calculation and medicines for infection, pain, breathing, heart and blood. Doses are always checked in the current national formulary.
 O: Explain absorption, distribution, metabolism and excretion
 O: Calculate doses and infusion rates with at least 90% accuracy
@@ -170,26 +170,28 @@ R: OpenStax, Medical-Surgical Nursing, free at openstax.org
 R: Hinkle JL, Cheever KH. Brunner and Suddarth's Textbook of Medical-Surgical Nursing. Wolters Kluwer
 R: Current national treatment guidelines
 
-@ARB101|Arabic for Health Professionals|4|2-0-0|G|None|PLO4:I
-D: Gives students practical Arabic for greeting patients, asking about symptoms and reading simple health terms. Students who already speak Arabic work at a higher level with written medical texts.
-O: Read and write common health words in Arabic script
-O: Greet, introduce and reassure a patient
-O: Ask about pain, fever, medicines and allergies
+@ARB101|Arabic Language|4|2-0-0|G|None|PLO4:I
+D: Gives students of every faculty practical Arabic for conversation, reading and short writing. Students who already speak Arabic work at a higher level with written texts. In the last weeks, each student practises the words of their own field.
+O: Read and write common words and short sentences in Arabic script
+O: Greet, introduce and take part in a short polite conversation
+O: Ask and answer questions about people, time, places and needs
 O: Give simple instructions and check understanding
-O: Read a short appointment card, label or notice
+O: Read a short notice, form or message
+O: Use a basic set of Arabic words from the student's own field
 W: Entry test and foundations|Sounds and script; greetings; grouping by level
-W: People, family and the body|Pronouns; names, ages and relationships; body parts; possessive endings; it hurts here
-W: Symptoms|Fever, cough, diarrhoea and dizziness; how long and how strong
-W: Numbers, time and medicines|Counting, doses, days and appointments; before and after food; morning and evening; allergy
-W: In the clinic: places and instructions|Rooms, staff and equipment; directions; imperative forms; breathe, sit and drink; politeness
-W: Taking a short history|Question words; role play with a patient
-W: Pregnancy and children|Key words; vaccination conversation
-W: Emergencies|Bleeding, breathing, accident and allergy; quick phrases
-W: Reading for health|Notices, labels and posters
-X: Role-play assessment: Full consultation in pairs
+W: People and family|Pronouns; names, ages and relationships; possessive endings; jobs
+W: Numbers, time and money|Counting, days, dates and appointments; prices
+W: Places and directions|Home, university, market and office; asking the way
+W: Daily life|Present tense; routines; food, travel and weather
+W: Asking and answering|Question words; needs and requests; politeness
+W: Talking about the past|Past tense; telling what happened
+W: Instructions and safety|Imperative forms; warnings; quick phrases in an emergency
+W: Reading for daily life|Notices, labels, forms and short messages
+W: Arabic for your field|Words and role plays for health, business, teaching, engineering, law, farming or computing; health students ask about pain, medicines and allergies
+X: Role-play assessment: Conversation in pairs from the student's own field
 A: Vocabulary quizzes; recorded conversation; role play; reading test
 R: Beginner Arabic course book chosen by the language department
-R: WHO Eastern Mediterranean Region health messages in Arabic, free at emro.who.int
+R: WHO Eastern Mediterranean Region health messages in Arabic, for health students, free at emro.who.int
 
 @CRT101|Critical Thinking and Study Skills|4|2-0-0|G|ENG102|PLO1:I,PLO8:I
 D: Teaches students to reason carefully, find weaknesses in arguments, make sound decisions under uncertainty and learn effectively. Examples come from wards, news and social media.
@@ -313,3 +315,81 @@ A: Community assessment report; health education session; home visit record; cli
 R: OpenStax, Population Health for Nurses, free at openstax.org
 R: WHO. Immunization in Practice, free at who.int
 R: The country's essential package of health services or primary care guideline
+
+@ENG201|English Language III|3|2-0-0|G|ENG102|PLO4:D,PLO8:I
+D: Prepares students to read and write for university study. Students read academic texts from their own field, use sources honestly, describe data with care and write an academic essay.
+O: Read an academic text of three pages and separate its claims from its evidence
+O: Find sources and judge their quality
+O: Paraphrase and summarise without copying
+O: Cite and list sources in one consistent style
+O: Describe data and write careful claims
+O: Write an essay of 500 to 600 words with a clear thesis
+W: Reading academic texts|How a chapter is built; academic words; reading in a useful order; reading speed
+W: Claims and evidence|Fact, opinion and claim; reasons; what the text does not say
+W: From short essay to academic essay|Thesis statement; outline; introduction, body and conclusion
+W: Finding and judging sources|Search words; who, when and why; keeping a record; honest use of artificial intelligence
+W: Paraphrase and summary|Changing words and structure; keeping the meaning; one-paragraph summary
+W: Citing sources|Why we cite; in-text citation; reference list; plagiarism
+W: Careful language|May, suggests and shows; reporting verbs; strong and weak claims
+W: Describing data in academic texts|Tables and graphs; trends and comparison; what a number cannot tell us
+W: Cause, comparison and problem|Three common essay patterns; language for each; choosing one
+W: Longer sentences under control|Joining ideas; reduced clauses; punctuation; common errors
+W: Revising an essay|Order, style and grammar; peer review with a checklist; final copy
+X: Short talks: Each student explains one source in three minutes and answers a question
+A: Summary of one text; list of five sources with notes; essay with two drafts; data description
+R: OpenStax, Writing Guide with Handbook, free at openstax.org
+R: Purdue Online Writing Lab, free at owl.purdue.edu
+R: British Council LearnEnglish, free reading and writing practice at learnenglish.britishcouncil.org
+
+@ENG202|English Language IV|4|2-0-0|G|ENG201|PLO4:D,PLO8:D
+D: The last English course. Students use English for research, work and speaking to an audience. They read a research article, write a report and application papers, and present to a group.
+O: Read a short research article and state its question, method and finding
+O: Build an argument that is fair to the other side
+O: Write a short report with a table, a conclusion and recommendations
+O: Write a curriculum vitae and an application letter, and answer interview questions
+O: Explain a subject from their field to a person outside it
+O: Give an eight-minute presentation and answer questions
+W: Reading a research article|Title, abstract, methods, results and discussion; what to read first
+W: Notes from several sources|A table of sources; agreement and difference; joining them in one paragraph
+W: Building an argument|Claim, reasons and evidence; the other side; a fair answer
+W: Writing a report|Title, summary, findings and recommendations; headings and tables
+W: Writing an abstract|Purpose, method, result and conclusion in 150 words; key words
+W: Email, letters and meetings at work|Difficult requests; replies to complaints; minutes of a meeting
+W: Applying for work|Curriculum vitae; application letter; honest description of skills
+W: The interview|Common questions; examples from experience; asking a question at the end
+W: Explaining to people outside your field|Plain words; examples and comparisons; checking understanding
+W: Presenting to an audience|Opening, linking and closing; voice; few words on a slide
+W: Questions, discussion and debate|Answering difficult questions; disagreeing politely; saying I do not know
+X: Final presentations: Each student presents a subject from the field for eight minutes and answers two questions
+A: Reading report on one article; short report; application papers with a practice interview; final presentation
+R: OpenStax, Writing Guide with Handbook, free at openstax.org
+R: Purdue Online Writing Lab, free at owl.purdue.edu
+R: Glasman-Deal H. Science Research Writing. World Scientific
+
+@STA201|Probability and Biostatistics|4|2-0-0|G|ICT100,MAT103|PLO3:D,PLO8:I
+D: Studies probability first, and then uses it to estimate and test with health data. It suits medicine, nursing, public health, laboratory science and other life science programs. Students should be confident with percentages and simple algebra.
+O: Summarise health data with suitable tables, graphs and measures
+O: Apply the rules of probability, including conditional probability and Bayes' theorem
+O: Use the binomial, Poisson and normal distributions in health problems
+O: Calculate and explain confidence intervals
+O: Choose, carry out and interpret common tests
+O: Judge the statistics in a short health article
+W: Data in health|Population and sample; types of variable; sources and quality of data
+W: Describing data|Tables and graphs; mean, median, range, quartiles and standard deviation
+W: Rules of probability|Events; addition and multiplication; independence; tables and tree diagrams
+W: Conditional probability and Bayes' theorem|Given that; reversing a condition; common mistakes
+W: Diagnostic and screening tests|Sensitivity, specificity and predictive values; effect of prevalence
+W: Counting and the binomial distribution|Combinations; repeated trials; expected number; treatment success
+W: Poisson distribution|Rare events in time and space; hospital arrivals; when it fits
+W: Normal distribution|Shape; z-scores; reference ranges; checking normality
+W: Sampling and standard error|Random sampling; sampling distribution; central limit theorem by simulation
+W: Confidence intervals|Means and proportions; meaning; width and sample size
+W: Testing a hypothesis|Null hypothesis; p-value; two types of error; power; importance and significance
+W: Comparing groups|t-tests, paired data, analysis of variance and chi-square; assumptions; rank tests
+W: Relationships|Correlation; simple regression; risk ratio and odds ratio; confounding
+X: Data project: Groups analyse one free health dataset and defend their choices
+A: Weekly problems; probability test; data project; review of one article
+R: OpenStax, Introductory Statistics 2e, free at openstax.org
+R: Çetinkaya-Rundel M, Diez D, Barr C. OpenIntro Statistics, free at openintro.org
+R: Rosner B. Fundamentals of Biostatistics. Cengage
+R: CDC Epi Info, free software and guide
