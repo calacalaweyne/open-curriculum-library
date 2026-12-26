@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 7 |
+| Other titles | Health Education; Health Promotion; Patient Education; Clinical Teaching; Teaching Methods in Nursing; Nursing Education; Health Education and Promotion |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 7 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | Nursing |
@@ -26,6 +27,17 @@ By the end of the course the student will be able to:
 6. evaluate a teaching session.
 
 **Contribution to program outcomes:** PLO4 (mastered), PLO6 (mastered), PLO9 (developed).
+
+## Which version do you need?
+
+Titles such as Primary Health Care, Public Health Nursing and Community Health often mean these courses.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| [NUR204 Community Health Nursing I](../../courses/NUR204/1-course-outline.md) | 4 | The first community course, with families and prevention |
+| [NUR402 Community Health Nursing II](../../courses/NUR402/1-course-outline.md) | 5 | The second course, with programs and management of community services |
+| **NUR406 Health Education and Clinical Teaching** (this course) | 2 | Health education and health promotion |
+| ENV404 Environmental Health | 3 | Water, sanitation, housing and work |
 
 ## Chapters and weekly schedule
 

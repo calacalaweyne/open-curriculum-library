@@ -1314,7 +1314,9 @@ Solve alone, then mark in pairs.
 
 To **dilute** is to add solvent. The amount of solute stays the same. Only the volume grows.
 
-**C₁ × V₁ = C₂ × V₂** strong concentration × its volume = weak concentration × final volume
+**C₁ × V₁ = C₂ × V₂**
+
+strong concentration × its volume = weak concentration × final volume
 
 Example: You need 500 mL of alcohol 70%. You have 95%.
 

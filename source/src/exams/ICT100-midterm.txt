@@ -1,0 +1,16 @@
+A|R|What happens to unsaved text when the power goes off?|It is lost, because memory is empty without power|It is kept in the processor|It moves to the recycle bin|It is printed automatically|Memory holds what is in use only while there is power.
+A|R|Which one is an operating system?|Linux|LibreOffice|Firefox|A photo editor|It controls the hardware and runs the programs.
+B|R|What does the extension of a file show?|The type of the file|The size of the file|The owner of the file|The age of the file|It also tells the computer which program opens it.
+B|A|How many files of 5 MB fit on a stick of 8 GB?|1,600|160|40|16,000|8 GB = 8,000 MB; 8,000 ÷ 5 = 1,600.
+B|A|A student has the project on the laptop, on a stick at home and in the cloud. Which rule is followed?|The 3-2-1 rule|The 20-20-20 rule|The rule of least permission|No rule at all|Three copies, two kinds of storage and one copy in another place.
+C|R|When do you press Enter in a document?|At the end of a paragraph|At the end of each line|After each comma|To move to the next page|The program makes the lines by itself.
+C|R|What is the advantage of a heading style?|One change is seen in all headings of this style|The text becomes shorter|The file needs a password|The spelling is corrected|The format is stored once, in the style.
+C|R|What does "CC BY" allow?|Use and change, if you name the maker|Use without naming anybody|Reading only|Use only after payment|BY means that the maker must be named.
+C|R|What must be done with a table of contents after a change in the text?|Update it|Delete it|Type it again|Change its colour|The page numbers do not always change by themselves.
+D|R|Which sign begins every formula?|=|+|*|$|Without = the program shows the text and does not calculate.
+D|R|Which function counts only cells with numbers?|COUNT|COUNTA|SUM|MAX|COUNTA also counts text.
+D|A|C2 contains `=B2*$F$1`. It is copied to C6. What stands in C6?|`=B6*$F$1`|`=B6*$F$5`|`=B2*$F$1`|`=C6*$F$1`|B2 moves four rows down. The address with $ stays.
+D|A|What does `=10+2*5` give?|20|60|17|25|Multiplying comes before adding: 10 + 10.
+D|A|A price rises from 40 to 50. How many percent is this?|25%|20%|10%|80%|(50 − 40) ÷ 40 = 0.25.
+E|R|Which chart shows a change over twelve months?|A line chart|A pie chart|A scatter chart|A table of names|The line follows the time.
+E|R|Why must the axis of a bar chart begin at zero?|The length of the bar shows the number|Bars look better in blue|The computer cannot draw it in another way|The reader needs no labels then|If the axis is cut, the lengths mislead.

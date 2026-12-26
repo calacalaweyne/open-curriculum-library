@@ -1,0 +1,30 @@
+@ICT100|Computer Skills|1|2-1-0|G||
+D: Teaches the computer skills that every student and worker needs: files, documents, spreadsheets, presentations, the internet, email and online safety. Students practise in every chapter with free software, and learn to judge information and to protect people as well as machines. The course needs no earlier knowledge of computers.
+O: Use a computer or phone correctly, and explain its main parts and programs
+O: Organise, name, back up and find files
+O: Produce a clear letter and a structured report with styles, tables, pictures and sources
+O: Calculate, sort and check data in a spreadsheet, and show it in an honest chart
+O: Plan and give a short presentation with clear slides
+O: Search for information, judge its quality and use artificial intelligence tools honestly
+O: Communicate and work together politely with email, shared files and online meetings
+O: Protect accounts, devices and private data, and act correctly after an attack
+W: Computers, phones and how they work|Input, processing, storage and output; hardware; operating systems and applications; choosing a device; healthy sitting; accessibility
+W: Files, folders and backup|File types; folder trees; good names; copy, move and restore; units of storage; the 3-2-1 rule
+W: Word processing I: a clean document|Typing rules; correcting; styles; page settings; formal letters; PDF
+W: Word processing II: long documents and working with others|Tables; pictures and licences; captions and contents; sources and plagiarism; tracked changes; mail merge
+W: Spreadsheets I: cells and formulas|Addresses; formulas; fixed addresses; SUM and percentages; finding errors
+W: Spreadsheets II: functions, sorting and filtering|AVERAGE, COUNT and IF; COUNTIF and SUMIF; sort and filter; looking up values; control of input
+W: Spreadsheets III: charts and honest data|Choosing a chart; misleading charts and averages; cleaning data; personal data
+W: Presentations that help people listen|One message; readable slides; master slides; notes; practice; answering questions
+W: The internet, browsers and the cost of data|How a page travels; reading an address; browsers; speed and price of data; connection problems
+W: Searching, judging information and using AI tools|Search words; the SIFT method; lateral reading; artificial intelligence as a helper; honest use
+W: Email, the cloud and working together|Professional email; sharing and permissions; forms and calendars; video meetings; choosing a channel
+W: Safety and privacy online|Passwords; second factor; false messages; safe devices; privacy; the first hour after an attack
+X: Group project: each group presents a digital product made for a real group of people
+P: Practice at the computer in every chapter; folder tree and tested backup; formal letter; report with contents and sources; sales table; class list with functions; honest chart from a cleaned list; six slides and a short talk; reading of web addresses; search and check of claims; shared file and form; security check
+A: Assignment on data and an honest report; group project with presentation; laboratory notebook; practical test in week 8; practical examination at the computer
+R: LibreOffice, Getting Started, Writer, Calc and Impress guides, free at documentation.libreoffice.org
+R: GCFGlobal, computer, office and internet lessons, free at edu.gcfglobal.org
+R: CISA, Secure Our World, free at cisa.gov
+R: UNESCO, Guidance for generative AI in education and research, 2023, free at unesco.org
+R: OpenStax, Introductory Statistics 2e, chapters 1 and 2, free at openstax.org

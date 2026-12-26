@@ -1,0 +1,57 @@
+{
+ "mins": [
+  120
+ ],
+ "sess": "Skills session",
+ "labname": "skills laboratory manual",
+ "labmin": 120,
+ "lesson": "One plan for each chapter. A chapter has a class of two hours. Chapters 1, 2, 10 and 11 have one hour each, because two chapters share a week. Every chapter also has a skills session in the laboratory manual. **Chapter 1 and its test come first: nobody enters the ward before passing.** If the class has less time, keep the case, one activity and the closing check, and give the rest as reading.",
+ "labhead": [
+  "This manual contains the 14 skills sessions of the course. They last from one to three hours, 26 hours in all. Two more hours belong to the midterm week, and two to the last week. Bring the manual to every session. It is also your record of practice.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in a clean uniform, closed shoes and short nails, without rings, watch or bracelets during skills.",
+  "2. No food, drink or phones in the practice area.",
+  "3. Tell the instructor in private about pregnancy, injury, illness, latex or food allergy, asthma or a recent loss. You will be given a safe alternative.",
+  "4. **Never inject, place a cannula, insert a tube or give a medicine to a person in the laboratory, and never to yourself.** Use models and water.",
+  "5. Real medicines are not used for practice. Training boxes are marked \"FOR TRAINING ONLY\".",
+  "6. Count needles before and after. A used needle goes straight into the sharps box, without its cap.",
+  "7. Ask permission each time you touch a partner. Anyone may stop at any moment without giving a reason.",
+  "8. Skills that need undressing or intimate touch are practised only on models, with the same words and respect as for a patient.",
+  "9. Training items never leave the laboratory, and are never used on a patient.",
+  "10. Report every injury, spill or broken item at once.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and reports | At least 90% of sessions; 14 short reports signed | Required |",
+  "| Basic life support test | Session 1; 13 of 15 with all critical steps | Required before the ward |",
+  "| Dose calculation test | 20 questions; 18 correct (90%) | Required before you give any medicine |",
+  "| Injection assessment | Skill 6.2 | 10, converted to 5% of the course |",
+  "| Dressing assessment | Skill 8.1 | 13, converted to 5% of the course |",
+  "| Clinical evaluation | On the ward, with the form in the clinical handbook | 15% of the course |",
+  ""
+ ],
+ "mins_by": {
+  "1": [
+   60
+  ],
+  "2": [
+   60
+  ],
+  "10": [
+   60
+  ],
+  "11": [
+   60
+  ]
+ },
+ "labmin_by": {
+  "1": 180,
+  "2": 60,
+  "3": 60,
+  "4": 60
+ }
+}

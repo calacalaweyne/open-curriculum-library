@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 3 |
+| Other titles | Pharmacology; General Pharmacology; Pharmacology for Nurses I; Introduction to Pharmacology; Clinical Pharmacology I; Drugs and Therapeutics |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 3 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |

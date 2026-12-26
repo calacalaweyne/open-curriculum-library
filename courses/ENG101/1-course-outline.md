@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 1 |
+| Other titles | English I; Freshman English I; Communicative English I; Academic English I; English Language I; English Composition I; English for Nurses I |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 1 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | General education |
@@ -26,6 +27,38 @@ By the end of the course the student will be able to:
 6. speak for three minutes on a familiar health topic.
 
 **Contribution to program outcomes:** PLO4 (introduced), PLO8 (introduced).
+
+## Which version do you need?
+
+Universities teach English in one course, in a chain over several semesters, or skill by skill. Choose one way, then change it to suit your entry test.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| [ENG091 General English I](../../courses/ENG091/1-course-outline.md) | 3 | Students need everyday English from the beginning |
+| [ENG092 General English II](../../courses/ENG092/1-course-outline.md) | 3 | Students finished General English I and are not yet ready for academic texts |
+| **ENG101 English for Academic Study I** (this course) | 3 | Students begin academic English, with two semesters planned. The texts are about health |
+| [ENG102 English for Academic Study II](../../courses/ENG102/1-course-outline.md) | 3 | Students finished English for Academic Study I |
+| [ENG103 Academic English](../../courses/ENG103/1-course-outline.md) | 3 | The program has room for only one English course |
+| EGL101 English Grammar in Use | 3 | Students need grammar only |
+| [ENG104 Reading and Vocabulary](../../courses/ENG104/1-course-outline.md) | 2 | Students need textbooks and new words most |
+| [ENG105 Listening and Speaking](../../courses/ENG105/1-course-outline.md) | 2 | Students read well but do not speak or follow lectures |
+| [ENG106 Academic Writing](../../courses/ENG106/1-course-outline.md) | 3 | Students must write essays, reports or a research project |
+| [ENG110 English for Health Professions](../../courses/ENG110/1-course-outline.md) | 3 | Students will work with patients in English |
+| [ENG111 Medical Terminology](../../courses/ENG111/1-course-outline.md) | 2 | Students need medical words, in any language of teaching |
+| [ENG112 Technical English for Science and Engineering](../../courses/ENG112/1-course-outline.md) | 3 | Students of science, engineering, computing or agriculture |
+| BUS110 Business Communication | 3 | Students of business and office work |
+| [ENG114 Public Speaking and Presentation](../../courses/ENG114/1-course-outline.md) | 2 | Students must present and speak to groups |
+| [ENG115 English Test Preparation](../../courses/ENG115/1-course-outline.md) | 3 | Students plan to take an English test for study abroad or work |
+
+| Way to teach | Courses | Note |
+|---|---|---|
+| All together in one semester | ENG103 | One course joins reading, listening, writing and speaking |
+| Two semesters | ENG101, ENG102 | The usual plan for health programs |
+| Three semesters | ENG101, ENG102, ENG110 | Academic English first, then English for work with patients |
+| Four semesters from the beginning | ENG091, ENG092, ENG101, ENG102 | For students with little English at entry |
+| Skill by skill, one each semester | EGL101, ENG104, ENG105, ENG106 | Grammar, reading, listening and speaking, writing |
+| Skills together in one semester | ENG104, ENG105, ENG106 | 7 credits side by side, for an intensive English semester |
+| English for the subject | ENG103, ENG112 | One general academic course, then technical English. Use ENG110 for health or BUS110 for business |
 
 ## Chapters and weekly schedule
 

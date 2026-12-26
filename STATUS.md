@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-4 courses are complete, 40 have an outline, and 339 are still to be written.
+6 courses are complete, 59 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -23,7 +23,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 2 | ICT101 | Computer Skills and Digital Health | 3 (2-1-0) | Outline ready |
 | 2 | ANA102 | Anatomy and Physiology II | 4 (3-1-0) | Outline ready |
 | 2 | PSY101 | Psychology for Health Professionals | 3 (3-0-0) | Outline ready |
-| 2 | NUR102 | Fundamentals of Nursing II | 5 (2-1-2) | Outline ready |
+| 2 | NUR102 | Fundamentals of Nursing II | 5 (2-1-2) | Complete |
 | 3 | SOC101 | Sociology and Anthropology of Health | 2 (2-0-0) | Outline ready |
 | 3 | MIC201 | Microbiology and Parasitology | 3 (2-1-0) | Outline ready |
 | 3 | BCH201 | Biochemistry for Nurses | 2 (2-0-0) | Outline ready |
@@ -197,7 +197,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete |
 | 1 | MAT110 | Business Mathematics | 3 (3-0-0) | To be written |
 | 1 | BUS101 | Introduction to Business | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -239,7 +239,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | MAT110 | Business Mathematics | 3 (3-0-0) | To be written, shared with Business Administration |
 | 1 | BUS101 | Introduction to Business | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -285,7 +285,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
 | 1 | MAT101 | Calculus I | 3 (3-0-0) | To be written, shared with Computer Science |
 | 1 | ECO101 | Microeconomics | 3 (3-0-0) | To be written, shared with Business Administration |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
 | 2 | ENG102 | English for Academic Study II | 3 (3-0-0) | Outline ready, shared with Nursing |
@@ -472,7 +472,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | EDU101 | Foundations of Education | 3 (3-0-0) | To be written |
 | 1 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -515,7 +515,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | EDU101 | Foundations of Education | 3 (3-0-0) | To be written, shared with Primary Education |
 | 1 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written, shared with Primary Education |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -568,7 +568,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | PHY102 | Physics II | 4 (3-1-0) | To be written, shared with Civil Engineering |
 | 2 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written, shared with Primary Education |
-| 2 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
 | 3 | MAT201 | Linear Algebra | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CHM110 | General Chemistry | 4 (3-1-0) | To be written |
@@ -613,7 +613,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENG102 | English for Academic Study II | 3 (3-0-0) | Outline ready, shared with Nursing |
 | 2 | CHM110 | General Chemistry | 4 (3-1-0) | To be written, shared with Mathematics and Science Education |
 | 2 | AGR102 | Crop Botany | 3 (2-1-0) | To be written |
-| 2 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
 | 3 | AGR201 | Soil Science | 4 (3-1-0) | To be written |
 | 3 | AGR202 | Principles of Crop Production | 3 (2-1-0) | To be written |
@@ -654,7 +654,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENG102 | English for Academic Study II | 3 (3-0-0) | Outline ready, shared with Nursing |
 | 2 | CHM110 | General Chemistry | 4 (3-1-0) | To be written, shared with Mathematics and Science Education |
 | 2 | ANS201 | Anatomy and Physiology of Farm Animals | 4 (3-1-0) | To be written |
-| 2 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
 | 3 | ANS202 | Animal Nutrition | 3 (2-1-0) | To be written |
 | 3 | ANS203 | Animal Genetics and Breeding | 3 (2-1-0) | To be written |
@@ -696,7 +696,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 2 | ENG102 | English for Academic Study II | 3 (3-0-0) | Outline ready, shared with Nursing |
 | 2 | CHM110 | General Chemistry | 4 (3-1-0) | To be written, shared with Mathematics and Science Education |
 | 2 | ENV102 | Earth Science | 3 (2-1-0) | To be written |
-| 2 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 2 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
 | 3 | ENV201 | Ecology | 3 (2-1-0) | To be written |
 | 3 | ENV202 | Environmental Chemistry | 4 (3-1-0) | To be written |
@@ -731,7 +731,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | LAW101 | Introduction to Law | 3 (3-0-0) | To be written |
 | 1 | POL101 | Introduction to Political Science | 3 (3-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -772,7 +772,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | PAD101 | Introduction to Public Administration | 3 (3-0-0) | To be written |
 | 1 | POL101 | Introduction to Political Science | 3 (3-0-0) | To be written, shared with Law |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -814,7 +814,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English for Academic Study I | 3 (3-0-0) | Outline ready, shared with Nursing |
-| 1 | ICT100 | Computer Skills | 3 (2-1-0) | To be written, shared with Business Administration |
+| 1 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Business Administration |
 | 1 | SWK101 | Introduction to Social Work | 3 (3-0-0) | To be written |
 | 1 | PSY110 | Introduction to Psychology | 3 (3-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
@@ -849,3 +849,30 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 7 | MGT302 | Project Management | 3 (3-0-0) | To be written, shared with Business Administration |
 | 8 | SWK480 | Field Practice II | 8 (0-0-8) | To be written |
 | 8 | SWK406 | Integration Seminar | 2 (2-0-0) | To be written |
+
+## Library courses
+
+These courses belong to no example program. Any university can use them.
+
+| Code | Course | Credits | Status |
+|---|---|---|---|
+| ENG091 | General English I | 3 (3-0-0) | Outline ready |
+| ENG092 | General English II | 3 (3-0-0) | Outline ready |
+| ENG103 | Academic English | 3 (3-0-0) | Outline ready |
+| ENG104 | Reading and Vocabulary | 2 (2-0-0) | Outline ready |
+| ENG105 | Listening and Speaking | 2 (2-0-0) | Outline ready |
+| ENG106 | Academic Writing | 3 (3-0-0) | Outline ready |
+| ENG110 | English for Health Professions | 3 (3-0-0) | Outline ready |
+| ENG111 | Medical Terminology | 2 (2-0-0) | Outline ready |
+| ENG112 | Technical English for Science and Engineering | 3 (3-0-0) | Outline ready |
+| ENG114 | Public Speaking and Presentation | 2 (2-0-0) | Outline ready |
+| ENG115 | English Test Preparation | 3 (3-0-0) | Outline ready |
+| MAT105 | Mathematics | 3 (3-0-0) | Outline ready |
+| STA201 | Probability and Biostatistics | 3 (3-0-0) | Outline ready |
+| EPI201 | Epidemiology | 3 (3-0-0) | Outline ready |
+| EPI302 | Communicable Diseases | 3 (3-0-0) | Outline ready |
+| EPI303 | Non-communicable Diseases | 3 (3-0-0) | Outline ready |
+| EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Outline ready |
+| PSY201 | Health Psychology | 3 (3-0-0) | Outline ready |
+| NUR480 | Nursing Internship | 20 (0-0-20) | Outline ready |
+| HSC480 | Clinical Internship for Health Professions | 8 (0-0-8) | Outline ready |

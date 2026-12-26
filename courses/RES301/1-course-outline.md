@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 6 |
+| Other titles | Nursing Research; Research Methodology in Nursing; Introduction to Nursing Research; Evidence-Based Practice; Health Research Methods |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 6 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Nursing |
@@ -25,6 +26,17 @@ By the end of the course the student will be able to:
 5. write a complete proposal with timetable and budget.
 
 **Contribution to program outcomes:** PLO8 (developed).
+
+## Which version do you need?
+
+The method course comes before the project.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **RES301 Research Methods in Nursing** (this course) | 3 | Nursing and other health students |
+| RES300 Research Methods | 3 | Any other program |
+| EDU304 Action Research for Teachers | 3 | Future teachers who study their own classroom |
+| [RES401 Nursing Research Project](../../courses/RES401/1-course-outline.md) | 3 | The nursing research project |
 
 ## Chapters and weekly schedule
 

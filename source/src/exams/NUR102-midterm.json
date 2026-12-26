@@ -1,0 +1,4 @@
+{"mc":16,"short":16,"case":8,"levels":{"R":20,"A":14,"N":6},"seed":88,
+"top":[["A","Basic life support and choking","1",2,0,0],["B","Clinical practice","2",2,0,0],["C","Safe medicine administration","3",2,4,0],["D","Dose calculation","4",2,4,0],["E","Oral, topical and inhaled medicines","5",2,0,0],["F","Injections","6",2,4,0],["G","Intravenous therapy","7",2,0,8],["H","Wounds","8",2,4,0]],
+"wr":{"17":["C",{"R":4}],"18":["D",{"A":4}],"19":["F",{"R":4}],"20":["H",{"A":4}]},"cases":{"21":{"R":1,"A":1,"N":6}},
+"note":"The paper follows the balance for Year 1: remember and explain 20 marks, apply 14 marks, analyse and decide 6 marks."}

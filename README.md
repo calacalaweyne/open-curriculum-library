@@ -1,6 +1,8 @@
 # Open Curriculum Library
 
-Free university teaching materials for every faculty. **First edition, December 2026.**
+A free library of university courses for every faculty. **First edition, December 2026.**
+
+It is not the curriculum of one university. Universities use different names for the same course, so every course here lists its other titles. Find yours in [TITLES.md](TITLES.md), or write it in the search box of the website.
 
 A lecturer gives students the lecture notes and teaches with the slides. Lesson plans, assignments and course manuals complete the set.
 
@@ -8,7 +10,9 @@ A lecturer gives students the lecture notes and teaches with the slides. Lesson 
 
 This folder is a complete website. When it is on GitHub Pages, open the site address in any browser. Nobody has to download anything. Every page has a button for its Word or PowerPoint file.
 
-## What is here
+## Example programs
+
+The programs show how courses can fit together. Take a whole plan, or only the courses you need.
 
 | Faculty | Programs |
 |---|---|
@@ -20,7 +24,7 @@ This folder is a complete website. When it is on GitHub Pages, open the site add
 | Agriculture and Environment | Crop Science, Animal Production and Health, Environmental Science |
 | Law and Social Sciences | Law, Public Administration, Social Work |
 
-19 programs have a study plan with 383 different courses. Complete courses: BIO101, CHM101, ANA101, NUR101. See [STATUS.md](STATUS.md) for every course.
+The library has 403 courses with 1,763 titles, and 19 example programs. Complete courses: BIO101, CHM101, ANA101, NUR101, NUR102, ICT100. See [STATUS.md](STATUS.md) for every course.
 
 | Folder | Contents |
 |---|---|

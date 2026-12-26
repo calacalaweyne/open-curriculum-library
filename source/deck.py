@@ -2,6 +2,10 @@
 import re, pathlib
 STOP = set('about after again all also and any are because been before being between both but can cannot could does each even every first for from has have how into its itself like many may more most much must never not often one only other our out over people person same should some such take than that the their them then there these they this those through too use used very was were what when where which while who why will with without would you your'.split())
 clean = lambda s: re.sub(r'\s+', ' ', re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', re.sub(r'\*+', '', s))).strip()
+def guard(t):
+    """Protects `code`, for example a spreadsheet formula, while the text is cut into slides."""
+    return re.sub(r'`([^`\n]+)`', lambda m: '\ue001'+m[1].replace('*', '\ue000')+'\ue002', t)
+def free(t, web=False): return t.replace('\ue000', '*').replace('\ue001', '`' if web else '').replace('\ue002', '`' if web else '')
 def stem(w): return re.sub(r'(ing|ies|es|ed|s|ly)$', '', w)
 def words(s): return {stem(w) for w in re.findall(r"[a-z']{4,}", clean(s).lower()) if w not in STOP}
 def tables(lines):
@@ -230,7 +234,7 @@ def clock(d, classes, mins, text, demo=None):
     S = d['slides']; n = lambda x: sum(len(str(i).split()) for i in x)
     words = lambda t: {w[:5] for w in re.findall(r'[a-z]{4,}', str(t).lower())} - {'this', 'that', 'with', 'from', 'what', 'have', 'they', 'when', 'stude', 'which'}
     case = next((int(r[0]) for g in classes for r in g if 'case' in r[1].lower()), 8)
-    you = lambda t: re.sub(r'\btheir (own|nearest)\b', r'your \1', re.sub(r'\bthey (would|feel|want|will)\b', r'you \1', t.replace('themselves', 'yourself')))      # a slide speaks to the students
+    you = lambda t: re.sub(r'\btheir (own|nearest|breath|tradition)\b', r'your \1', re.sub(r'\bthey (would|feel|want|will|make|teach|see|have|can|wish)\b', r'you \1', t.replace('themselves', 'yourself')))      # a slide speaks to the students
     if demo:                                                                  # the steps of the skills are shown in the skills session
         names = [z.strip() for r in demo for z in (r[4].split(';') if len(r) > 4 else [])]
         moved = [x for x in S if x['title'] in names and x['kind'] in ('steps', 'table', 'list', 'cards', 'text')] if names else [x for x in S if x.get('skill') and x['kind'] in ('steps', 'table') and re.search(r'step|action', ' '.join(map(str, x.get('head', ['step']))), re.I)]
@@ -294,10 +298,17 @@ def clock(d, classes, mins, text, demo=None):
             t = plainof(x) if x['kind'] in ('text', 'table', 'list', 'steps') else ''
             if x['kind'] not in ('text', 'table', 'list') or x.get('part') == 'Practice' or x.get('skill') or x.get('must') or x['kind'] != 'table' and URGENT.search(t) or re.search(r'emergency|danger|at once|call for help|never|fatal|critical', t, re.I): return 99
             return 4*bool(URGENT.search(x['title']+' '+t))+3*bool(re.search(r'warning|danger|emergency|normal|score|calculat|worked example|meaning', x['title']+' '+' '.join(x.get('head', [])), re.I))+2*bool(FORMULA.search(t))+2*(x['kind'] == 'table')+(x.get('k', 0) == 0)
+        if mins[q] <= 60 and free < want:                                     # a short class: the class activity is done at home, with its answers in the notes
+            for x in [x for x in S[a:b] if x['kind'] == 'activity' or x['title'] == 'Class activity: answers']: S.remove(x); b -= 1; cut[q+1:] = [c-1 for c in cut[q+1:]]; d['homework'] = 1
+            T, free, want = sums()
         while free < want:                                                    # too full: the least important slide goes to home reading
             pick = [x for x in S[a:b] if weight(x) < 7]
             if not pick: break
             x = min(pick, key=lambda x: (weight(x), -need(x)[0])); leave(S, x); b -= 1; cut[q+1:] = [c-1 for c in cut[q+1:]]; T, free, want = sums()
+        while mins[q] <= 60 and free < .9*want:                               # a short class keeps the main ideas; details stay in the notes, with a hint
+            pick = [x for x in S[a:b] if x['kind'] in ('text', 'list', 'table', 'steps') and x.get('part') != 'Practice' and not x.get('must') and x['title'] not in ('Class activity: answers', 'The case: look closely')]
+            if not pick: break
+            x = min(pick, key=lambda x: (x['kind'] == 'steps', len(URGENT.findall(plainof(x))), -need(x)[0])); leave(S, x); b -= 1; cut[q+1:] = [c-1 for c in cut[q+1:]]; T, free, want = sums()
         f = free/want; d['factor'].append(round(f, 2)); assert f > .75, (d['code'], d['n'], 'class', q+1, 'has more slides than the time allows', f)
         M = {i: max(.5, round(t*(f if s else 1)*2)/2) for i, (t, s) in T.items()}; drift = round((free-sum(M[i] for i in T if T[i][1]))*2)/2; flex = sorted((i for i in T if T[i][1]), key=lambda i: -M[i])
         while flex and abs(drift) >= .5:                                      # rounding is given back to the longest slides
@@ -315,7 +326,8 @@ def clock(d, classes, mins, text, demo=None):
     sect = {x['sec']: x['title'] for x in S if x['kind'] == 'section'}
     for x in S:
         if x['kind'] == 'home':
-            x['src'] = x['items']; x['items'] = [[f'Section {s}', sect[s] + (': ' + ', '.join(dict.fromkeys(q[0].lower()+q[1:] if q[1:2].islower() else q for q in hs if q != sect[s])) if any(q != sect[s] for q in hs) else '')] for s, hs in sorted(home.items())]
+            x['src'] = x['items']; x['items'] = [[f'Section {s}', sect[s] + (': ' + ', '.join(dict.fromkeys(q[0].lower()+q[1:] if q[1:2].islower() and "'s" not in q.split()[0] else q for q in hs if q != sect[s])) if any(q != sect[s] for q in hs) else '')] for s, hs in sorted(home.items())]
+            if d.get('homework'): x['items'].append(['Class activity', 'solve it at home and compare with the answers in the notes'])
             x['note'] = 'Tell students to read these parts of the lecture notes before the next class, and the key terms.\n\nSources for this chapter:\n' + '\n'.join('- '+r for r in x['src'])
     if demo:
         t = 1; T = sum(1.5+.25*len(x.get('rows', x.get('items'))) for x in moved) or 1; tm = sum(int(r[0]) for r in demo); turn = max(4, round(tm*.3)); fr = tm-1-turn-1

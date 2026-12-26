@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 4 |
+| Other titles | Pharmacotherapy; Pharmacology for Nurses II; Clinical Pharmacology II; Advanced Pharmacology; Systemic Pharmacology |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 4 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |

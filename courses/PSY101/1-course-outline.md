@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 2 |
+| Other titles | Psychology for Nurses; General Psychology; Psychology; Behavioural Science; Medical Psychology; Introduction to Psychology; Behavioral Sciences |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | General education |
@@ -26,6 +27,22 @@ By the end of the course the student will be able to:
 6. identify personal stress and plan healthy responses.
 
 **Contribution to program outcomes:** PLO3 (introduced), PLO4 (introduced).
+
+## Which version do you need?
+
+An introduction can stand alone, or lead to health psychology.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **PSY101 Psychology for Health Professionals** (this course) | 3 | You want an introduction for health students |
+| PSY110 Introduction to Psychology | 3 | You want a general introduction for any program |
+| [PSY201 Health Psychology](../../courses/PSY201/1-course-outline.md) | 3 | You want health behaviour, stress, pain and illness in depth |
+| EDU201 Educational Psychology | 3 | You teach future teachers |
+
+| Way to teach | Courses | Note |
+|---|---|---|
+| One course | PSY101 | Introduction with health examples |
+| Two courses | PSY101, PSY201 | Introduction, then health psychology |
 
 ## Chapters and weekly schedule
 

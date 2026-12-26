@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 5 |
+| Other titles | Obstetric Nursing; Maternity Nursing; Midwifery I; Maternal and Child Health I; Obstetrics and Gynaecology Nursing; Reproductive Health Nursing; Maternal-Newborn Nursing |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 5 |
 | Credits | 6 (3-1-2) |
 | Contact hours | 165: 45 theory, 30 laboratory or practical, 90 clinical or field |
 | Category | Nursing |

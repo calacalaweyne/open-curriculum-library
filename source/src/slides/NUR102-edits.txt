@@ -1,0 +1,6 @@
+1|T|What happens in cardiac arrest
+11|T|Is it in the stomach?
+10|T|What is normal, and what is not?
+14|T|The last days
+14|+|Tell the family before
+14|+|Is there something that can be

@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 2 |
+| Other titles | Computer Skills for Nurses; Health Informatics; Nursing Informatics; Introduction to Computers; Digital Health; Computer Applications in Health |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 3 (2-1-0) |
 | Contact hours | 60: 30 theory, 30 laboratory or practical |
 | Category | General education |
@@ -26,6 +27,16 @@ By the end of the course the student will be able to:
 6. protect passwords, devices and patient information.
 
 **Contribution to program outcomes:** PLO4 (introduced), PLO8 (introduced).
+
+## Which version do you need?
+
+Choose by program.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **ICT101 Computer Skills and Digital Health** (this course) | 3 | Health students: computer skills with digital health |
+| [ICT100 Computer Skills](../../courses/ICT100/1-course-outline.md) | 3 | Any program |
+| CSC100 Introduction to Computing | 3 | Students of computing |
 
 ## Chapters and weekly schedule
 

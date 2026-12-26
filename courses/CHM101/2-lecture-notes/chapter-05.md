@@ -89,6 +89,7 @@ Laboratories count particles. **Molar concentration** is the number of moles in 
 To **dilute** is to add solvent. The amount of solute stays the same. Only the volume grows.
 
 > **C₁ × V₁ = C₂ × V₂**
+
 > strong concentration × its volume = weak concentration × final volume
 
 ![What happens in a dilution. A small volume of strong stock with 20 particles is mixed with water. The final large volume still has 20 particles, but they are farther apart.](../../../img/chem05-dilution.svg)

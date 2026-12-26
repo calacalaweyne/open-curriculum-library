@@ -1,6 +1,6 @@
 # Glossary
 
-496 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+572 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## A
 
@@ -27,7 +27,9 @@
 | Adverse event | Harm that happens during health care | |
 | Advocate | Person who speaks up for another | |
 | Aerobic | With oxygen | |
+| Agonal breathing | Gasping in the first minutes of cardiac arrest; not real breathing | |
 | Airborne precautions | Extra steps against organisms that stay in the air | |
+| Airway | The path that air takes to the lungs | |
 | Albumin | Main protein of blood plasma | |
 | Aldosterone | Hormone that keeps salt and water | |
 | Alkali | Base that dissolves in water | |
@@ -35,9 +37,11 @@
 | Allele | Version of a gene | |
 | Allergy | A harmful immune response to a substance that most people tolerate | |
 | Amino acid | Building block of protein | |
+| Ampoule | Small sealed glass container | |
 | Anabolism | Building large molecules | |
 | Anaemia | Too little haemoglobin to carry the oxygen the body needs | |
 | Anaerobic | Without oxygen | |
+| Anaesthesia | Medicine that takes away feeling or consciousness | |
 | Anaphylaxis | A sudden allergic reaction that threatens life | |
 | Anatomy | Study of body structure | |
 | Antenatal | During pregnancy, before birth | |
@@ -49,6 +53,7 @@
 | Apoptosis | Orderly death of a cell | |
 | Artery | A vessel that carries blood away from the heart | |
 | Asepsis | Keeping harmful organisms away from a person or place | |
+| Aspirate | Fluid drawn back from the tube | |
 | Aspiration | Entry of food, fluid or vomit into the airway | |
 | Assessment | Collecting information about a person | |
 | Atmosphere | Unit of pressure; also the air around the earth | |
@@ -69,8 +74,11 @@
 | Bacterium | Single cell without a nucleus | |
 | Balance | Ability to stay steady | |
 | Balanced equation | Same number of each atom on both sides | |
+| Balloon | Small ball that holds the catheter in place | |
 | Base | Letter of the genetic message | |
 | Bath | Washing the whole body | |
+| Bereavement | The time after a death | |
+| Bevel | The slanted opening of the needle | |
 | Bias | A tendency that moves a judgement or result away from the truth | |
 | Bicarbonate | HCO₃⁻, the main base in blood | |
 | Biomagnification | Poison that becomes stronger along a food chain | |
@@ -92,6 +100,7 @@
 |---|---|---|
 | Callus | New tissue that joins a broken bone | |
 | Cannula | A thin tube placed in a vein or other passage | |
+| Capillary | Smallest blood vessel | |
 | Carbon monoxide | Poisonous gas from burning with little air | |
 | Carcinoma | Cancer that begins in epithelium | |
 | Cardiac arrest | Sudden stop of effective heartbeat | |
@@ -112,6 +121,7 @@
 | Chronic pain | Pain longer than three months | |
 | Cleaning | Removing dirt and organisms | |
 | Clinical reasoning | Thinking process used to understand a patient and choose care | |
+| Closed system | Catheter and bag that are not opened | |
 | Cochlea | Hearing organ in the inner ear | |
 | Codon | Three letters for one amino acid | |
 | Cold chain | System that keeps vaccines at the correct temperature | |
@@ -126,6 +136,7 @@
 | Compound | Two or more elements joined in a fixed ratio | |
 | Compression | Pressure on a body part, for example the chest during resuscitation | |
 | Concentration | Amount of solute in a volume | |
+| Concentrator | Machine that makes oxygen from room air | |
 | Confidentiality | Protecting a patient's information | |
 | Connective tissue | Tissue that supports, joins, stores or carries | |
 | Consanguinity | Relationship by blood | |
@@ -144,6 +155,7 @@
 | Covalent bond | Shared pair of electrons | |
 | Cramp | Sudden painful contraction | |
 | Cranial nerve | Nerve that leaves the brain directly | |
+| Critical result | Result that needs action at once | |
 | Culture | Shared ways of living, believing and communicating; also growth of organisms in a laboratory | |
 | Cyanosis | Blue or grey colour of tongue, lips or skin when oxygen is low | |
 | Cylinder | Strong steel or aluminium bottle for gas | |
@@ -153,7 +165,9 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Dalton's law | Partial pressures add up to the total | |
+| Debridement | Removing dead tissue | |
 | Decomposer | Living thing that breaks down dead material | |
+| Defibrillator | A machine that can give a shock to the heart | |
 | Dehydration | Lack of body water | |
 | Deltoid | Shoulder muscle | |
 | Denaturation | Loss of protein shape | |
@@ -181,6 +195,10 @@
 | DNA | Molecule that stores genetic information | |
 | Dominant | Shows with one copy | |
 | Dose | Amount of a medicine taken at one time | |
+| Drain | Tube that lets fluid out of a wound | |
+| Dressing | Material that covers a wound | |
+| Drip chamber | Clear part where the drops are counted | |
+| Drop factor | Number of drops in 1 mL | |
 | Drought | Long time without enough rain | |
 | Dysphagia | Difficulty in swallowing | |
 | Dyspnoea | Difficult or uncomfortable breathing | |
@@ -196,7 +214,9 @@
 | Electrolyte | A charged mineral in body fluid, such as sodium or potassium | |
 | Electron | Light negative particle around the nucleus | |
 | Element | Substance with one kind of atom | |
+| Embolism | Clot that travels and blocks a vessel | |
 | Embryo | Name until the end of week 8 after fertilisation | |
+| Enema | Fluid that is put into the rectum | |
 | Enzyme | Protein that speeds up one reaction | |
 | Epidemic | More cases of a disease than expected in a place and time | |
 | Epidemiology | Study of how disease is distributed and what influences it | |
@@ -205,10 +225,13 @@
 | Equity | Fair opportunity for health according to need | |
 | Essential amino acid | Must come from food | |
 | Ester | Bond formed from an acid and an alcohol | |
+| Estimate | A sensible guess before you calculate | |
 | Eukaryotic | With a nucleus | |
 | Evidence-based practice | Using best research, clinical skill and patient preference together | |
 | Exclusive breastfeeding | Giving only breast milk, with no water or other food, except needed medicines | |
 | Extension | Straightening | |
+| Extravasation | A burning medicine runs into the tissue | |
+| Exudate | Fluid that comes from a wound | |
 
 ## F
 
@@ -216,6 +239,7 @@
 |---|---|---|
 | Faint | Short loss of consciousness from low blood flow to the brain | |
 | Fall | Coming down to the floor without intending to | |
+| Fasting | Time without food or drink | |
 | Fertilisation | Joining of egg and sperm | |
 | Fetus | Name from week 9 until birth | |
 | Fever | Raised temperature from a reset thermostat | |
@@ -226,6 +250,7 @@
 | Fontanelle | Soft place between the skull bones of a baby | |
 | Food | Source of energy and nutrients | |
 | Foot drop | Foot that stays pointed down | |
+| Formulary | Official list of medicines and doses | |
 | Fracture | A break in a bone | |
 | Free water | Water without particles that stay outside the cells | |
 | Functional group | Group of atoms that decides how a molecule behaves | |
@@ -239,6 +264,7 @@
 | Gastric | Relating to the stomach | |
 | Gauge | Instrument that shows the pressure | |
 | Gene | Piece of DNA with instructions for a product | |
+| Generic name | Name of the substance, not of the brand | |
 | Genotype | The alleles a person has | |
 | Gland | Organ that makes and releases a substance | |
 | Glucagon | Hormone that raises blood glucose | |
@@ -247,6 +273,9 @@
 | Goal | Result we want to reach | |
 | Goitre | Enlarged thyroid | |
 | Gradient | Difference between two places | |
+| Granulation | New red tissue that fills a wound | |
+| Gravity feed | Feed that runs by its own weight | |
+| Grief | Feelings after a loss | |
 | Growth plate | Cartilage where a child's bone grows | |
 
 ## H
@@ -268,9 +297,11 @@
 | Henry's law | More pressure, more gas dissolves | |
 | Herd protection | Protection of a group when many members are immune | |
 | High blood pressure | Persistently raised pressure | |
+| High-risk medicine | Medicine that causes severe harm after a small error | |
 | Holistic care | Care for body, mind, social life and spirit | |
 | Homeostasis | Keeping the internal environment within healthy limits | |
 | Hormone | A chemical message carried in the blood | |
+| Humidifier | Bottle that makes the gas moist | |
 | Hydrocarbon | Molecule of only carbon and hydrogen | |
 | Hydrogen bond | Weak attraction between a hydrogen and a nearby oxygen or nitrogen | |
 | Hydrolysis | Splitting with water | |
@@ -290,18 +321,24 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| Identifier | Information that proves who the patient is | |
 | Immunisation | Making a person immune, usually with a vaccine | |
+| Impaction | Hard mass of stool that stays in the rectum | |
 | Implantation | Settling of the blastocyst in the uterus | |
 | Incidence | Number of new cases in a population during a period | |
 | Incontinence | Loss of control of urine or stool | |
 | Incubation period | Time between infection and first symptoms | |
+| Independent check | Second person calculates without seeing the first answer | |
 | Infection | Harm caused by organisms growing in the body | |
+| Infiltration | Fluid runs into the tissue | |
 | Inflammation | Body response to injury, with redness, heat, swelling and pain | |
 | Informed consent | Permission given freely by a person who understands | |
 | Infusion | Fluid given slowly, usually into a vein | |
+| Inhaler | Device that sprays a dose to breathe in | |
 | Inhibitor | Substance that slows or stops an enzyme | |
 | Insulin | Hormone that lowers blood glucose | |
 | Integration | Working together as one | |
+| Intradermal | Into the skin | |
 | Intramuscular | Into a muscle | |
 | Intravenous | Into a vein | |
 | Iodine | Mineral needed for thyroid hormones | |
@@ -330,6 +367,8 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Lactate | Product of glycolysis when oxygen use is too slow | |
+| Lancet | Small sharp point for a finger prick | |
+| Laxative | Medicine that helps to pass stool | |
 | Lens | Part that focuses light | |
 | Ligament | Joins bone to bone | |
 | Lipid | Fat, oil or related substance | |
@@ -339,6 +378,7 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| Maceration | Skin that is soft and white from too much water | |
 | Magnification | How many times larger something looks | |
 | Malnutrition | Too little, too much or unbalanced nutrition | |
 | Mass | Amount of matter, in grams or kilograms | |
@@ -355,6 +395,7 @@
 | Metastasis | Spread of cancer to another place | |
 | Methanol | Poisonous alcohol with one carbon atom | |
 | Micelle | Ball of soap molecules around a drop of fat | |
+| Midstream urine | The middle part of the urine | |
 | Millimole | One thousandth of a mole | |
 | Millisievert | Unit of radiation dose for the body | |
 | Mitochondrion | Makes most of the cell's ATP | |
@@ -374,7 +415,10 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| Nasal prongs | Small tube with two openings for the nose | |
+| Nasogastric tube | Tube through the nose into the stomach | |
 | Near miss | Event that could have caused harm but did not | |
+| Nebuliser | Machine that turns liquid into mist | |
 | Necrosis | Death of tissue | |
 | Negative feedback | A response that reverses a change | |
 | Neonatal | During the first 28 days of life | |
@@ -395,6 +439,7 @@
 |---|---|---|
 | Oedema | Swelling caused by fluid in the tissues | |
 | One Health | Joint care for people, animals and environment | |
+| Opioid | Strong medicine for pain, such as morphine | |
 | Oral rehydration solution | Exact mixture of glucose, salts and water to drink | |
 | Organ | Tissues joined for one task | |
 | Organelle | Small part of a cell with its own work | |
@@ -405,6 +450,7 @@
 | Osmotic pressure | Pull of dissolved particles on water | |
 | Osteoporosis | Loss of bone that makes it break easily | |
 | Outbreak | A sudden rise in cases, often in one place | |
+| Overload | Too much fluid in the body | |
 | Ovulation | Release of an egg from the ovary | |
 | Oxidation | Loss of electrons | |
 | Oxidiser | Substance that makes fires stronger | |
@@ -421,6 +467,7 @@
 | Parasympathetic | Rests, digests and saves | |
 | Parathyroid | Small glands that control calcium | |
 | Partial pressure | Part of the pressure that one gas gives | |
+| Patch | Medicine on the skin that acts for hours or days | |
 | Pathogen | An organism that can cause disease | |
 | Patient | Person receiving care | |
 | Pelvis | Ring of bones between trunk and legs | |
@@ -428,6 +475,7 @@
 | Peritoneum | Membrane that lines the abdomen | |
 | pH | Measure of acidity | |
 | Phenotype | What can be seen or measured | |
+| Phlebitis | Inflamed vein | |
 | Physiology | Study of how the body works | |
 | Pictogram | Picture that warns of a danger | |
 | Pituitary | Small gland under the brain that controls others | |
@@ -435,6 +483,7 @@
 | Placenta | Organ that joins mother and baby during pregnancy | |
 | Plan | Organised set of actions | |
 | Pleura | Membrane around the lungs | |
+| Plunger | The part of the syringe that you push | |
 | Pneumothorax | Air around the lung | |
 | Poison centre | Service that gives advice on poisoning | |
 | Polar | With a slightly positive and a slightly negative side | |
@@ -446,6 +495,7 @@
 | Precipitate | Solid that appears in a solution | |
 | Precise | Repeated results close to each other | |
 | Prefix | Letters before a unit that change its size | |
+| Prescription | Written order for a medicine | |
 | Pressure | Force of particles on a surface | |
 | Pressure injury | Skin and tissue damage from pressure | |
 | Prevalence | Number or share of people with a condition at a given time | |
@@ -459,6 +509,7 @@
 | Prokaryotic | Without a nucleus | |
 | Prolactin | Hormone that makes milk | |
 | Prone | Lying on the front | |
+| Prostate | Gland around the male urethra | |
 | Protocol | An agreed set of steps for a clinical situation | |
 | Proton | Positive particle in the nucleus | |
 | Protozoon | Single-celled organism with a nucleus | |
@@ -466,6 +517,7 @@
 | Puberty | Time when the body becomes able to reproduce | |
 | Pulse | Wave felt in an artery with each heartbeat | |
 | Pulse pressure | Systolic minus diastolic pressure | |
+| Pus | Thick fluid from an infection | |
 
 ## Q
 
@@ -481,6 +533,7 @@
 | Reactant | Substance at the start of a reaction | |
 | Receptor | Place on a cell where a chemical fits | |
 | Recessive | Shows only with two copies | |
+| Recoil | The chest rising fully after a compression | |
 | Record | Written account of care | |
 | Reduction | Gain of electrons | |
 | Refeeding | Starting food again after starvation | |
@@ -493,9 +546,11 @@
 | Respect | Treating a person as valuable | |
 | Respiration | Breathing; also the release of energy inside cells | |
 | Resuscitation | Emergency action to restore breathing or circulation | |
+| Retention | Urine stays in the bladder | |
 | Retina | Layer that senses light | |
 | Ribosome | Builds proteins | |
 | Rickets | Soft bones in a growing child | |
+| Route | The way a medicine enters the body | |
 
 ## S
 
@@ -504,7 +559,9 @@
 | Safety | Freedom from avoidable harm | |
 | Safety data sheet | Paper with full safety information | |
 | Saturated | Holding as much solute as possible | |
+| Saturation | How full of oxygen the haemoglobin is | |
 | Sciatic nerve | Large nerve through the buttock to the leg | |
+| Secretions | Fluid from the mouth and airways | |
 | Seizure | Sudden uncontrolled electrical activity in the brain | |
 | Sepsis | Life-threatening organ failure caused by the body's response to infection | |
 | Serial dilution | Repeated dilution by the same factor | |
@@ -512,34 +569,46 @@
 | Sharps | Items that can cut or pierce | |
 | Shielding | Material that stops radiation | |
 | Shock | Failure of blood flow to supply the tissues | |
+| Shroud | Cloth in which a body is wrapped | |
 | Side effect | An unwanted effect of a medicine | |
 | Sign | A finding that others can see or measure | |
 | Skeleton | All the bones of the body | |
 | Skin | Outer covering that protects the body | |
 | Sleep | Natural rest needed for healing | |
+| Slough | Soft yellow dead tissue | |
+| Slow-release | Gives the medicine off slowly | |
 | Sodium | Main salt outside the cells | |
 | Solute | Substance that dissolves | |
 | Solution | Clear, even mixture | |
 | Solvent | Liquid that dissolves it | |
+| Spacer | Chamber between inhaler and mouth | |
 | Species | Group of living things that can have young together | |
+| Specimen | Material from the body for a test | |
 | Spinal nerve | Nerve that leaves the spinal cord | |
 | Spore | Resting form that survives hard conditions | |
+| Sputum | Thick fluid from the lungs | |
 | Starvation | Long time without enough food | |
 | Stem cell | Cell that can make other kinds of cell | |
 | Sterilisation | Destroying all organisms, including spores | |
 | Sternum | Breastbone | |
 | Stigma | Shame or rejection attached to a person because of a condition | |
+| Stock | What you have in the box or bottle | |
 | Stock solution | Strong solution from which others are made | |
 | Stool | Solid waste from the bowel | |
+| Strength | Amount of medicine in one tablet or in a volume | |
 | Stroke | Sudden loss of brain function from a blocked or burst vessel | |
 | Stunting | Low height for age, caused by long-term poor nutrition | |
 | Subcutaneous | Into the fatty tissue under the skin | |
 | Substrate | Substance changed by an enzyme | |
+| Suction | Taking fluid away with a pump | |
+| Supervisor | Qualified person who stands beside the student | |
 | Supine | Lying on the back | |
+| Suppository | Medicine that melts in the rectum | |
 | Surface tension | Force that holds the surface of a liquid together | |
 | Surfactant | Substance that lowers surface tension | |
 | Surveillance | Continuous collection and use of health data for action | |
 | Suspension | Mixture in which particles sink | |
+| Swab | Cotton stick to collect material | |
 | Sympathetic | Prepares the body for action | |
 | Symptom | A change that the person feels and reports | |
 | Synapse | Place where a signal passes to the next cell | |
@@ -553,20 +622,24 @@
 |---|---|---|
 | Tachycardia | A faster heartbeat than expected, above 100 a minute in most adults | |
 | Tachypnoea | Fast breathing | |
+| Target | The number that we want to reach | |
 | Target cell | Cell that has the receptor for a hormone | |
 | Teach-back | Asking a person to explain in their own words | |
 | Temperature | Degree of heat of the body | |
 | Tendon | Joins muscle to bone | |
 | Teratogen | Something that can harm development | |
+| Tetanus | Infection from soil or dung that causes severe cramps | |
 | Theory | Wide explanation supported by much evidence | |
 | Therapeutic | Relating to treatment or healing | |
 | Thrombosis | Formation of a clot inside a vessel | |
 | Thyroid | Gland at the front of the neck | |
 | Tissue | Similar cells that work together | |
 | Tonicity | What a fluid does to the volume of a cell | |
+| Topical | Put on the skin or a surface | |
 | Tourniquet | A tight band used to stop severe bleeding from a limb | |
 | Trace element | Element needed in a very small amount | |
 | Transcription | Making RNA from DNA | |
+| Transfer | Moving to another ward or hospital | |
 | Translation | Making protein from RNA | |
 | Transmission | Passing organisms from one place to another | |
 | Trauma | Serious injury, or lasting distress after a terrible event | |
@@ -583,6 +656,7 @@
 |---|---|---|
 | Ulcer | An open sore on skin or inside the body | |
 | Unsaturated | With at least one double bond between carbon atoms | |
+| Urethra | Tube from the bladder to the outside | |
 | Urine | Fluid waste made by the kidneys | |
 
 ## V
@@ -597,6 +671,7 @@
 | Vein | A vessel that carries blood toward the heart | |
 | Ventilation | Movement of air into and out of the lungs or a room | |
 | Vertebra | One bone of the spine | |
+| Vial | Bottle with a rubber top | |
 | Virus | A very small particle that multiplies only inside living cells | |
 | Vital signs | Measurements that show essential body functions | |
 | Volume | Space that something takes up | |
@@ -609,6 +684,7 @@
 | Wasting | Low weight for height, usually caused by recent severe weight loss or illness | |
 | Water | Essential fluid for all body functions | |
 | Weakness | Loss of strength | |
+| Wheal | Small pale bubble in the skin | |
 | Wound dehiscence | Opening of a wound after it was closed | |
 
 ## Z

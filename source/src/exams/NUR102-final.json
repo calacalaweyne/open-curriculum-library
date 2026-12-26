@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":50,"A":35,"N":15},"seed":311,
+"top":[["A","Life support and clinical practice","1–2",4,4,0],["B","Medicines and calculation","3–5",8,10,0],["C","Injections and infusions","6–7",5,4,0],["D","Wounds","8",4,4,0],["E","Oxygen","9",4,4,0],["F","Bladder, bowel and tubes","10–11",5,4,0],["G","Specimens and surgery","12–13",7,6,0],["H","End-of-life care","14",3,4,0],["I","Integration","All",0,0,20]],
+"wr":{"41":["A",{"R":4}],"42":["B",{"A":6}],"43":["B",{"A":4}],"44":["C",{"R":2,"A":2}],"45":["D",{"R":4}],"46":["E",{"A":4}],"47":["F",{"R":4}],"48":["G",{"R":2,"A":4}],"49":["H",{"R":4}]},"cases":{"50":{"R":2,"A":5,"N":13}},
+"note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks."}

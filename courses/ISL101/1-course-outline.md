@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 2 |
+| Other titles | Islamic Studies; Islamic Culture; Islamic Ethics; Islamic Education; Islamic Medical Ethics |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |
@@ -25,6 +26,16 @@ By the end of the course the student will be able to:
 5. compare scholarly views on selected medical questions with respect.
 
 **Contribution to program outcomes:** PLO5 (introduced).
+
+## Which version do you need?
+
+These courses depend most on the country. Adapt or replace them.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| ETH100 Faith, Ethics and Society | 2 | A general course for any program |
+| **ISL101 Islamic Studies and Ethics** (this course) | 2 | Islamic studies with health ethics |
+| [ETH301 Nursing Ethics and Health Law](../../courses/ETH301/1-course-outline.md) | 2 | Nursing ethics and health law |
 
 ## Chapters and weekly schedule
 

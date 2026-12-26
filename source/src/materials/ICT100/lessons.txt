@@ -1,0 +1,113 @@
+#1|One old computer or phone that can be opened with the power off, pictures of parts, sticky notes, a memory stick
+10|Opening case: the slow computer|Read the case and collect ideas|Say what they would do first
+15|What a computer does|Act the four steps with a paper note as data|Find input and output in three machines at home
+30|Hardware|Show each part and compare it with an office|Put name labels on parts or pictures
+5|Break||
+20|Software|Ask which systems and apps students use|Sort ten names into system or application
+10|Choosing a device|Describe three people and their work|Choose a device and defend the choice
+15|Your body at the computer|Show a poor position and correct it|Correct each other
+15|Check and close|Ask self-test questions 1, 2 and 4|Write one thing they will change at their own computer
+#2|Paper cards with twelve file names, a memory stick, an external disk if there is one, the practice folder Messy files
+10|Opening case: the stolen laptop|Read both stories|List what each student needs the next day
+15|Files, types and folders|Show extensions and the false PDF|Match ten extensions with kinds of file
+15|Names that people can understand|Show three bad names|Write better names for six files
+20|Working with files|Show copy, cut, paste, Save As and restore|Predict what happens before each step
+5|Break||
+20|How big is a file|Work both examples|Solve two questions in pairs
+20|Backup|Draw the 3-2-1 rule|Write their own plan in five lines
+15|Check and close|Ask self-test questions 2, 3 and 5|Say where the second copy of their work is tonight
+#3|Two printed letters, one with spaces and one with styles; the practice file Messy text on the big screen; projector
+10|Opening case: two letters|Show both letters on the screen|Find what broke
+15|First write, then format|Type with errors and show the hidden signs|Name each rule that was broken
+15|Moving, marking and correcting|Show six shortcuts|Say the shortcut before the lecturer presses it
+15|Formatting letters and paragraphs|Show a page with too many formats|Suggest what to remove
+5|Break||
+20|Styles|Change a heading by hand and then with a style|Count the clicks for 15 headings
+10|The page|Show paper size, margins and page numbers|Choose settings for a report and a wide table
+15|A formal letter|Build a letter from mixed paper strips|Put the parts in order
+15|Check and close|Ask self-test questions 1, 3 and 4|Write the first sentence of their own letter
+#4|The practice file Report text, a bad table printed large, two pictures with licences, projector
+10|Opening case: four files on the last evening|Read the case|Sort the problems into two groups
+20|Tables|Show a bad table|Correct it in pairs on paper
+15|Pictures|Show three licences|Decide for five pictures: yes, no or ask
+15|Captions, contents and links|Build a table of contents live|Say what must be updated
+5|Break||
+20|Sources and honesty|Read a text and close it|Write a paraphrase and compare it
+20|Working on one document together|Show tracked changes with a volunteer|Rewrite two unkind comments
+15|Check and close|Ask self-test questions 1, 3 and 4|Name the owner and the place of their next group file
+#5|The sales table on the big screen, calculators, printed grid of empty cells, projector
+10|Opening case: the missing money|Read the case|Say who or what made the error
+20|A sheet of cells|Call addresses and let students point|Enter text, numbers and dates on a paper grid
+20|Formulas|Build Kofi's table live|Write the formula for each row before it is shown
+5|Break||
+20|Copying a formula|Copy with and without the $ signs|Predict what is written in row 3
+15|SUM and percentages|Work the four questions|Estimate, and then calculate
+15|When something goes wrong|Show each error live|Find the cause
+15|Check and close|Ask self-test questions 1, 3 and 4|Write one table from their own life that needs a formula
+#6|The class list on the big screen, ten cards with names and marks for the sorting game, projector
+10|Opening case: the wrong names|Read the case|Say how it could be seen before sending
+15|Functions for many numbers|Show each function with the class list|Estimate, and then compare
+25|IF: the computer decides|Build the formula in three steps|Test 49, 50 and 51
+5|Break||
+20|Counting and adding with a condition|Read the formula aloud as a sentence|Write two COUNTIF formulas on paper
+20|Sort and filter|Sort ten people with cards, first wrong and then right|Hold name and mark, and see what breaks
+10|Finding a value in another table|Look up a price like a telephone number|Explain the four parts to a partner
+15|Check and close|Ask self-test questions 1, 2 and 4|Write one question about the class that a formula can answer
+#7|The two library charts printed large, table of visits, five wrong charts from newspapers or made by the lecturer, projector
+10|Opening case: one library, two charts|Show both charts without the numbers|Say what they see, and then read the axis
+20|First the question, then the chart|Read eight questions|Choose a chart for each and give the reason
+15|Making a chart|Build the chart of visits live|Suggest a title that says the message
+20|When a chart misleads|Show the five wrong charts|Find the trick in groups
+5|Break||
+10|When an average misleads|Calculate the mean and the median of the pay|Decide which number is fair
+15|Clean the data first|Show the messy list|Find six problems
+10|Say what the data show|Write one weak sentence|Improve it with the four parts
+15|Check and close|Ask self-test questions 2, 3 and 5|Write one honest sentence about the library
+#8|One very full slide and one good slide on the same subject, a clock, paper for planning, projector
+10|Opening case: two talks about water|Read the case|Say what each speaker's slides did
+20|The message comes first|Plan a talk of ten minutes on the board|Write one message and three points
+25|A slide that people can read|Show a full slide from the last row|Cut it to three points in pairs
+5|Break||
+15|Working with the program|Show layout, master and notes|Say what belongs on the slide and what in the notes
+10|Before the day|Tell a story of a failed talk|Write a list for the bag
+20|In front of the people|Speak badly for one minute, and then well|Name the differences, and practise two opening sentences
+15|Check and close|Ask self-test questions 1, 3 and 5|Say their message in one sentence
+#9|String and paper for the network game, ten addresses on cards, a price list of data packages, projector
+10|Opening case: two gigabytes in three days|Read the case|Guess what used the data
+20|What the internet is|Lead the network game with string|Play phone, router, DNS and server
+10|Wi-Fi, mobile data and Bluetooth|Turn off the router for a moment|Say why the Wi-Fi sign stays
+20|Read the address|Show ten addresses|Name the owner of each
+5|Break||
+15|Use the browser well|Show tabs, bookmarks and the private window|Say who can still see them
+15|Data, speed and money|Work the three examples|Compare two real packages
+10|"The internet does not work"|Play a person who calls for help|Ask the questions in the right order
+15|Check and close|Ask self-test questions 2, 3 and 4|Change one setting that saves data
+#10|Three messages from social media without names, a printed answer of an AI tool with two errors, projector, internet if possible
+10|Opening case: lemon water|Show the message on the screen|Mark the signs that should make us stop
+25|From a question to search words|Search three times with better words|Write words for their own question
+25|Stop before you believe|Check one claim live with SIFT|Check a second claim in groups
+5|Break||
+25|AI tools|Show an answer with two errors|Find the errors, and write a better request
+10|Four rules|Read the rule of the university|Write a statement of use
+5|Keep what you found|Show the table of sources|Fill in one line
+15|Check and close|Ask self-test questions 2, 3 and 4|Say what they will do before the next share
+#11|The midnight email on the big screen, cards with situations, paper forms for rooms without internet, projector
+10|Opening case: midnight and 180 customers|Show both cases|Name what is missing and who is harmed
+25|An email that gets an answer|Correct the email line by line|Write a request to a lecturer on paper
+10|To, Cc and Bcc|Read eight situations|Show one, two or three fingers for the field
+15|The cloud|Share a file with a volunteer|Predict what the volunteer can do
+5|Break||
+15|Forms, calendars and lists of tasks|Show a bad form|Repair three questions
+10|Video meetings|Act a bad meeting for two minutes|Name five mistakes
+15|Which channel?|Read situations and name the corners of the room|Go to a corner and defend the choice
+15|Check and close|Ask self-test questions 1, 2 and 3|Write the tasks of their group with names and dates
+#12|Ten printed messages without real links, a book or dice for random words, a telephone for the role play, projector
+10|Opening case: a fee of 1.50|Read the case slowly|Say where they would have stopped
+15|Passwords|Make a phrase with a book|Rank five passwords and explain
+15|The second factor|Play the false bank caller|End the call in a polite and firm way
+20|False messages|Show five messages|Mark the signs, and find the owner of the address
+5|Break||
+15|Protect the device|Read the list and ask who does it|Tick their own list, and keep it private
+15|Privacy|Give three cases with photos|Decide with the four questions
+10|The first hour after an attack|Give each group a case|Act the first three steps
+15|Check and close|Ask self-test questions 2, 3 and 5|Choose one account and a time today to turn on the second factor

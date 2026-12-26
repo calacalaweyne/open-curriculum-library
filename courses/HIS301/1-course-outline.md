@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 6 |
+| Other titles | National History; Citizenship Education; Civics; History and Citizenship; Civic Education |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 6 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |

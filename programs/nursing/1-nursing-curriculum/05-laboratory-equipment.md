@@ -69,6 +69,12 @@ Used in NUR101, NUR102, NUR201, NUR301, NUR303, NUR401 and NUR404.
 | Nasogastric tube model | 1 | A | |
 | Oxygen cylinder or concentrator with masks and prongs | 1 set | A | None. Do not improvise |
 | Suction machine | 1 | B | |
+| Venturi valves and humidifier bottle | 1 set and 1 | B | Pictures |
+| Training inhalers and spacers | 5 of each | A | Empty inhalers; spacer from a clean 500 mL bottle |
+| Glucose meters with strips, control liquid and lancets | 3 | A | Share with a clinic |
+| pH paper made for gastric fluid | 1 pack | A | None. Litmus paper is not safe for this |
+| Enema set and rectal model | 1 | B | Closed cloth model |
+| Specimen containers, swabs, vacuum tubes and forms | Stock for each student | A | Labelled clean jars for practice only |
 | Bedpans, urinals, basins and mouth care sets | 5 of each | A | |
 | Emergency trolley with labelled drawers | 1 | A | Strong trolley or cabinet |
 | Neck collar, spinal board and splints | 2, 1 and 5 | B | Padded wood for splints |

@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 5 |
+| Other titles | Mathematics and Biostatistics for Nurses; Health Statistics; Medical Statistics; Biostatistics; Statistics for Health Sciences |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 5 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | General education |
@@ -26,6 +27,24 @@ By the end of the course the student will be able to:
 6. identify misleading statistics.
 
 **Contribution to program outcomes:** PLO8 (introduced), PLO3 (developed).
+
+## Which version do you need?
+
+Mathematics and statistics can be joined or separate. Engineering, computing and economics have their own mathematics courses.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **STA301 Mathematics and Biostatistics** (this course) | 3 | You want a short review of mathematics and then biostatistics |
+| [MAT105 Mathematics](../../courses/MAT105/1-course-outline.md) | 3 | You want mathematics only, without statistics |
+| [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md) | 3 | You want more probability before biostatistics, and mathematics is already covered |
+| STA101 Introduction to Statistics | 3 | You want general statistics for any program |
+| MAT100 Algebra and Trigonometry | 3 | You want algebra and trigonometry before calculus |
+| MAT110 Business Mathematics | 3 | You teach business students |
+
+| Way to teach | Courses | Note |
+|---|---|---|
+| One course | STA301 | Mathematics review and biostatistics together |
+| Two courses | MAT105, STA201 | Mathematics first, then probability and biostatistics |
 
 ## Chapters and weekly schedule
 

@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 5 |
+| Other titles | Paediatric Nursing; Pediatric Nursing; Paediatrics I; Child Health; Integrated Management of Childhood Illness; IMCI |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 5 |
 | Credits | 5 (3-0-2) |
 | Contact hours | 135: 45 theory, 90 clinical or field |
 | Category | Nursing |

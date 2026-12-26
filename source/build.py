@@ -19,16 +19,17 @@ def figs(t, base, ext='svg', tail=''):
     return re.sub(r'\{\{fig:([\w-]+)\}\}', lambda m: f'![{FIG[m[1]][1]}. {FIG[m[1]][2]}]({base}{m[1]}.{ext}){tail}', t)
 
 # ---------- read courses ----------
-C, EX = [], []      # C: nursing program. EX: courses of every other program
+C, EX = [], []      # C: nursing program. EX: courses of every other program, and library courses (src/courses/library.txt) that belong to no program
 for f in sorted((S/'courses').glob('*.txt'), key=lambda f: (f.stem not in ('y1', 'y2', 'y34'), f.stem)):
     for block in f.read_text().split('\n@'):
         lines = block.lstrip('@').strip().split('\n')
         code, name, sem, tlc, cat, pre, plo = lines[0].split('|')
+        lib = f.stem == 'library'                    # here the third field is the suggested semester, and there are no program outcomes
         c = dict(code=code, name=name, sem=int(sem), tlc=[int(x) for x in tlc.split('-')], cat=cat, pre=pre,
-                 plo=dict(p.split(':') for p in plo.split(',')), O=[], W=[], R=[], D='', P='', C='', A='')
+                 plo=dict(p.split(':') for p in plo.split(',') if p), lib=lib, O=[], W=[], R=[], I=[], D='', P='', C='', A='')
         for l in lines[1:]:
             k, v = l[0], l[3:].strip()
-            if k in 'OWR': c[k].append(v)
+            if k in 'OWRI': c[k].append(v)
             elif k == 'L': c[k] = [int(x) for x in v.split(',')]          # chapters that need two weeks
             else: c[k] = v
         c['cr'] = sum(c['tlc']); (C if f.stem in ('y1', 'y2', 'y34') else EX).append(c)
@@ -36,13 +37,18 @@ C.sort(key=lambda c: c['sem'])
 by = {c['code']: c for c in C}
 assert len(by) == 44
 import programs                                   # faculties, programs and study plans
-PROG = programs.load(S, C); CATG = PROG['courses']; by |= {c['code']: c for c in EX}; assert len(by) == 44+len(EX), 'a course code is used twice'
+PROG = programs.load(S, C, [c for c in EX if c['lib']]); CATG = PROG['courses']; by |= {c['code']: c for c in EX}; assert len(by) == 44+len(EX), 'a course code is used twice'
 
 # ---------- checks ----------
 for c in EX:                                      # a course of another program must match its place in the study plan
     p = CATG.get(c['code']); assert p, (c['code'], 'is not in src/programs'); assert (p['title'], p['tlc']) == (c['name'], '-'.join(map(str, c['tlc']))), (c['code'], 'title or hours differ from src/programs')
-    c['prog'], c['sem'] = programs.home(PROG, c['code']); c['pre'] = ', '.join(p['pre']) or 'None'
-    assert 1 <= len(c['W']) <= 15 and len(c['O']) >= 4, c['code']
+    if c['lib']: c['prog'], c['pre'] = '', c['pre'] or 'None'
+    else: c['prog'], c['sem'] = programs.home(PROG, c['code']); c['pre'] = ', '.join(p['pre']) or 'None'
+    assert (1 <= len(c['W']) <= 15 or c['I']) and len(c['O']) >= 4, c['code']
+    if c['I']:                                    # an internship: weeks|area|content|hours
+        rows = [x.split('|') for x in c['I']]; wk = [int(y) for r in rows for y in range(int(r[0].split('–')[0]), int(r[0].split('–')[-1])+1)]; hrs = sum(int(r[3]) for r in rows)
+        assert wk == list(range(1, wk[-1]+1)) and hrs == c['tlc'][2]*45 and len({int(r[3])/(int(r[0].split('–')[-1])-int(r[0].split('–')[0])+1) for r in rows}) == 1, (c['code'], wk, hrs)
+        assert sum(int(x) for x in re.findall(r'[a-z] (?:\w )?(\d+)(?=[, ]|$)', c['C'].split(':')[1])) == hrs, c['code']
     assert bool(c['tlc'][1]) == bool(c['P']) and bool(c['tlc'][2]) == bool(c['C']), (c['code'], 'laboratory or field line')
 for c in C:
     c['prog'] = 'nursing'
@@ -82,7 +88,7 @@ def cmap():
     return 'Columns 1 to 10 are PLO1 to PLO10.\n\n' + '\n'.join(out)
 
 def scheme(c):
-    if c['code'] == 'NUR407': return [('Clinical evaluation at the midpoint and end', 50), ('Skills logbook', 15), ('Case presentation', 15), ('Final practical examination', 20)]
+    if c['code'] == 'NUR407' or c['I']: return [('Clinical evaluation at the midpoint and end', 50), ('Skills logbook', 15), ('Case presentation', 15), ('Final practical examination', 20)]
     if c['code'] == 'RES401': return [('Process and ethics record', 20), ('Written report', 60), ('Oral defence', 20)]
     if c['tlc'][2]: return [('Quizzes and participation', 5), ('Assignments and case studies', 10), ('Midterm examination', 20), ('Practical and clinical assessment' if c['prog'] == 'nursing' else 'Practical and field assessment', 25), ('Final examination', 40)]
     if c['tlc'][1]: return [('Quizzes and participation', 10), ('Assignments', 10), ('Midterm examination', 20), ('Laboratory and practical assessment', 20), ('Final examination', 40)]
@@ -111,24 +117,37 @@ def schedule(c):
     assert [int(y) for r in out for y in ([*range(int(r[0].split('–')[0]), int(r[0].split('–')[-1])+1)])] == list(range(1, 16)), c['code']
     assert [int(y) for r in out if r[1] != '–' for y in r[1].split(' and ')] == list(range(1, n+1)), c['code']
     return out, any(len(x[1]) > 1 for x in P+Q)
+SUG = {k: f'Year {(c["sem"]+1)//2}' if not c['I'] else 'After all courses of the program' if k == 'NUR480' else 'The last semester' for k, c in ((c['code'], c) for c in EX if c['lib'])}
+def versions(code):
+    """The table 'Which version do you need?' for every group that holds this course."""
+    out = []
+    for g in PROG['groups']:
+        if code not in [x[0] for x in g['items']]: continue
+        nm = lambda k: (f'[{k} {CATG[k]["title"]}](#{k.lower()})' if k in by else f'{k} {CATG[k]["title"]}') if k != code else f'**{k} {CATG[k]["title"]}** (this course)'
+        out += ['## Which version do you need?', '', g['advice'], '', '| Course | Credits | Choose it when |', '|---|---|---|'] + [f'| {nm(k)} | {programs.cr(CATG[k]["tlc"])} | {w} |' for k, w in g['items']] + ['']
+        if g['ways']: out += ['| Way to teach | Courses | Note |', '|---|---|---|'] + [f'| {a} | {", ".join(b)} | {n} |' for a, b, n in g['ways']] + ['']
+    return out
 def course_md(c):
     t, l, k = c['tlc']; h = [t*15, l*30, k*45]
     parts = [f'{h[0]} theory' if t else '', f'{h[1]} laboratory or practical' if l else '', f'{h[2]} clinical or field' if k else '']
     m = [f'# {c["code"]}. {c["name"]}', '', '| Item | Detail |', '|---|---|',
-         f'| Program | {PROG["programs"][c["prog"]]["award"]} |', f'| Year and semester | Year {(c["sem"]+1)//2}, semester {c["sem"]} |',
+         f'| Other titles | {"; ".join(PROG["names"][c["code"]])} |', *([f'| Used in | Any program that needs it |', f'| Suggested time | {SUG[c["code"]]} |'] if c['lib'] else [f'| Example program | {PROG["programs"][c["prog"]]["award"]} |', f'| Year and semester in that program | Year {(c["sem"]+1)//2}, semester {c["sem"]} |']),
          f'| Credits | {c["cr"]} ({t}-{l}-{k}) |', f'| Contact hours | {sum(h)}: {", ".join(p for p in parts if p)} |',
          f'| Category | {CAT.get(c["cat"], "Main subject")} |', f'| Courses needed first | {c["pre"].replace(",", ", ")} |',
          '| Lecturer and contact | To be completed by the university |', '',
          '## Course description', '', c['D'], '', '## Learning outcomes', '', 'By the end of the course the student will be able to:', '']
     m += [f'{i}. {o[0].lower()+o[1:]};' for i, o in enumerate(c['O'][:-1], 1)] + [f'{len(c["O"])}. {c["O"][-1][0].lower()+c["O"][-1][1:]}.', '']
     lv = {'I': 'introduced', 'D': 'developed', 'M': 'mastered'}
-    m += ['**Contribution to program outcomes:** ' + ', '.join(f'{p} ({lv[v]})' for p, v in c['plo'].items()) + '.', '',
-          '## Chapters and weekly schedule', '', f'The course has {len(c["W"])} chapters. The schedule fits a 15-week semester, with a midterm in week 8, time for presentations and quizzes, and a review in week 15. Keep the order of topics, and change the weeks to suit your own calendar.', '', '| Week | Chapter | Topic | Content |', '|---|---|---|---|']
+    m += (['**Contribution to program outcomes:** ' + ', '.join(f'{p} ({lv[v]})' for p, v in c['plo'].items()) + '.', ''] if c['plo'] else ['**Program outcomes:** each university links these outcomes with its own program.', '']) + versions(c['code'])
+    m += ['## Chapters and weekly schedule', '', f'The course has {len(c["W"])} chapters. The schedule fits a 15-week semester, with a midterm in week 8, time for presentations and quizzes, and a review in week 15. Keep the order of topics, and change the weeks to suit your own calendar.', '', '| Week | Chapter | Topic | Content |', '|---|---|---|---|']
     w8, w15 = ('Midterm', 'Review and midterm examination; feedback on progress'), ('Review', 'Integrated review, course evaluation and preparation for the final examination')
     if c['code'] == 'RES401': w8, w15 = ('Progress review', 'Meeting with supervisor and second reader; data quality check'), ('Completion', 'Corrections, final submission and safe storage or destruction of data')
     rows = [w.split('|') for w in c['W']]; rows.insert(7, w8); rows.append(w15)
     nochap = c['code'] in ('NUR407', 'RES401')
-    if c['code'] == 'NUR407':
+    if c['I']:
+        rows = [x.split('|') for x in c['I']]; nw_ = int(rows[-1][0].split('–')[-1]); hr = c['tlc'][2]*45
+        m[-6:] = ['## Schedule', '', f'Each week has {hr//nw_} hours, so the {nw_} weeks give {hr} hours.', '', '| Weeks | Rotation | Content | Hours |', '|---|---|---|---|'] + [f'| {" | ".join(r)} |' for r in rows] + [f'| **{nw_} weeks** | **Total** | | **{hr}** |', '']
+    elif c['code'] == 'NUR407':
         rows = [w.split('|') for w in c['W']]; hrs = {}
         for r in rows:
             ps = re.findall(r'([A-Z][a-z ]+) (\d+)', r[2]); assert sum(int(n) for _, n in ps) == 30, r
@@ -145,9 +164,9 @@ def course_md(c):
     m += ['## Assessment', '']
     s = scheme(c)
     if s:
-        assert sum(x for _, x in s) == 100 and (c['code'] in ('NUR407', 'RES401') or dict(s)['Midterm examination'] == 20 and dict(s)['Final examination'] == 40)
+        assert sum(x for _, x in s) == 100 and (c['code'] in ('NUR407', 'RES401') or c['I'] or dict(s)['Midterm examination'] == 20 and dict(s)['Final examination'] == 40)
         m += ['| Component | Weight |', '|---|---|'] + [f'| {a} | {b}% |' for a, b in s] + ['| **Total** | **100%** |', '']
-    task = c['A'] + ('' if 'quiz' in c['A'].lower() or c['code'] in ('NUR407', 'RES401') else '; short quizzes through the semester')
+    task = c['A'] + ('' if 'quiz' in c['A'].lower() or c['code'] in ('NUR407', 'RES401') or c['I'] else '; short quizzes through the semester')
     m += ['**Main tasks:** ' + task + '.', '']
     m += [f'The pass mark is {50 if c["cat"] == "G" else 60}%.' + (' The practical or clinical part must be passed separately.' if l or k else '') + (' See the [assessment policy](#policy).' if c['prog'] == 'nursing' else ' Follow the assessment policy of your university. The [nursing policy](#policy) is an example.'), '']
     m += ['## Learning resources', ''] + [f'- {x}' for x in c['R']] + ['', 'Use the current edition or guideline, and check that free resources allow the use you plan.', '',
@@ -172,8 +191,8 @@ BOOKS = [
  ('logbook', '5-clinical-logbook', 'Clinical logbook', "Each student's signed record of skills and hours", []),
  ('doses', '6-dose-workbook', 'Dose workbook', '45 practice questions with worked answers', [])]
 SITEID = {p: f'programs/nursing/{fo}/{f}' for _, fo, _, _, ps in BOOKS for p, f, _ in ps} | {i: f'programs/nursing/{fo}/' + ('00-start-here' if ps else fo[2:]) for i, fo, _, _, ps in BOOKS}
-def filelinks(t, up): return re.sub(r'\]\(#([a-z]+)\)', lambda m: f']({up}{SITEID[m[1]]}.md)', t)      # links between files in the package
-def plainlinks(t): return re.sub(r'\[([^\]]+)\]\(#[a-z]+\)', r'\1', t)                                      # Word files stand alone
+def filelinks(t, up): t = re.sub(r'\]\(#([a-z]{3}\d{3})\)', lambda m: f']({up}courses/{m[1].upper()}/1-course-outline.md)', t); return re.sub(r'\]\(#([a-z]+)\)', lambda m: f']({up}{SITEID[m[1]]}.md)', t)      # links between files in the package
+def plainlinks(t): return re.sub(r'\[([^\]]+)\]\(#[a-z0-9-]+\)', r'\1', t)                                      # Word files stand alone
 def paper(t, code, kind):
     """Generic paper from src/exams/<CODE>-<kind>.json, .txt and -written.md. Checks marks, levels and answer positions."""
     import random
@@ -185,7 +204,7 @@ def paper(t, code, kind):
         for l, m in ls.items(): lev[l] += m
     for k, ls in c['cases'].items():
         for l, m in ls.items(): lev[l] += m
-    assert sum(int(x) for x in re.findall(r'^\([a-e]\) .*\((\d+) marks?\)', w, flags=re.M)) == c['case'], 'case marks'
+    assert sum(int(x) for x in re.findall(r'^\([a-h]\) .*\((\d+) marks?\)', w, flags=re.M)) == c['case'], 'case marks'
     assert lev == c['levels'], (code, kind, lev)
     for l, _, _, mc, sa, _ in c['top']: assert sum(x[0] == l for x in q) == mc and sum(sum(ls.values()) for tp, ls in c['wr'].values() if tp == l) == sa, (l, sum(x[0] == l for x in q))
     assert sum(x[3] for x in c['top']) == n and sum(x[4] for x in c['top']) == c['short'] and sum(x[5] for x in c['top']) == c['case']
@@ -233,7 +252,7 @@ def site(id, title, text, **x):
         h = re.match(r'<h2>(.*?)</h2>', s, flags=re.S); hd = plain(h[1]) if h else ''; m = re.match(r'(?:Chapter|Session) (\d+)\. (.+)', hd) if x.get('part') in ('slides', 'lessons', 'lab') else None
         if m: ch.append([int(m[1]), m[2]])
         body = plain(s[h.end():] if h else s)
-        if x.get('part') != 'slides' and id != 'glossary' and (hd or body): SEARCH.append([f'{id}-c{m[1]}' if m else f'{id}-s{i}' if i else id, id, hd, body])
+        if x.get('part') != 'slides' and id != 'glossary' and hd != 'Which version do you need?' and (hd or body): SEARCH.append([f'{id}-c{m[1]}' if m else f'{id}-s{i}' if i else id, id, hd, body])
     index.append(dict(id=id, title=title, **x, **({'ch': ch} if ch else {})))
 
 DOCS = [('process', '01-development-process'), ('needs', '02-needs-assessment'), ('faculty', '03-faculty-framework'), ('program', '04-program'), ('contribute', '05-contribute')]
@@ -250,7 +269,7 @@ for c in C + EX:
     t = course_md(c); d = REPO/'courses'/c['code']; d.mkdir(); (d/'1-course-outline.md').write_text(filelinks(t, '../../')); allmd.extend([plainlinks(t)] if c in C else [])
     nd = S/'notes'/c['code']; weeks = sorted(nd.glob('*.md'), key=lambda p: (int(p.stem[:2]), len(p.stem))) if nd.exists() else []
     site(c['code'].lower(), c['name'], t, kind='course', code=c['code'], sem=c['sem'], cr=c['cr'], cat=c['cat'], prog=c['prog'], weeks=len(weeks))
-    index[-1]['n'] = 0 if c['code'] in ('NUR407', 'RES401') else len(c['W']); index[-1]['about'] = c['D']
+    index[-1]['n'] = 0 if c['code'] in ('NUR407', 'RES401') or c['I'] else len(c['W']); index[-1]['about'] = c['D']
     notes = []
     for w in weeks:
         kd = w.stem.split('-')[-1]; t = paper(w.read_text(), c['code'], kd) if (S/f'exams/{c["code"]}-{kd}.json').exists() else exam(w.read_text(), c['code']); n = w.stem.split('-')[1] if '-' in w.stem else str(int(w.stem)); (d/'2-lecture-notes').mkdir(exist_ok=True); (d/'2-lecture-notes'/(w.name if '-' in w.stem else f'chapter-{w.name}')).write_text(figs(t, '../../../img/')); notes.append(t)
@@ -260,6 +279,9 @@ for c in C + EX:
         subprocess.run(['pandoc', '-f', 'markdown-fancy_lists', R/'n.md', '-o', WORD/f'{c["code"]} Lecture notes.docx'], check=True)
 (R/'n.md').write_text(f'---\ntitle: "Course outlines"\nsubtitle: "Bachelor of Science in Nursing: all 44 courses"\nauthor: "Open Curriculum Library"\ndate: "{VER}"\n---\n\n' + contents('\n\n'.join(allmd).replace(f'---\n\n{VER}', ''), '#'))
 subprocess.run(['pandoc', '-f', 'markdown-fancy_lists', R/'n.md', '-o', WORD/'All course outlines.docx'], check=True)
+LO = [c for c in EX if c['lib']]
+(R/'n.md').write_text(f'---\ntitle: "Library course outlines"\nsubtitle: "{len(LO)} courses that any university can use"\nauthor: "Open Curriculum Library"\ndate: "{VER}"\n---\n\n' + contents('\n\n'.join(plainlinks(course_md(c)) for c in LO).replace(f'---\n\n{VER}', ''), '#'))
+subprocess.run(['pandoc', '-f', 'markdown-fancy_lists', R/'n.md', '-o', WORD/'Library course outlines.docx'], check=True)
 exec((R/'materials.py').read_text())
 programs.write(PROG, S, SITE, REPO, WORD, SEARCH, index, md, VER, word, by, TEACH, plain)
 GWORDS, seen = [], {k for k in terms}      # words explained at the start of each program document
@@ -281,7 +303,7 @@ wordstyle.dress_all([*WORD.glob('*.docx'), *LECT.glob('*.docx')], VER, SO)
 shutil.copy(R/'index.html', SITE/'index.html')
 # ---------- open source package ----------
 src = REPO/'source'; shutil.copytree(S, src/'src', ignore=shutil.ignore_patterns('bank'))
-for x in ('build.py', 'index.html', 'materials.py', 'programs.py', 'deck.py', 'split.py', 'dose.py', 'wordstyle.py', 'slides.js', 'HOW-TO-BUILD.md', *[f.name for f in R.glob('figures*.py')]): shutil.copy(R/x, src/x)
+for x in ('build.py', 'index.html', 'materials.py', 'programs.py', 'deck.py', 'split.py', 'dose.py', 'ict_files.py', 'wordstyle.py', 'slides.js', 'HOW-TO-BUILD.md', *[f.name for f in R.glob('figures*.py')]): shutil.copy(R/x, src/x)
 shutil.copytree(SITE, REPO, dirs_exist_ok=True); w = REPO/'index.html'; w.write_text(w.read_text().replace('<html lang="en">', '<html lang="en" data-files="./">'))      # the package is the website, with the Word and PowerPoint files beside it
 (REPO/'.nojekyll').write_text('')
  
@@ -290,7 +312,7 @@ for f in WORD.glob('*.docx'):
     m = re.match(r'([A-Z]{3}\d{3}) (.+)', f.stem); bk = next((b for b in BOOKS if b[2] == f.stem), None); pr = next((i for i, p in PROG['programs'].items() if f.stem == p['name']+' program'), None)
     shutil.copy(f, REPO/'courses'/m[1]/f'{NO.get(m[2], 6)} {m[2]}.docx' if m else REPO/'programs/nursing'/bk[1]/f.name if bk else REPO/'programs'/pr/f.name if pr else REPO/'courses'/f.name)
 for f in (R/'slides').glob('*.pptx'): q = REPO/'courses'/f.stem[:6]/'3-slides'; q.mkdir(exist_ok=True); shutil.copy(f, q/f.name)
-(REPO/'README.md').write_text(programs.readme(PROG, by, TEACH, BOOKS)); (REPO/'STATUS.md').write_text(programs.status(PROG))
+(REPO/'README.md').write_text(programs.readme(PROG, by, TEACH, BOOKS)); (REPO/'STATUS.md').write_text(programs.status(PROG)); (REPO/'TITLES.md').write_text(programs.titles(PROG))
 shutil.copy(S/'CHANGELOG.md', REPO/'CHANGELOG.md')
 (REPO/'LICENSE-CONTENT.md').write_text('# Content licence\n\nThe teaching content is licensed under the Creative Commons Attribution 4.0 International licence.\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nCredit: Open Curriculum Library, first edition, 2026. State any changes you make.\n')
 (REPO/'LICENSE-CODE.txt').write_text('''MIT License

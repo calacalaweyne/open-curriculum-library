@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 3 |
+| Other titles | Pathology; General Pathology; Introduction to Pathology; Altered Physiology; Pathophysiology for Nurses; Clinical Pathophysiology |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 3 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |

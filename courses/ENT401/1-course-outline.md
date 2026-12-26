@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 7 |
+| Other titles | Health Entrepreneurship; Entrepreneurship for Nurses; Health Innovation |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 7 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | General education |

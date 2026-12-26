@@ -1,0 +1,40 @@
+A|R|The rate of chest compressions in an adult is:|100 to 120 each minute|60 to 80 each minute|140 to 160 each minute|as fast as possible|Slower moves too little blood, and faster becomes too shallow.
+A|R|A defibrillator has just given a shock. The next step is to:|begin compressions again|check the pulse for one minute|remove the pads|wait for the family|Each pause stops the blood flow.
+A|R|A good time to begin planning for home is:|the day of admission|the last hour|after discharge|when the family asks|Early planning finds problems while they can still be solved.
+A|A|A stranger in a white coat asks you, a student, to change a drip rate. You:|refuse politely and bring the nurse|do it, because of the white coat|ask the patient to do it|do it and write it down|The limit does not change with the person who asks.
+B|R|When a spoken order is given in an emergency, the nurse:|writes it and reads it back|remembers it until evening|lets a student carry it out|waits for a letter|Reading back finds errors of hearing.
+B|A|A patient says, "This tablet is not mine." You:|stop and check everything again|explain that the factory has changed|give half of it|write "refused"|The patient can be the last barrier against an error.
+B|A|Want 35 mg. The ampoule has 50 mg in 1 mL. Give:|0.7 mL|1.4 mL|0.35 mL|7 mL|35 ÷ 50 × 1 = 0.7.
+B|A|800 mL must run in 10 hours by pump. The rate is:|80 mL each hour|800 mL each hour|8 mL each hour|125 mL each hour|800 ÷ 10 = 80.
+B|N|A sum gives 12 tablets for one dose. The most likely explanation is:|an error in the unit or in the reading|a very ill patient|a cheap medicine|a new factory|More than three tablets is unusual, so the order and units are checked first.
+B|R|Coated tablets are usually not crushed because:|the coat protects the stomach or the medicine|they are too hard|they taste sweet|they lose their colour|Crushing removes this protection.
+B|R|After eye drops the inner corner is pressed so that:|less medicine runs into the nose|the eye stays open|the drop dries quickly|the eyelid grows|The tear duct begins there.
+B|R|A patch that has been used is:|folded and locked away|left in the bed|given to another patient|washed and used again|It still holds medicine that can kill a child.
+C|R|The first choice for an injection into the muscle of a baby is the:|thigh|buttock|upper arm|calf|The muscle is large there, and no big nerve is near.
+C|R|How long may one wait at most to begin preventive HIV medicine after a needle injury?|72 hours|2 weeks|1 month|3 months|It should begin as soon as possible, and it does not work later.
+C|R|A vein that is red, warm and hard above a cannula is:|inflamed|healthy|empty|too deep|This is phlebitis. The cannula is removed.
+C|A|A litre for 8 hours began at 06:00. At 10:00 you expect in the bag:|500 mL|250 mL|375 mL|750 mL|125 × 4 = 500 are gone, so 500 are left.
+C|R|A cannula is taken out when:|it is no longer needed|the bag is new|visitors arrive|the arm is washed|Each day more is a risk of infection.
+D|R|Which dressing helps new cells to move?|One that keeps the wound moist|One that dries the wound|One that is changed each hour|One with ash|Cells move faster on a moist surface.
+D|A|A burn happened two minutes ago. The best first action is:|cool running water for 20 minutes|a thick layer of butter|a tight bandage|ice on the skin|Cooling takes the heat out of the deeper layers.
+D|R|A black, dry area in a wound is:|dead tissue|a healthy scar|new skin|clean fat|It must be removed by a trained person before the wound can heal.
+D|R|A patient with a wound from a dirty nail needs a question about:|tetanus protection|sleep|hair colour|eye tests|Soil can carry the germ of tetanus.
+E|R|Restlessness in a patient with pneumonia is first seen as a sign of:|too little oxygen|bad behaviour|boredom|good recovery|The brain feels the lack of oxygen early.
+E|R|The flow for a mask with a reservoir bag is:|10 to 15 L/min|1 to 2 L/min|3 to 4 L/min|5 L/min|The bag must stay full.
+E|A|A cylinder of 5 L shows 120 bar. At 5 L/min it lasts:|120 minutes|24 minutes|60 minutes|600 minutes|5 × 120 = 600 L; 600 ÷ 5 = 120.
+E|R|Why is grease kept away from oxygen?|It can catch fire|It blocks the nose|It makes oxygen heavy|It has a bad smell|Under pressure, oil can burn in oxygen.
+F|R|A urine bag must hang:|lower than the bladder|higher than the bladder|on the pillow|at the level of the heart|Otherwise urine flows back with its germs.
+F|A|A patient of 70 kg has passed 20 mL each hour for three hours. This is:|too little, and must be told|normal|too much|not important at night|At least 0.5 × 70 = 35 mL each hour is expected.
+F|R|Which finding shows that a nasogastric tube is in the stomach?|A pH of 4 in its fluid|A bubble heard over the belly|No cough during insertion|Clear fluid|Only pH or an X-ray proves the position.
+F|R|During and after a tube feed the patient:|sits with the head raised|lies flat|lies with the head low|lies on the belly|This prevents feed from entering the lungs.
+F|R|Why is an enema not given when a blocked bowel is possible?|The bowel can tear|It costs too much|It takes too long|It makes the patient hungry|Pressure behind a block is dangerous.
+G|R|A specimen without a label is:|not tested|tested later|tested twice|kept for teaching|Nobody can know whose it is.
+G|R|In a midstream specimen the first urine:|is not collected|is the most important part|is boiled|is drunk|It washes germs from the opening away.
+G|A|A capillary glucose is 3.3 mmol/L. In mg/dL this is about:|59|33|18|330|3.3 × 18 = 59.4.
+G|R|Clear, bubbly fluid from the mouth is:|saliva|sputum|pus|blood plasma|Sputum is thick and comes with a deep cough.
+G|A|An operation is planned for 09:00. Clear water is allowed until:|07:00|midnight|03:00|08:55|Two hours for a healthy adult, if the anaesthetist agrees.
+G|N|After surgery the pulse goes 84, 98, 115, and the pressure stays at 122/78. The best explanation is:|early bleeding|normal waking|good pain control|a warm room|The pulse rises first, and the pressure falls late.
+G|R|The WHO surgical checklist is read:|before the anaesthetic, before the cut and before leaving|only at the end|only in large hospitals|before breakfast|Three pauses stop three groups of errors.
+H|R|Palliative care treats:|body, mind, family and questions of faith|only pain|only cancer|only the last hours|Suffering has many parts.
+H|R|Cool, marbled hands and long pauses in breathing are signs of:|the last days of life|a cold room only|a good recovery|low glucose only|The family should hear this before it happens.
+H|R|Before the body is washed, the nurse:|asks the family about their wishes|decides from the name|removes all signs of faith|calls the kitchen|Customs differ, and a guess can hurt deeply.

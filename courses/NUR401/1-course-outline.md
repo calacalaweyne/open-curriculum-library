@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 7 |
+| Other titles | Critical Care Nursing; Emergency Nursing; Intensive Care Nursing; Accident and Emergency Nursing; ICU Nursing; Trauma Nursing |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 7 |
 | Credits | 5 (2-1-2) |
 | Contact hours | 150: 30 theory, 30 laboratory or practical, 90 clinical or field |
 | Category | Nursing |

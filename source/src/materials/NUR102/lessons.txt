@@ -1,0 +1,126 @@
+#1|Phone, printed steps, training defibrillator or a box with two card pads
+8|Opening case: the canteen|Read the case and collect first ideas|Say what they would do in ten seconds
+20|The sequence for an adult|Explain with the diagram; imitate gasping|Decide: normal or not normal; put the steps in order
+12|The defibrillator and choking|Show the pads and the positions|Say what each person does
+8|What a student may do|Present three situations|Choose what is allowed
+12|Check and close|Ask self-test questions 1, 4 and 5|Say the depth and rate without looking
+++
+20|Demonstration|Perform on a manikin without speaking, and then explain each step with the slides|Watch, then tell the instructor each step|The sequence for an adult; High-quality compressions; Breaths; The defibrillator; In late pregnancy; If the person is breathing normally; Choking in an adult
+#2|A name band, a blank admission form, the table of student limits
+7|Opening case: the drip in bed 6|Read the case|Write the sentence that Samira needs
+10|A day on the ward|Walk through one shift|Say what comes first in three busy moments
+10|What a student may and may not do|Read ten tasks aloud|Hold up a card: alone, beside, not yet
+12|Admission|Admit one student as the patient, with two errors|Find the errors
+9|Transfer and discharge|Show teach-back|Teach a partner one discharge message
+12|Check and close|Ask self-test questions 2, 4 and 5|Write one goal for the first day
+#3|Two look-alike boxes, six invented orders, name bands, sweets in labelled boxes
+10|Opening case: two brown boxes|Read the case; show two similar boxes|Find four chances to stop the error
+10|Why medicines need so much care|Draw the path of a medicine|Name one danger at each step
+15|The prescription|Show six orders|Find what is missing
+25|The checks|Give one "medicine" and speak each check aloud|Practise in pairs with a name band
+5|Break||
+15|High-risk medicines and moments|Explain A PINCH|Match each group with its danger
+15|When things do not go to plan|Give four short scenes|Say the first sentence and the first action
+10|Errors and honesty|Return to the case|Put seven steps in order
+15|Check and close|Ask self-test questions 1, 2 and 5|Write one promise about medicines
+#4|Syringes of 1, 2, 5 and 10 mL, empty boxes, calculators, two infusion sets, watch
+10|Opening case: 3,600 mL|Write Peter's answer on the board|Say what cannot be right, and why
+10|Six steps to a safe answer|Work the case with the steps|Estimate five answers with thumbs up or down
+10|Units|Point to the staircase from CHM101|Change six amounts
+30|Tablets, liquids and injections|Work one example of each kind|Solve six questions, estimate first
+5|Break||
+15|Doses by weight|Compare one dose and one day|Solve two questions for a child
+15|Drips|Count drops with a watch|Solve three questions, and tap one rate
+10|Reading a syringe|Show four syringes|Say the value of one line, and read three volumes
+15|Check and close|Ask self-test questions 2, 3 and 5|Write the error they make most often
+#5|Empty inhaler, spacer, plastic bottle, eye drop bottle with water, sample patches, sweets
+10|Opening case: Joseph's inhaler|Show the wrong technique|Say what went wrong
+10|Choosing a route|Compare seven routes|Choose a route for five patients
+25|By mouth|Show the cap, cup and oral syringe|Plan how to give syrup to a baby and to a man who coughs
+15|Eye, ear and nose|Show eye drops on a student with a closed bottle|Say how to pull the ear at each age
+5|Break||
+20|Inhaled medicines|Show the spacer step by step|Teach a partner, who teaches back
+10|Skin|Show a patch and its danger|Find five errors in a story
+10|Rectal and vaginal medicines|Read the words that protect dignity|Write their own opening sentence
+15|Check and close|Ask self-test questions 1, 3 and 4|Say the inhaler steps without looking
+#6|Syringes, needles with caps for showing, ampoule, vial, sponge, folded towel, sharps box
+10|Opening case: Hawa and her father|Read the case|Say why people trust injections
+10|Is it needed|Name five harms|Decide for six patients: injection or not
+15|Equipment|Show gauge, length and the parts not to touch|Match needle, angle and route
+20|Sites|Find landmarks on a volunteer through clothes|Find them on their own body
+5|Break||
+20|Giving the injection|Show all steps on a sponge, with one error|Call out the error
+10|Sharps and needle injury|Give the local contact|Put the steps in order
+15|When somebody demands an injection|Show five steps of the talk|Act the talk in pairs
+15|Check and close|Ask self-test questions 2, 3 and 5|Write one sentence for a father
+#7|Infusion set, bag, watch, pictures of four hands, empty cannulas without needles
+10|Opening case: two drips|Read the case|Say who could have seen it earlier
+15|Why into a vein|Compare three fluids; talk about "a bottle for strength"|Choose drinking or drip for five patients
+15|The equipment|Pass the set round|Name each part and its job
+15|The rate|Work the example; count drops|Find out whether two drips are late
+5|Break||
+25|Complications|Show pictures of four hands|Name each and say the first action
+10|Caring for the cannula|Clean a port for 15 seconds|Write what they teach a patient
+10|How a cannula is placed|Show veins on an arm|Choose a good vein, and say what to avoid
+15|Check and close|Ask self-test questions 2, 3 and 4|Say the four looks without the book
+#8|Wound pictures, sample dressings, syringe, a cloth with a drawn wound
+10|Opening case: Yaw's foot|Read the case|Say a better first sentence
+15|How a wound heals|Draw the four phases|Place six wounds in a phase; name what slows healing
+20|Looking at a wound|Describe one picture with T-I-M-E|Describe two pictures in one note
+15|Cleaning|Show direction with a pen on the drawing|Draw the order of strokes
+5|Break||
+15|Dressing|Pass round samples|Choose a dressing for five wounds
+10|Infection|Name danger signs|Decide: normal, watch or call now
+15|Local remedies|Ask what is used at home|Turn three harmful remedies into a kind offer
+15|Check and close|Ask self-test questions 2, 3 and 5|Write one full wound note
+#9|Nasal prongs, simple mask, mask with bag, Venturi valve, oximeter, picture of a gauge
+10|Opening case: Mr. Mensah at two o'clock|Read the case|Say the three looks
+15|Hypoxia|Show early and late signs|Sort ten signs; measure one saturation
+25|How much oxygen|Hold up each device; explain targets|Choose device and flow for five patients
+10|Cylinder and concentrator|Work one sum; talk about power cuts and fire|Calculate one time with reserve
+5|Break||
+15|Helping without a machine|Show positions and coughing|Teach a partner to breathe out slowly
+15|Suction|Show direction and time|Hold their breath for 15 seconds; put steps in order
+10|When to call|Read six short reports|Decide: watch, tell or call now
+15|Check and close|Ask self-test questions 1, 2 and 5|Write one sentence for a frightened patient
+#10|Catheter, drainage bag, cards with six patients
+8|Opening case: eleven days|Read the case|Say on which day a question was missing
+12|What is normal, and what is not|Show the sum for 60 kg|Calculate for 50 and 80 kg; match five problems
+8|Before a catheter|Name five other ways|Choose for three patients
+12|Insertion|Show the parts and the balloon|Say what differs for a woman and a man
+8|Care|Hang the bag wrongly on purpose|Find the errors
+12|Check and close|Ask self-test questions 1, 3 and 4|Write the daily question
+#11|Nasogastric tube, pH paper, vinegar, water, string, picture of the path
+8|Opening case: the bubble|Read the case|Say what would have shown the truth
+10|The bowel|Read five findings|Decide: help, tell, or tell now
+6|Enema|Show the position|Name three situations without an enema
+14|Nasogastric tube|Measure with a string; test two liquids|Say which liquid may be from the stomach
+10|Feeding through the tube|Show the head position|Put seven steps in order
+12|Check and close|Ask self-test questions 1, 2 and 3|Write one rule in red
+#12|Containers, eight labels with errors, glucose meter, control liquid, tubes, a drawing of steps for urine
+10|Opening case: almost sure|Read the case; hold up two tubes|Say where the error was
+15|Before the laboratory|Show eight labels|Find the danger in each
+25|Urine, stool, sputum, swab|Show each container|Explain midstream urine to a partner in the patients' language
+20|Capillary glucose|Measure a control liquid|Act on four results
+5|Break||
+15|Blood|Show the tubes and the order chart|Put nine steps in order
+15|Preparing for tests|Read six tests|Say one question to ask for each
+15|Check and close|Ask self-test questions 1, 3 and 4|Write one honest sentence about a test
+#13|Ward checklist, WHO checklist, six observation charts, pillow
+10|Opening case: Rahel|Write the three pulse values on the board|Say what they see, and when they would call
+30|Before the operation|Explain fear, consent, fasting and the body|Calculate fasting times for three patients; act a talk about consent
+15|The checklists|Walk through both lists|Find four things missing in a prepared patient
+5|Break||
+30|After the operation|Show the order A to E; read six charts|Find the patient who bleeds
+15|The first days|Match problem, day and prevention|Teach cough and leg exercises
+15|Check and close|Ask self-test questions 1, 2 and 5|Draw a trend line on one chart
+#14|Chairs in a circle, soft swabs, cups of safe water, tissues, contact card for support
+10|Opening case: Mama Adwoa|Read slowly; allow silence|Say what Elias gave
+15|What palliative care is|Correct four mistakes|Say which one they have heard
+15|The last days|Describe signs in calm words|Say one sentence for a family
+20|Comfort|Show mouth care and air on the face|Wet their own lips with a swab; match problem and care
+5|Break||
+20|Talking and listening|Show a talk that helps and one that hurts|Practise one question and ten seconds of silence
+15|Death, and after|Ask about customs with respect|Share what matters in their tradition, if they wish
+5|You|Give the contact card|Write the name of one person they can call
+15|Check and close|Ask self-test questions 1, 3 and 4|Write one sentence they will keep

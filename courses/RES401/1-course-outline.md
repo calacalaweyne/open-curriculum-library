@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 8 |
+| Other titles | Graduation Project; Nursing Thesis; Research Project; Dissertation; Senior Research Project; Capstone Project |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 8 |
 | Credits | 3 (1-2-0) |
 | Contact hours | 75: 15 theory, 60 laboratory or practical |
 | Category | Nursing |
@@ -25,6 +26,17 @@ By the end of the course the student will be able to:
 5. write a complete report and defend it orally.
 
 **Contribution to program outcomes:** PLO8 (mastered), PLO4 (mastered).
+
+## Which version do you need?
+
+The method course comes before the project.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| [RES301 Research Methods in Nursing](../../courses/RES301/1-course-outline.md) | 3 | Nursing and other health students |
+| RES300 Research Methods | 3 | Any other program |
+| EDU304 Action Research for Teachers | 3 | Future teachers who study their own classroom |
+| **RES401 Nursing Research Project** (this course) | 3 | The nursing research project |
 
 ## Schedule
 

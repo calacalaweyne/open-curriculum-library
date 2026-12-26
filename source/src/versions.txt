@@ -1,0 +1,85 @@
+# Groups of courses that universities combine or name differently.
+# @id|Group title|One sentence of advice     CODE|Choose it when     W|Way to teach|CODES|Note
+@english|English courses|Universities teach English in one course, in a chain over several semesters, or skill by skill. Choose one way, then change it to suit your entry test.
+ENG091|Students need everyday English from the beginning
+ENG092|Students finished General English I and are not yet ready for academic texts
+ENG101|Students begin academic English, with two semesters planned. The texts are about health
+ENG102|Students finished English for Academic Study I
+ENG103|The program has room for only one English course
+EGL101|Students need grammar only
+ENG104|Students need textbooks and new words most
+ENG105|Students read well but do not speak or follow lectures
+ENG106|Students must write essays, reports or a research project
+ENG110|Students will work with patients in English
+ENG111|Students need medical words, in any language of teaching
+ENG112|Students of science, engineering, computing or agriculture
+BUS110|Students of business and office work
+ENG114|Students must present and speak to groups
+ENG115|Students plan to take an English test for study abroad or work
+W|All together in one semester|ENG103|One course joins reading, listening, writing and speaking
+W|Two semesters|ENG101 ENG102|The usual plan for health programs
+W|Three semesters|ENG101 ENG102 ENG110|Academic English first, then English for work with patients
+W|Four semesters from the beginning|ENG091 ENG092 ENG101 ENG102|For students with little English at entry
+W|Skill by skill, one each semester|EGL101 ENG104 ENG105 ENG106|Grammar, reading, listening and speaking, writing
+W|Skills together in one semester|ENG104 ENG105 ENG106|7 credits side by side, for an intensive English semester
+W|English for the subject|ENG103 ENG112|One general academic course, then technical English. Use ENG110 for health or BUS110 for business
+@disease|Epidemiology and disease control|The method of epidemiology and the control of diseases can be one course or several.
+EPI301|You want both in one course: the method, then priority infections
+EPI201|You want the method of epidemiology only
+EPI302|You want infections only, disease by disease
+EPI303|You want long-lasting diseases only
+EPI304|You want both groups of disease in one course, without epidemiology
+W|All in one semester|EPI301|The method and the main infections, with one chapter on non-communicable disease
+W|Two courses|EPI201 EPI304|The method first, then both groups of disease
+W|Three courses|EPI201 EPI302 EPI303|The fullest choice, for public health and nursing programs with space
+@maths|Mathematics and statistics for health and other programs|Mathematics and statistics can be joined or separate. Engineering, computing and economics have their own mathematics courses.
+STA301|You want a short review of mathematics and then biostatistics
+MAT105|You want mathematics only, without statistics
+STA201|You want more probability before biostatistics, and mathematics is already covered
+STA101|You want general statistics for any program
+MAT100|You want algebra and trigonometry before calculus
+MAT110|You teach business students
+W|One course|STA301|Mathematics review and biostatistics together
+W|Two courses|MAT105 STA201|Mathematics first, then probability and biostatistics
+@psychology|Psychology courses|An introduction can stand alone, or lead to health psychology.
+PSY101|You want an introduction for health students
+PSY110|You want a general introduction for any program
+PSY201|You want health behaviour, stress, pain and illness in depth
+EDU201|You teach future teachers
+W|One course|PSY101|Introduction with health examples
+W|Two courses|PSY101 PSY201|Introduction, then health psychology
+@internship|Internships in health programs|Universities use these names in different ways. Look at the hours and the timing, not only at the title.
+NUR407|A nursing internship inside the final semester: 450 hours in 15 weeks
+NUR480|A nursing internship after all courses: 900 hours in 25 weeks
+HSC480|An internship for any other health profession: 360 hours in 15 weeks
+@anatomy|Anatomy and physiology|This library teaches anatomy together with physiology in two semesters.
+ANA101|Cells, tissues, skin, bones, muscles, nerves, senses and hormones
+ANA102|The other body systems
+W|If your university separates them|ANA101 ANA102|Take the structure sections of both courses for anatomy, and the function sections for physiology
+@sciences|Biology and chemistry|Health programs need shorter science courses than science and agriculture programs.
+BIO101|Health students
+BIO110|Science, agriculture and environment students
+CHM101|Health students
+CHM110|Science, engineering, agriculture and environment students
+@computer|Computer skills|Choose by program.
+ICT101|Health students: computer skills with digital health
+ICT100|Any program
+CSC100|Students of computing
+@research|Research methods and projects|The method course comes before the project.
+RES301|Nursing and other health students
+RES300|Any other program
+EDU304|Future teachers who study their own classroom
+RES401|The nursing research project
+@communityhealth|Community and public health|Titles such as Primary Health Care, Public Health Nursing and Community Health often mean these courses.
+NUR204|The first community course, with families and prevention
+NUR402|The second course, with programs and management of community services
+NUR406|Health education and health promotion
+ENV404|Water, sanitation, housing and work
+@ethics|Ethics, faith and law|These courses depend most on the country. Adapt or replace them.
+ETH100|A general course for any program
+ISL101|Islamic studies with health ethics
+ETH301|Nursing ethics and health law
+@localskills|Language and study skills|Use the national or regional language of your students.
+LAN101|Health students
+LAN100|Any other program
+CRT101|Critical thinking and study skills for any program

@@ -9,13 +9,15 @@ Suggested credit: *"Adapted from the Open Curriculum Library, first edition, 202
 ## How a lecturer can use a course
 
 1. Read the course outline and compare it with your university's requirements.
-2. Check the clinical content against current national guidelines.
-3. Change examples, dates and the assessment plan.
-4. Teach it, and note what worked.
-5. Send your corrections back so that others benefit.
+2. Change the title, code and credits to those of your university. The list *Other titles* helps you compare.
+3. Check the clinical content against current national guidelines.
+4. Change examples, dates and the assessment plan.
+5. Teach it, and note what worked.
+6. Send your corrections back so that others benefit.
 
 ## How to contribute
 
+- **Tell us a title.** Your university may use a name that is not in the list. Send the title, the credits and a short description. It is added to the right course, or becomes a new course.
 - **Report an error.** Name the document, the section, the problem and a source for the correction. Errors that could harm a patient are corrected first.
 - **Review a course.** Use the review form in the nursing curriculum, Part 8. It works for a course of any faculty.
 - **Write notes.** Choose a course marked *Outline ready* or *To be written*, in any faculty. Follow the chapter pattern below.

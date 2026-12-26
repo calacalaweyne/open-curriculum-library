@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 3 |
+| Other titles | Medical-Surgical Nursing I; Medical Nursing; Med-Surg Nursing I; Adult Nursing I; Medical and Surgical Nursing I |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 3 |
 | Credits | 5 (3-0-2) |
 | Contact hours | 135: 45 theory, 90 clinical or field |
 | Category | Nursing |

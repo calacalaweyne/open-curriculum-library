@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 7 |
+| Other titles | Disaster Nursing; Humanitarian Nursing; Emergency Preparedness; Nursing in Crisis; Disaster Management for Nurses; Refugee Health |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 7 |
 | Credits | 3 (2-1-0) |
 | Contact hours | 60: 30 theory, 30 laboratory or practical |
 | Category | Nursing |

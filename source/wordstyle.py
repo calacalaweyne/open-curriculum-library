@@ -14,9 +14,9 @@ COL = {'All course outlines': '1D5FAE', 'Nursing curriculum': '1D5FAE', 'Lecture
 GROUP = ('Nursing curriculum', 'Student handbook', 'Lecturer handbook', 'Clinical handbook')      # books with several parts
 BREAK = {'All course outlines': '.', **{g: '.' for g in GROUP}, 'Dose workbook': '^(Six|Answers)', 'NUR101 Lecture notes': '.', 'NUR101 Lesson plans': '.', 'NUR101 Question bank with answers': '^Chapter', 'NUR101 Skills laboratory manual': '^(Laboratory rules|Session)',
          'NUR101 Assignments': '^(Assignment|Patient)', 'Assessment map': '^(2|3)\\.', 'Forms': '^Form', 'Clinical logbook': '^Part [234]', 'Dose calculation workbook': '^(Six|Answers)'}
-for _c, _n in (('ANA101', 'laboratory manual'), ('BIO101', 'laboratory manual'), ('CHM101', 'laboratory manual')):
+for _c, _n in (('ANA101', 'laboratory manual'), ('BIO101', 'laboratory manual'), ('CHM101', 'laboratory manual'), ('NUR102', 'skills laboratory manual'), ('ICT100', 'computer laboratory manual')):
     for _k, _v in {'Lecture notes': '1F6F8B', _n.capitalize(): '0F766E', 'Lesson plans': '6A35C9', 'Assignments': 'B3175A', 'Question bank with answers': '0B2A4D'}.items(): COL[f'{_c} {_k}'] = _v
-    BREAK.update({f'{_c} Lecture notes': '.', f'{_c} Lesson plans': '.', f'{_c} Question bank with answers': '^Chapter', f'{_c} {_n.capitalize()}': '^(Laboratory rules|Session)', f'{_c} Assignments': '^Assignment'})
+    BREAK.update({f'{_c} Lecture notes': '.', f'{_c} Lesson plans': '.', f'{_c} Question bank with answers': '^Chapter', f'{_c} {_n.capitalize()}': '^(Laboratory rules|Session|Practice material)', f'{_c} Assignments': '^Assignment'})
 KIND = {'Course outline': '1D5FAE', 'Lecture notes': '1F6F8B', 'Lesson plans': '6A35C9', 'Assignments': 'B3175A', 'Question bank with answers': '0B2A4D', 'program': '1D5FAE'}
 def colour(stem):      # any course or program that has no colour of its own gets the colour of its kind of document
     return COL.get(stem) or next((v for k, v in KIND.items() if stem.endswith(k)), '0F766E')
@@ -41,6 +41,7 @@ def style(d, name, size, color=INK, bold=None, before=0, after=6, line=1.12, ita
         for x in rp.findall(qn('w:' + t)): rp.remove(x)
     f = s.font; f.name = 'Calibri'; rp.find(qn('w:rFonts')).set(qn('w:cs'), 'Calibri'); rp.find(qn('w:rFonts')).set(qn('w:eastAsia'), 'Calibri')
     f.size = Pt(size); f.color.rgb = RGBColor.from_string(color); f.bold = bold; f.italic = italic
+    if not hasattr(s, 'paragraph_format'): return s
     p = s.paragraph_format; p.space_before, p.space_after, p.line_spacing = Pt(before), Pt(after), line
     if keep is not None: p.keep_with_next = keep
     if align is not None: p.alignment = align
@@ -145,6 +146,7 @@ def dress(f, ver, pages=None):
     lect = 'Question bank' in stem; body = d.element.body
     for n in ('Normal', 'Body Text', 'First Paragraph'): style(d, n, 11)
     style(d, 'Compact', 11, after=3); style(d, 'Image Caption', 9.5, '47607C', after=12, italic=True, align=AL.CENTER)
+    style(d, 'Verbatim Char', 11, 'A3350B')            # formulas and web addresses: same letters as the text, so that table columns fit
     style(d, 'Heading 1', 21, acc, True, 20, 8, 1.0, keep=True); style(d, 'Heading 2', 15, NAVY, True, 16, 5, 1.0, keep=True)
     style(d, 'Heading 3', 12.5, acc, True, 12, 4, 1.0, keep=True); style(d, 'Heading 4', 11, NAVY, True, 10, 3, 1.0, keep=True)
     if (cf := style(d, 'Captioned Figure', 11, after=4, keep=True, align=AL.CENTER)) is not None: pass

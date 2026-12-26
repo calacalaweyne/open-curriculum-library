@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 6 |
+| Other titles | Obstetric Nursing II; Midwifery II; Complicated Obstetrics; High-Risk Pregnancy; Gynaecological Nursing; Emergency Obstetric Care |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 6 |
 | Credits | 5 (2-1-2) |
 | Contact hours | 150: 30 theory, 30 laboratory or practical, 90 clinical or field |
 | Category | Nursing |

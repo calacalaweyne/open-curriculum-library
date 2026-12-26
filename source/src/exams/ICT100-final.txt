@@ -1,0 +1,40 @@
+A|R|Which part keeps files when the power is off?|Storage|Memory|Processor|Screen|An SSD or a hard disk keeps data without power.
+A|R|What is an application?|A program for one kind of work|The metal box around the computer|A cable for the screen|The power button|Examples are a browser and a word processor.
+A|R|Why do we install updates?|They repair mistakes and close security holes|They make the battery larger|They delete old photos and free the storage of the computer|They change the keyboard|Criminals use old holes.
+A|R|How far should the screen be from the eyes?|50 to 100 cm|10 to 20 cm|20 to 40 cm|2 to 3 metres|This is the advice of OSHA.
+A|A|A computer has 350 GB of free storage, but is slow with 25 open tabs. What helps first?|Close tabs|Delete photos|Buy a larger disk|Empty the bin|Many open tabs fill the memory and not the storage.
+A|A|A video has 600 MB. How many such videos fit on a stick of 12 GB?|20|200|50|2|12,000 ÷ 600 = 20.
+B|R|How do you start a new page correctly?|With a page break|With many empty lines|With many spaces|With a smaller font|Ctrl + Enter makes a page break.
+B|R|Where should the unit stand in a table?|In the header of the column|In each cell|In the title of the document|Nowhere|The cells then hold only numbers and are easy to compare.
+B|R|From what does the program build a table of contents?|From the heading styles|From the bold words|From the page numbers|From the first line of every page|So the headings need styles.
+B|R|Which format keeps the look of a finished letter on every computer?|PDF|TXT|CSV|XLSX|A PDF looks the same everywhere.
+B|R|You write the idea of an author in your own words. What do you need?|The source|Quotation marks only|Nothing|The photo of the author|The idea still belongs to the author.
+B|R|What is mail merge used for?|One letter to many people, with their own names|Joining the letters of two mailboxes into one folder|Sending large files|Reading old letters|The names come from a list.
+B|A|You replace "he" with "she" everywhere, without "Whole words only". What happens to the word "the"?|It becomes "tshe"|It stays "the"|It is deleted|It becomes "she"|The letters "he" are inside the word.
+C|R|What does `=MIN(B2:B9)` give?|The smallest value|The number of cells|The sum|The last value|MIN is short for minimum.
+C|R|A cell shows `#DIV/0!`. What is the reason?|A division by zero or an empty cell|A column that is too narrow|A wrong name|A missing sheet|Check the cell below the line of the fraction.
+C|R|What does a filter do to the other rows?|It hides them|It deletes them|It sorts them|It copies them|They come back when the filter is taken away.
+C|R|Which chart shows the shares of one whole with four parts?|A pie chart|A scatter chart|A line chart|A map|The parts together are 100%.
+C|A|What does `=(3+5)*2` give?|16|13|11|10|The brackets come first: 8 × 2.
+C|A|The tax rate is in E1. Which formula in C2 can be copied down?|`=B2*$E$1`|`=B2*E1`|`=$B$2*E1`|`=B2*E2`|All the rows use the same cell E1, so it is fixed.
+C|A|A2 holds 49. What does `=IF(A2>=50,"Pass","Repeat")` show?|Repeat|Pass|49|50|49 is less than 50, so the second answer is shown.
+C|A|What is the median of 2, 4, 5, 9 and 80?|5|20|9|4|It is the value in the middle of the sorted list.
+C|A|Visitors fell from 80 to 60. How many percent is this?|25% less|20% less|33% less|75% less|(60 − 80) ÷ 80 = −0.25.
+C|A|Which formula adds the amounts in C2:C30 for the town "Hilltop" in B2:B30?|`=SUMIF(B2:B30,"Hilltop",C2:C30)`|`=SUMIF(C2:C30,"Hilltop",B2:B30)`|`=COUNTIF(B2:B30,"Hilltop")`|`=SUM(B2:C30)`|First where to look, then what, then what to add.
+D|R|What do you decide first for a presentation?|The message|The colours|The font|The number of slides|Everything else serves the message.
+D|R|What is the master slide for?|To set font and colours once for all slides|To show the first picture|To save the finished file as a PDF for all people|To count the listeners|It works like a style.
+D|A|You have ten minutes, and your practice takes fourteen. What is best?|Leave out some content|Speak faster|Use smaller text|Leave out the end|Fewer points are better than fast speech.
+E|R|What is the web?|Pages on the internet that a browser opens|Another word for the Wi-Fi in a house or an office|A cable under the sea|A kind of computer|The internet also carries email, calls and messages.
+E|R|What does https tell you?|The connection is encrypted|The owner is honest|The page was changed this week|The page is free|A criminal can also have https.
+E|R|What does the F in SIFT mean?|Find better coverage|Forward the message|Follow the author on social media|Forget the page|See what other trusted sources say.
+E|R|Why can an AI tool invent a reference?|It builds text from what is likely|It copies only from libraries|It is always connected to a court|It cannot write the names of authors|So every reference must be opened and checked.
+E|R|What do quotation marks do in a search?|They find exactly these words in this order|They leave the words out|They translate the words into other languages|They search only pictures|It is useful for names and phrases.
+E|A|How long does a file of 150 MB need with 10 Mbps?|2 minutes|15 seconds|12 minutes|25 minutes|150 × 8 ÷ 10 = 120 seconds.
+E|A|Who owns `https://post.example.track-now.test/id`?|track-now.test|post.example|post|id|Read from the first single slash to the left.
+E|N|Two phones at home have internet, and your laptop does not. The Wi-Fi of the laptop is on. What do you do next?|Restart the Wi-Fi or the laptop|Call the provider|Buy a new router|Pay for more data|The other devices work, so the fault is near the laptop.
+F|R|Which field hides the addresses from the other receivers?|Bcc|Cc|To|Subject|It is used for a letter to many people.
+F|R|What can a person with the permission "viewer" do?|Only read|Read and change|Delete|Give access to others|It is the smallest permission.
+F|R|What is phishing?|A false message that wants secrets, money or a click|A fast internet connection|A program that finds free pictures on the internet for you|A way to save photos|It often uses hurry and fear.
+F|R|What is a password manager for?|It makes and keeps a different password for each account|It sends passwords to friends|It removes the need for updates and for a second factor|It makes one password for all accounts|You remember only one long phrase.
+F|R|What does multi-factor authentication need?|Two different kinds of proof|Two passwords|Two email addresses at different providers|Two computers|For example something that you know and something that you have.
+F|N|A caller from "the bank" knows your name and asks for the code on your phone, to stop a thief. What is the best decision?|End the call and ring the number on your card|Give the code quickly|Give the code, but change it later|Ask the caller for his name, then give it|Names are easy to find. A real bank does not ask for the code.

@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 4 |
+| Other titles | Public Health Nursing I; Community Nursing; Primary Health Care; Community Health; Family Health Nursing |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 4 |
 | Credits | 4 (2-0-2) |
 | Contact hours | 120: 30 theory, 90 clinical or field |
 | Category | Nursing |
@@ -26,6 +27,17 @@ By the end of the course the student will be able to:
 6. plan one health activity with community health workers, leaders or teachers, and record the role of each person.
 
 **Contribution to program outcomes:** PLO4 (developed), PLO5 (developed), PLO6 (developed).
+
+## Which version do you need?
+
+Titles such as Primary Health Care, Public Health Nursing and Community Health often mean these courses.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **NUR204 Community Health Nursing I** (this course) | 4 | The first community course, with families and prevention |
+| [NUR402 Community Health Nursing II](../../courses/NUR402/1-course-outline.md) | 5 | The second course, with programs and management of community services |
+| [NUR406 Health Education and Clinical Teaching](../../courses/NUR406/1-course-outline.md) | 2 | Health education and health promotion |
+| ENV404 Environmental Health | 3 | Water, sanitation, housing and work |
 
 ## Chapters and weekly schedule
 

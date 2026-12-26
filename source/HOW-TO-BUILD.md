@@ -39,7 +39,25 @@ R: Reading, one source on each line, with at least one free source
 L: Numbers of chapters that need two weeks (optional). Add their times to course.json: "mins_by": {"5": [120, 120]}, "labmin_by": {"5": 240}
 ```
 
+Two short chapters can share one week: add the course to `PAIR` in `build.py`, and give each of them a class of 60 minutes with `"mins_by": {"1": [60]}`. In a 60-minute class the slides keep the main ideas and the warnings, and point to the lecture notes for the rest.
+
 There is one `W` line for each chapter. The content decides the number of chapters. The build spreads them over 15 weeks, with a midterm in week 8, presentations in weeks 13 and 14, and a review in week 15.
+
+### A course that belongs to no program
+
+The library serves every university, so a course does not need a program. Put it in `src/courses/library.txt`. The format is the same, with two changes in the first line: the third field is the suggested semester, and the last field, for program outcomes, stays empty.
+
+```
+@CODE|Title|suggested semester|theory-laboratory-field|G, B or N|Courses needed first|
+```
+
+For an internship write `I:` lines and no `W:` lines: `I: 1–5|Area|Content|hours`. The build checks the weeks and the hours.
+
+### Other titles and versions
+
+- `src/names.txt` has one line for each course: `CODE|other title; other title`. Every course must have one. Add each real title that a university uses.
+- `src/versions.txt` has the guides for courses that universities join, divide or name differently.
+- Before you add a course, search `TITLES.md`. If it is the same course with another name, add the name. If the content or level is different, add a new course.
 
 ## 4. Write the parts
 
@@ -88,6 +106,8 @@ Students have the lecture notes. The lecturer teaches with the slides. A slide h
 - There is no limit on the number of slides. The content decides.
 - Key points, pictures, main tables, skills, danger signs and calculations are on the slides, in the order of the notes.
 - When a part stays in the notes, the slide shows a hint, for example "More in your notes: section 3". The full text is in the speaker notes for the lecturer.
+- Write a formula or a web address between backticks, for example `=B2*C2`. It then stays whole on slides, in Word and on the website.
+- `ICONS` in `slides.js` gives a course outside health its own icons.
 - The build chooses what stays. Check its choice, and correct it in `src/slides/<CODE>-edits.txt`: `9|+|Start of a paragraph` keeps it on the slide, `9|-|Start of a paragraph` leaves it in the notes, and `9|T|Title` keeps every slide with that title. The first number is the chapter.
 - A deck opens with the class plan. Every slide has its minutes in the speaker notes, and the minutes add up to the class time.
 - Each part of the lesson plan becomes a "Your turn" slide after its section. The last slides say what to read at home.
@@ -100,3 +120,7 @@ Students have the lecture notes. The lecturer teaches with the slides. A slide h
 2. Open the slides, the Word files and the pages, also on a phone.
 3. Every fact, number, law and formula has a source with a year. Every calculation was run.
 4. The question bank is not in the public package.
+
+## Practice files
+
+A course can have files for the laboratory. Put them in `src/materials/<CODE>/practice`. They go to `courses/<CODE>/practice-files`. `labtail.md` is added at the end of the laboratory manual, and `lessontail.md` (the answers) at the end of the lesson plans. ICT100 is an example. Its files are made by `ict_files.py`.

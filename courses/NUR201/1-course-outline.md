@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 3 |
+| Other titles | Physical Assessment; Health Assessment and Physical Examination; Physical Examination; Nursing Assessment; Clinical Assessment |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 3 |
 | Credits | 3 (2-1-0) |
 | Contact hours | 60: 30 theory, 30 laboratory or practical |
 | Category | Nursing |

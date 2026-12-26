@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 1 |
+| Other titles | Fundamentals of Nursing; Foundations of Nursing I; Basic Nursing; Introduction to Nursing; Nursing Arts I; Basic Nursing Skills; Principles of Nursing; First Aid and Basic Nursing |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 1 |
 | Credits | 4 (2-2-0) |
 | Contact hours | 90: 30 theory, 60 laboratory or practical |
 | Category | Nursing |

@@ -1,0 +1,404 @@
+# Other titles that universities use for the same course. CODE|title; title
+ACC101|Financial Accounting I; Introduction to Accounting; Fundamentals of Accounting I; Basic Accounting
+ACC102|Financial Accounting II; Fundamentals of Accounting II
+ACC201|Intermediate Financial Accounting I; Corporate Accounting I
+ACC202|Intermediate Financial Accounting II; Corporate Accounting II
+ACC203|Cost and Management Accounting I; Costing
+ACC301|Tax Accounting; Principles of Taxation; Tax Law and Practice
+ACC302|Principles of Auditing; Auditing and Assurance
+ACC303|Computerised Accounting; Accounting Software
+ACC304|Managerial Accounting; Cost and Management Accounting II
+ACC401|Government Accounting; Non-Profit Accounting; Governmental and Not-for-Profit Accounting
+ACC402|Advanced Accounting; Advanced Financial Accounting; Consolidated Accounts
+AGR101|Principles of Agriculture; General Agriculture
+AGR102|Agricultural Botany; Plant Science
+AGR201|Introduction to Soil Science; Principles of Soil Science; Pedology
+AGR202|Agronomy; Field Crop Production; Principles of Agronomy
+AGR203|Principles of Agricultural Economics; Farm Economics
+AGR204|Plant Breeding; Crop Genetics; Crop Improvement
+AGR301|Irrigation Engineering; Irrigation and Drainage; Agricultural Water Management
+AGR302|Crop Protection; Plant Pathology and Entomology; Pest Management
+AGR303|Fruit and Vegetable Production; Olericulture and Pomology
+AGR304|Soil Fertility and Plant Nutrition; Fertiliser Management
+AGR305|Agricultural Extension; Rural Extension; Agricultural Communication
+AGR306|Dryland Agriculture; Arid Zone Agriculture; Rainfed Farming
+AGR307|Agricultural Machinery; Farm Power and Machinery; Farm Mechanisation
+AGR309|Agricultural Marketing; Agribusiness Management; Value Chain Management
+AGR401|Seed Production and Technology; Seed Science
+AGR402|Post-Harvest Technology; Food Processing; Food Science and Technology
+AGR403|Agricultural Management; Farm Business Management
+AGR404|Climate-Smart Agriculture; Agrometeorology
+AGR405|Food Security; Agricultural Policy; Food and Agricultural Policy
+AGR480|Agricultural Internship; Farm Practice; Industrial Attachment in Agriculture
+AGR490|Research Project in Agriculture; Thesis; Senior Project; Dissertation
+ANA101|Human Anatomy and Physiology I; Anatomy I; Human Anatomy; Human Body Structure and Function I
+ANA102|Human Anatomy and Physiology II; Anatomy II; Human Physiology; Human Body Structure and Function II
+ANS101|Principles of Animal Science; Livestock Science; Introduction to Animal Husbandry
+ANS201|Veterinary Anatomy and Physiology; Animal Physiology; Livestock Anatomy
+ANS202|Livestock Nutrition; Feeds and Feeding; Animal Feeding
+ANS203|Animal Breeding; Livestock Improvement
+ANS204|Veterinary Microbiology; Veterinary Parasitology
+ANS301|Ruminant Production; Cattle Production; Small Ruminant Production; Sheep and Goat Husbandry
+ANS302|Camel Husbandry; Camel Science; Camelid Production
+ANS303|Poultry Science; Poultry Husbandry; Poultry Management
+ANS304|Animal Health; Veterinary Medicine; Livestock Diseases
+ANS305|Range Management; Rangeland Management; Forage and Pasture Production
+ANS306|Reproductive Physiology of Farm Animals; Artificial Insemination
+ANS307|Dairy Science; Milk Processing; Dairy Products Technology
+ANS401|Meat Inspection; Veterinary Public Health; Zoonoses
+ANS402|Livestock Economics; Pastoral Economics; Pastoralism
+ANS403|Animal Behaviour and Welfare; Livestock Handling
+ANS404|Veterinary Epidemiology; Livestock Disease Surveillance
+ANS405|Aquaculture; Fish Farming; Fisheries Science
+ARB101|Medical Arabic; Arabic for Nurses; Arabic Language
+BCH201|Biochemistry; Medical Biochemistry; Clinical Biochemistry for Nurses; Biological Chemistry
+BIO101|General Biology; Biology for Nurses; Introduction to Biology; Cell Biology; Human Biology
+BIO110|Biology I; Principles of Biology; Introduction to Biology; Life Sciences
+BUS101|Introduction to Business Administration; Principles of Business; Business Environment
+BUS110|Business English; Professional Communication; Business Writing; Workplace English; Commercial Correspondence
+BUS401|Business Ethics; Corporate Governance; Corporate Social Responsibility
+BUS402|Small Enterprise Management; Management of Small and Medium Enterprises
+BUS480|Business Attachment; Practicum in Business; Industrial Attachment
+BUS490|Business Research Project; Thesis; Dissertation; Capstone Project
+CHM101|General Chemistry; Chemistry for Nurses; Medical Chemistry; Introduction to Chemistry; Introductory Chemistry
+CHM110|Chemistry I; Principles of Chemistry; Inorganic Chemistry
+CIV201|Land Surveying; Surveying and Levelling; Engineering Survey; Geomatics
+CIV203|Civil Engineering Materials; Building Materials; Concrete Technology
+CIV204|Geology for Engineers; Engineering Geology and Rock Mechanics
+CIV301|Theory of Structures; Structural Mechanics
+CIV302|Geotechnical Engineering I; Soil Engineering
+CIV303|Hydraulic Engineering; Engineering Hydrology; Open Channel Hydraulics
+CIV304|Concrete Structures; Reinforced Concrete; Structural Concrete Design
+CIV305|Highway Engineering; Transportation Engineering; Road Design
+CIV306|Building Technology; Construction Technology
+CIV401|Geotechnical Engineering II; Foundation Design
+CIV402|Sanitary Engineering; Public Health Engineering; Water and Wastewater Engineering
+CIV403|Design of Steel Structures; Structural Steel Design
+CIV404|Construction Project Management; Construction Planning
+CIV405|Estimating and Costing; Bills of Quantities; Cost Estimation
+CRT101|Critical Thinking; Study Skills; Logic and Critical Thinking; Learning Skills; University Study Skills
+CSC100|Introduction to Computer Science; Fundamentals of Computing; Computing Concepts
+CSC101|Introduction to Programming; Computer Programming I; Fundamentals of Programming; Programming in Python
+CSC102|Computer Programming II; Object-Oriented Programming; Intermediate Programming
+CSC110|Discrete Structures; Mathematics for Computer Science; Discrete Maths
+CSC201|Data Structures; Algorithms I; Data Structures in Practice
+CSC202|Computer Architecture; Computer Systems; Computer Organisation and Assembly Language
+CSC203|Introduction to Databases; Database Management Systems; Database Design; SQL
+CSC204|Principles of Operating Systems; Operating Systems Concepts
+CSC205|Object-Oriented Analysis and Design; Object-Oriented Programming II; Design Patterns
+CSC301|Analysis of Algorithms; Advanced Algorithms; Algorithms II
+CSC302|Automata Theory; Formal Languages and Automata; Computability
+CSC303|Data Communication and Networks; Networking; Networking Fundamentals
+CSC304|Introduction to Software Engineering; Software Development Methods
+CSC305|Web Programming; Web Design and Development; Internet Programming; Full Stack Development
+CSC306|Introduction to Artificial Intelligence; Intelligent Systems
+CSC307|Mobile Programming; Android Development; App Development
+CSC308|Principles of Programming Languages; Programming Paradigms
+CSC401|Introduction to Machine Learning; Data Mining; Pattern Recognition
+CSC402|Computer Security; Cyber Security; Network Security; Cryptography and Security
+CSC403|Cloud Computing; Distributed Systems
+CSC404|Human-Computer Interaction; Usability; Interaction Design
+CSC410|Computing Ethics; Professional Issues in Computing; Ethics in Information Technology
+CSC480|Computer Science Internship; Information Technology Attachment; Industrial Training in Computing
+CSC490|Graduation Project I; Senior Project I; Capstone Project I
+CSC491|Graduation Project II; Senior Project II; Capstone Project II
+ECO101|Principles of Microeconomics; Introduction to Economics; Principles of Economics I
+ECO102|Principles of Macroeconomics; Principles of Economics II
+ECO201|Microeconomic Theory; Microeconomics II
+ECO202|Macroeconomic Theory; Macroeconomics II
+ECO203|Economic Statistics; Statistics for Business and Economics; Business Statistics
+ECO301|International Economics; International Trade Theory and Policy
+ECO302|Introduction to Econometrics; Econometrics I
+ECO303|Economic Development; Economics of Developing Countries
+ECO304|Public Finance; Economics of the Public Sector
+ECO305|Monetary Economics; Money, Banking and Financial Markets
+ECO306|Natural Resource Economics; Agricultural Economics and Resources
+ECO307|Labor Economics; Economics of Work
+ECO401|Economic Planning; Applied Economic Policy
+ECO402|Econometrics II; Applied Economic Analysis
+ECO403|History of Economic Ideas; Economic Thought
+ECO404|Economics of the Environment; Ecological Economics
+EDU101|Introduction to Education; Philosophy of Education; History and Philosophy of Education
+EDU102|Child Development; Human Growth and Development; Developmental Psychology
+EDU201|Psychology of Education; Psychology of Learning; Learning Theories
+EDU202|Teaching Methods; General Methods of Teaching; Pedagogy; Principles of Teaching
+EDU203|Curriculum Development; Curriculum Design; Curriculum and Instruction
+EDU204|Instructional Technology; Technology in Education; Educational Media
+EDU301|Educational Assessment; Measurement and Evaluation; Tests and Measurement
+EDU302|Behaviour Management in Class; Managing the Classroom
+EDU303|Special Needs Education; Special Education; Inclusive Teaching
+EDU304|Classroom Research; Educational Research
+EDU380|Teaching Practicum I; School Experience I; Practice Teaching I
+EDU401|Educational Leadership; School Administration; Educational Management
+EDU402|School Counselling; Guidance Services; Counselling in Schools
+EDU403|Emergency Education; Education for Refugees; Education in Crisis
+EDU404|Teacher Professional Ethics; Professional Development of Teachers; Teaching as a Profession
+EDU480|Teaching Practicum II; Teaching Internship; Practice Teaching II; Student Teaching
+EDU490|Educational Research Project; Thesis; Graduation Project
+EEE201|Circuit Theory I; Circuit Analysis I; Basic Electrical Engineering
+EEE202|Circuit Theory II; Circuit Analysis II; Alternating Current Circuits
+EEE203|Digital Electronics; Digital Systems; Logic Design
+EEE204|Analogue Electronics I; Electronic Devices and Circuits
+EEE205|Electromagnetics; Electromagnetic Theory; Field Theory
+EEE301|Analogue Electronics II; Electronic Circuits II
+EEE302|Linear Systems; Signal Processing; Signals and Linear Systems
+EEE303|Electric Machines; Electrical Machines and Drives; Motors and Transformers
+EEE304|Microcontrollers; Microprocessors; Embedded Systems
+EEE305|Power System Analysis; Electric Power Systems; Power Transmission and Distribution
+EEE306|Control Engineering; Automatic Control; Feedback Control
+EEE307|Telecommunications; Analogue and Digital Communication; Telecommunication Engineering
+EEE401|Power Electronics and Drives; Electronic Power Conversion
+EEE402|Renewable Energy; Solar and Wind Energy; Solar Power Systems
+EEE403|Electrical Wiring; Electrical Installation; Electrical Safety
+EEE404|Protection and Switchgear; Power System Protection and Relays
+EEE405|Electrical Measurements; Instrumentation; Measurement and Instrumentation
+EGL101|English Grammar; Grammar I; Functional Grammar; Remedial English; Basic English Grammar
+EGL201|English Phonetics and Phonology; Pronunciation; Spoken English Sounds
+EGL202|Advanced English Grammar; Grammar II; English Syntax; Morphology and Syntax
+EGL203|Introduction to English Literature; Introduction to Literary Studies; Reading Literature
+EGL204|Advanced Composition; Essay Writing; Creative and Academic Writing
+EGL301|General Linguistics; Linguistics; Study of Language
+EGL302|World Literature; Literature in English; African and World Literature
+EGL303|Teaching English as a Foreign Language I; English Teaching Methods I; TEFL I; TESOL I
+EGL304|Teaching English as a Foreign Language II; English Teaching Methods II; TEFL II; TESOL II
+EGL305|Second Language Acquisition; Applied Linguistics; Language Learning
+EGL306|Language Testing; Materials Development in English Teaching; Language Assessment
+EGL401|Drama; Oral Communication; Drama in English Teaching
+EGL402|Translation Studies; Theory and Practice of Translation; Introduction to Translation
+EGL403|Discourse Analysis; Stylistics; Text Analysis
+ENG101|English I; Freshman English I; Communicative English I; Academic English I; English Language I; English Composition I; English for Nurses I
+ENG102|English II; Freshman English II; Communicative English II; Academic English II; English Language II; English Composition II; English for Nurses II
+ENR101|Engineering Fundamentals; Engineering Orientation; Engineering Profession
+ENR102|Technical Drawing; Engineering Graphics; Computer-Aided Drafting; Engineering Drawing; AutoCAD
+ENR103|Computer Programming for Engineers; Engineering Computing
+ENR104|Engineering Workshop; Workshop Technology; Basic Engineering Skills
+ENR201|Engineering Mechanics I; Engineering Mechanics: Statics; Applied Mechanics
+ENR202|Materials Science; Materials Science and Engineering; Properties of Materials
+ENR203|Fluids; Fluid Mechanics and Hydraulics; Mechanics of Fluids
+ENR204|Engineering Thermodynamics; Thermodynamics I
+ENR205|Mechanics of Materials; Solid Mechanics; Mechanics of Solids
+ENR301|Engineering Economy; Engineering Management; Engineering Economics
+ENR302|Numerical Analysis; Computational Methods; Numerical Methods for Engineers
+ENR401|Engineering Ethics; Professional Ethics for Engineers; Health and Safety Engineering
+ENR480|Engineering Internship; Industrial Attachment; Industrial Practice
+ENR490|Senior Design Project I; Final Year Project I; Capstone Design I; Graduation Project I
+ENR491|Senior Design Project II; Final Year Project II; Capstone Design II; Graduation Project II
+ENT301|Entrepreneurship; Entrepreneurship Development; New Venture Creation; Business Start-Up
+ENT401|Health Entrepreneurship; Entrepreneurship for Nurses; Health Innovation
+ENV101|Environmental Science; Introduction to Environmental Studies; Environmental Studies
+ENV102|Geology; Physical Geography; Geography and Earth Science
+ENV201|Principles of Ecology; Introduction to Ecology; Ecosystems
+ENV202|Chemistry of the Environment; Environmental Analysis
+ENV203|Climatology; Meteorology; Climatology and Meteorology
+ENV301|GIS; Geographic Information Systems and Remote Sensing; Remote Sensing; Spatial Analysis
+ENV302|Water Resources; Hydrology and Water Management; Integrated Water Resources Management
+ENV303|Environmental Pollution; Waste Management; Solid Waste Management; Pollution Control
+ENV304|Conservation Biology; Biodiversity; Wildlife Conservation
+ENV305|Environmental Law; Environmental Policy; Environmental Governance
+ENV306|Land Rehabilitation; Soil and Water Conservation; Restoration Ecology
+ENV401|EIA; Environmental Impact Assessment and Audit; Environmental Assessment
+ENV402|Climate Change; Climate Change Mitigation and Adaptation; Climate Science
+ENV403|Disaster Management; Disaster Risk Management; Emergency Management
+ENV404|Environmental and Occupational Health; Water, Sanitation and Hygiene; Occupational Health; WASH
+ENV405|Energy Resources; Sustainable Energy; Energy and Society
+ENV406|Marine Environment; Marine Science; Coastal Zone Management; Oceanography
+ENV407|Education for Sustainable Development; Environmental Awareness
+EPI301|Epidemiology and Disease Control; Epidemiology and Communicable Diseases; Communicable Disease Epidemiology; Infectious Disease Epidemiology
+ETH100|Ethics; Moral Education; Religion and Society; Introduction to Ethics
+ETH301|Nursing Ethics; Medical Ethics; Bioethics; Health Law; Nursing Law and Ethics; Professional Nursing Ethics; Medical Law
+FIN201|Principles of Finance; Business Finance; Introduction to Finance; Managerial Finance
+FIN301|Corporate Financial Management; Advanced Financial Management
+FIN302|Banking; Financial Institutions and Markets; Bank Management
+FIN303|Investments; Investment and Portfolio Management; Security Analysis
+FIN401|Islamic Finance; Islamic Banking; Islamic Economics and Finance
+FIN402|Insurance; Risk Management; Principles of Insurance
+HIS301|National History; Citizenship Education; Civics; History and Citizenship; Civic Education
+HRM201|Personnel Management; Human Resources; HRM; Human Resources Management
+ICT100|Introduction to Computers; Computer Literacy; Basic Computer Skills; Computer Applications; Information Technology Skills; Digital Literacy
+ICT101|Computer Skills for Nurses; Health Informatics; Nursing Informatics; Introduction to Computers; Digital Health; Computer Applications in Health
+INT201|Computer Maintenance; Computer Hardware; Hardware and Technical Support; Computer Repair
+INT202|Network Management; Networking II; Routing and Switching
+INT301|System Administration; Server Administration; Linux Administration
+INT302|System Analysis and Design; Information Systems Analysis; Systems Design
+INT303|Advanced Databases; Database Management and Administration
+INT304|Multimedia; Graphic Design; Digital Media Production
+INT401|IT Project Management; Managing Technology Projects
+INT402|IT Service Management; Technology Support Services
+INT403|Cyber Security Operations; Ethical Hacking and Defence; Security Management
+INT404|Data Analysis; Business Intelligence; Introduction to Data Science; Big Data Analytics
+ISL101|Islamic Studies; Islamic Culture; Islamic Ethics; Islamic Education; Islamic Medical Ethics
+LAN100|National Language; Local Language; Language Communication Skills; Mother Tongue Communication
+LAN101|National Language; Local Language for Health Workers; Language Communication Skills; Communication Skills for Nurses in the Local Language
+LAW101|Introduction to Legal Studies; Legal Systems; Introduction to the Study of Law; Legal Method
+LAW102|Legal Writing; Legal Methods; Legal Research
+LAW103|Constitutional and Administrative Law; Constitution and Government
+LAW201|Commercial Law; Mercantile Law; Business Law and Ethics; Legal Environment of Business
+LAW202|Contract Law; Law of Obligations I
+LAW203|Penal Law; Criminal Law and Procedure; Substantive Criminal Law
+LAW204|Tort Law; Law of Obligations II; Civil Wrongs
+LAW205|Personal Status Law; Law of Marriage and Family; Family Law and Succession
+LAW206|Sharia Law; Islamic Law; Islamic Jurisprudence; Fiqh
+LAW207|Customary Law; Alternative Dispute Resolution; Mediation and Arbitration
+LAW301|Law of Civil Procedure; Civil Litigation
+LAW302|Law of Criminal Procedure; Criminal Litigation
+LAW303|Evidence; Evidence Law; Proof and Procedure
+LAW304|Land Law; Property Law; Real Property
+LAW305|Public International Law; International Law I
+LAW306|Human Rights Law; International Human Rights
+LAW307|Law of Public Administration; Judicial Review
+LAW308|Employment Law; Labor Law; Industrial Relations Law
+LAW401|Corporate Law; Law of Business Associations; Corporations Law
+LAW402|Legal Philosophy; Philosophy of Law; Legal Theory
+LAW403|Professional Ethics for Lawyers; Professional Responsibility
+LAW404|Drafting; Drafting of Legal Documents; Conveyancing and Drafting
+LAW405|Moot Court; Trial Advocacy; Advocacy Skills
+LAW480|Legal Internship; Law Clinic; Judicial Attachment; Legal Externship
+MAT100|College Algebra; Pre-Calculus; Algebra; Basic Mathematics; General Mathematics; Mathematics I
+MAT101|Calculus; Differential Calculus; Engineering Mathematics I; Mathematical Analysis I
+MAT102|Integral Calculus; Engineering Mathematics II; Mathematical Analysis II
+MAT110|Mathematics for Business; Mathematics for Economists; Commercial Mathematics; Business Maths
+MAT201|Matrix Algebra; Linear Algebra and Matrices; Vectors and Matrices
+MAT202|Ordinary Differential Equations; Engineering Mathematics III; Applied Differential Equations
+MAT203|Euclidean Geometry; Analytic Geometry; Geometry for Teachers
+MAT301|Abstract Algebra; Number Theory; Modern Algebra
+MEC201|Engineering Mechanics II; Engineering Mechanics: Dynamics; Kinematics and Dynamics
+MEC202|Manufacturing Technology; Production Technology; Production Engineering
+MEC301|Mechanics of Machines; Mechanisms; Kinematics of Machines
+MEC302|Mechanical Engineering Design I; Design of Machine Elements I
+MEC303|Heat and Mass Transfer; Principles of Heat Transfer
+MEC304|Thermodynamics II; Applied Thermal Engineering
+MEC305|Vibrations; Mechanical Vibrations and Noise; Vibration Analysis
+MEC306|CAD/CAM; Computer-Aided Manufacturing; Computer-Aided Design
+MEC307|Electrical Engineering for Mechanical Engineers; Electrotechnology
+MEC401|HVAC; Refrigeration; Air Conditioning Systems; Heating, Ventilation and Air Conditioning
+MEC402|Automotive Engineering; Internal Combustion Engines; Automobile Engineering
+MEC403|Maintenance Management; Plant Maintenance; Reliability Engineering
+MEC404|Mechanical Engineering Design II; Design of Machine Elements II
+MEC406|Mechatronics; Robotics and Automation; Industrial Automation
+MGT101|Introduction to Management; Management Principles; Management Theory and Practice
+MGT202|Organizational Behavior; Organisational Theory and Behaviour; Behaviour in Organisations
+MGT301|Operations Management; Supply Chain Management; Production Management; Logistics
+MGT302|Project Planning and Management; Project Management Principles
+MGT303|Operations Research; Management Science; Quantitative Analysis; Quantitative Techniques
+MGT401|Strategy; Business Policy; Business Strategy; Corporate Strategy
+MGT402|Leadership; Change Management; Organisational Leadership
+MIC201|Medical Microbiology; Microbiology; Parasitology; Medical Parasitology; Microbiology for Nurses; Clinical Microbiology; Bacteriology and Virology
+MIS201|Information Systems; Business Information Systems; MIS
+MKT201|Marketing; Introduction to Marketing; Marketing Management; Marketing Principles
+MKT301|Online Marketing; E-Marketing; Social Media Marketing; Internet Marketing
+MKT302|Consumer Behaviour; Marketing Research; Buyer Behaviour; Market Research
+NUR101|Fundamentals of Nursing; Foundations of Nursing I; Basic Nursing; Introduction to Nursing; Nursing Arts I; Basic Nursing Skills; Principles of Nursing; First Aid and Basic Nursing
+NUR102|Foundations of Nursing II; Nursing Arts II; Basic Nursing Procedures; Clinical Nursing Skills; Nursing Procedures; Basic Nursing II
+NUR201|Physical Assessment; Health Assessment and Physical Examination; Physical Examination; Nursing Assessment; Clinical Assessment
+NUR202|Medical-Surgical Nursing I; Medical Nursing; Med-Surg Nursing I; Adult Nursing I; Medical and Surgical Nursing I
+NUR203|Medical-Surgical Nursing II; Surgical Nursing; Med-Surg Nursing II; Adult Nursing II; Medical and Surgical Nursing II
+NUR204|Public Health Nursing I; Community Nursing; Primary Health Care; Community Health; Family Health Nursing
+NUR301|Obstetric Nursing; Maternity Nursing; Midwifery I; Maternal and Child Health I; Obstetrics and Gynaecology Nursing; Reproductive Health Nursing; Maternal-Newborn Nursing
+NUR302|Paediatric Nursing; Pediatric Nursing; Paediatrics I; Child Health; Integrated Management of Childhood Illness; IMCI
+NUR303|Obstetric Nursing II; Midwifery II; Complicated Obstetrics; High-Risk Pregnancy; Gynaecological Nursing; Emergency Obstetric Care
+NUR304|Neonatal Nursing; Paediatric Nursing II; Pediatric Nursing II; Newborn Care; Neonatology for Nurses
+NUR305|Psychiatric Nursing; Mental Health; Psychiatric and Mental Health Nursing; Psychiatry for Nurses
+NUR401|Critical Care Nursing; Emergency Nursing; Intensive Care Nursing; Accident and Emergency Nursing; ICU Nursing; Trauma Nursing
+NUR402|Public Health Nursing II; Primary Health Care II; District Nursing; Community Health Practice
+NUR403|Nursing Management; Nursing Administration; Leadership in Nursing; Ward Management; Health Services Management; Nursing Leadership
+NUR404|Disaster Nursing; Humanitarian Nursing; Emergency Preparedness; Nursing in Crisis; Disaster Management for Nurses; Refugee Health
+NUR405|Geriatric Nursing; Gerontological Nursing; Palliative Care; Rehabilitation Nursing; Care of Older People; Gerontology
+NUR406|Health Education; Health Promotion; Patient Education; Clinical Teaching; Teaching Methods in Nursing; Nursing Education; Health Education and Promotion
+NUR407|Nursing Internship; Nursing Clinical Internship; Final Clinical Placement; Pre-Registration Practice; Consolidation of Clinical Practice; Nursing Practicum; Final Practicum; Clinical Practicum
+NUT201|Human Nutrition; Clinical Nutrition; Nutrition; Nutrition for Nurses; Applied Nutrition; Diet Therapy; Nutrition and Health
+PAD101|Public Administration; Principles of Public Administration; Government and Administration
+PAD201|Public Management; Management in Government; New Public Management
+PAD202|Local Government Administration; Decentralisation; Municipal Management
+PAD203|Government Budgeting; Public Budgeting; Public Financial Management
+PAD301|Public Policy; Policy Analysis; Public Policy Making
+PAD302|Public Personnel Administration; Civil Service Management
+PAD303|E-Government; Electronic Government; Digital Transformation in Government
+PAD304|Planning for Development; National Planning; Development Planning and Administration
+PAD305|Administrative Ethics; Anti-Corruption; Public Service Ethics
+PAD401|M&E; Programme Evaluation; Project Monitoring and Evaluation
+PAD402|Procurement; Procurement and Contract Management; Government Procurement
+PAT201|Pathology; General Pathology; Introduction to Pathology; Altered Physiology; Pathophysiology for Nurses; Clinical Pathophysiology
+PHA201|Pharmacology; General Pharmacology; Pharmacology for Nurses I; Introduction to Pharmacology; Clinical Pharmacology I; Drugs and Therapeutics
+PHA202|Pharmacotherapy; Pharmacology for Nurses II; Clinical Pharmacology II; Advanced Pharmacology; Systemic Pharmacology
+PHY101|General Physics I; Mechanics and Heat; Physics; Introduction to Physics; University Physics I
+PHY102|General Physics II; Electricity and Magnetism; University Physics II
+POL101|Political Science; Introduction to Politics; Principles of Political Science
+POL201|Comparative Government; Comparative Government and Politics; Political Systems
+POL202|International Politics; Introduction to International Relations; World Politics
+POL301|Conflict Resolution; Peace Studies; Peacebuilding; Conflict Management
+POL401|Diplomatic Studies; Diplomacy and Negotiation; Foreign Policy and Diplomacy
+PRI101|Primary Science; Basic Science for Teachers; Science Content for Primary School
+PRI102|Primary Mathematics; Elementary Mathematics for Teachers; Mathematics Content for Primary School
+PRI201|Early Literacy; Early Grade Reading; Teaching Reading
+PRI202|Primary Mathematics Methods I; Methods of Teaching Mathematics in Primary School
+PRI203|Primary Science Methods; Methods of Teaching Science in Primary School
+PRI301|Primary Mathematics Methods II; Teaching Fractions and Geometry
+PRI302|Social Studies Methods; Primary Social Studies
+PRI303|Language Arts; Reading and Writing in Upper Primary
+PRI304|Creative Arts; Physical Education; Arts and Physical Education Methods
+PRI305|Children's Literature; Storytelling
+PRI306|School Health; First Aid in Schools; School Health Education
+PRI401|Multigrade Teaching; Teaching Large Classes
+PSY101|Psychology for Nurses; General Psychology; Psychology; Behavioural Science; Medical Psychology; Introduction to Psychology; Behavioral Sciences
+PSY110|General Psychology; Psychology; Principles of Psychology; Psychology I
+RES300|Research Methodology; Introduction to Research; Research Skills; Scientific Research Methods
+RES301|Nursing Research; Research Methodology in Nursing; Introduction to Nursing Research; Evidence-Based Practice; Health Research Methods
+RES401|Graduation Project; Nursing Thesis; Research Project; Dissertation; Senior Research Project; Capstone Project
+SCE301|Mathematics Teaching Methods; Methods of Teaching Mathematics; Mathematics Pedagogy
+SCE302|Science Teaching Methods; Methods of Teaching Science; Science Pedagogy
+SCE303|School Laboratory Management; Laboratory Techniques for Teachers; Practical Science
+SCE401|Earth Science for Teachers; Environmental Science for Teachers
+SCE402|History of Science; History of Mathematics; Nature of Science
+SOC101|Medical Sociology; Sociology for Nurses; Medical Anthropology; Sociology of Health and Illness; Sociology
+SOC110|Sociology; General Sociology; Principles of Sociology
+SSC480|Public Service Internship; Practicum in Public Administration; Administrative Attachment
+SSC490|Research Project in Social Sciences; Thesis; Dissertation; Graduation Project
+STA101|Statistics; Basic Statistics; Probability and Statistics; Elementary Statistics; General Statistics; Descriptive Statistics
+STA301|Mathematics and Biostatistics for Nurses; Health Statistics; Medical Statistics; Biostatistics; Statistics for Health Sciences
+SWE201|Software Requirements; Requirements Analysis; Software Requirements Specification
+SWE301|Software Design and Architecture; Software Architecture and Design
+SWE302|Software Testing; Software Quality Assurance; Testing and Verification
+SWE303|Software Development; Clean Coding; Advanced Programming Practice
+SWE304|User Experience Design; UI/UX Design; Interface Design
+SWE401|Managing Software Projects; Agile Project Management
+SWE402|DevOps; Software Deployment; Continuous Delivery
+SWE403|Software Maintenance; Software Evolution; Legacy Systems
+SWK101|Social Work; Principles of Social Work; Social Work Profession
+SWK201|Human Behaviour in the Social Environment; Human Behavior and the Social Environment
+SWK202|Social Casework; Social Work Practice I; Working with Families
+SWK203|Social Group Work; Group Work; Social Work Practice II
+SWK301|Community Organisation; Community Work; Community Mobilisation
+SWK302|Child Welfare; Child Protection and Welfare; Child Rights
+SWK303|Social Welfare Policy; Social Policy and Planning
+SWK304|MHPSS; Psychosocial Support; Community Mental Health
+SWK305|Disability Studies; Disability Inclusion; Social Work and Disability
+SWK306|Gender-Based Violence; Gender Studies; Gender and Development
+SWK307|Forced Migration; Refugee Studies; Migration Studies
+SWK380|Field Practicum I; Social Work Internship I; Field Education I
+SWK401|Case Management in Social Work; Case Work Management
+SWK402|Social Work Ethics; Legal Aspects of Social Work; Social Work Law
+SWK403|Humanitarian Action; Humanitarian Project Management; Humanitarian Studies
+SWK404|Counselling; Introduction to Counselling; Helping Skills; Counseling Skills
+SWK405|Gerontological Social Work; Ageing and Social Work; Social Gerontology
+SWK406|Social Work Seminar; Professional Seminar
+SWK480|Field Practicum II; Social Work Internship II; Field Education II
+ENG091|English I; Foundation English I; Basic English; English for Beginners; Elementary English; Preparatory English; Communication Skills in English I
+ENG092|English II; Foundation English II; Intermediate English; Pre-Intermediate English; Communication Skills in English II
+ENG103|English; English for Academic Purposes; EAP; University English; English Language; English in One Semester; Freshman English
+ENG104|Reading Skills; Academic Reading; English Vocabulary; Reading Comprehension; Extensive Reading
+ENG105|Spoken English; Oral Communication Skills; English Conversation; Listening Skills; Speaking Skills; Communication Skills
+ENG106|English Composition; Composition; Writing Skills; Essay and Report Writing; Freshman Composition; Scientific Writing; Sophomore English
+ENG110|Medical English; English for Nurses; English for Nursing; English for Medical Purposes; English for Specific Purposes: Health; English for Health Sciences
+ENG111|Medical Terms; Medical Vocabulary; Language of Medicine; Healthcare Terminology; Terminology for Health Professionals
+ENG112|Technical English; Technical Writing; Technical Report Writing; English for Engineers; Scientific English; English for Science and Technology; English for Computing
+ENG114|Public Speaking; Presentation Skills; Speech Communication; Speech; Effective Communication
+ENG115|English Proficiency; IELTS Preparation; TOEFL Preparation; English Exam Preparation; Study Abroad English
+MAT105|Mathematics for Health Sciences; Mathematics for Nurses; General Mathematics; Basic Mathematics; Maths; Foundation Mathematics; Elementary Mathematics; Fundamentals of Mathematics
+STA201|Biostatistics; Probability and Statistics; Probability and Statistics for Health Sciences; Medical Statistics; Introduction to Biostatistics; Probability; Applied Biostatistics
+EPI201|Principles of Epidemiology; Introduction to Epidemiology; Basic Epidemiology; General Epidemiology; Epidemiological Methods; Field Epidemiology; Clinical Epidemiology
+EPI302|Communicable Disease Control; Infectious Diseases; Control of Communicable Diseases; Infectious Disease Nursing; Tropical Medicine; Tropical Diseases
+EPI303|Chronic Diseases; NCDs; Noncommunicable Diseases; Non-communicable Disease Control; Chronic Disease Epidemiology; Lifestyle Diseases; Chronic Illness Care
+EPI304|Communicable and Noncommunicable Diseases; Disease Control; Disease Prevention and Control; Control of Diseases; Public Health Problems; Diseases of Public Health Importance
+PSY201|Psychology of Health and Illness; Behavioural Medicine; Health Behaviour; Psychosocial Aspects of Health; Medical Psychology; Health Behavior and Behavior Change
+NUR480|Internship Year; Internship in Nursing; Nurse Internship; Pre-Registration Internship; Post-Graduate Nursing Internship; Hospital Internship; Clinical Internship
+HSC480|Clinical Internship; Clinical Attachment; Health Sciences Internship; Hospital Attachment; Midwifery Internship; Laboratory Internship; Public Health Internship; Clinical Practicum; Industrial Attachment in Health

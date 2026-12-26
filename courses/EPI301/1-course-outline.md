@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 5 |
+| Other titles | Epidemiology and Disease Control; Epidemiology and Communicable Diseases; Communicable Disease Epidemiology; Infectious Disease Epidemiology |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 5 |
 | Credits | 3 (3-0-0) |
 | Contact hours | 45: 45 theory |
 | Category | Basic medical sciences |
@@ -26,6 +27,24 @@ By the end of the course the student will be able to:
 6. interpret surveillance data for local action.
 
 **Contribution to program outcomes:** PLO3 (developed), PLO6 (developed), PLO10 (introduced).
+
+## Which version do you need?
+
+The method of epidemiology and the control of diseases can be one course or several.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **EPI301 Epidemiology and Communicable Disease Control** (this course) | 3 | You want both in one course: the method, then priority infections |
+| [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md) | 3 | You want the method of epidemiology only |
+| [EPI302 Communicable Diseases](../../courses/EPI302/1-course-outline.md) | 3 | You want infections only, disease by disease |
+| [EPI303 Non-communicable Diseases](../../courses/EPI303/1-course-outline.md) | 3 | You want long-lasting diseases only |
+| [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md) | 3 | You want both groups of disease in one course, without epidemiology |
+
+| Way to teach | Courses | Note |
+|---|---|---|
+| All in one semester | EPI301 | The method and the main infections, with one chapter on non-communicable disease |
+| Two courses | EPI201, EPI304 | The method first, then both groups of disease |
+| Three courses | EPI201, EPI302, EPI303 | The fullest choice, for public health and nursing programs with space |
 
 ## Chapters and weekly schedule
 

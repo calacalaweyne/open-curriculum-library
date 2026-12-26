@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 4 |
+| Other titles | Critical Thinking; Study Skills; Logic and Critical Thinking; Learning Skills; University Study Skills |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 4 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |
@@ -25,6 +26,16 @@ By the end of the course the student will be able to:
 5. plan and review personal learning.
 
 **Contribution to program outcomes:** PLO1 (introduced), PLO8 (introduced).
+
+## Which version do you need?
+
+Use the national or regional language of your students.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| [LAN101 Professional Communication in the Local Language](../../courses/LAN101/1-course-outline.md) | 2 | Health students |
+| LAN100 Communication in the Local Language | 2 | Any other program |
+| **CRT101 Critical Thinking and Study Skills** (this course) | 2 | Critical thinking and study skills for any program |
 
 ## Chapters and weekly schedule
 

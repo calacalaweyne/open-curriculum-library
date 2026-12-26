@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 2 |
+| Other titles | Human Anatomy and Physiology II; Anatomy II; Human Physiology; Human Body Structure and Function II |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 4 (3-1-0) |
 | Contact hours | 75: 45 theory, 30 laboratory or practical |
 | Category | Basic medical sciences |
@@ -26,6 +27,19 @@ By the end of the course the student will be able to:
 6. compare male and female reproductive function, including pregnancy.
 
 **Contribution to program outcomes:** PLO3 (introduced), PLO7 (introduced).
+
+## Which version do you need?
+
+This library teaches anatomy together with physiology in two semesters.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| [ANA101 Anatomy and Physiology I](../../courses/ANA101/1-course-outline.md) | 4 | Cells, tissues, skin, bones, muscles, nerves, senses and hormones |
+| **ANA102 Anatomy and Physiology II** (this course) | 4 | The other body systems |
+
+| Way to teach | Courses | Note |
+|---|---|---|
+| If your university separates them | ANA101, ANA102 | Take the structure sections of both courses for anatomy, and the function sections for physiology |
 
 ## Chapters and weekly schedule
 

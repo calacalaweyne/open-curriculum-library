@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 8 |
+| Other titles | Nursing Internship; Nursing Clinical Internship; Final Clinical Placement; Pre-Registration Practice; Consolidation of Clinical Practice; Nursing Practicum; Final Practicum; Clinical Practicum |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 8 |
 | Credits | 10 (0-0-10) |
 | Contact hours | 450: 450 clinical or field |
 | Category | Nursing |
@@ -26,6 +27,16 @@ By the end of the course the student will be able to:
 6. complete the skills logbook and a personal development plan.
 
 **Contribution to program outcomes:** PLO1 (mastered), PLO2 (mastered), PLO3 (mastered), PLO4 (mastered), PLO5 (mastered), PLO7 (mastered), PLO9 (mastered), PLO10 (mastered).
+
+## Which version do you need?
+
+Universities use these names in different ways. Look at the hours and the timing, not only at the title.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **NUR407 Clinical Internship** (this course) | 10 | A nursing internship inside the final semester: 450 hours in 15 weeks |
+| [NUR480 Nursing Internship](../../courses/NUR480/1-course-outline.md) | 20 | A nursing internship after all courses: 900 hours in 25 weeks |
+| [HSC480 Clinical Internship for Health Professions](../../courses/HSC480/1-course-outline.md) | 8 | An internship for any other health profession: 360 hours in 15 weeks |
 
 ## Schedule
 

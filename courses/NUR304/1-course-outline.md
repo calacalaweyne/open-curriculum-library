@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 6 |
+| Other titles | Neonatal Nursing; Paediatric Nursing II; Pediatric Nursing II; Newborn Care; Neonatology for Nurses |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 6 |
 | Credits | 4 (2-0-2) |
 | Contact hours | 120: 30 theory, 90 clinical or field |
 | Category | Nursing |

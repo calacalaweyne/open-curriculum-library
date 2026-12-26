@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 4 |
+| Other titles | Medical Arabic; Arabic for Nurses; Arabic Language |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 4 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |

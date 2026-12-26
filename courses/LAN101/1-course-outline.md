@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 1 |
+| Other titles | National Language; Local Language for Health Workers; Language Communication Skills; Communication Skills for Nurses in the Local Language |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 1 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | General education |
@@ -25,6 +26,16 @@ By the end of the course the student will be able to:
 5. analyse how proverbs, songs and stories carry health messages.
 
 **Contribution to program outcomes:** PLO4 (introduced), PLO5 (introduced).
+
+## Which version do you need?
+
+Use the national or regional language of your students.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **LAN101 Professional Communication in the Local Language** (this course) | 2 | Health students |
+| LAN100 Communication in the Local Language | 2 | Any other program |
+| [CRT101 Critical Thinking and Study Skills](../../courses/CRT101/1-course-outline.md) | 2 | Critical thinking and study skills for any program |
 
 ## Chapters and weekly schedule
 

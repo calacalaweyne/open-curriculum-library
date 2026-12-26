@@ -3,9 +3,12 @@ import re, json, pathlib
 HEALTH = ('health', 'Health Sciences', '#1b62b5', 'Caring for people, preventing disease and saving lives')
 LATER = ['Midwifery', 'Public Health', 'Medical Laboratory Science', 'Nutrition and Dietetics']
 STAT = {'full': 'Complete', 'outline': 'Outline ready', 'plan': 'To be written'}
+SUBJECTS = [('Nursing and midwifery', 'NUR'), ('Medical and basic health sciences', 'ANA BCH MIC PAT PHA'), ('Public health, nutrition and health practice', 'EPI NUT HSC'), ('Languages and communication', 'ENG EGL ARB LAN'), ('Mathematics and statistics', 'MAT STA'), ('Biology, chemistry and physics', 'BIO CHM PHY'), ('Psychology, sociology and social work', 'PSY SOC SWK SSC'), ('Computing and information technology', 'CSC INT SWE ICT'), ('Accounting and finance', 'ACC FIN'), ('Business and management', 'BUS MGT MKT HRM ENT MIS'), ('Economics', 'ECO'), ('Engineering', 'ENR CIV MEC EEE'), ('Education and teaching', 'EDU PRI SCE'), ('Law', 'LAW'), ('Politics and public administration', 'POL PAD'), ('Agriculture and animal science', 'AGR ANS'), ('Environment', 'ENV'), ('Faith, ethics, history and study skills', 'ETH ISL HIS CRT'), ('Research', 'RES')]
+SPECIAL = {'BUS110': 'Languages and communication', 'ENV404': 'Public health, nutrition and health practice'}      # courses that people look for under another subject
 cr = lambda tlc: sum(int(x) for x in tlc.split('-'))
-def load(S, C):
+def load(S, C, LIB=()):
     L = dict(faculties=[], programs={}, courses={})
+    for c in LIB: L['courses'][c['code']] = dict(title=c['name'], tlc='-'.join(map(str, c['tlc'])), pre=re.findall(r'[A-Z]{3}\d{3}', c['pre']), covers=re.split(r'(?<=\.) ', c['D'])[0], status='full' if (S/'notes'/c['code']).exists() else 'outline', lib=1)
     for c in C: L['courses'][c['code']] = dict(title=c['name'], tlc='-'.join(map(str, c['tlc'])), pre=re.findall(r'[A-Z]{3}\d{3}', c['pre']), covers=re.split(r'(?<=\.) ', c['D'])[0].replace(', with attention to how its health system developed', ''), status='full' if (S/'notes'/c['code']).exists() else 'outline')
     L['faculties'].append(dict(id=HEALTH[0], name=HEALTH[1], color=HEALTH[2], about=HEALTH[3], programs=['nursing'], later=LATER))
     L['programs']['nursing'] = dict(name='Nursing', award='Bachelor of Science in Nursing', fac='health', purpose='Prepares general nurses who can work safely in a hospital ward, lead a small health centre and serve remote communities', careers='Hospital and health centre nurse, community nurse, ward manager, school nurse, humanitarian health worker', compare='', elect='', outcomes=[f'{a}: {b[0].lower()+b[1:].rstrip(".")}' for a, b in re.findall(r'^\| PLO\d+ \| \*\*(.+?)\.\*\* (.+?) \|$', (S/'docs/04-program.md').read_text(), flags=re.M)], sem=[[c['code'] for c in C if c['sem'] == s] for s in range(1, 9)])
@@ -36,6 +39,23 @@ def load(S, C):
                 for q in L['courses'][c]['pre']: assert place.get(q, 99) < n, (i, c, 'needs', q, 'in an earlier semester')
         p['load'] = [sum(int(c[1]) if re.fullmatch(r'E\d', c) else cr(L['courses'][c]['tlc']) for c in s) for s in p['sem']]; p['credits'] = sum(p['load'])
         assert all(12 <= x <= 21 for x in p['load']), (i, p['load'])
+    # other titles, subjects and groups of versions
+    L['names'] = {}
+    for l in (S/'names.txt').read_text().splitlines():
+        if l and l[0] != '#': k, v = l.split('|'); assert k not in L['names'], k; L['names'][k] = v.split('; ')
+    assert set(L['names']) == set(L['courses']), ('src/names.txt', set(L['names']) ^ set(L['courses']))
+    for k, v in L['names'].items(): assert len(set(v)) == len(v) and L['courses'][k]['title'] not in v, (k, 'repeats a title'); L['courses'][k]['also'] = v
+    sb = {p: s for s, ps in SUBJECTS for p in ps.split()}; assert {k[:3] for k in L['courses']} <= set(sb), {k[:3] for k in L['courses']} - set(sb)
+    for k in L['courses']: L['courses'][k]['sub'] = SPECIAL.get(k, sb[k[:3]])
+    L['groups'] = []
+    for l in (S/'versions.txt').read_text().splitlines():
+        if not l or l[0] == '#': continue
+        x = l.split('|')
+        if l[0] == '@': L['groups'].append(dict(id=x[0][1:], title=x[1], advice=x[2], items=[], ways=[]))
+        elif x[0] == 'W': L['groups'][-1]['ways'].append([x[1], x[2].split(), x[3]])
+        else: L['groups'][-1]['items'].append([x[0], x[1]])
+    for g in L['groups']:
+        for k in [i[0] for i in g['items']] + [c for w in g['ways'] for c in w[1]]: assert k in L['courses'], (g['id'], k)
     return L
 def home(L, code):
     for i, p in L['programs'].items():
@@ -58,7 +78,7 @@ def plan_md(L, i, by):
         m.append('')
     return '\n'.join(m + ['## Electives', '', f'The faculty chooses electives that suit local needs, for example {p["elect"]}.', '', '## Before a university uses this plan', '', '1. Compare it with the rules of your ministry, regulator or professional body. Their rules come first.', '2. Check that you have the staff, laboratories and work places it needs.', '3. Replace the language, faith and national history courses with your own required courses.', '4. Record every change and its reason.', ''])
 def write(L, S, SITE, REPO, WORD, SEARCH, index, md, VER, word, by, TEACH, plain):
-    (SITE/'content'/'faculties.json').write_text(json.dumps(dict(faculties=L['faculties'], programs=L['programs'], courses=L['courses']), ensure_ascii=False, separators=(',', ':')).replace('"},"', '"},\n"'))
+    (SITE/'content'/'faculties.json').write_text(json.dumps(dict(faculties=L['faculties'], programs=L['programs'], courses=L['courses'], groups=L['groups'], subjects=[s for s, _ in SUBJECTS]), ensure_ascii=False, separators=(',', ':')).replace('"},"', '"},\n"'))
     done = set()
     for i, p in L['programs'].items():
         index.append(dict(id=f'p-{i}', title=p['name'], kind='plan', prog=i, fac=p['fac']))
@@ -83,12 +103,19 @@ def status(L):
                     if c in L['courses']: q = L['courses'][c]; m.append(f'| {s} | {c} | {q["title"]} | {cr(q["tlc"])} ({q["tlc"]}) | {STAT[q["status"]]}{"" if c not in seen else ", shared with "+seen[c]} |'); seen.setdefault(c, p['name'])
             m.append('')
         if f['later']: m += ['Planned later: ' + ', '.join(f['later']) + '.', '']
+    m += ['## Library courses', '', 'These courses belong to no example program. Any university can use them.', '', '| Code | Course | Credits | Status |', '|---|---|---|---|'] + [f'| {k} | {q["title"]} | {cr(q["tlc"])} ({q["tlc"]}) | {STAT[q["status"]]} |' for k, q in L['courses'].items() if q.get('lib')] + ['']
     return '\n'.join(m)
+def titles(L):
+    """Every title in one alphabetical list: course titles and the other names universities use."""
+    r = sorted([(q['title'], k) for k, q in L['courses'].items()] + [(a, k) for k, q in L['courses'].items() for a in q['also']], key=lambda x: (x[0].lower(), x[1]))
+    return '\n'.join(['# Find a course by its title', '', f'Universities use different names for the same course. This list has {len(r)} titles for {len(L["courses"])} courses. Find your title, then open the course with that code.', '', '| Title | Course in this library | Status |', '|---|---|---|'] + [f'| {a} | {k} {L["courses"][k]["title"]} | {STAT[L["courses"][k]["status"]]} |' for a, k in r] + [''])
 def readme(L, by, TEACH, BOOKS):
     nl = '\n'; full = [k for k, c in L['courses'].items() if c['status'] == 'full']
     return f'''# Open Curriculum Library
 
-Free university teaching materials for every faculty. **First edition, December 2026.**
+A free library of university courses for every faculty. **First edition, December 2026.**
+
+It is not the curriculum of one university. Universities use different names for the same course, so every course here lists its other titles. Find yours in [TITLES.md](TITLES.md), or write it in the search box of the website.
 
 A lecturer gives students the lecture notes and teaches with the slides. Lesson plans, assignments and course manuals complete the set.
 
@@ -96,13 +123,15 @@ A lecturer gives students the lecture notes and teaches with the slides. Lesson 
 
 This folder is a complete website. When it is on GitHub Pages, open the site address in any browser. Nobody has to download anything. Every page has a button for its Word or PowerPoint file.
 
-## What is here
+## Example programs
+
+The programs show how courses can fit together. Take a whole plan, or only the courses you need.
 
 | Faculty | Programs |
 |---|---|
 {nl.join(f"| {f['name']} | {', '.join(L['programs'][p]['name'] for p in f['programs'])}{'. Later: '+', '.join(f['later']) if f['later'] else ''} |" for f in L['faculties'])}
 
-{len(L['programs'])} programs have a study plan with {len(L['courses'])} different courses. Complete courses: {", ".join(full)}. See [STATUS.md](STATUS.md) for every course.
+The library has {len(L['courses'])} courses with {sum(1+len(q['also']) for q in L['courses'].values()):,} titles, and {len(L['programs'])} example programs. Complete courses: {", ".join(full)}. See [STATUS.md](STATUS.md) for every course.
 
 | Folder | Contents |
 |---|---|

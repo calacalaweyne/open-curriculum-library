@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 2, semester 4 |
+| Other titles | Medical-Surgical Nursing II; Surgical Nursing; Med-Surg Nursing II; Adult Nursing II; Medical and Surgical Nursing II |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 2, semester 4 |
 | Credits | 6 (3-0-3) |
 | Contact hours | 180: 45 theory, 135 clinical or field |
 | Category | Nursing |

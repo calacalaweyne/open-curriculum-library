@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 4, semester 7 |
+| Other titles | Nursing Management; Nursing Administration; Leadership in Nursing; Ward Management; Health Services Management; Nursing Leadership |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 4, semester 7 |
 | Credits | 3 (2-0-1) |
 | Contact hours | 75: 30 theory, 45 clinical or field |
 | Category | Nursing |

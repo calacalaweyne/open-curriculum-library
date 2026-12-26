@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 3, semester 5 |
+| Other titles | Geriatric Nursing; Gerontological Nursing; Palliative Care; Rehabilitation Nursing; Care of Older People; Gerontology |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 3, semester 5 |
 | Credits | 2 (2-0-0) |
 | Contact hours | 30: 30 theory |
 | Category | Nursing |

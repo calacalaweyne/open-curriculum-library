@@ -1,0 +1,503 @@
+@ENG091|General English I|1|3-0-0|G|None|
+D: A first semester of everyday English for students who studied school subjects in another language. It builds listening, speaking, reading and writing together, with the grammar that beginners need. No earlier university course is expected. Students are placed by an entry test.
+O: Introduce themselves and other people, and ask and answer simple questions
+O: Understand slow, clear speech about daily life
+O: Read short notices, messages and simple stories
+O: Use present, past and future forms in short sentences
+O: Write a personal message and a paragraph of 60 to 80 words
+O: Learn and review at least 25 new words each week with a notebook
+W: Starting again with English|Entry test; alphabet and spelling; numbers, dates and times; classroom phrases; how to keep a word notebook
+W: People and places|Verb to be; countries, jobs and family; asking who, what and where; filling in a form
+W: Daily life|Present simple; adverbs of frequency; telling the time; describing a normal day
+W: Food, shopping and money|Countable and uncountable nouns; some, any, much and many; prices; polite requests
+W: What is happening now|Present continuous; describing a picture; weather and clothes; difference from present simple
+W: The past|Past simple of regular and common irregular verbs; telling a short story; time words
+W: Home, city and directions|There is and there are; prepositions of place; giving and following directions
+W: Plans and predictions|Going to, will and present continuous for plans; invitations; making an appointment
+W: Comparing things|Comparatives and superlatives; describing people, places and objects; giving a reason
+W: Health and feelings|Body, common complaints and advice; should and must; making a telephone call
+W: Writing a first paragraph|Sentence order; capital letters and full stops; and, but, because and so; checking your own work
+X: Short talks: Two-minute talks about a person, a place or a plan, with questions from the class
+A: Weekly word quiz; three short paragraphs; listening tests; two-minute talk
+R: British Council LearnEnglish, free at learnenglish.britishcouncil.org
+R: Council of Europe. Common European Framework of Reference for Languages: Companion Volume, 2020, free at coe.int
+R: Murphy R. Essential Grammar in Use. Cambridge University Press
+
+@ENG092|General English II|2|3-0-0|G|ENG091|
+D: A second semester of everyday English. Students move from single sentences to longer talk and connected writing, and prepare for a course in academic English.
+O: Take part in a conversation about familiar topics without long pauses
+O: Understand the main points of clear speech on known subjects
+O: Read a one-page text and find its main idea and details
+O: Use perfect, modal, conditional and passive forms correctly in common situations
+O: Write a letter or email and a text of 120 to 150 words
+O: Give a three-minute talk from notes
+W: Experience|Present perfect and past simple; ever, never, already and yet; talking about life and work
+W: Stories|Past continuous; order of events; reading and telling a story; linking words of time
+W: Rules, advice and possibility|Must, have to, should, may and might; rules at work and in college
+W: Word building|Prefixes, suffixes and word families; collocations; using a learner's dictionary
+W: If|Zero, first and second conditionals; choices and results; giving advice
+W: How things are done|Passive in present and past; describing a process; reading instructions
+W: People and things in detail|Relative clauses; describing exactly; explaining a word you do not know
+W: Listening for information|Predicting; key words; numbers and names; notes from a short talk
+W: Letters and email|Formal and informal style; requests, complaints and thanks; opening and closing
+W: Opinion and agreement|Giving an opinion with a reason; agreeing and disagreeing politely; group discussion
+W: Writing more than one paragraph|Planning; topic sentences; linking paragraphs; correcting common errors
+X: Talks from notes: Three-minute talks with note cards, and feedback from classmates
+A: Four short texts; two listening tests; group discussion; three-minute talk
+R: British Council LearnEnglish, free at learnenglish.britishcouncil.org
+R: Council of Europe. Common European Framework of Reference for Languages: Companion Volume, 2020, free at coe.int
+R: Murphy R. English Grammar in Use. Cambridge University Press
+
+@ENG103|Academic English|1|3-0-0|G|None|
+D: One semester that joins the main parts of English for Academic Study I and II, for programs with room for only one English course. It moves quickly from the paragraph to the short essay, and from lecture notes to a talk. Students who find the entry test difficult should take a general or two-semester course instead.
+O: Read an academic text of two pages and explain its argument
+O: Take organised notes from a 15-minute lecture
+O: Write a clear paragraph and a 500-word essay
+O: Paraphrase, summarise and cite sources honestly
+O: Describe the information in a table or graph
+O: Give a five-minute presentation and answer questions
+W: English for university study|Entry test; language of outlines, instructions and examinations; dictionaries and academic word lists
+W: Reading with a purpose|Preview, skim, scan and close reading; main idea and support; reading speed
+W: Sentences for academic writing|Complete sentences; agreement; simple, compound and complex sentences; tense in academic text
+W: The paragraph|Topic sentence, support and conclusion; unity and order; linking words
+W: Listening and notes|Signal words; abbreviations; Cornell method; turning notes into a summary
+W: Paraphrase, summary and citation|Changing words and structure; keeping the meaning; reference list; plagiarism; honest use of artificial intelligence
+W: From paragraph to essay|Thesis statement; outline; introduction, body and conclusion
+W: Cause, comparison and problem|Common essay patterns; language for each; choosing the right one
+W: Tables, graphs and careful claims|Trends and comparison; may, suggests and shows; strong and weak evidence
+W: Revising|Order, style and grammar; peer review with a checklist; the most common errors
+W: Discussion and email|Asking, agreeing and disagreeing; writing to a lecturer; tone
+X: Presentations: Structure, slides with few words, voice and answering questions
+A: Two paragraphs; one essay with a draft; lecture notes test; five-minute presentation
+R: Purdue Online Writing Lab, free at owl.purdue.edu
+R: OpenStax, Writing Guide with Handbook, free at openstax.org
+R: McCarthy M, O'Dell F. Academic Vocabulary in Use. Cambridge University Press
+
+@ENG104|Reading and Vocabulary|1|2-0-0|G|None|
+D: Trains students to read textbooks faster and with better understanding, and to learn new words in a planned way. Texts come from several subjects, and the lecturer can replace them with texts from the students' own field.
+O: Choose a reading speed and method that fit the purpose
+O: Identify main ideas, details, examples and the writer's opinion
+O: Work out the meaning of a new word from its parts and its context
+O: Use at least 200 general academic words correctly
+O: Summarise a two-page text in one paragraph
+W: How good readers read|Purpose; reading habits; first speed and understanding test; plan for the semester
+W: Preview, skim and scan|Headings, first sentences, tables and pictures; finding facts quickly
+W: Main ideas and details|Topic and main idea; support; making a simple outline
+W: Words from context|Definitions, examples and contrast in the text; when to use a dictionary
+W: Word parts and word families|Prefixes, roots and suffixes; noun, verb and adjective forms
+W: Academic words|Word lists; collocations; cards and spaced review
+W: How texts are built|Cause and effect, comparison, sequence, and problem and solution; signal words
+W: Reading between the lines|Inference, tone and purpose; fact and opinion
+W: Tables, charts and diagrams in texts|Linking words and figures; checking a claim against its data
+W: Reading critically|Who wrote it, for whom and with what evidence; bias; reading online
+X: Reading reports: Each student presents one text and teaches ten words from it
+A: Reading log; vocabulary tests every two weeks; one summary; reading report
+R: McCarthy M, O'Dell F. Academic Vocabulary in Use. Cambridge University Press
+R: OpenStax textbooks as reading texts, free at openstax.org
+R: British Council LearnEnglish, reading practice, free at learnenglish.britishcouncil.org
+
+@ENG105|Listening and Speaking|1|2-0-0|G|None|
+D: Gives students regular practice in understanding spoken English and speaking with confidence in class, at work and in public. Most class time is used for speaking in pairs and small groups. Different accents of English are used on purpose.
+O: Understand the main points of a lecture and of a normal conversation
+O: Take short, useful notes while listening
+O: Pronounce common words and sentences clearly enough to be understood
+O: Take part in a discussion and keep it moving
+O: Give a five-minute talk with a clear structure
+W: Listening is a skill|First recording; why listening is difficult; prediction; listening more than once
+W: Sounds and stress|Vowels and consonants that cause trouble; word stress; using a dictionary for pronunciation
+W: Rhythm and joined speech|Sentence stress; weak forms; linking; understanding fast speech
+W: Everyday conversation|Starting, continuing and ending; small talk; showing interest; asking for repetition
+W: Listening to lectures|Signal words; main points and examples; note taking
+W: Asking and answering|Question forms and intonation; clarifying; interviewing a person
+W: Explaining and describing|A process, an object and an event; simple words for difficult ideas
+W: Discussion|Turn taking; agreeing and disagreeing; leading a group; including quiet members
+W: Accents and different Englishes|Several accents; respect; what helps people understand each other
+W: Telephone and online speaking|Messages, numbers and spelling; meetings on screen; confirming what was agreed
+X: Talks: Five-minute talks with one picture, then questions
+A: Two listening tests; recorded pronunciation check at the start and end; group discussion; five-minute talk
+R: British Council LearnEnglish, listening and speaking practice, free at learnenglish.britishcouncil.org
+R: Hancock M. English Pronunciation in Use. Cambridge University Press
+
+@ENG106|Academic Writing|1|3-0-0|G|None|
+D: Takes students from the sentence to a full academic essay and a short report. Every text is planned, drafted, reviewed and corrected. Sources are used and cited honestly.
+O: Write correct and varied sentences
+O: Write unified paragraphs of several types
+O: Plan and write an essay of 800 words with a clear thesis
+O: Summarise, paraphrase and cite at least five sources
+O: Write a short report with headings, a table and a reference list
+O: Review and improve a text with a checklist
+W: Writing as a process|Audience and purpose; plan, draft, review and correct; first writing sample
+W: Strong sentences|Fragments and run-on sentences; agreement; combining sentences; punctuation
+W: Paragraphs|Topic sentence; support; unity and order; linking
+W: Types of paragraph|Definition, process, comparison, cause and effect
+W: The essay|Thesis; outline; introduction and conclusion
+W: Building an argument|Claims, reasons and evidence; other views and a fair answer
+W: Finding and judging sources|Library, databases and free sources; who, when and why; keeping records
+W: Using sources honestly|Quotation, paraphrase and summary; plagiarism; honest use of artificial intelligence
+W: Citation and reference lists|One style used in one way; in-text citation; common reference types
+W: Academic style|Formal words; careful claims; active and passive; short and clear
+W: Reports|Title, summary, introduction, findings and recommendations; tables and figures
+W: Editing and proofreading|Order of checking; common errors; reading aloud; final layout
+X: Writing portfolio: Each student presents one text from first draft to final version
+A: Four paragraphs; essay with two drafts; short report; portfolio
+R: Purdue Online Writing Lab, free at owl.purdue.edu
+R: OpenStax, Writing Guide with Handbook, free at openstax.org
+R: Swales JM, Feak CB. Academic Writing for Graduate Students. University of Michigan Press
+
+@ENG110|English for Health Professions|3|3-0-0|G|None|
+D: Teaches the English that nurses, midwives and other health workers use with patients and colleagues. Students practise questions, explanations, handover and records in role plays. It fits after one general or academic English course, or beside it.
+O: Greet, question and reassure an English-speaking patient politely
+O: Explain a procedure and give instructions in plain words
+O: Name body parts, symptoms, equipment and common conditions
+O: Give and receive a handover with the SBAR structure
+O: Write a clear nursing note, a referral letter and an incident report
+O: Read a leaflet, a medicine label and a short guideline
+W: English in the health workplace|People, places and duties; polite introductions; confidentiality in conversation
+W: The body and its parts|Everyday and medical words; position and direction; describing where it hurts
+W: Asking about symptoms|Open and closed questions; onset, place, type and severity of pain; listening signals
+W: Taking a history|Past illness, medicines, allergies, family and habits; sensitive questions
+W: Observations and numbers|Vital signs, units, fractions, times and rates; saying and writing numbers safely
+W: Explaining and asking permission|Before, during and after a procedure; simple instructions; checking that the patient understood
+W: Medicines|Forms, routes and times; reading a label; side effects; high-risk abbreviations
+W: Handover and telephone calls|SBAR; repeating back; asking for help with urgency
+W: Writing records|Facts and not opinion; time order; short forms that are allowed; correcting an error
+W: Letters and reports|Referral, discharge summary and incident report
+W: Difficult conversations|Anxiety, anger, pain and bad news; what to say and what to avoid
+W: Reading health texts|Leaflets, guidelines and research summaries; key terms; explaining a text to a patient
+X: Role plays: Admission, teaching, handover and discharge, scored with a checklist
+A: Two role plays; nursing note and referral letter; vocabulary tests; health leaflet
+R: Open RN, Medical Terminology, free online
+R: Allum V, McGarr P. Cambridge English for Nursing. Cambridge University Press
+R: Glendinning EH, Howard R. Professional English in Use: Medicine. Cambridge University Press
+
+@ENG111|Medical Terminology|1|2-0-0|G|None|
+D: Teaches a system for understanding thousands of health words from a small number of parts. Words are learned by body system, together with safe abbreviations, spelling and pronunciation.
+O: Divide a medical term into prefix, root, combining vowel and suffix
+O: Give the meaning of at least 150 word parts
+O: Build, spell and pronounce common terms for each body system
+O: Explain medical terms to a patient in plain words
+O: Use accepted abbreviations and replace unsafe ones
+W: How medical words are built|Greek and Latin origins; prefix, root, vowel and suffix; plural forms; pronunciation
+W: Prefixes|Number, size, place, time and negation; pairs that are easily confused
+W: Suffixes|Conditions, procedures, specialists and instruments
+W: The body as a whole|Position, direction, regions, cavities and planes; levels of organisation
+W: Skin, bones, joints and muscles|Roots; common conditions; fractures; tests and procedures
+W: Heart, vessels and blood|Roots; common conditions; blood tests; pressure terms
+W: Breathing and digestion|Roots; symptoms; common conditions; examinations with a tube or image
+W: Kidneys, reproduction and birth|Urinary terms; male and female systems; pregnancy and birth terms
+W: Nerves, mind and senses|Brain and nerve terms; mental health words used with respect; eye and ear
+W: Hormones, infection and cancer|Glands and diabetes; infection and immunity; tumour names and stages
+W: Medicines, tests and abbreviations|Routes and forms; laboratory and imaging terms; abbreviations that must not be used
+X: Patient words: Students translate a real type of report into plain language
+A: Word part quiz each week; one plain-language translation; final word list
+R: Open RN, Medical Terminology, free online
+R: Institute for Safe Medication Practices. List of Error-Prone Abbreviations, free at ismp.org
+
+@ENG112|Technical English for Science and Engineering|3|3-0-0|G|None|
+D: Teaches the English of manuals, laboratories, designs and technical reports for students of science, engineering, computing and agriculture. Lecturers choose examples from the students' own field.
+O: Describe an object, its parts, its materials and its function
+O: Explain a process and write a clear procedure with warnings
+O: Read a data sheet, manual and specification
+O: Describe a graph, a diagram and a calculation in words
+O: Write a laboratory or site report and a technical email
+O: Present a design or result to people who are not specialists
+W: English at technical work|Who reads technical texts; clear, exact and short; word notebook for your field
+W: Shapes, sizes and materials|Dimensions, units, properties and tolerance; comparing materials
+W: Parts and functions|Describing a device or system; compound nouns; used for and consists of
+W: Numbers, formulas and symbols|Saying numbers, equations and units; common mistakes
+W: Processes|Sequence; passive; flow charts; cause and result
+W: Instructions and safety|Imperatives; warnings, cautions and notes; testing instructions on another person
+W: Data sheets and manuals|Finding information; abbreviations; standards and codes
+W: Graphs and results|Trends; comparison; approximate and exact; limits of the data
+W: Problems and faults|Describing a fault; possible causes; recommending a repair
+W: The technical report|Title, summary, method, results, discussion and recommendations
+W: Email, meetings and site talk|Requests, progress and delays; confirming decisions; minutes
+W: Proposals|Need, solution, cost, time and risk; persuading honestly
+X: Technical presentation: A design or result explained to non-specialists in five minutes
+A: Procedure tested by classmates; data description; technical report; presentation
+R: Ibbotson M. Cambridge English for Engineering. Cambridge University Press
+R: Purdue Online Writing Lab, technical writing pages, free at owl.purdue.edu
+
+@ENG114|Public Speaking and Presentation|3|2-0-0|G|None|
+D: Prepares students to speak to a group clearly, honestly and without great fear. Every student speaks almost every week. The course can be taught in English or in another language of teaching.
+O: Plan a talk for a certain audience, purpose and time
+O: Open, organise and close a talk clearly
+O: Use voice, body and pauses to help listeners
+O: Make visual aids that support and do not replace the speaker
+O: Answer questions politely, including the ones they cannot answer
+O: Give useful feedback to another speaker
+W: Speaking and fear|Why people are nervous; breathing, practice and small steps; first one-minute talk
+W: Audience and purpose|Who, why, where and how long; inform, persuade or honour
+W: Finding and choosing content|Three main points; examples, numbers and stories; true and checked facts
+W: Structure|Opening, signposts and conclusion; note cards
+W: Voice and body|Volume, speed, pause and stress; standing, hands and eyes; microphone
+W: Visual aids|Few words, large text, clear pictures; board, poster and slides; when equipment fails
+W: The informative talk|Explaining something difficult; plain words; checking understanding
+W: The persuasive talk|Claim, reason and evidence; fair use of emotion; false arguments to avoid
+W: Questions and difficult moments|Listening, repeating and answering; hostile questions; saying I do not know
+W: Special occasions and online talks|Welcome, thanks and introduction; speaking to a camera; interviews
+X: Final talks: Seven-minute talks scored by the lecturer and classmates
+A: One-minute, informative and persuasive talks; written plan; feedback to three speakers; final talk
+R: Tucker B and others. Exploring Public Speaking. University System of Georgia, free online
+R: OpenStax, Writing Guide with Handbook, free at openstax.org
+
+@ENG115|English Test Preparation|5|3-0-0|G|None|
+D: Prepares students for international and national English tests used for study abroad, scholarships and work. It practises the skills that most tests share: reading, listening, writing and speaking under time limits. It does not belong to any test company, and tests change, so the lecturer must check the current format on the official website.
+O: Compare the format, time and scoring of the tests they may take
+O: Use a suitable method for each common question type
+O: Write a described graph and an argued essay within the time limit
+O: Speak for two minutes on a given topic and answer follow-up questions
+O: Find their own weak points from practice tests and plan their study
+W: Which test do you need?|Purpose; who accepts which test; levels; cost and dates from official sources; first practice test
+W: Making a study plan|Reading the result; weak skills; weekly plan; error notebook
+W: Reading under time|Skimming and scanning; order of work; timing each passage
+W: Reading question types|Multiple choice, matching, true or false, and completion; common traps
+W: Listening|Prediction; paraphrase; spelling and numbers; keeping your place
+W: Listening to lectures and discussion|Attitude, purpose and detail; note taking
+W: Describing data and processes|Overview first; choosing details; comparison; exact language
+W: The argued essay|Understanding the question; position; plan in five minutes; paragraphs
+W: Grammar and words that raise a score|Range and accuracy; collocation; the errors that cost most
+W: Speaking|Short answers; two-minute talk; discussion; fluency and correction
+W: Full practice test|Real time and rules; marking with public score descriptions; new plan
+W: Test day|Documents, food, sleep and calm; what to do when you are stuck; after the result
+X: Mock interviews: Speaking tests in pairs with feedback
+A: Two full practice tests; four timed essays; recorded speaking test; study plan with evidence
+R: Official website and free practice material of the chosen test
+R: Council of Europe. Common European Framework of Reference for Languages: Companion Volume, 2020, free at coe.int
+
+@MAT105|Mathematics|1|3-0-0|G|None|
+D: A mathematics course without statistics, for health, social science, education and other programs that need sound calculation. It starts from numbers and ends with functions and simple geometry. Every topic has work examples: doses, money, land and measurement. Dose figures are for practice only.
+O: Calculate correctly with whole numbers, fractions, decimals and negative numbers
+O: Use ratio, proportion and percentage in practical problems
+O: Convert units and judge whether an answer is sensible
+O: Solve linear equations, simple systems and quadratic equations
+O: Read, draw and use graphs of simple functions
+O: Calculate perimeter, area and volume
+W: Numbers and order of operations|Place value; negative numbers; order of work; estimation; diagnostic test
+W: Fractions and decimals|Equivalent fractions; four operations; changing between forms; rounding
+W: Ratio and proportion|Sharing; direct and inverse proportion; scale; mixing a solution
+W: Percentage|Increase and decrease; reverse percentage; percentage error; simple and compound interest
+W: Powers, roots and scientific notation|Rules of powers; very large and very small numbers; calculator use
+W: Measurement and units|Metric units; converting; compound units such as speed and flow; accuracy
+W: Algebra|Letters for numbers; simplifying; expanding; common factors
+W: Linear equations and formulas|One unknown; rearranging a formula; making an equation from words; inequalities
+W: Graphs of straight lines|Coordinates; slope and intercept; reading a rate from a graph
+W: Two equations together|Substitution; elimination; graph method; practical problems
+W: Quadratic equations|Factoring; formula; shape of the graph; largest and smallest value
+W: Exponents and logarithms|Growth and decay; half-life; logarithm as a power; the pH scale
+W: Geometry and measurement|Angles; triangles; Pythagoras; circle; area, surface and volume
+X: Mathematics at work: Groups solve and present one real problem from their field
+A: Weekly problem sheets; three calculation tests; group problem
+R: OpenStax, Prealgebra 2e and College Algebra 2e, free at openstax.org
+R: Khan Academy, mathematics, free at khanacademy.org
+
+@STA201|Probability and Biostatistics|3|3-0-0|G|None|
+D: Gives more time to probability than Mathematics and Biostatistics does, and then uses it to estimate and test with health data. It suits medicine, nursing, public health, laboratory science and other life science programs. Students should be confident with percentages and simple algebra.
+O: Summarise health data with suitable tables, graphs and measures
+O: Apply the rules of probability, including conditional probability and Bayes' theorem
+O: Use the binomial, Poisson and normal distributions in health problems
+O: Calculate and explain confidence intervals
+O: Choose, carry out and interpret common tests
+O: Judge the statistics in a short health article
+W: Data in health|Population and sample; types of variable; sources and quality of data
+W: Describing data|Tables and graphs; mean, median, range, quartiles and standard deviation
+W: Rules of probability|Events; addition and multiplication; independence; tables and tree diagrams
+W: Conditional probability and Bayes' theorem|Given that; reversing a condition; common mistakes
+W: Diagnostic and screening tests|Sensitivity, specificity and predictive values; effect of prevalence
+W: Counting and the binomial distribution|Combinations; repeated trials; expected number; treatment success
+W: Poisson distribution|Rare events in time and space; hospital arrivals; when it fits
+W: Normal distribution|Shape; z-scores; reference ranges; checking normality
+W: Sampling and standard error|Random sampling; sampling distribution; central limit theorem by simulation
+W: Confidence intervals|Means and proportions; meaning; width and sample size
+W: Testing a hypothesis|Null hypothesis; p-value; two types of error; power; importance and significance
+W: Comparing groups|t-tests, paired data, analysis of variance and chi-square; assumptions; rank tests
+W: Relationships|Correlation; simple regression; risk ratio and odds ratio; confounding
+X: Data project: Groups analyse one free health dataset and defend their choices
+A: Weekly problems; probability test; data project; review of one article
+R: OpenStax, Introductory Statistics 2e, free at openstax.org
+R: Çetinkaya-Rundel M, Diez D, Barr C. OpenIntro Statistics, free at openintro.org
+R: Rosner B. Fundamentals of Biostatistics. Cengage
+R: CDC Epi Info, free software and guide
+
+@EPI201|Epidemiology|3|3-0-0|B|None|
+D: A full course in the method of epidemiology only: how to measure disease, compare groups, find causes and judge evidence. Diseases appear as examples and are not taught one by one. Control of single diseases is in the communicable and non-communicable disease courses.
+O: Describe a health problem by person, place and time
+O: Calculate and interpret measures of frequency, association and impact
+O: Compare study designs and choose one for a given question
+O: Identify chance, bias and confounding in a study
+O: Judge whether an association is likely to be causal
+O: Investigate an outbreak in ordered steps
+O: Evaluate a surveillance system and a screening program
+W: What epidemiology does|Definition; history; uses; population thinking; levels of prevention
+W: Causes and natural history of disease|Agent, host and environment; web of causes; stages of disease
+W: Measuring frequency|Ratio, proportion and rate; prevalence, cumulative incidence and incidence rate
+W: Measuring death and disability|Crude and specific rates; case fatality; standardisation; healthy life years
+W: Person, place and time|Descriptive studies; maps; trends and seasons; making a hypothesis
+W: Cross-sectional and ecological studies|Design; uses; limits; ecological fallacy
+W: Case-control studies|Choosing cases and controls; odds ratio; recall bias
+W: Cohort studies|Follow-up; risk ratio and rate ratio; loss to follow-up; risk difference
+W: Trials|Randomisation; blinding; intention to treat; ethics; community trials
+W: Chance, bias and confounding|Selection and information bias; confounding; ways to control it; effect modification
+W: From association to cause|Bradford Hill viewpoints; attributable risk; number needed to treat
+W: Screening|Validity and predictive values; benefits and harms; when a program is justified
+W: Surveillance and outbreak investigation|Case definition; line list; epidemic curve; attack rates; control and communication
+X: Reading evidence: Groups present and criticise one published study
+A: Calculation exercises; outbreak report; critique of a published study
+R: CDC. Principles of Epidemiology in Public Health Practice, free at cdc.gov
+R: Bonita R, Beaglehole R, Kjellström T. Basic Epidemiology. WHO, free at who.int
+R: Celentano DD, Szklo M. Gordis Epidemiology. Elsevier
+
+@EPI302|Communicable Diseases|5|3-0-0|B|None|
+D: A full course on infections that spread between people, or from animals, water, food and insects. Each disease follows the same order: cause, spread, signs, diagnosis, care, prevention and reporting. Treatment is taught as principles, and students use the current national guideline for medicines. It helps to have studied microbiology first.
+O: Explain how infections spread and where the chain can be broken
+O: Recognise the main signs of priority communicable diseases and danger signs that need referral
+O: State how each priority disease is confirmed, prevented and reported
+O: Choose correct precautions for each route of spread
+O: Plan contact tracing, vaccination and community education
+O: Support people with stigmatised infections with respect and confidentiality
+W: Principles of communicable disease|Chain of infection; reservoir; incubation; carrier; herd immunity; levels of control
+W: Prevention and control tools|Hygiene, precautions, isolation, vaccination, treatment, vector control and notification
+W: Diarrhoeal disease and cholera|Causes; dehydration; oral rehydration; safe water; treatment points
+W: Typhoid, hepatitis A and E, and worms|Food and water routes; signs; prevention; deworming programs
+W: Acute respiratory infection|Pneumonia, influenza, COVID-19 and whooping cough; signs of severity; ventilation and masks
+W: Tuberculosis|Infection and disease; case finding; treatment support; resistance; contact tracing
+W: Vaccine-preventable diseases of childhood|Measles, polio, diphtheria, tetanus and rubella; reporting; campaigns
+W: Meningitis and other severe bacterial infections|Danger signs; urgent referral; contacts; outbreaks
+W: Malaria|Cycle; testing; severe signs; nets and other vector control; pregnancy and children
+W: Dengue and other insect-borne infections|Mosquito and other vectors; warning signs; leishmaniasis; environmental control
+W: HIV and sexually transmitted infections|Prevention; testing; lifelong treatment; mother to child; partners; stigma
+W: Hepatitis B and C|Blood and birth routes; vaccine; safe injection; needle injury
+W: Zoonoses and neglected diseases|Rabies, brucellosis, anthrax, schistosomiasis and leprosy; One Health
+W: Epidemics and new infections|Viral haemorrhagic fevers; preparedness; risk communication; antimicrobial resistance
+X: Disease control plans: Groups present a control plan for one disease in one district
+A: Disease comparison table; case reports; control plan; quizzes
+R: WHO. Managing Epidemics: Key Facts About Major Deadly Diseases, second edition, 2023, free at who.int
+R: Heymann DL, editor. Control of Communicable Diseases Manual. American Public Health Association
+R: OpenStax, Microbiology, free at openstax.org
+R: Current national treatment, vaccination and surveillance guidelines
+
+@EPI303|Non-communicable Diseases|5|3-0-0|B|None|
+D: A full course on long-lasting diseases that do not spread from person to person, with injury and mental health conditions. Students learn risk, prevention, early detection, long-term care and program planning, with most attention to primary health care. Medicine choices and doses come from the current national guideline.
+O: Explain why non-communicable diseases are increasing, and who is affected most
+O: Describe the main shared risk factors and how they are measured
+O: Recognise common non-communicable diseases and their emergencies
+O: Plan early detection, follow-up and self-care support at a health centre
+O: Counsel a person about tobacco, food, activity and other risks without blame
+O: Compare policies and services that reduce disease in a population
+W: The change in disease|Definitions; ageing, cities and trade; burden; cost to families; poverty
+W: Shared risk factors|Tobacco, alcohol, unhealthy food, inactivity and air pollution; body measures; risk surveys
+W: Counselling for change|Short advice; readiness; goals; follow-up; avoiding blame
+W: High blood pressure|Correct measurement; risk; prevention; long-term treatment and follow-up
+W: Heart disease and stroke|Total risk; warning signs; first actions; prevention after an event; rehabilitation
+W: Diabetes|Types; detection; food and activity; low and high glucose; feet, eyes and kidneys; pregnancy
+W: Chronic respiratory disease|Asthma and chronic obstructive disease; triggers; inhaler use; smoke at home and work
+W: Cancer|Risk; early signs; screening for cervix and breast; vaccination; treatment paths; palliative care
+W: Kidney, liver and blood conditions|Chronic kidney disease; cirrhosis; sickle cell disease and thalassaemia; referral
+W: Mental health and neurological conditions|Depression, anxiety, epilepsy and dementia; stigma; care in the community
+W: Injury and violence|Roads, burns, falls, drowning and violence; prevention; first response; confidential support
+W: Long-term care at the health centre|Registers; recall; medicine supply; teamwork; self-care; care in emergencies
+W: Policy and programs|Tax, laws, labels and cities; global action plan; monitoring; evaluating a program
+X: Program plans: Groups present a plan for one disease at a health centre
+A: Risk survey of a small group with permission; counselling role play; health centre plan
+R: WHO. Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care, 2020, free at who.int
+R: WHO. Tackling NCDs: Best Buys and Other Recommended Interventions, second edition, 2024, free at who.int
+R: Current national guidelines for hypertension, diabetes, asthma and cancer
+
+@EPI304|Communicable and Non-communicable Diseases|5|3-0-0|B|None|
+D: One semester that covers both groups of disease, for programs that cannot give each a course. The first half studies infections and the second half long-lasting diseases. It goes less deep than the two separate courses, and it does not teach epidemiological methods.
+O: Compare communicable and non-communicable diseases in cause, course and control
+O: Explain the spread, signs, prevention and reporting of priority infections
+O: Explain the risks, signs, early detection and long-term care of priority non-communicable diseases
+O: Recognise danger signs and refer in time
+O: Plan health education for one disease of each group
+O: Describe how a health centre can care for both groups together
+W: Two groups of disease|Definitions; double burden; levels of prevention; roles of the health worker
+W: How infections spread and are stopped|Chain of infection; precautions; vaccination; notification
+W: Diseases from water and food|Cholera, typhoid, hepatitis A and E, and worms; rehydration; safe water
+W: Diseases through the air|Tuberculosis, pneumonia, influenza, COVID-19 and measles; ventilation; contacts
+W: Diseases from insects and animals|Malaria, dengue, leishmaniasis, rabies and brucellosis
+W: HIV, hepatitis B and C, and sexually transmitted infections|Prevention; testing; treatment support; mother to child; stigma
+W: Outbreaks|Early warning; reporting; response; talking with the community
+W: Risk factors of non-communicable disease|Tobacco, alcohol, food, inactivity and polluted air; short advice
+W: Blood pressure, heart disease and stroke|Measurement; warning signs; first actions; long-term care
+W: Diabetes|Detection; self-care; emergencies; foot care; pregnancy
+W: Asthma, chronic lung disease and cancer|Triggers; inhalers; early signs; screening; palliative care
+W: Mental health, epilepsy and injury|Recognition; first help; stigma; prevention of injury
+W: One health centre for all|When infections and long-term disease meet; registers; follow-up; home visits
+X: Health education session: Groups teach the class about one disease of each group
+A: Comparison table; two case reports; health education session
+R: WHO. Managing Epidemics: Key Facts About Major Deadly Diseases, second edition, 2023, free at who.int
+R: WHO. Package of Essential Noncommunicable (PEN) Disease Interventions for Primary Health Care, 2020, free at who.int
+R: Current national treatment and surveillance guidelines
+
+@PSY201|Health Psychology|3|3-0-0|G|None|
+D: Studies how thoughts, feelings, behaviour and society affect health and illness. It goes deeper than an introduction to psychology into health behaviour, stress, pain and living with disease. It suits nursing, medicine, public health, nutrition and psychology.
+O: Explain health and illness with the biopsychosocial model
+O: Use theories of health behaviour to explain a real behaviour
+O: Plan a small behaviour change and measure its result
+O: Describe how stress affects the body and how people cope
+O: Explain psychological factors in pain, long-term illness and dying
+O: Communicate in ways that improve understanding and adherence
+O: Recognise when a person needs a mental health specialist
+W: What health psychology is|History; biopsychosocial model; health and culture; roles; research methods
+W: Beliefs about health and illness|How people explain illness; faith, family and tradition; seeking care late or early
+W: Theories of health behaviour|Health belief model; planned behaviour; social learning; stages of change; limits of theories
+W: Helping people change|Goals; habits; rewards; motivational interviewing; relapse; group and community methods
+W: Behaviour that harms or protects|Tobacco, other substances, food, activity, sleep and safety; vaccination decisions
+W: Stress and the body|Stress response; long-term stress; immunity and heart; measuring stress
+W: Coping and support|Problem and emotion focused coping; social support; faith; resilience
+W: Pain|Gate control idea; fear, attention and mood; assessment; psychological methods beside medicine
+W: Living with long-term illness|Adjustment; identity; self-management; depression; carers
+W: Patients and health workers|Communication; trust; remembering advice; adherence; stay in hospital; preparation for procedures
+W: Children, adolescents and older people|Understanding of illness at different ages; family; ageing
+W: Loss, dying and grief|Reactions to serious news; grief; support for families; when to refer
+W: The health of health workers|Burnout; moral distress; second victim; peer support; healthy workplaces
+X: Behaviour change projects: Each student reports a four-week change in one own habit
+A: Behaviour change diary and report; case analysis; communication role play
+R: OpenStax, Psychology 2e, chapter on stress, lifestyle and health, free at openstax.org
+R: Ogden J. Health Psychology. McGraw Hill
+R: WHO. Psychological First Aid: Guide for Field Workers, 2011, free at who.int
+
+@NUR480|Nursing Internship|8|0-0-20|N|All courses of the nursing program|
+D: A full-time internship after all nursing courses are finished, for countries and universities that ask for a period of supervised work before registration or before the certificate is given. It has 900 hours in 25 weeks of 36 hours. A country that asks for a year can repeat the rotations with more responsibility. The rules of the national regulator on length, pay, insurance and required areas always come first.
+O: Care for a full patient load with supervision that becomes less close over time
+O: Make, explain and record clinical decisions, and ask for help early
+O: Give medicines and perform core procedures safely and without prompting
+O: Lead a shift, delegate and give a safe handover
+O: Teach patients, families and junior students
+O: Take part in one quality improvement on the ward
+O: Complete the required cases, hours and evaluations for registration
+I: 1–5|Medical wards|Orientation and agreement with the preceptor; long-term illness; medicine rounds; early signs of deterioration; end of rotation evaluation|180
+I: 6–10|Surgical wards and theatre|Care before and after operations; wounds, drains and pain; the surgical checklist; end of rotation evaluation|180
+I: 11–14|Maternity and newborn|Antenatal care, labour, birth and postnatal care under a midwife; newborn care; formal midpoint evaluation in week 13|144
+I: 15–18|Child health|Assessment, fluids, feeding and family teaching; danger signs; end of rotation evaluation|144
+I: 19–21|Emergency and critical care|Triage; ABCDE; monitoring; transfer; night shifts with supervision|108
+I: 22–23|Community and health centre|Clinic, home visits, vaccination, registers and outreach|72
+I: 24|Mental health|Observation, communication and safety in a supervised unit, or community mental health where no unit exists|36
+I: 25|Chosen area and completion|Leading a shift; final practical examination; case presentation; completed logbook; application for registration|36
+C: Rotations totalling 900 hours: medical 180, surgical and theatre 180, maternity and newborn 144, child health 144, emergency and critical care 108, community 72, mental health 36 and chosen area 36
+A: Clinical evaluation at midpoint and end 50%; skills logbook 15%; case presentation and quality improvement report 15%; final practical examination 20%
+R: Rules for internship of the national nursing regulator
+R: National treatment guidelines and hospital policies
+R: WHO. Global Standards for the Initial Education of Professional Nurses and Midwives, 2009, free at who.int
+
+@HSC480|Clinical Internship for Health Professions|8|0-0-8|B|All theory courses of the program|
+D: A final internship frame that any health program can use: midwifery, laboratory science, pharmacy, nutrition, physiotherapy, public health and others. It has 360 hours in 15 weeks of 24 hours. The faculty fills in the service areas and the skill list of its own profession. Nursing programs should use Clinical Internship (NUR407) or Nursing Internship (NUR480).
+O: Perform the core skills of the profession safely with indirect supervision
+O: Plan and record work according to professional and legal standards
+O: Work with the health team and give a clear handover
+O: Protect patients, clients, colleagues and themselves from harm
+O: Communicate with patients and families in plain and respectful words
+O: Complete a logbook, a case or project report and a plan for further learning
+I: 1|Orientation|Rules, safety, infection prevention, confidentiality, roles and a learning agreement with the supervisor|24
+I: 2–4|Main service area 1|Core skills of the profession with direct supervision; logbook every day|72
+I: 5–7|Main service area 2|Core skills in a second unit; more independence; first case report|72
+I: 8|Midpoint evaluation|Formal evaluation; logbook check; plan for weak areas; practice in the unit|24
+I: 9–11|Main service area 3|A larger share of the work; quality control or safety task; second case report|72
+I: 12–13|Community or health centre|Services outside the hospital; outreach; health education; referral|48
+I: 14|Chosen area|Deeper practice in one area; case or project presentation|24
+I: 15|Completion|Final practical examination; completed logbook; feedback to the site; career plan|24
+C: Rotations totalling 360 hours: orientation 24, main service areas 216, midpoint evaluation 24, community 48, chosen area 24 and completion 24
+A: Clinical evaluation at midpoint and end 50%; skills logbook 15%; case or project presentation 15%; final practical examination 20%
+R: Rules for internship of the national regulator of the profession
+R: National guidelines and policies of the training site

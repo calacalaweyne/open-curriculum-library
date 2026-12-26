@@ -1,0 +1,313 @@
+#1
+= Every computer does four things @cs01-cycle
+- Input, processing, storage, output
+- A phone does the same
+- Garbage in, garbage out
+N: Follow one phone photo through the four steps.
+= Memory is the desk, storage is the cupboard @cs01-parts
+- Memory :: What you use now; empty without power
+- Storage :: What you keep; safe without power
+- Too many open programs fill the memory
+N: Go back to Rosa. Which one was full?
+= Software gives the instructions
+- Operating system :: Controls the machine
+- Application :: Does one kind of work
+- Update :: Closes holes that criminals use
+N: Ask students to name the operating system of their phone.
+= Your body matters too @cs01-desk
+- Screen 50 to 100 cm away
+- Top of the screen at eye level
+- Every 20 minutes, look far for 20 seconds
+N: Let everyone correct their own position now.
+#2
+= A tree of folders finds the file for you @cs02-tree
+- Three or four levels are enough
+- One pattern for everything
+- The desktop is not a cupboard
+N: Draw the tree of this course on the board together.
+= A good name says what, whose and when
+- Date :: Year-month-day keeps the order
+- Version :: v01, v02, v03
+- Never :: The word "final"
+N: Let students rename the worst file on their own phone.
+= Copy makes two, move makes one
+- Copy :: Ctrl + C, then Ctrl + V
+- Move :: Ctrl + X, then Ctrl + V
+- Undo :: Ctrl + Z
+N: Do it slowly on the big screen.
+= Each unit is a thousand times larger @cs02-units
+- A photo is measured in MB
+- A film is measured in GB
+- Always use the same unit before you divide
+N: Work the example with the 16 GB stick.
+= Three copies, two kinds, one far away @cs02-backup
+- Laptop, disk and cloud
+- One copy in another building
+- Test it: open a file from the backup
+N: Ask who could work tomorrow if the phone was lost tonight.
+#3
+= First write, then format
+- Write, correct, format, check, export
+- One space between words
+- Enter only at the end of a paragraph
+N: Show Omar's letter with the hidden signs turned on.
+= The hidden signs tell the truth
+- A dot :: One space
+- The sign ¶ :: End of a paragraph
+- Many dots :: The text will break on another computer
+N: Turn the button on and off a few times.
+= The spelling tool does not think
+- "I will meat you" has no red line
+- Set the language first
+- Read it aloud
+N: Collect funny examples in the students' languages.
+= Change the style once, and all headings follow @cs03-styles
+- Title, Heading 1, Heading 2, Text body
+- They also build the table of contents
+- They help a blind reader
+N: Change the colour of Heading 1 live. Let the class watch all the headings.
+= Every letter answers: what do you want? @cs03-letter
+- Subject in a few words
+- First paragraph :: Why you write
+- Last paragraph :: What you ask, and by when
+N: Show a real letter without its last paragraph. What is missing?
+#4
+= A good table is easy to compare @cs04-table
+- Units in the header
+- Numbers to the right
+- Few lines
+N: Show the bad table first. Let students correct it.
+= Somebody owns every picture
+- CC BY :: Use it and name the maker
+- NC :: Not for making money
+- ND :: Do not share a changed version
+N: Ask which pictures students used in their last work.
+= Headings build the table of contents @cs04-contents
+- Use Heading 1 and Heading 2
+- Insert it with the menu
+- Update before you export
+N: Add a heading live, and update the table.
+= Exact words need quotation marks and a source
+- Your own words :: The source is still needed
+- Three changed words :: Not a paraphrase
+- AI tool :: Follow the rule and say so
+N: Close the text. Let students say the idea in their own words.
+= One file, one place, one owner
+- Comment :: Asks and does not change
+- Tracked change :: Waits for yes or no
+- Before sending :: Accept, reject, delete
+N: Tell the story of the comments that went to the customer.
+#5
+= Every cell has an address @cs05-sheet
+- Column letter, then row number
+- The cell shows the result
+- The formula bar shows the truth
+N: Point at cells. Let the class call the addresses.
+= Use addresses, not numbers
+- `=B2*C2` :: Follows a new price
+- `=40*0.5` :: Stays wrong for ever
+- Every formula begins with =
+N: Change one price live, and watch the total.
+= Fix the cell that all the rows use @cs05-refs
+- `$G$1` :: Does not move
+- `G1` :: Moves down with the copy
+- F4 :: Adds the signs
+N: Copy it without the signs first. Where is the error message? There is none.
+= New minus old, divided by old
+- 118 to 141.60 :: A rise of 20%
+- 10% is 0.1 :: Do not divide by 100 again
+- Format changes only what you see
+N: Let students estimate before you press Enter.
+= The dangerous errors have no message
+- Estimate first
+- Check one row by hand
+- Change one number and watch the total
+N: Return to Kofi and his helper. A wrong total can hurt a person.
+#6
+= A function has a name and brackets
+- AVERAGE :: `=AVERAGE(F2:F11)` gives 66.4
+- MAX :: `=MAX(F2:F11)` gives 94
+- COUNT :: `=COUNT(F2:F11)` gives 10
+N: Ask for an estimate of the average before you press Enter.
+= IF asks one question @cs06-if
+- Yes :: The first answer
+- No :: The second answer
+- Test the number at the edge: 50
+N: Let three students play question, yes and no.
+= Start with the highest limit
+- First 85, then 50
+- The computer stops at the first yes
+- A wrong order gives no message
+N: Show Grace with 94 and the result "Pass".
+= COUNTIF counts, SUMIF adds
+- Where to look
+- What to look for
+- What to add
+N: Check with both groups: 347 and 317 make 664.
+= Sort the whole record, never one column @cs06-sort
+- Click in one cell
+- Save a copy before
+- Compare one record after
+N: Return to Ms Rahman. What did the wrong list do to people?
+#7
+= The question chooses the chart @cs07-charts
+- Which is larger :: Bar
+- Change over time :: Line
+- Share of the whole :: Pie, with few parts
+N: Read four questions. Students hold up one, two, three or four fingers.
+= The axis of a bar chart begins at zero @cs07-axis
+- 1,000 to 1,060 :: A rise of 6%
+- A cut axis :: Looks like seven times
+- Always look where the axis begins
+N: Ask who has seen such a chart in the news.
+= One rich person moves the mean
+- Pay :: 200, 220, 230, 250 and 1,600
+- Mean :: 500
+- Median :: 230
+N: Ask: which number would a job advertisement use?
+= Clean first, calculate later
+- Keep the first file
+- MIN and MAX show impossible values
+- Never guess a value
+N: Show an age of 171. What are the possible true values?
+= Together does not mean because
+- Ice cream and drowning
+- Hot weather brings both
+- Say only what the data can carry
+N: Let pairs find another example from daily life.
+#8
+= You are the talk, the slides only help
+- Who listens?
+- What should they do afterwards?
+- How long do I have?
+N: Speak this slide with the screen black. Then show it.
+= One idea, large text, few words @cs08-slides
+- 24 points or more
+- The title says the point
+- Test it from the last row
+N: Go to the last row yourself, and read the bad slide aloud.
+= The master slide changes everything once
+- Font
+- Colours
+- Slide number
+N: Change the colour in the master live.
+= Say it aloud three times with a clock
+- Learn the first two sentences
+- Bring three forms :: File, PDF and paper
+- Plan for a power cut
+N: Ask who has seen a talk that failed because of the technology.
+= Look at people, not at the screen
+- Black screen :: Press B
+- After the main point :: Two seconds of silence
+- Do not know? :: Say so, and write later
+N: Show both ways: once to the wall, once to the class.
+#9
+= A page travels in small pieces @cs09-journey
+- You ask, and a server answers
+- DNS :: Changes the name into a number
+- Packets :: Small pieces on many roads
+N: Let six students stand as phone, router, provider, DNS and server. Send a paper letter in pieces.
+= Two billion people are still offline
+- Online :: 6.3 billion people, or 76%
+- Men 79% and women 74%
+- Keep a way for the others
+N: Source: ITU, Facts and Figures 2026. Ask who is left out in our own town.
+= The owner stands before the first single slash @cs09-address
+- Read from the slash to the left
+- A famous name in front proves nothing
+- The lock means private, not honest
+N: Show four addresses. Students name the owner.
+= Bits and bytes: multiply by 8
+- Size in MB, times 8, divided by Mbps
+- 300 MB with 10 Mbps :: 4 minutes
+- Real life is slower
+N: Calculate the time for a film with the speed of your campus.
+= Search for the fault from near to far @cs09-trouble
+- One page or all pages?
+- One device or all devices?
+- Change one thing at a time
+N: Unplug a cable secretly before the class. Let them find it.
+#10
+= Better words find better pages @cs10-search
+- Keep the important words
+- Add words of similar meaning
+- Use the words of the experts
+N: Search live with a bad question. Improve it three times.
+= Stop before you share @cs10-sift
+- Stop, investigate, find, trace
+- Strong feeling? Wait
+- "Which doctors?"
+N: Work the lemon message with the class in two minutes.
+= Good checkers leave the page
+- Open new tabs
+- See what others say about the source
+- A beautiful page proves nothing
+N: Show a serious-looking page of an unknown group, and check it from outside.
+= AI builds likely text, not always true text
+- It can invent references
+- It may agree with your mistake
+- You are responsible for what you hand in
+N: Show one invented reference. Search for the title together.
+= Four rules for AI tools
+- Know the rule of your university
+- Never type private data
+- Check each fact
+- Say that you used it
+N: Read the rule of your own department here.
+#11
+= Make it easy to say yes @cs11-email
+- Subject :: Course, purpose, name
+- First sentence :: Who and why
+- One request, with a date
+N: Improve the midnight email together, line by line.
+= To acts, Cc knows, Bcc is hidden
+- Letter to many people :: Bcc
+- Reply all :: Does everyone need it?
+- Address last
+N: Ask what a stranger could do with 180 addresses.
+= Give the smallest permission that is enough @cs11-share
+- Viewer, commenter, editor
+- "Anyone with the link" means the whole world
+- Remove the access at the end
+N: Show the sharing window, and change each choice.
+= A task without a name belongs to nobody
+- What, who, by when
+- Send the note after each meeting
+- Ask before you record
+N: Make the task list for the group presentations of week 14 now.
+= Choose the channel for the person, not for you @cs11-channel
+- Danger :: Call
+- Bad news :: Speak
+- Many writers :: One shared file
+N: Read six situations. Students point to a corner of the room.
+#12
+= Attackers talk to people, not to machines
+- Hurry
+- Fear
+- A small amount of money
+N: Marta is not stupid. Ask who has had such a message this month.
+= Long and different beats short and strange @cs12-password
+- 15 characters or more
+- One password for each account
+- A manager remembers them
+N: Make a phrase with a book. Tell the class not to use it.
+= Two locks are better than one @cs12-factor
+- Know, have, are
+- First for your email
+- Never tell anyone the code
+N: Act the false bank caller. Let a student end the call.
+= Stop, check, report, delete @cs12-phish
+- Check by another way
+- Good language proves nothing
+- Never use the number in the message
+N: Show three messages. Vote: real, false or check.
+= The first hour decides @cs12-hour
+- Card data given :: Call the bank
+- Password given :: Change it everywhere
+- Data of others lost :: Tell your supervisor now
+N: Let groups act one case each in two minutes.
+= Think of the person in the picture
+- Who can see it?
+- Could it hurt somebody in five years?
+- Do I have permission?
+N: End with respect: the person who threatens is guilty, not the victim.

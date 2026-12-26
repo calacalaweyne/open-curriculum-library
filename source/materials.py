@@ -10,7 +10,7 @@ def blocks(p): return {int(m[1]): (m[2], m[3].strip('\n')) for m in re.finditer(
 def part(t, h):  # text under a heading, to the next heading of the same or higher level
     m = re.search(r'^(#+) ' + h + r'.*$', t, flags=re.M); lv = len(m[1]); e = re.search(r'^#{1,%d} ' % lv, t[m.end():], flags=re.M)
     return t[m.end(): m.end()+e.start()] if e else t[m.end():]
-TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101') else 9, f.parent.name))}
+TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ICT100'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ICT100') else 9, f.parent.name))}
 CHX, D = {}, []
 for code in TEACH:
     CF = TEACH[code]; ND = S/'notes'/code; NCH = len([f for f in ND.glob('*.md') if f.stem.isdigit()]); MINS = lambda n: CF.get('mins_by', {}).get(str(n), CF['mins']); LMIN = lambda n: CF.get('labmin_by', {}).get(str(n), CF['labmin']); CH = {n: (ND/f'{n:02d}.md').read_text() for n in range(1, NCH+1)}; assert NCH == len(by[code]['W']), (code, 'chapters written', NCH, 'in the outline', len(by[code]['W']))
@@ -33,7 +33,8 @@ for code in TEACH:
             L.append('')
         if n in DM: L += [f'### Demonstration class ({sum(int(r[0]) for r in DM[n])} minutes, at the start of the {CF["sess"].lower()})', '', '| Minutes | Part | Lecturer | Students |', '|---|---|---|---|'] + [f'| 0–{r[0]} | {r[1]} | {r[2]} | {r[3]} |' for r in DM[n]] + ['']
         L += ([f'**{CF["sess"]}:** laboratory manual, session {n}.', ''] if haslab else []) + ['**After class, write:** What worked? Who needs help? What will I change?', '']
-    lessons = '\n'.join(L)
+    tail = lambda k: [(S/f'materials/{code}/{k}.md').read_text()] if (S/f'materials/{code}/{k}.md').exists() else []      # material for practice (manual) and its answers (lesson plans)
+    lessons = '\n'.join(L+tail('lessontail'))
 
     # laboratory manual, only when the course has lab.txt
     M = [f'# {code} {CF.get("labname", "laboratory manual")}', ''] + CF.get('labhead', []) + ['A step marked **critical** must be correct. If it is missed, practise and repeat.', '', '## Four stages of learning a skill', '', '1. Watch without speaking.', '2. Watch and listen to the reasons.', '3. Tell the instructor each step.', '4. Perform and explain, while your partner uses the checklist.', '']
@@ -50,22 +51,23 @@ for code in TEACH:
         M += ['### Work plan', '', lab, '', f'### Report {n}', '', q, '', '| | |', '|---|---|', '| Date and partner | |', '| What I practised, and how many times | |', '| My answer | |', '| One thing I do safely | |', '| One thing I must practise | |', '| Mark (0, 1 or 2) and instructor | |', '']
         M = [re.sub(r'^\| \| \|$', '| Item | Entry |', x) for x in M]
     assert not haslab or len(used) == len(set(re.findall(r'Skill \d+\.\d', ''.join(CH.values())))), used
-    labm = '\n'.join(M)
+    labm = '\n'.join(M+tail('labtail'))
+    if (S/f'materials/{code}/practice').exists(): shutil.copytree(S/f'materials/{code}/practice', MD/'practice-files')
     assign = (S/f'materials/{code}/assignments.md').read_text()
 
     # slides: data for slides.js, and a readable page for the website
     W = [f'# {code} slides', '', f'The slides are for teaching in class. They follow the sections of the lecture notes and say where the notes explain more. Read their text here. The PowerPoint files, one for each chapter, are in the download package, in the folder courses/{code}/3-slides.', '']
     for n, (_, b) in blocks(S/f'slides/{code}.txt').items():
-        sl = []
+        sl = []; b = deck.guard(b)
         for s in re.split(r'^= ', b, flags=re.M)[1:]:
             ls = s.strip().split('\n'); m = re.match(r'(.+?)(?: @([\w-]+))?$', ls[0])
             items = [x[2:].split(' :: ') for x in ls[1:] if x.startswith('- ')]; note = next(x[3:] for x in ls if x.startswith('N: '))
             assert not m[2] or m[2] in FIG; sl.append(dict(title=m[1], fig=m[2], alt=FIG[m[2]][2] if m[2] else '', items=items, note=note))
-        t = CH[n]; qa = part(t, 'Self-test'); qs = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[0], flags=re.M); an = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[1], flags=re.M)
+        t = deck.guard(CH[n]); qa = part(t, 'Self-test'); qs = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[0], flags=re.M); an = re.findall(r'^\d+\. (.+)$', qa.split('### Answers')[1], flags=re.M)
         cl = lambda s: re.sub(r'\*+', '', s)
         D.append(dict(code=code, course=by[code]['name'], sess=CF.get('sess', ''), n=n, nch=NCH, nxt=name.get(n+1, ''), title=name[n], outcomes=[cl(o).rstrip(';.') for o in re.findall(r'^\d+\. (.+)$', part(t, 'Outcomes'), flags=re.M)], slides=deck.build(t, [dict(s, items=[[cl(q) for q in i] for i in s['items']]) for s in sl], FIG, code, n), alts={k: FIG[k][2] for k in re.findall(r'\{\{fig:([\w-]+)', t)}, quiz=[[cl(q), cl(a)] for q, a in zip(qs, an)], lab=blocks(S/f'materials/{code}/lab.txt')[n][0].split('|')[0] if haslab and n in blocks(S/f'materials/{code}/lab.txt') else ''))
         deck.clock(D[-1], PL[n], MINS(n), t, DM.get(n))
-        W += deck.page(D[-1]) + ['']
+        W += [deck.free(x, True) for x in deck.page(D[-1])] + ['']; D[-1] = json.loads(deck.free(json.dumps(D[-1], ensure_ascii=False)))
 
     for id, ti, tx, fn in [('slides', 'Slides', '\n'.join(W), '3-slides/slides-as-text'), ('lessons', 'Lesson plans', lessons, '4-lesson-plans'), ('assignments', 'Assignments', assign, '5-assignments')] + ([('lab', CF['labname'].capitalize(), labm, '6-'+CF['labname'].replace(' ', '-'))] if haslab else []):
         site(f'{code.lower()}-{id}', f'{ti}', tx, kind='week', part=id, code=code)

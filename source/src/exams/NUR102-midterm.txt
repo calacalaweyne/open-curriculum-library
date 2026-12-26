@@ -1,0 +1,16 @@
+A|R|A man collapses. He gasps once and then lies still. This is treated as:|cardiac arrest|fainting|normal breathing|deep sleep|Gasping is not breathing, so help and compressions begin at once.
+A|A|A choking woman can no longer cough or speak. After the call for help you give first:|up to 5 back blows|2 slow breaths|a glass of water|30 compressions|She is still awake, so back blows come first, and then thrusts.
+B|R|Which task is outside the limits of a first-year student in this placement?|Setting the speed of a drip|Washing a patient|Measuring the pulse|Writing the fluid chart|Only the nurse sets the rate.
+B|R|What is checked with two identifiers?|Who the patient is|How ill the patient is|Which bed is free|Who pays|Name with date of birth or number shows who the patient is.
+C|R|A medicine is recorded:|after it has been taken|before it is prepared|at the end of the week|when it is ordered|A record before the act could be false.
+C|R|In the word A PINCH, the letter I stands for:|insulin|iron|iodine|ibuprofen|A small error with insulin can cause a severe low glucose.
+D|A|Want 225 mg. The syrup is 150 mg in 5 mL. Give:|7.5 mL|3.3 mL|5 mL|10 mL|225 ÷ 150 × 5 = 7.5.
+D|A|A child of 11 kg needs 60 mg for each kg in a day, in 3 doses. One dose is:|220 mg|660 mg|60 mg|330 mg|11 × 60 = 660; 660 ÷ 3 = 220.
+E|R|A tablet under the tongue acts fast because it:|enters the blood there directly|is stronger than others|is crushed in the stomach|contains more water|The rich blood vessels under the tongue take it up.
+E|R|Which device helps a child to use an inhaler well?|A spacer|A drinking straw|A nasal prong|A thermometer|The spacer holds the spray, so the child can breathe it in slowly.
+F|R|The needle of an intradermal injection is held:|almost flat to the skin|at 90° to the skin|at 60° to the skin|at 45° in a fold|Only 5 to 15° keep the tip inside the skin.
+F|A|A nurse holds out a used needle and its cap. The right action is to:|drop the needle into the sharps box without the cap|push the cap on with two hands|bend the needle and wrap it|hand it to the cleaner|Recapping is a common cause of injury.
+G|R|A cold, pale, swollen area around a cannula shows that fluid:|runs into the tissue|runs too fast into the vein|is infected|has become warm|This is infiltration. Phlebitis is warm and red.
+G|A|500 mL runs for 4 hours. The set gives 15 drops in 1 mL. The rate is about:|31 drops each minute|42 drops each minute|125 drops each minute|21 drops each minute|500 × 15 ÷ 240 = 31.25.
+H|R|Which wound bed shows healthy growth?|Red and moist|Black and dry|Yellow and soft|Grey with a smell|New vessels make the tissue red.
+H|R|Why are hands cleaned after the old dressing has been removed?|To keep its germs away from the clean wound|To warm the hands for the patient|To make the gloves slide on|To save a pair of gloves|Gloves can have small holes, and hands touch them on removal.

@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 2 |
+| Other titles | Foundations of Nursing II; Nursing Arts II; Basic Nursing Procedures; Clinical Nursing Skills; Nursing Procedures; Basic Nursing II |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 2 |
 | Credits | 5 (2-1-2) |
 | Contact hours | 150: 30 theory, 30 laboratory or practical, 90 clinical or field |
 | Category | Nursing |

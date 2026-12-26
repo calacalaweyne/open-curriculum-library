@@ -2,8 +2,9 @@
 
 | Item | Detail |
 |---|---|
-| Program | Bachelor of Science in Nursing |
-| Year and semester | Year 1, semester 1 |
+| Other titles | General Biology; Biology for Nurses; Introduction to Biology; Cell Biology; Human Biology |
+| Example program | Bachelor of Science in Nursing |
+| Year and semester in that program | Year 1, semester 1 |
 | Credits | 3 (2-1-0) |
 | Contact hours | 60: 30 theory, 30 laboratory or practical |
 | Category | General education |
@@ -26,6 +27,17 @@ By the end of the course the student will be able to:
 6. use a light microscope and record observations accurately.
 
 **Contribution to program outcomes:** PLO3 (introduced).
+
+## Which version do you need?
+
+Health programs need shorter science courses than science and agriculture programs.
+
+| Course | Credits | Choose it when |
+|---|---|---|
+| **BIO101 General Biology for Health Sciences** (this course) | 3 | Health students |
+| BIO110 General Biology | 4 | Science, agriculture and environment students |
+| [CHM101 Chemistry for Health Sciences](../../courses/CHM101/1-course-outline.md) | 3 | Health students |
+| CHM110 General Chemistry | 4 | Science, engineering, agriculture and environment students |
 
 ## Chapters and weekly schedule
 
