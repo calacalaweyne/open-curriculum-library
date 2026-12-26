@@ -1,0 +1,15 @@
+# 5 blocks
+def _blk(x, y, w, s, sub, f, c=INK): return B(x, y, w, 70, f, 8, INK, 2) + T(x+w/2, y+36, s, 28, 700, c) + (T(x+w/2, y+96, sub, 18, 600) if sub else '')
+b = T(400, 26, 'peri + card + itis = pericarditis', 22, 700) + _blk(110, 52, 170, 'peri-', 'Prefix|around', MINT) + _blk(300, 52, 170, 'card', 'Root|heart', SKY, '#fff') + _blk(490, 52, 200, '-itis', 'Suffix|inflammation', HOT)
+b += L(20, 190, 780, 190, w=2, c='#b8c4d2') + T(400, 216, 'Keep the linking vowel before a consonant', 21, 700) + _blk(170, 240, 150, 'cardi', '', SKY, '#fff') + _blk(330, 240, 70, 'o', '', SUN) + _blk(410, 240, 170, '-logy', '', HOT) + T(400, 334, 'cardiology', 22, 700)
+b += L(20, 360, 780, 360, w=2, c='#b8c4d2') + T(400, 386, 'Drop it before a vowel', 21, 700) + _blk(170, 410, 150, 'gastr', '', SKY, '#fff') + B(330, 410, 70, 70, '#fff', 8, INK, 2) + T(365, 446, 'o', 34, 700, INK) + L(336, 474, 394, 416, w=4, c='#b3300d') + _blk(410, 410, 170, '-itis', '', HOT) + T(400, 504, 'gastritis', 22, 700)
+save('eng05-blocks', 5, 'How a medical word is built', 'Three rows of blocks. Row 1: peri, prefix, around; card, root, heart; itis, suffix, inflammation; together pericarditis. Row 2: cardi, o and logy make cardiology: keep the linking vowel before a consonant. Row 3: gastr, a crossed-out o, and itis make gastritis: drop the linking vowel before a vowel.', b, 526)
+
+
+# 9 body
+b = body(400, 24, 1.12, '#d9e6f3', '#9fb4c9')
+for x1, y1, x2, y2, h, s, a in [(400, 38, 560, 48, 'Nerves', 'neur/o, brain: encephal/o', 'start'), (426, 380, 560, 392, 'Bones', 'oste/o, joint: arthr/o', 'start'), (330, 200, 232, 220, 'Skin', 'derm/o, cutane/o', 'end'), (418, 170, 560, 218, 'Kidneys', 'nephr/o, ren/o', 'start'), (394, 88, 232, 74, 'Hormones', 'aden/o, thyroid/o', 'end')]:
+    b += lead(x1, y1, x2, y2) + T(x2+(8 if a == 'start' else -8), y2-10, h, 21, 700, a=a) + T(x2+(8 if a == 'start' else -8), y2+16, s, 17, a=a)
+b += E(418, 170, 9, 15, HOT, INK, 2) + E(382, 170, 9, 15, HOT, INK, 2) + E(400, 90, 14, 7, HOT, INK, 2) + L(426, 300, 426, 430, w=7, c='#fff') + O(426, 300, 6, '#fff') + O(426, 430, 6, '#fff')
+save('eng09-body', 9, 'Five body systems and their roots', 'The front of a body with five labels. Nerves: neur/o, and brain: encephal/o. Hormones: aden/o and thyroid/o, shown at the neck. Kidneys: nephr/o and ren/o, two small organs in the back of the middle body. Skin: derm/o and cutane/o. Bones: oste/o, and joint: arthr/o.', b, 480)
+
