@@ -1,0 +1,112 @@
+1|-|Answers
+1|-|Possible answers
+1|-|Possible answer
+1|-|Example
+1|-|Other reasons
+1|-|Some ideas
+1|+|✗
+1|+|✓
+2|-|Answers
+2|-|Possible answers
+2|-|Possible answer
+2|-|Example
+2|-|Other reasons
+2|-|Some ideas
+2|+|✗
+2|+|✓
+3|-|Answers
+3|-|Possible answers
+3|-|Possible answer
+3|-|Example
+3|-|Other reasons
+3|-|Some ideas
+3|+|✗
+3|+|✓
+4|-|Answers
+4|-|Possible answers
+4|-|Possible answer
+4|-|Example
+4|-|Other reasons
+4|-|Some ideas
+4|+|✗
+4|+|✓
+5|-|Answers
+5|-|Possible answers
+5|-|Possible answer
+5|-|Example
+5|-|Other reasons
+5|-|Some ideas
+5|+|✗
+5|+|✓
+6|-|Answers
+6|-|Possible answers
+6|-|Possible answer
+6|-|Example
+6|-|Other reasons
+6|-|Some ideas
+6|+|✗
+6|+|✓
+7|-|Answers
+7|-|Possible answers
+7|-|Possible answer
+7|-|Example
+7|-|Other reasons
+7|-|Some ideas
+7|+|✗
+7|+|✓
+8|-|Answers
+8|-|Possible answers
+8|-|Possible answer
+8|-|Example
+8|-|Other reasons
+8|-|Some ideas
+8|+|✗
+8|+|✓
+9|-|Answers
+9|-|Possible answers
+9|-|Possible answer
+9|-|Example
+9|-|Other reasons
+9|-|Some ideas
+9|+|✗
+9|+|✓
+10|-|Answers
+10|-|Possible answers
+10|-|Possible answer
+10|-|Example
+10|-|Other reasons
+10|-|Some ideas
+10|+|✗
+10|+|✓
+11|-|Answers
+11|-|Possible answers
+11|-|Possible answer
+11|-|Example
+11|-|Other reasons
+11|-|Some ideas
+11|+|✗
+11|+|✓
+12|-|Answers
+12|-|Possible answers
+12|-|Possible answer
+12|-|Example
+12|-|Other reasons
+12|-|Some ideas
+12|+|✗
+12|+|✓
+13|-|Answers
+13|-|Possible answers
+13|-|Possible answer
+13|-|Example
+13|-|Other reasons
+13|-|Some ideas
+13|+|✗
+13|+|✓
+9|-|Why it is overlooked
+9|-|**Why it is overlooked
+10|-|Steps
+10|-|**Steps
+3|H|Stage
+3|T|Learning from others
+8|T|A person who can speak
+8|T|A person who cannot speak
