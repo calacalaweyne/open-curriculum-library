@@ -7,7 +7,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Abstract Algebra | MAT301 Algebra and Number Theory | To be written |
 | Academic English | ENG103 Academic English | Outline ready |
 | Academic English I | ENG101 English Language I | Complete |
-| Academic English II | ENG102 English Language II | Outline ready |
+| Academic English II | ENG102 English Language II | Complete |
 | Academic Reading | ENG104 Reading and Vocabulary | Outline ready |
 | Academic Writing | ENG106 Academic Writing | Outline ready |
 | Accident and Emergency Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
@@ -277,7 +277,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Communication Skills in English II | ENG092 General English II | Outline ready |
 | Communication Systems | EEE307 Communication Systems | To be written |
 | Communicative English I | ENG101 English Language I | Complete |
-| Communicative English II | ENG102 English Language II | Outline ready |
+| Communicative English II | ENG102 English Language II | Complete |
 | Communicative English III | ENG201 English Language III | Outline ready |
 | Communicative English IV | ENG202 English Language IV | Outline ready |
 | Community Development | SWK301 Community Development | To be written |
@@ -572,12 +572,12 @@ Universities use different names for the same course. This list has 1767 titles 
 | English | ENG103 Academic English | Outline ready |
 | English Composition | ENG106 Academic Writing | Outline ready |
 | English Composition I | ENG101 English Language I | Complete |
-| English Composition II | ENG102 English Language II | Outline ready |
+| English Composition II | ENG102 English Language II | Complete |
 | English Conversation | ENG105 Listening and Speaking | Outline ready |
 | English Exam Preparation | ENG115 English Test Preparation | Outline ready |
 | English for Academic Purposes | ENG103 Academic English | Outline ready |
 | English for Academic Study I | ENG101 English Language I | Complete |
-| English for Academic Study II | ENG102 English Language II | Outline ready |
+| English for Academic Study II | ENG102 English Language II | Complete |
 | English for Beginners | ENG091 General English I | Outline ready |
 | English for Computing | ENG112 Technical English for Science and Engineering | Outline ready |
 | English for Engineers | ENG112 Technical English for Science and Engineering | Outline ready |
@@ -586,19 +586,19 @@ Universities use different names for the same course. This list has 1767 titles 
 | English for Medical Purposes | ENG110 English for Health Professions | Outline ready |
 | English for Nurses | ENG110 English for Health Professions | Outline ready |
 | English for Nurses I | ENG101 English Language I | Complete |
-| English for Nurses II | ENG102 English Language II | Outline ready |
+| English for Nurses II | ENG102 English Language II | Complete |
 | English for Nursing | ENG110 English for Health Professions | Outline ready |
 | English for Science and Technology | ENG112 Technical English for Science and Engineering | Outline ready |
 | English for Specific Purposes: Health | ENG110 English for Health Professions | Outline ready |
 | English Grammar | EGL101 English Grammar in Use | To be written |
 | English Grammar in Use | EGL101 English Grammar in Use | To be written |
 | English I | ENG101 English Language I | Complete |
-| English II | ENG102 English Language II | Outline ready |
+| English II | ENG102 English Language II | Complete |
 | English III | ENG201 English Language III | Outline ready |
 | English in One Semester | ENG103 Academic English | Outline ready |
 | English IV | ENG202 English Language IV | Outline ready |
 | English Language I | ENG101 English Language I | Complete |
-| English Language II | ENG102 English Language II | Outline ready |
+| English Language II | ENG102 English Language II | Complete |
 | English Language III | ENG201 English Language III | Outline ready |
 | English Language IV | ENG202 English Language IV | Outline ready |
 | English Phonetics and Phonology | EGL201 Phonetics and Pronunciation | To be written |
@@ -712,7 +712,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Freshman Composition | ENG106 Academic Writing | Outline ready |
 | Freshman English | ENG103 Academic English | Outline ready |
 | Freshman English I | ENG101 English Language I | Complete |
-| Freshman English II | ENG102 English Language II | Outline ready |
+| Freshman English II | ENG102 English Language II | Complete |
 | Freshman English III | ENG201 English Language III | Outline ready |
 | Freshman English IV | ENG202 English Language IV | Outline ready |
 | Fruit and Vegetable Production | AGR303 Horticulture | To be written |

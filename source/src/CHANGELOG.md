@@ -18,12 +18,12 @@ The first public release of the Open Curriculum Library.
 
 **Complete courses**
 
-- NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I, BIO101 General Biology for Health Sciences, CHM101 Chemistry for Health Sciences, NUR102 Fundamentals of Nursing II, ICT100 Computer Skills and ENG101 English Language I. Each has a course outline, lecture notes, slides, lesson plans and assignments. All except ENG101 also have a laboratory or skills manual. ENG101 has talk scripts, a sample entry test and sample quizzes.
-- The other 42 nursing courses have a course outline.
+- NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I, BIO101 General Biology for Health Sciences, CHM101 Chemistry for Health Sciences, NUR102 Fundamentals of Nursing II, ICT100 Computer Skills, ENG101 English Language I and ENG102 English Language II. Each has a course outline, lecture notes, slides, lesson plans and assignments. All except the two English courses also have a laboratory or skills manual. ENG101 has talk scripts, a sample entry test and sample quizzes. ENG102 has talk scripts, a sample listening test and sample quizzes.
+- The other 41 nursing courses have a course outline.
 
 **Course names and divisions**
 
-- English Language I, II, III and IV run through the first four semesters of all 19 programs. ENG101 is complete. The other three have an outline.
+- English Language I, II, III and IV run through the first four semesters of all 19 programs. ENG101 and ENG102 are complete. The other two have an outline.
 - Every student also takes Computer Skills, Arabic Language and a Graduation Project.
 - Medical Terminology is a course of its own. It is no longer a part of the English course.
 - Mathematics has four courses: Mathematics for Health Sciences, College Mathematics, Probability and Biostatistics, and Mathematics and Biostatistics for programs with room for one course.

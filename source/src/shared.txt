@@ -1,7 +1,7 @@
 # Chapters that two courses share. Write the chapter once, in the first course that needs it. The other course copies it and adds only what is different.
 # COURSE|its chapter|COURSE THAT HAS IT|chapter there|what to add or change. The build checks every code and every chapter title.
 ENG102|Listening to longer talks|ENG101|Listening and note taking|Talks of 15 minutes; two speakers; a summary from notes
-ENG102|Describing changes and percentages|ENG101|Reading charts and instructions|Verbs for rise and fall; writing two sentences about each chart
+ENG102|Describing changes and percentages|ENG101|Reading charts and instructions|Verbs for rise and fall; per cent and fractions; one chart in four sentences
 ENG102|Stronger paragraphs|ENG101|The paragraph|Two linked paragraphs; problem and solution
 ENG102|Opinion and discussion|ENG101|Asking questions|Giving an opinion with a reason; group discussion
 ENG201|From short essay to academic essay|ENG102|The short essay|Thesis statement; essays of 500 to 600 words

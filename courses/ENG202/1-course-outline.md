@@ -89,7 +89,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 6. Email, letters and meetings at work | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 9: Email and formal letters | Difficult requests; minutes of a meeting |
+| 6. Email, letters and meetings at work | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 9: Email and formal letters (ready) | Difficult requests; minutes of a meeting |
 | 10. Presenting to an audience | [ICT100 Computer Skills](../../courses/ICT100/1-course-outline.md), chapter 8: Presentations that help people listen (ready) | Language for opening, linking and answering |
 
 ## Assessment

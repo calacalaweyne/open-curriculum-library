@@ -6,7 +6,7 @@ December 2026. This is the plan in the online library.
 
 | Course | Code, credits | Who takes it | Status |
 |---|---|---|---|
-| English Language I, II, III, IV | ENG101 (3), ENG102 (3), ENG201 (2), ENG202 (2) | Every student, semesters 1 to 4 | I is complete. II, III and IV have an outline |
+| English Language I, II, III, IV | ENG101 (3), ENG102 (3), ENG201 (2), ENG202 (2) | Every student, semesters 1 to 4 | I and II are complete. III and IV have an outline |
 | Computer Skills | ICT100 (3) | Every student | Complete |
 | Arabic Language | ARB101 (2) | Every student | Outline |
 | Graduation Project | RES401 in nursing; other codes in other programs | Every student | Outline in nursing |

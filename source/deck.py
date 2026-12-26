@@ -245,7 +245,7 @@ def clock(d, classes, mins, text, demo=None):
     # 1. which section does each row of the lesson plan belong to?
     sec = [i for i, x in enumerate(S) if x['kind'] == 'section']; end = {a: b for a, b in zip(sec, sec[1:]+[next((i for i in range(sec[-1], len(S)) if S[i].get('part') == 'Practice' or S[i]['kind'] in ('errors', 'activity', 'terms')), len(S))])}
     bag = {i: (words(S[i]['title']), words([{k: v for k, v in x.items() if k != 'note'} for x in S[i:end[i]]])) for i in sec}
-    rows = [(q, r) for q, g in enumerate(classes) for r in g]; skip = lambda r: 'case' in r[1].lower() or r[1] == 'Break' or r[1].lower().startswith('check and')
+    rows = [(q, r) for q, g in enumerate(classes) for r in g]; skip = lambda r: 'case' in r[1].lower() or r[1] == 'Break' or r[1].lower().startswith('check and') or r[4:] == ['Class activity']
     todo = [(q, r) for q, r in rows if not skip(r) and r[1] != 'Check']
     df = lambda w: 1/sum(w in t or w in b for t, b in bag.values())            # a word found in every section says little
     def score(r, i): a = words(r[1]); b = words(' '.join(r[2:4])); return 100*(len(r) > 4 and r[4] == S[i]['title'])+6*sum(map(df, a & bag[i][0]))+4*sum(map(df, a & bag[i][1]))/(len(a) or 1)+3*sum(map(df, b & bag[i][1]))/(len(b) or 1)

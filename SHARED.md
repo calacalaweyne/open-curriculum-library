@@ -30,18 +30,18 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 3. Rules, advice and possibility | ENG102 English Language II, chapter 3: Advice, rules and possibility | Not yet | Everyday examples |
-| 5. If | ENG102 English Language II, chapter 4: Conditions and results | Not yet | Everyday examples |
-| 6. How things are done | ENG102 English Language II, chapter 5: How things are done | Not yet | Everyday examples |
-| 7. People and things in detail | ENG102 English Language II, chapter 6: Describing people and things exactly | Not yet | Everyday examples |
-| 9. Letters and email | ENG102 English Language II, chapter 9: Email and formal letters | Not yet | Personal letters |
+| 3. Rules, advice and possibility | ENG102 English Language II, chapter 3: Advice, rules and possibility | Yes | Everyday examples |
+| 5. If | ENG102 English Language II, chapter 4: Conditions and results | Yes | Everyday examples |
+| 6. How things are done | ENG102 English Language II, chapter 5: How things are done | Yes | Everyday examples |
+| 7. People and things in detail | ENG102 English Language II, chapter 6: Describing people and things exactly | Yes | Everyday examples |
+| 9. Letters and email | ENG102 English Language II, chapter 9: Email and formal letters | Yes | Personal letters |
 
 ## ENG102 English Language II
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
 | 7. Listening to longer talks | ENG101 English Language I, chapter 6: Listening and note taking | Yes | Talks of 15 minutes; two speakers; a summary from notes |
-| 8. Describing changes and percentages | ENG101 English Language I, chapter 8: Reading charts and instructions | Yes | Verbs for rise and fall; writing two sentences about each chart |
+| 8. Describing changes and percentages | ENG101 English Language I, chapter 8: Reading charts and instructions | Yes | Verbs for rise and fall; per cent and fractions; one chart in four sentences |
 | 10. Stronger paragraphs | ENG101 English Language I, chapter 7: The paragraph | Yes | Two linked paragraphs; problem and solution |
 | 12. Opinion and discussion | ENG101 English Language I, chapter 10: Asking questions | Yes | Giving an opinion with a reason; group discussion |
 
@@ -89,13 +89,13 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 |---|---|---|---|
 | 2. The body and its parts | ENG111 Medical Terminology, chapter 4: The body as a whole | Not yet | Everyday words; saying where it hurts |
 | 7. Medicines | ENG111 Medical Terminology, chapter 11: Medicines, tests and abbreviations | Not yet | Speaking about side effects |
-| 10. Letters and reports | ENG102 English Language II, chapter 9: Email and formal letters | Not yet | Referral and discharge letters |
+| 10. Letters and reports | ENG102 English Language II, chapter 9: Email and formal letters | Yes | Referral and discharge letters |
 
 ## ENG112 Technical English for Science and Engineering
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 8. Graphs and results | ENG102 English Language II, chapter 8: Describing changes and percentages | Not yet | Exact and approximate values; limits of data |
+| 8. Graphs and results | ENG102 English Language II, chapter 8: Describing changes and percentages | Yes | Exact and approximate values; limits of data |
 | 10. The technical report | ENG202 English Language IV, chapter 4: Writing a report | Not yet | Method and results of a technical test |
 | 11. Email, meetings and site talk | ENG202 English Language IV, chapter 6: Email, letters and meetings at work | Not yet | Progress and delays on a site |
 
@@ -109,16 +109,16 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 3. From short essay to academic essay | ENG102 English Language II, chapter 11: The short essay | Not yet | Thesis statement; essays of 500 to 600 words |
+| 3. From short essay to academic essay | ENG102 English Language II, chapter 11: The short essay | Yes | Thesis statement; essays of 500 to 600 words |
 | 4. Finding and judging sources | ICT100 Computer Skills, chapter 10: Searching, judging information and using AI tools | Yes | Reading the abstract; a record of each source |
-| 8. Describing data in academic texts | ENG102 English Language II, chapter 8: Describing changes and percentages | Not yet | Tables and graphs from research; careful claims |
+| 8. Describing data in academic texts | ENG102 English Language II, chapter 8: Describing changes and percentages | Yes | Tables and graphs from research; careful claims |
 | 11. Revising an essay | ENG101 English Language I, chapter 12: Editing your own work | Yes | Order of ideas; peer review with a checklist |
 
 ## ENG202 English Language IV
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 6. Email, letters and meetings at work | ENG102 English Language II, chapter 9: Email and formal letters | Not yet | Difficult requests; minutes of a meeting |
+| 6. Email, letters and meetings at work | ENG102 English Language II, chapter 9: Email and formal letters | Yes | Difficult requests; minutes of a meeting |
 | 10. Presenting to an audience | ICT100 Computer Skills, chapter 8: Presentations that help people listen | Yes | Language for opening, linking and answering |
 
 ## EPI201 Epidemiology

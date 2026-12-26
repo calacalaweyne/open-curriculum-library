@@ -1,6 +1,6 @@
 # Glossary
 
-788 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+889 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## A
 
@@ -11,12 +11,14 @@
 | Abscess | A collection of pus in a tissue | |
 | Absolute address | Stays the same, with $ signs | |
 | Absorption | Movement of a medicine or nutrient into the blood | |
+| According to | As somebody says or writes | |
 | Accountability | Duty to explain and answer for your actions | |
 | Accurate | Close to the true value | |
 | Acetylcholine | Chemical that carries the signal from nerve to muscle | |
 | Acid | Substance that gives H⁺ | |
 | Acidosis | Blood pH below 7.35 | |
 | Action potential | One electrical nerve signal | |
+| Active | (grammar) A form in which the subject does the action | |
 | Active site | Pocket where the substrate fits | |
 | Active transport | Movement against the gradient, using ATP | |
 | Acute | Beginning quickly and usually lasting a short time | |
@@ -30,9 +32,12 @@
 | Adrenaline | Hormone for sudden action | |
 | Adverb | (grammar) A word that says how, when, where, how often or how much | |
 | Adverse event | Harm that happens during health care | |
+| Advice | Words that say what is a good idea; there is no plural | |
 | Advocate | Person who speaks up for another | |
 | Aerobic | With oxygen | |
+| Against | Not supporting an idea | |
 | Agonal breathing | Gasping in the first minutes of cardiac arrest; not real breathing | |
+| Agree | To have the same opinion | |
 | Agreement | (grammar) The verb has the form that fits the subject | |
 | Airborne precautions | Extra steps against organisms that stay in the air | |
 | Airway | The path that air takes to the lungs | |
@@ -43,6 +48,7 @@
 | Alkalosis | Blood pH above 7.45 | |
 | Allele | Version of a gene | |
 | Allergy | A harmful immune response to a substance that most people tolerate | |
+| Allowed | That you may do | |
 | Alternative text | Words that describe a picture for a person who cannot see it | |
 | Although | (language) A word that joins a surprise to the main part | |
 | Amino acid | Building block of protein | |
@@ -59,13 +65,17 @@
 | Antimicrobial resistance | Ability of organisms to survive a medicine that once worked | |
 | Aphasia | Loss of ability to speak or understand words | |
 | Apnoea | A pause or stop in breathing | |
+| Apologise | To say that you are sorry | |
 | Apoptosis | Orderly death of a cell | |
 | Apostrophe | (language) The mark ' for owning and for short forms | |
 | Application | Software for one kind of work | |
+| Appointment | A fixed time to meet somebody, such as a doctor | |
 | Approximately | About, not exactly | |
+| Arrangement | A plan that is fixed with another person | |
 | Artery | A vessel that carries blood away from the heart | |
 | Article | (grammar) *A, an* or *the* | |
 | Artificial intelligence (AI) | Computer systems that do tasks which seem to need human thinking | |
+| As soon as | At once after something happens | |
 | Asepsis | Keeping harmful organisms away from a person or place | |
 | Aspirate | Fluid drawn back from the tube | |
 | Aspiration | Entry of food, fluid or vomit into the airway | |
@@ -75,6 +85,7 @@
 | Atomic number | Number of protons | |
 | ATP | Energy carrier of the cell | |
 | Atrophy | Loss of size from lack of use or illness | |
+| Attach | To send a file together with an email | |
 | Attachment | File that travels with an email | |
 | Audience | The people who listen | |
 | Audit | Comparing real practice with an agreed standard | |
@@ -103,6 +114,7 @@
 | Biomagnification | Poison that becomes stronger along a food chain | |
 | Blood glucose | Amount of sugar in the blood | |
 | Blood pressure | Force of blood on artery walls | |
+| Body | The middle part, with the reasons and examples | |
 | Body mass index | Weight in kilograms divided by height in metres squared | |
 | Bond | Force that holds atoms together | |
 | Bone marrow | Soft tissue inside bone that makes blood cells or stores fat | |
@@ -110,6 +122,7 @@
 | Bradycardia | A slower heartbeat than expected, below 60 a minute in most adults | |
 | Brainstem | Part that controls breathing and heart beat | |
 | Breathing | Movement of air in and out | |
+| Bridge sentence | A sentence that looks back and goes on to the next part | |
 | Browser | Program that shows web pages | |
 | Buffer | Substance that limits a change in pH | |
 | Burn | Injury from heat, chemicals, electricity or radiation | |
@@ -140,10 +153,12 @@
 | Cerebellum | Part for balance and smooth movement | |
 | Cerebrospinal fluid | Clear fluid around brain and cord | |
 | Cerebrum | Largest part of the brain | |
+| Certain | Completely sure | |
 | Chart | Picture of numbers | |
 | Chromosome | Packed thread of DNA | |
 | Chronic | Lasting for a long time | |
 | Chronic pain | Pain longer than three months | |
+| Class | Here: the group that a thing belongs to, such as *tool* or *place* | |
 | Clean data | Find and repair errors before calculating | |
 | Cleaning | Removing dirt and organisms | |
 | Clinical reasoning | Thinking process used to understand a patient and choose care | |
@@ -156,6 +171,7 @@
 | Coincidence | Two things happen at the same time without a link | |
 | Cold chain | System that keeps vaccines at the correct temperature | |
 | Collagen | Strong protein fibre | |
+| Collect | To bring things together | |
 | Collocation | (language) Words that often stand together | |
 | Colonisation | Presence of organisms without illness | |
 | Coma | Deep unconsciousness | |
@@ -176,6 +192,7 @@
 | Concentrator | Machine that makes oxygen from room air | |
 | Conclusion | The sentence that closes a paragraph | |
 | Condition | A question with the answer yes or no | |
+| Conditional | (grammar) A sentence with *if* and a result | |
 | Conditional formatting | Format that follows a rule | |
 | Confidentiality | Protecting a patient's information | |
 | Conjunction | (grammar) A word that joins words or parts of a sentence | |
@@ -195,6 +212,7 @@
 | Cookie | Small note that a site leaves in the browser | |
 | Copyright | Right of the maker to decide about a work | |
 | Cornea | Clear front window of the eye | |
+| Correct | To make right; right | |
 | Correlation | Two things that change together | |
 | Cortisol | Hormone that helps the body in stress | |
 | Covalent bond | Shared pair of electrons | |
@@ -216,8 +234,12 @@
 | Data validity | Rule for what may be typed | |
 | Deadline | The last day or time to finish something | |
 | Debridement | Removing dead tissue | |
+| Debt | Money that you must pay back | |
+| Decision | What you choose after thinking | |
 | Decomposer | Living thing that breaks down dead material | |
+| Decrease | To become or make smaller; a smaller amount | |
 | Defibrillator | A machine that can give a shock to the heart | |
+| Definition | A sentence that says exactly what a word means | |
 | Dehydration | Lack of body water | |
 | Deltoid | Shoulder muscle | |
 | Denaturation | Loss of protein shape | |
@@ -225,6 +247,7 @@
 | Dependent part | (grammar) A part of a sentence that cannot stand alone | |
 | Dermatome | Skin area served by one spinal nerve | |
 | Dermis | Strong inner layer with vessels, nerves and glands | |
+| Describe | To say what somebody or something is like | |
 | Deterioration | Change to a worse condition | |
 | Determiner | (grammar) A word before a noun that says which one, whose or how many | |
 | Diabetes mellitus | Disease with high blood glucose | |
@@ -233,12 +256,15 @@
 | Diaphragm | Main muscle for breathing in | |
 | Diarrhoea | Frequent loose stool | |
 | Diastolic pressure | Pressure in arteries when the heart relaxes | |
+| Difference | What makes one thing not the same as others | |
 | Differentiation | How a cell becomes specialised | |
 | Diffusion | Spreading from high to low concentration | |
 | Dignity | Worth of every person | |
 | Dilute | To make weaker with solvent | |
 | Diploid | With pairs of chromosomes | |
+| Disagree | To have a different opinion | |
 | Discharge | Leaving a facility; also fluid coming from a wound or body opening | |
+| Discussion | A talk in which people share ideas | |
 | Disease | Disorder of structure or function | |
 | Disinfection | Killing most organisms on an object, though not always spores | |
 | Disinformation | Wrong information, spread on purpose | |
@@ -249,6 +275,7 @@
 | Domain | Name that shows the owner of a site | |
 | Dominant | Shows with one copy | |
 | Dose | Amount of a medicine taken at one time | |
+| Double | To become or make twice as large | |
 | Download, upload | From the network to you; from you to the network | |
 | Draft | Text that is not sent yet | |
 | Drain | Tube that lets fluid out of a wound | |
@@ -285,6 +312,7 @@
 | Epithelium | Tissue that covers and lines | |
 | Equity | Fair opportunity for health according to need | |
 | Error log | A list of your own errors and repairs | |
+| Essay | A short text that answers a question with a point and support | |
 | Essential amino acid | Must come from food | |
 | Ester | Bond formed from an acid and an alcohol | |
 | Estimate | A sensible guess before you calculate | |
@@ -292,8 +320,13 @@
 | Event | Something that happens | |
 | Evidence | Facts that show that something is true | |
 | Evidence-based practice | Using best research, clinical skill and patient preference together | |
+| Exact | Completely correct, with nothing missing | |
+| Example | One case that shows what you mean | |
+| Exception | A person or thing that does not follow the rule | |
 | Exclusive breastfeeding | Giving only breast milk, with no water or other food, except needed medicines | |
+| Explain | To make something clear to another person | |
 | Extension | Straightening | |
+| Extra | More than you need | |
 | Extract | Take files out of a .zip | |
 | Extravasation | A burning medicine runs into the tissue | |
 | Exudate | Fluid that comes from a wound | |
@@ -302,7 +335,9 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| Fact | Something that can be checked and is true | |
 | Faint | Short loss of consciousness from low blood flow to the brain | |
+| Fair | The same and right for everybody | |
 | Fall | Coming down to the floor without intending to | |
 | Fasting | Time without food or drink | |
 | Feedback | What you tell a person about his or her work, to help | |
@@ -315,6 +350,7 @@
 | Filter | Show only some records | |
 | Fire | Emergency that needs RACE | |
 | Fistula | An abnormal passage between two body parts | |
+| Fit | To be right for something | |
 | Flexion | Bending | |
 | Folder | A place that holds files | |
 | Follow-up question | A question about the last answer | |
@@ -322,8 +358,11 @@
 | Fontanelle | Soft place between the skull bones of a baby | |
 | Food | Source of energy and nutrients | |
 | Foot drop | Foot that stays pointed down | |
+| Forbidden | Not allowed | |
+| Formal | For official situations; polite and correct | |
 | Formula | Calculation that begins with = | |
 | Formulary | Official list of medicines and doses | |
+| Fraction | A part of a whole number, such as a half or a third | |
 | Fracture | A break in a bone | |
 | Fragment | (grammar) A part of a sentence that stands alone by mistake | |
 | Free water | Water without particles that stay outside the cells | |
@@ -345,6 +384,7 @@
 | Generative AI | AI that makes new text, pictures or sound | |
 | Generic name | Name of the substance, not of the brand | |
 | Genotype | The alleles a person has | |
+| Give up | To stop trying to do something | |
 | Gland | Organ that makes and releases a substance | |
 | Glucagon | Hormone that raises blood glucose | |
 | Glucose | Main sugar in the blood | |
@@ -353,7 +393,9 @@
 | Goitre | Enlarged thyroid | |
 | Gradient | Difference between two places | |
 | Granulation | New red tissue that fills a wound | |
+| Grateful | Thankful | |
 | Gravity feed | Feed that runs by its own weight | |
+| Greeting | Words at the start, such as *Dear* or *Hello* | |
 | Grief | Feelings after a loss | |
 | Growth plate | Cartilage where a child's bone grows | |
 | Guess | To choose a probable meaning from clues | |
@@ -366,6 +408,7 @@
 | Haemolysis | Bursting of red blood cells | |
 | Haemorrhage | Heavy bleeding | |
 | Half-life | Time in which half of the atoms change | |
+| Hand over | Here: to give the next part of a talk to another speaker | |
 | Handout | Paper or file with the details | |
 | Handover | Passing responsibility and information | |
 | Hands | Main route by which organisms travel between patients | |
@@ -410,13 +453,17 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Identifier | Information that proves who the patient is | |
+| Imagine | To make a picture in your head of something that is not real | |
 | Immunisation | Making a person immune, usually with a vaccine | |
 | Impaction | Hard mass of stool that stays in the rectum | |
 | Imperative | (grammar) The base verb in an instruction: *Wash your hands* | |
 | Implantation | Settling of the blastocyst in the uterus | |
+| In favour | Supporting an idea | |
 | Inbox | Place where new email arrives | |
 | Incidence | Number of new cases in a population during a period | |
+| Include | To make somebody part of the group | |
 | Incontinence | Loss of control of urine or stool | |
+| Increase | To become or make larger; a larger amount | |
 | Incubation period | Time between infection and first symptoms | |
 | Independent check | Second person calculates without seeing the first answer | |
 | Infection | Harm caused by organisms growing in the body | |
@@ -428,13 +475,16 @@
 | Inhibitor | Substance that slows or stops an enzyme | |
 | Input | Information that goes in | |
 | Instruction | Words that tell you what to do | |
+| Instrument | A tool that measures or shows something, or makes music | |
 | Insulin | Hormone that lowers blood glucose | |
 | Integration | Working together as one | |
 | Internet | Network that connects the networks of the world | |
+| Interrupt | To speak while another person is speaking | |
 | Interview | A talk in which one person asks and the other answers | |
 | Intradermal | Into the skin | |
 | Intramuscular | Into a muscle | |
 | Intravenous | Into a vein | |
+| Introduction | The first part, which leads to the main point | |
 | Iodine | Mineral needed for thyroid hormones | |
 | Ion | Atom or molecule with a charge | |
 | Ionic bond | Attraction between opposite charges | |
@@ -469,9 +519,13 @@
 | Lateral reading | Leave the page and see what others say about it | |
 | Laxative | Medicine that helps to pass stool | |
 | Layout | Ready places for title, text and picture | |
+| Leader | The person who guides a group | |
 | Legend | Explains colours or lines | |
 | Lens | Part that focuses light | |
 | Ligament | Joins bone to bone | |
+| Limit | Here: a border that makes a topic smaller | |
+| Line chart | A chart with a line that shows change over time | |
+| Linked | Joined together | |
 | Linking word | (language) A word that joins ideas, such as *however* | |
 | Lipid | Fat, oil or related substance | |
 | Listening | Giving attention to words and feelings | |
@@ -485,6 +539,7 @@
 | Magnification | How many times larger something looks | |
 | Mail merge | One letter for many people from a list | |
 | Main idea | What the writer says about the topic, in one sentence | |
+| Main point | Your answer to the question in one sentence | |
 | Malnutrition | Too little, too much or unbalanced nutrition | |
 | Malware | Harmful software | |
 | Margin | Empty space at the side of the page | |
@@ -500,6 +555,7 @@
 | Megabyte, gigabyte | About a million bytes; about a thousand million bytes | |
 | Meiosis | Division that makes eggs or sperm | |
 | Melanin | Pigment that gives colour and protects from sun | |
+| Melt | To change from solid to liquid because of heat | |
 | Membrane | Thin outer layer of a cell | |
 | Memory (RAM) | Short-term work space, empty without power | |
 | Meninges | Three membranes around brain and cord | |
@@ -519,6 +575,7 @@
 | Mitosis | Division that makes two equal nuclei | |
 | Mixture | Substances together but not joined | |
 | Mobility | Ability to move | |
+| Modal verb | (grammar) A verb such as *must, can* or *should* that changes the meaning of the main verb | |
 | Molar mass | Mass of one mole, in grams | |
 | Mole | Fixed very large number of particles | |
 | Molecule | Two or more atoms joined together | |
@@ -537,6 +594,7 @@
 | Nasogastric tube | Tube through the nose into the stomach | |
 | Near miss | Event that could have caused harm but did not | |
 | Nebuliser | Machine that turns liquid into mist | |
+| Necessary | That must be done or must be there | |
 | Necrosis | Death of tissue | |
 | Negative feedback | A response that reverses a change | |
 | Neonatal | During the first 28 days of life | |
@@ -558,11 +616,13 @@
 |---|---|---|
 | Observation | Something that you see, hear, touch or measure | |
 | Oedema | Swelling caused by fluid in the tissues | |
+| Offer | To say that you are ready to help or give | |
 | One Health | Joint care for people, animals and environment | |
 | Online form | Page that collects answers | |
 | Open question | A question that lets a person tell a story | |
 | Open source | Software that everyone may use, study and change | |
 | Operating system | Software that controls the computer and runs the programs | |
+| Opinion | What a person thinks or feels about something | |
 | Opioid | Strong medicine for pain, such as morphine | |
 | Opposite | A word with a completely different meaning, such as *hot* and *cold* | |
 | Oral rehydration solution | Exact mixture of glucose, salts and water to drink | |
@@ -598,6 +658,7 @@
 | Parasympathetic | Rests, digests and saves | |
 | Parathyroid | Small glands that control calcium | |
 | Partial pressure | Part of the pressure that one gas gives | |
+| Passive | (grammar) A form in which the subject receives the action | |
 | Passkey | A sign-in with your device and not with a password | |
 | Password manager | Program that makes and keeps passwords | |
 | Past participle | (grammar) The third form of the verb, as in *gone* and *seen* | |
@@ -609,6 +670,7 @@
 | PDF | File that looks the same on every computer | |
 | Pelvis | Ring of bones between trunk and legs | |
 | Peptide bond | Bond between two amino acids | |
+| Per cent | In every hundred | |
 | Peritoneum | Membrane that lines the abdomen | |
 | Permission | What a person may do with a file | |
 | Personal data | Information about a person who can be recognised | |
@@ -624,6 +686,7 @@
 | Plagiarism | Using the work of others as your own | |
 | Plain English | Easy words that most people understand | |
 | Plan | Organised set of actions | |
+| Plan of a text | The order of the parts in a text | |
 | Pleura | Membrane around the lungs | |
 | Plunger | The part of the syringe that you push | |
 | Plural | (grammar) More than one | |
@@ -633,16 +696,21 @@
 | Polar | With a slightly positive and a slightly negative side | |
 | Polite | Showing respect | |
 | Position | Placement of the body | |
+| Possible | That can happen or can be true | |
 | Postpartum | After birth | |
 | Postural hypotension | Fall of blood pressure on standing | |
 | Potassium | Main salt inside the cells | |
 | Preceptor | A qualified worker who guides students in practice | |
 | Precipitate | Solid that appears in a solution | |
 | Precise | Repeated results close to each other | |
+| Predict | To say what you think will come | |
+| Prediction | What you think will happen | |
 | Prefix | Letters before a unit that change its size | |
+| Prepare | To make ready | |
 | Preposition | (grammar) A word before a noun or pronoun that shows place, time or another link | |
 | Prescription | Written order for a medicine | |
 | Present perfect | (grammar) *Have* or *has* with a past participle; it links the past with now | |
+| Press | To push hard on something | |
 | Pressure | Force of particles on a surface | |
 | Pressure injury | Skin and tissue damage from pressure | |
 | Prevalence | Number or share of people with a condition at a given time | |
@@ -654,12 +722,15 @@
 | Privacy | Your right to decide who knows what about you | |
 | Privacy, covering | Protecting the body from view | |
 | Probable | Likely, but not certain | |
+| Probably | Almost certainly, but not completely | |
+| Process | Steps that lead to a result | |
 | Processor | The part that follows the instructions | |
 | Producer | Living thing that makes its own food | |
 | Product | Substance at the end of a reaction | |
 | Prognosis | Expected course and result of a disease | |
 | Prokaryotic | Without a nucleus | |
 | Prolactin | Hormone that makes milk | |
+| Promise | Words that say that you will certainly do something | |
 | Prone | Lying on the front | |
 | Pronoun | (grammar) A word that takes the place of a noun | |
 | Prostate | Gland around the male urethra | |
@@ -697,6 +768,7 @@
 | Recoil | The chest rising fully after a compression | |
 | Record | Written account of care | |
 | Recycle bin, trash | Place where deleted files wait | |
+| Reduce | To make something smaller or less | |
 | Reduction | Gain of electrons | |
 | Refeeding | Starting food again after starvation | |
 | Referral | Sending a patient to another service | |
@@ -706,10 +778,14 @@
 | Rehabilitation | Helping a person to regain function and take part in life | |
 | Rehearsal | Practice of a talk before the real one | |
 | Relative address | Moves when the formula is copied | |
+| Relative clause | (grammar) A part of a sentence that tells us more about a noun | |
 | Relaxation | Muscle returns to rest | |
+| Remove | To take away | |
 | Repair | To correct or complete something | |
+| Reply | To answer; an answer | |
 | Report | A clear account of what happened | |
 | Request | Words that ask somebody to do something | |
+| Required | Necessary because of a rule | |
 | Respect | Treating a person as valuable | |
 | Respiration | Breathing; also the release of energy inside cells | |
 | Result | Another word for effect | |
@@ -718,9 +794,12 @@
 | Retina | Layer that senses light | |
 | Ribosome | Builds proteins | |
 | Rickets | Soft bones in a growing child | |
+| Rise | To go up; an upward change | |
+| Role | The work that one person has in a group | |
 | Route | The way a medicine enters the body | |
 | Router | Device that sends data the right way | |
 | Routine | Things that you do again and again in the same order | |
+| Rule | Words that say what you must or must not do | |
 | Run-on | (grammar) Two sentences with nothing between them | |
 
 ## S
@@ -740,6 +819,8 @@
 | Serial dilution | Repeated dilution by the same factor | |
 | Server | Computer that answers requests | |
 | Sex-linked | Carried on the X chromosome, in most cases | |
+| Share | To use or have something together with others | |
+| Sharp | Here: sudden and large | |
 | Sharps | Items that can cut or pierce | |
 | Shielding | Material that stops radiation | |
 | Shock | Failure of blood flow to supply the tissues | |
@@ -747,10 +828,12 @@
 | Side effect | An unwanted effect of a medicine | |
 | Sign | A finding that others can see or measure | |
 | Signal word | (language) A word that shows the next step in a talk or text | |
+| Signature | Your name, written by hand | |
 | Silent | Here: written but not spoken, as the *e* in *use* | |
 | Simple sentence | (grammar) A sentence with one main part | |
 | Since | From a point in the past until now | |
 | Singular | (grammar) One person or thing | |
+| Situation | How things are at a certain time | |
 | Skeleton | All the bones of the body | |
 | Skim | To read fast for the main idea | |
 | Skin | Outer covering that protects the body | |
@@ -758,6 +841,7 @@
 | Slide | One page of a presentation | |
 | Slough | Soft yellow dead tissue | |
 | Slow-release | Gives the medicine off slowly | |
+| So that | With the purpose that | |
 | Social engineering | Cheating a person to get in | |
 | Sodium | Main salt outside the cells | |
 | Software | The instructions that the hardware follows | |
@@ -768,6 +852,7 @@
 | Source | Place from which information comes | |
 | Spacer | Chamber between inhaler and mouth | |
 | Spam | Unwanted mail to many people | |
+| Speaker | The person who is talking | |
 | Speaker notes | Text that only the speaker sees | |
 | Species | Group of living things that can have young together | |
 | Specimen | Material from the body for a test | |
@@ -776,7 +861,9 @@
 | Spreadsheet | Program for tables that can calculate | |
 | Sputum | Thick fluid from the lungs | |
 | Starvation | Long time without enough food | |
+| Steady | Slow and regular, without jumps | |
 | Stem cell | Cell that can make other kinds of cell | |
+| Step | One part of a process | |
 | Sterilisation | Destroying all organisms, including spores | |
 | Sternum | Breastbone | |
 | Stigma | Shame or rejection attached to a person because of a condition | |
@@ -784,6 +871,7 @@
 | Stock solution | Strong solution from which others are made | |
 | Stool | Solid waste from the bowel | |
 | Storage | Long-term place for files and programs | |
+| Storm | Very bad weather with strong wind and rain | |
 | Strength | Amount of medicine in one tablet or in a volume | |
 | Stress | (language) The strong part of a word when you say it | |
 | Stroke | Sudden loss of brain function from a blocked or burst vessel | |
@@ -791,9 +879,12 @@
 | Style | A set of formats with a name | |
 | Subcutaneous | Into the fatty tissue under the skin | |
 | Subject | Short title of an email | |
+| Subject line | The line that says what an email is about | |
 | Substrate | Substance changed by an enzyme | |
 | Suction | Taking fluid away with a pump | |
 | Suffix | (language) A word part at the end of a word | |
+| Suggest | To give an idea for somebody to think about | |
+| Sum up | To say the main points again in a few words | |
 | Summary | The main points in a few sentences | |
 | Superlative | (grammar) The form for three or more: *the longest* | |
 | Supervisor | Qualified person who stands beside the student | |
@@ -827,6 +918,7 @@
 | Tachypnoea | Fast breathing | |
 | Target | The number that we want to reach | |
 | Target cell | Cell that has the receptor for a hormone | |
+| Task word | The word that says what to do, such as *explain* | |
 | Teach-back | Asking a person to explain in their own words | |
 | Temperature | Degree of heat of the body | |
 | Tendon | Joins muscle to bone | |
@@ -837,13 +929,16 @@
 | Therefore | (language) For this reason; it begins a new sentence | |
 | Thrombosis | Formation of a clot inside a vessel | |
 | Thyroid | Gland at the front of the neck | |
+| Timetable | A list of times for buses, classes or work | |
 | Tissue | Similar cells that work together | |
+| Tone | The feeling that your words give to the reader | |
 | Tonicity | What a fluid does to the volume of a cell | |
 | Topic sentence | The sentence that says the idea of a paragraph | |
 | Topical | Put on the skin or a surface | |
 | Tourniquet | A tight band used to stop severe bleeding from a limb | |
 | Trace element | Element needed in a very small amount | |
 | Tracked changes | Changes that stay visible until they are accepted | |
+| Trader | A person who buys and sells things | |
 | Transcription | Making RNA from DNA | |
 | Transfer | Moving to another ward or hospital | |
 | Translation | Making protein from RNA | |
@@ -863,9 +958,12 @@
 | Ulcer | An open sore on skin or inside the body | |
 | Unit | What is counted or measured, such as litres or people | |
 | Unity | All sentences are about the same point | |
+| Unless | If not; except if | |
 | Unsaturated | With at least one double bond between carbon atoms | |
+| Until | Up to that moment | |
 | Update | A repair or improvement of software | |
 | Urethra | Tube from the bladder to the outside | |
+| Urgent | That cannot wait | |
 | Urine | Fluid waste made by the kidneys | |
 
 ## V
@@ -896,8 +994,11 @@
 | Waste | Material to be discarded | |
 | Wasting | Low weight for height, usually caused by recent severe weight loss or illness | |
 | Water | Essential fluid for all body functions | |
+| Weak | Not strong | |
 | Weakness | Loss of strength | |
 | Wheal | Small pale bubble in the skin | |
+| Whether | If; used when there are two possibilities | |
+| Whose | Of which person | |
 | Word class | (language) The kind of word: noun, verb, adjective, adverb and others | |
 | Word family | (language) Words that grow from one base | |
 | Word processor | Program for writing and formatting text | |

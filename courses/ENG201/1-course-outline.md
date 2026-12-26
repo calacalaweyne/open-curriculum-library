@@ -89,9 +89,9 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 3. From short essay to academic essay | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 11: The short essay | Thesis statement; essays of 500 to 600 words |
+| 3. From short essay to academic essay | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 11: The short essay (ready) | Thesis statement; essays of 500 to 600 words |
 | 4. Finding and judging sources | [ICT100 Computer Skills](../../courses/ICT100/1-course-outline.md), chapter 10: Searching, judging information and using AI tools (ready) | Reading the abstract; a record of each source |
-| 8. Describing data in academic texts | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 8: Describing changes and percentages | Tables and graphs from research; careful claims |
+| 8. Describing data in academic texts | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 8: Describing changes and percentages (ready) | Tables and graphs from research; careful claims |
 | 11. Revising an essay | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 12: Editing your own work (ready) | Order of ideas; peer review with a checklist |
 
 ## Assessment

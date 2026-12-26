@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-7 courses are complete, 59 have an outline, and 338 are still to be written.
+8 courses are complete, 58 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -19,7 +19,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 1 | CHM101 | Chemistry for Health Sciences | 3 (2-1-0) | Complete |
 | 1 | ANA101 | Anatomy and Physiology I | 4 (3-1-0) | Complete |
 | 1 | NUR101 | Fundamentals of Nursing I | 4 (2-2-0) | Complete |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete |
 | 2 | MAT103 | Mathematics for Health Sciences | 2 (2-0-0) | Outline ready |
 | 2 | ANA102 | Anatomy and Physiology II | 4 (3-1-0) | Outline ready |
@@ -76,7 +76,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | CSC101 | Programming I | 4 (3-1-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written |
 | 2 | CSC102 | Programming II | 4 (3-1-0) | To be written |
 | 2 | CSC110 | Discrete Mathematics | 3 (3-0-0) | To be written |
@@ -123,7 +123,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | CSC101 | Programming I | 4 (3-1-0) | To be written, shared with Computer Science |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | CSC102 | Programming II | 4 (3-1-0) | To be written, shared with Computer Science |
 | 2 | INT201 | Computer Hardware and Support | 3 (2-1-0) | To be written |
@@ -170,7 +170,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | CSC101 | Programming I | 4 (3-1-0) | To be written, shared with Computer Science |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | CSC102 | Programming II | 4 (3-1-0) | To be written, shared with Computer Science |
 | 2 | CSC110 | Discrete Mathematics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
@@ -219,7 +219,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | BUS101 | Introduction to Business | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | ACC101 | Principles of Accounting I | 3 (3-0-0) | To be written |
 | 2 | ECO101 | Microeconomics | 3 (3-0-0) | To be written |
 | 2 | MGT101 | Principles of Management | 3 (3-0-0) | To be written |
@@ -264,7 +264,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | BUS101 | Introduction to Business | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | ACC101 | Principles of Accounting I | 3 (3-0-0) | To be written, shared with Business Administration |
 | 2 | ECO101 | Microeconomics | 3 (3-0-0) | To be written, shared with Business Administration |
 | 2 | MGT101 | Principles of Management | 3 (3-0-0) | To be written, shared with Business Administration |
@@ -311,7 +311,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready, shared with Nursing |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | ECO102 | Macroeconomics | 3 (3-0-0) | To be written, shared with Business Administration |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
@@ -358,7 +358,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | ENR101 | Introduction to Engineering | 2 (2-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | PHY102 | Physics II | 4 (3-1-0) | To be written |
 | 2 | ENR102 | Engineering Drawing and Computer-Aided Design | 3 (1-2-0) | To be written |
@@ -409,7 +409,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | ENR101 | Introduction to Engineering | 2 (2-0-0) | To be written, shared with Civil Engineering |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | PHY102 | Physics II | 4 (3-1-0) | To be written, shared with Civil Engineering |
 | 2 | ENR102 | Engineering Drawing and Computer-Aided Design | 3 (1-2-0) | To be written, shared with Civil Engineering |
@@ -461,7 +461,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | ENR101 | Introduction to Engineering | 2 (2-0-0) | To be written, shared with Civil Engineering |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | PHY102 | Physics II | 4 (3-1-0) | To be written, shared with Civil Engineering |
 | 2 | ENR102 | Engineering Drawing and Computer-Aided Design | 3 (1-2-0) | To be written, shared with Civil Engineering |
@@ -515,7 +515,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | PRI101 | Science for Primary Teachers | 3 (2-1-0) | To be written |
 | 2 | PRI102 | Mathematics for Primary Teachers | 3 (3-0-0) | To be written |
 | 2 | EDU201 | Educational Psychology | 3 (3-0-0) | To be written |
@@ -561,7 +561,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written, shared with Primary Education |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | EGL101 | English Grammar in Use | 3 (3-0-0) | To be written |
 | 2 | EGL203 | Introduction to Literature | 3 (3-0-0) | To be written |
 | 2 | EDU201 | Educational Psychology | 3 (3-0-0) | To be written, shared with Primary Education |
@@ -608,7 +608,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | EDU101 | Foundations of Education | 3 (3-0-0) | To be written, shared with Primary Education |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | MAT102 | Calculus II | 3 (3-0-0) | To be written, shared with Computer Science |
 | 2 | PHY102 | Physics II | 4 (3-1-0) | To be written, shared with Civil Engineering |
 | 2 | EDU102 | Child and Adolescent Development | 3 (3-0-0) | To be written, shared with Primary Education |
@@ -657,7 +657,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | MAT100 | Algebra and Trigonometry | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | CHM110 | General Chemistry | 4 (3-1-0) | To be written, shared with Mathematics and Science Education |
 | 2 | AGR102 | Crop Botany | 3 (2-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
@@ -701,7 +701,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | MAT100 | Algebra and Trigonometry | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | CHM110 | General Chemistry | 4 (3-1-0) | To be written, shared with Mathematics and Science Education |
 | 2 | ANS201 | Anatomy and Physiology of Farm Animals | 4 (3-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
@@ -746,7 +746,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | MAT100 | Algebra and Trigonometry | 3 (3-0-0) | To be written, shared with Information Technology |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | CHM110 | General Chemistry | 4 (3-1-0) | To be written, shared with Mathematics and Science Education |
 | 2 | ENV102 | Earth Science | 3 (2-1-0) | To be written |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete, shared with Nursing |
@@ -792,7 +792,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | POL101 | Introduction to Political Science | 3 (3-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | LAW102 | Legal Research and Writing | 3 (3-0-0) | To be written |
 | 2 | LAW103 | Constitutional Law | 3 (3-0-0) | To be written |
 | 2 | LAW206 | Introduction to Islamic Law | 3 (3-0-0) | To be written |
@@ -836,7 +836,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | POL101 | Introduction to Political Science | 3 (3-0-0) | To be written, shared with Law |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | ECO101 | Microeconomics | 3 (3-0-0) | To be written, shared with Business Administration |
 | 2 | SOC110 | Introduction to Sociology | 3 (3-0-0) | To be written, shared with Law |
 | 2 | PAD201 | Public Sector Management | 3 (3-0-0) | To be written |
@@ -881,7 +881,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 1 | PSY110 | Introduction to Psychology | 3 (3-0-0) | To be written |
 | 1 | LAN100 | Communication in the Local Language | 2 (2-0-0) | To be written, shared with Computer Science |
 | 1 | ETH100 | Faith, Ethics and Society | 2 (2-0-0) | To be written, shared with Computer Science |
-| 2 | ENG102 | English Language II | 3 (3-0-0) | Outline ready, shared with Nursing |
+| 2 | ENG102 | English Language II | 3 (3-0-0) | Complete, shared with Nursing |
 | 2 | SOC110 | Introduction to Sociology | 3 (3-0-0) | To be written, shared with Law |
 | 2 | SWK201 | Human Behaviour and Society | 3 (3-0-0) | To be written |
 | 2 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |

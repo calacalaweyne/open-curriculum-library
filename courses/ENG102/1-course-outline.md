@@ -92,7 +92,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
 | 7. Listening to longer talks | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 6: Listening and note taking (ready) | Talks of 15 minutes; two speakers; a summary from notes |
-| 8. Describing changes and percentages | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 8: Reading charts and instructions (ready) | Verbs for rise and fall; writing two sentences about each chart |
+| 8. Describing changes and percentages | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 8: Reading charts and instructions (ready) | Verbs for rise and fall; per cent and fractions; one chart in four sentences |
 | 10. Stronger paragraphs | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 7: The paragraph (ready) | Two linked paragraphs; problem and solution |
 | 12. Opinion and discussion | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 10: Asking questions (ready) | Giving an opinion with a reason; group discussion |
 

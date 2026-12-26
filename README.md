@@ -26,7 +26,7 @@ The programs show how courses can fit together. Take a whole plan, or only the c
 | Agriculture and Environment | Crop Science, Animal Production and Health, Environmental Science |
 | Law and Social Sciences | Law, Public Administration, Social Work |
 
-The library has 404 courses with 1,767 titles, and 19 example programs. Complete courses: ENG101, BIO101, CHM101, ANA101, NUR101, ICT100, NUR102. See [STATUS.md](STATUS.md) for every course.
+The library has 404 courses with 1,767 titles, and 19 example programs. Complete courses: ENG101, BIO101, CHM101, ANA101, NUR101, ENG102, ICT100, NUR102. See [STATUS.md](STATUS.md) for every course.
 
 | Folder | Contents |
 |---|---|

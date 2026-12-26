@@ -89,11 +89,11 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 3. Rules, advice and possibility | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 3: Advice, rules and possibility | Everyday examples |
-| 5. If | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 4: Conditions and results | Everyday examples |
-| 6. How things are done | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 5: How things are done | Everyday examples |
-| 7. People and things in detail | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 6: Describing people and things exactly | Everyday examples |
-| 9. Letters and email | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 9: Email and formal letters | Personal letters |
+| 3. Rules, advice and possibility | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 3: Advice, rules and possibility (ready) | Everyday examples |
+| 5. If | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 4: Conditions and results (ready) | Everyday examples |
+| 6. How things are done | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 5: How things are done (ready) | Everyday examples |
+| 7. People and things in detail | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 6: Describing people and things exactly (ready) | Everyday examples |
+| 9. Letters and email | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 9: Email and formal letters (ready) | Personal letters |
 
 ## Assessment
 

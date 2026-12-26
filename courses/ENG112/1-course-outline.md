@@ -90,7 +90,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 8. Graphs and results | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 8: Describing changes and percentages | Exact and approximate values; limits of data |
+| 8. Graphs and results | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 8: Describing changes and percentages (ready) | Exact and approximate values; limits of data |
 | 10. The technical report | [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md), chapter 4: Writing a report | Method and results of a technical test |
 | 11. Email, meetings and site talk | [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md), chapter 6: Email, letters and meetings at work | Progress and delays on a site |
 
