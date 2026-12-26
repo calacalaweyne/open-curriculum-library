@@ -30,6 +30,8 @@ Most digestion and nearly all absorption happen here. In a living adult it is ab
 
 The wall has folds. On the folds stand fingers, the **villi**. On each cell of a villus stand even smaller fingers, the **microvilli**. Together they give a surface of about 30 square metres or more.
 
+![A piece of small intestine. The bowel hangs on the mesentery. Its arteries make arches and send small branches to the wall. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-bowel.jpg)
+
 ![One villus of the small intestine. A finger of the gut wall with capillaries that take sugars and amino acids, and a lymph vessel that takes fats.](../../../img/ap08-villus.svg)
 
 Inside each villus lie two roads.
@@ -129,6 +131,8 @@ It is about 1.5 metres long: caecum with **appendix**, ascending, transverse, de
 It takes up water and salts, and it stores stool. Trillions of **bacteria** live here. They make vitamin K and some B vitamins, feed the cells of the wall, and keep harmful germs out. After antibiotics some patients get diarrhoea. **If it is severe, with fever or blood, report it.**
 
 About 9 litres of liquid enter the gut each day: 2 from drinks and food, and 7 from our own juices. The small intestine takes back about 8, and the colon about 1. Only about 0.1 to 0.2 litres leave with the stool. **When this fails, a person can lose litres within hours.**
+
+![The start of the large intestine, opened. The ileum enters through a valve. The thin tube at the bottom is the appendix. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-caecum.jpg)
 
 ### Going to the toilet
 

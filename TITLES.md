@@ -60,7 +60,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Algebra and Trigonometry | MAT100 Algebra and Trigonometry | To be written |
 | Algorithms I | CSC201 Data Structures and Algorithms | To be written |
 | Algorithms II | CSC301 Design and Analysis of Algorithms | To be written |
-| Altered Physiology | PAT201 Pathophysiology | Outline ready |
+| Altered Physiology | PAT201 Pathophysiology | Complete |
 | Alternating Current Circuits | EEE202 Electric Circuits II | To be written |
 | Alternative Dispute Resolution | LAW207 Customary Law and Dispute Resolution | To be written |
 | Analogue and Digital Communication | EEE307 Communication Systems | To be written |
@@ -250,7 +250,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Clinical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
 | Clinical Nursing Skills | NUR102 Fundamentals of Nursing II | Complete |
 | Clinical Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
-| Clinical Pathophysiology | PAT201 Pathophysiology | Outline ready |
+| Clinical Pathophysiology | PAT201 Pathophysiology | Complete |
 | Clinical Pharmacology I | PHA201 Pharmacology I | Outline ready |
 | Clinical Pharmacology II | PHA202 Pharmacology II | Outline ready |
 | Clinical Practicum | HSC480 Clinical Internship for Health Professions | Outline ready |
@@ -743,7 +743,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | General Mathematics | MAT100 Algebra and Trigonometry | To be written |
 | General Mathematics | MAT105 College Mathematics | Outline ready |
 | General Methods of Teaching | EDU202 General Teaching Methods | To be written |
-| General Pathology | PAT201 Pathophysiology | Outline ready |
+| General Pathology | PAT201 Pathophysiology | Complete |
 | General Pharmacology | PHA201 Pharmacology I | Outline ready |
 | General Physics I | PHY101 Physics I | To be written |
 | General Physics II | PHY102 Physics II | To be written |
@@ -955,7 +955,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Introduction to Marketing | MKT201 Principles of Marketing | To be written |
 | Introduction to Nursing | NUR101 Fundamentals of Nursing I | Complete |
 | Introduction to Nursing Research | RES301 Research Methods in Nursing | Outline ready |
-| Introduction to Pathology | PAT201 Pathophysiology | Outline ready |
+| Introduction to Pathology | PAT201 Pathophysiology | Complete |
 | Introduction to Pharmacology | PHA201 Pharmacology I | Outline ready |
 | Introduction to Physics | PHY101 Physics I | To be written |
 | Introduction to Political Science | POL101 Introduction to Political Science | To be written |
@@ -1300,9 +1300,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
 | Pastoral Economics | ANS402 Livestock Marketing and Pastoral Economy | To be written |
 | Pastoralism | ANS402 Livestock Marketing and Pastoral Economy | To be written |
-| Pathology | PAT201 Pathophysiology | Outline ready |
-| Pathophysiology | PAT201 Pathophysiology | Outline ready |
-| Pathophysiology for Nurses | PAT201 Pathophysiology | Outline ready |
+| Pathology | PAT201 Pathophysiology | Complete |
+| Pathophysiology | PAT201 Pathophysiology | Complete |
+| Pathophysiology for Nurses | PAT201 Pathophysiology | Complete |
 | Patient Education | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Pattern Recognition | CSC401 Machine Learning | To be written |
 | Peace and Conflict Studies | POL301 Peace and Conflict Studies | To be written |

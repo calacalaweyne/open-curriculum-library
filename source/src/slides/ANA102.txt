@@ -108,7 +108,7 @@ N: Ask students to breathe normally and then deeply.
 - The total volume is the same
 N: Subtract 150 mL from each breath on the board.
 #6
-= Gases follow the pressure @ap06-exchange
+= Gases follow the pressure @ph-alveoli
 - Oxygen goes into the blood
 - Carbon dioxide goes out
 - Water or pus in the air sac slows both
@@ -249,7 +249,7 @@ N: Return to the grandmother. What did she do well?
 - Ask any question; use the box
 - Take a break if you need one
 N: Read the rules first. Do not hurry.
-= The organs lie deep and protected @ap12-female
+= The organs lie deep and protected @ph-pelvis
 - Ovaries :: Eggs and hormones
 - Uterine tube :: Fertilisation
 - Uterus :: Food and force

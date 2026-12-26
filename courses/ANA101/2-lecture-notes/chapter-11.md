@@ -114,6 +114,8 @@ The thyroid has two lobes joined by a bridge, like a butterfly at the front of t
 - make the heart faster and stronger;
 - help growth and, above all, the **growth of the brain** before birth and in the first years.
 
+![Thyroid tissue under the microscope. The gland is made of small round bags. They store the hormone in a pink jelly until the body needs it. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-thyroid.jpg)
+
 ![Control of the thyroid. Hypothalamus, pituitary and thyroid release hormones in a chain. Enough thyroid hormone stops the first two steps.](../../../img/an11-axis.svg)
 
 ### The control loop

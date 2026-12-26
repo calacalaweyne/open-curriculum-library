@@ -47,6 +47,8 @@ The placenta is also a gland.
 
 The **cord** has **two arteries and one vein**. The vein carries oxygen **to** the baby. The baby swims in about 800 to 1,000 mL of **amniotic fluid**, which protects it and lets it move. In the second half of pregnancy it is mainly the baby's urine.
 
+![A real placenta after birth. The side of the baby. The vessels meet at the cord. The midwife checks that no part is missing. Photograph: Habj, Public domain.](../../../img/ph-placenta.jpg)
+
 ## 2. The mother's body
 
 A pregnancy lasts about **40 weeks** from the first day of the last period, or 38 from fertilisation. *A usual rule for the date:* first day of the last period + 7 days − 3 months + 1 year. **Example:** last period began on 10 May 2026. 17 May, minus 3 months = 17 February, so **17 February 2027**. Ultrasound in the first months is more exact.

@@ -34,6 +34,8 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 | **Cervix** | Narrow lower end of the uterus | Cancer here comes from a virus, **HPV**. A vaccine and screening prevent it |
 | **Vagina** | Elastic tube of about 7 to 10 cm; way for blood, sex and birth | Acid from good bacteria protects it. **It cleans itself. Do not wash inside** |
 
+![The organs in a real female pelvis. A view from above. The uterus lies between the bladder (front, bottom) and the rectum (back, top). An ovary lies on each side. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pelvis.jpg)
+
 ### Outside: the vulva
 
 | Part | Notes |

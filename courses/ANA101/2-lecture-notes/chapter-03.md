@@ -26,6 +26,8 @@ The skin is the largest organ that we can see and touch. It is also the first pa
 
 ![Section through the skin. Epidermis, dermis with hair, glands, vessels and nerves, a fat layer and muscle below.](../../../img/an03-skin.svg)
 
+![Real skin under the microscope. Top: thin layers of dead, flat cells. Purple band: living epidermis. Below it: the pink dermis, with collagen and small vessels. The small dark groups at the bottom belong to a harmless mole. Photograph: Kilbad, Public domain.](../../../img/ph-skin.jpg)
+
 ### Epidermis
 
 The outer layer is stratified squamous epithelium. It has no blood vessels, so a scratch that stays in the epidermis does not bleed.

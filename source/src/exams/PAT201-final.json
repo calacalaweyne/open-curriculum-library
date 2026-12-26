@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2012,
+"top":[["A","Cells, inflammation and healing","1–2",5,5,0],["B","Immunity and abnormal growth","3–4",6,5,0],["C","Fluid, acid and base, shock","5–6",6,6,0],["D","Heart, vessels and lungs","7–8",8,6,0],["E","Blood","9",4,5,0],["F","Kidney, digestion and liver","10–11",6,7,10],["G","Hormones and nervous system","12–13",5,6,10]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":3,"A":2}],"43":["C",{"A":6}],"44":["D",{"R":2,"A":2,"N":2}],"45":["E",{"R":2,"A":3}],"46":["F",{"R":3,"A":2,"N":2}],"47":["G",{"R":2,"A":1,"N":3}]},"cases":{"48":{"A":3,"N":7},"49":{"A":3,"N":7}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}

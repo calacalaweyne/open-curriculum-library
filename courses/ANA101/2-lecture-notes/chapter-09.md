@@ -90,6 +90,8 @@ In the neck, armpit and lower back, nerves join and divide again. Such a network
 
 During a difficult birth, strong pulling on the baby's head can stretch the brachial plexus. The arm then hangs without moving. Report it at the first examination.
 
+![Three large nerves of the arm. The armpit of a donated body. The median, ulnar and radial nerves run together to the hand. Pressure from a crutch can harm them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-arm.jpg)
+
 ### Four nerves that nurses must protect
 
 | Nerve | Where it is in danger | What is lost |

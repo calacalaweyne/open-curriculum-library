@@ -83,6 +83,8 @@ Press with your thumb for about ten seconds over the shin. If a hole remains, it
 
 A thin child with swollen feet on both sides may be severely malnourished. **The swelling hides how thin the child is. This child needs treatment by a trained team now.**
 
+![Pitting oedema. A finger pressed on the swollen leg, and the pit stayed. The skin is also red and damaged. Photograph: James Heilman, MD, CC BY-SA 3.0.](../../../img/ph-oedema.jpg)
+
 ## 3. What makes blood pressure?
 
 > **Blood pressure = cardiac output × resistance of the vessels**

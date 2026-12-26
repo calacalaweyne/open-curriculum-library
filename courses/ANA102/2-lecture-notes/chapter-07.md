@@ -37,6 +37,8 @@ The digestive tract is a tube of about 5 to 7 metres in a living adult, from mou
 
 The helpers are the salivary glands, liver, gallbladder and pancreas. Food does not pass through them. They send their liquids into the tube.
 
+![The organs of the upper abdomen. A real abdomen. The stomach was lifted. Behind it lie the pancreas, the duodenum and the start of the small intestine. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pancreas.jpg)
+
 ### Four layers of the wall
 
 | Layer, from inside | What it does |
@@ -113,6 +115,8 @@ Carbohydrates leave the stomach first, then protein, and fat last. The stomach i
 **Before an anaesthetic** the stomach should be empty, because a sleeping patient cannot protect the lungs. Many guidelines allow light food until 6 hours before, and clear water until 2 hours before. **Too long without water does harm too.** Follow the order for your patient, and ask when the operation is late.
 
 A person whose stomach was removed, or who has no intrinsic factor, needs B12 by injection or in high doses for life. Without it come anaemia, tingling feet and memory problems.
+
+![Inside a living stomach. A view through an endoscope. The lining is pink, wet and smooth. The dark hole is the pylorus, the way to the duodenum. Photograph: Ignis, CC BY-SA 3.0.](../../../img/ph-stomach.jpg)
 
 ### When protection fails
 

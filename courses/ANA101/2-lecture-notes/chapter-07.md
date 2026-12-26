@@ -40,6 +40,8 @@ To remember: **a**fferent **a**rrives, **e**fferent **e**xits.
 
 ![A neuron. Nerve cell with dendrites, cell body, axon with myelin and nodes, and terminals. The signal travels from the cell body to the terminals.](../../../img/an07-neuron.svg)
 
+![Real motor neurons. Nerve cells of the spinal cord, spread on glass. The dark points with long arms are the neurons. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-neuron.jpg)
+
 | Part | Work |
 |---|---|
 | Dendrites | Short branches that receive signals |

@@ -77,7 +77,7 @@ N: Ask which of these happened, or did not happen, on a ward students know.
 - Nobody touched it, and a wound opened
 - Ask: "Is this area different from the skin around it?"
 N: Let students improve the question before you show the last line.
-= Three layers do three kinds of work @an03-skin
+= Three layers do three kinds of work @ph-skin
 - Epidermis: a waterproof shield without vessels
 - Dermis: vessels, nerves, glands and hair roots
 - Fat layer: warmth, cushion and energy

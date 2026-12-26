@@ -15,8 +15,16 @@ shutil.rmtree(SITE/'img', ignore_errors=True); (SITE/'img').mkdir(); PNG = R/'pn
 for f in (S/'figures').glob('*.svg'):
     shutil.copy(f, SITE/'img'/f.name)
     subprocess.run(['rsvg-convert', '-w', '1600', f, '-o', PNG/f'{f.stem}.png'], check=True)
+from photos import PHOTO, credit, credits_page      # real photographs: src/photos.txt and src/photos/*.jpg
+from PIL import Image
+for k, p in PHOTO.items():
+    FIG[k] = (p['ch'], p['title'], p['see'])
+    for d in (SITE/'img', PNG): shutil.copy(S/'photos'/f'{k}.jpg', d/f'{k}.jpg')
 def figs(t, base, ext='svg', tail=''):
-    return re.sub(r'\{\{fig:([\w-]+)\}\}', lambda m: f'![{FIG[m[1]][1]}. {FIG[m[1]][2]}]({base}{m[1]}.{ext}){tail}', t)
+    def one(m):
+        k = m[1]; x, tl = ('jpg', tail and '{width=%.1fcm}' % min(15, 10.5*PHOTO[k]['w']/PHOTO[k]['h'])) if k in PHOTO else (ext, tail)
+        return f'![{FIG[k][1]}. {FIG[k][2]}{". " + credit(k) if k in PHOTO else ""}]({base}{k}.{x}){tl}'
+    return re.sub(r'\{\{fig:([\w-]+)\}\}', one, t)
 
 # ---------- read courses ----------
 C, EX = [], []      # C: nursing program. EX: courses of every other program, and library courses (src/courses/library.txt) that belong to no program
@@ -204,7 +212,7 @@ def contents(t, mark):
 BOOKS = [
  ('curriculum', '1-nursing-curriculum', 'Nursing curriculum', 'The degree, its rules and what it needs', [('program', '01-nursing-program', 'Nursing program'), ('profile', '02-graduate-profile', 'Graduate profile'), ('map', '03-assessment-map', 'Assessment map'), ('policy', '04-assessment-policy', 'Assessment policy'), ('equipment', '05-laboratory-equipment', 'Laboratory equipment'), ('library', '06-library-resources', 'Library resources'), ('needs', '07-needs-assessment', 'Needs assessment'), ('process', '08-development-and-approval', 'Development and approval'), ('faculty', '09-faculty-framework', 'Faculty framework')]),
  ('student', '2-student-handbook', 'Student handbook', 'Rules, support and glossary for every student', [('handbook', '01-rules-and-support', 'Rules and support'), ('glossary', '02-glossary', 'Glossary')]),
- ('lecturer', '3-lecturer-handbook', 'Lecturer handbook', 'How to prepare, teach, mark and improve a course', [('lecturers', '01-teaching-guide', 'Teaching guide'), ('scenarios', '02-emergency-scenarios', 'Emergency scenarios'), ('forms', '03-teaching-forms', 'Teaching forms'), ('localcourses', '04-local-courses', 'Local courses'), ('contribute', '05-use-and-contribute', 'Use and contribute')]),
+ ('lecturer', '3-lecturer-handbook', 'Lecturer handbook', 'How to prepare, teach, mark and improve a course', [('lecturers', '01-teaching-guide', 'Teaching guide'), ('scenarios', '02-emergency-scenarios', 'Emergency scenarios'), ('forms', '03-teaching-forms', 'Teaching forms'), ('localcourses', '04-local-courses', 'Local courses'), ('contribute', '05-use-and-contribute', 'Use and contribute'), ('credits', '06-picture-credits', 'Picture credits')]),
  ('placements', '4-clinical-handbook', 'Clinical handbook', 'Rules, objectives and forms for learning with patients', [('clinical', '01-rules-and-objectives', 'Rules and objectives'), ('lifesupport', '02-basic-life-support', 'Basic life support'), ('preceptors', '03-preceptor-guide', 'Preceptor guide'), ('clinforms', '04-clinical-forms', 'Clinical forms')]),
  ('logbook', '5-clinical-logbook', 'Clinical logbook', "Each student's signed record of skills and hours", []),
  ('doses', '6-dose-workbook', 'Dose workbook', '45 practice questions with worked answers', [])]
@@ -273,13 +281,17 @@ def site(id, title, text, **x):
         if x.get('part') != 'slides' and id != 'glossary' and hd != 'Which version do you need?' and (hd or body): SEARCH.append([f'{id}-c{m[1]}' if m else f'{id}-s{i}' if i else id, id, hd, body])
     index.append(dict(id=id, title=title, **x, **({'ch': ch} if ch else {})))
 
-DOCS = [('process', '01-development-process'), ('needs', '02-needs-assessment'), ('faculty', '03-faculty-framework'), ('program', '04-program'), ('contribute', '05-contribute')]
+DOCS = [('process', '01-development-process'), ('needs', '02-needs-assessment'), ('faculty', '03-faculty-framework'), ('program', '04-program'), ('contribute', '05-contribute'), ('credits', '06-picture-credits')]
 rep = {'{{TOTAL}}': str(total), '{{GENED}}': str(gened), '{{TLC}}': f'{T[0]}, {T[1]} and {T[2]} credits', '{{CLINH}}': f'{T[2]*45:,}',
        '{{PLAN}}': plan(), '{{CATS}}': cats(), '{{MAP}}': cmap()}
 (REPO/'courses').mkdir()
+USED = {}
+for f in sorted((S/'notes').glob('*/*.md')):
+    for k in re.findall(r'\{\{fig:([\w-]+)', f.read_text()): USED.setdefault(k, []).append(f'{f.parent.name}, chapter {int(f.stem[:2])}')
+by_code = lambda k: '; '.join(dict.fromkeys(USED.get(k, ['–'])))
 allmd, BOOKTXT = [], {}
 for id, f in DOCS:
-    t = (S/'docs'/f'{f}.md').read_text()
+    t = (S/'docs'/f'{f}.md').read_text().replace('{{PHOTOS}}', credits_page(by_code))
     for a, b in rep.items(): t = t.replace(a, b)
     assert '{{' not in t
     BOOKTXT[id] = t
@@ -321,7 +333,7 @@ wordstyle.dress_all([*WORD.glob('*.docx'), *LECT.glob('*.docx')], VER, SO)
 shutil.copy(R/'index.html', SITE/'index.html')
 # ---------- open source package ----------
 src = REPO/'source'; shutil.copytree(S, src/'src', ignore=shutil.ignore_patterns('bank'))
-for x in ('build.py', 'index.html', 'materials.py', 'programs.py', 'deck.py', 'split.py', 'dose.py', 'ict_files.py', 'wordstyle.py', 'slides.js', 'HOW-TO-BUILD.md', *[f.name for f in R.glob('figures*.py')]): shutil.copy(R/x, src/x)
+for x in ('build.py', 'index.html', 'materials.py', 'programs.py', 'deck.py', 'split.py', 'dose.py', 'photos.py', 'ict_files.py', 'wordstyle.py', 'slides.js', 'HOW-TO-BUILD.md', *[f.name for f in R.glob('figures*.py')]): shutil.copy(R/x, src/x)
 shutil.copytree(SITE, REPO, dirs_exist_ok=True); w = REPO/'index.html'; w.write_text(w.read_text().replace('<html lang="en">', '<html lang="en" data-files="./">'))      # the package is the website, with the Word and PowerPoint files beside it
 (REPO/'.nojekyll').write_text('')
  
@@ -332,7 +344,7 @@ for f in WORD.glob('*.docx'):
 for f in (R/'slides').glob('*.pptx'): q = REPO/'courses'/f.stem[:6]/'3-slides'; q.mkdir(exist_ok=True); shutil.copy(f, q/f.name)
 (REPO/'README.md').write_text(programs.readme(PROG, by, TEACH, BOOKS)); (REPO/'STATUS.md').write_text(programs.status(PROG)); (REPO/'TITLES.md').write_text(programs.titles(PROG)); (REPO/'SHARED.md').write_text(programs.shared(PROG, SHARED))
 shutil.copy(S/'CHANGELOG.md', REPO/'CHANGELOG.md')
-(REPO/'LICENSE-CONTENT.md').write_text('# Content licence\n\nThe teaching content is licensed under the Creative Commons Attribution 4.0 International licence.\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nCredit: Open Curriculum Library, first edition, 2026. State any changes you make.\n')
+(REPO/'LICENSE-CONTENT.md').write_text('# Content licence\n\nThe teaching content is licensed under the Creative Commons Attribution 4.0 International licence.\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nCredit: Open Curriculum Library, first edition, 2026. State any changes you make.\n\nPhotographs are the work of other people and keep their own licence. See programs/nursing/3-lecturer-handbook/06-picture-credits.md.\n')
 (REPO/'LICENSE-CODE.txt').write_text('''MIT License
 
 Copyright (c) 2026 Open Curriculum Library contributors

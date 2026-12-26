@@ -24,6 +24,8 @@ An air sac is a balloon wrapped in a net of capillaries. Between air and blood l
 
 Gases move from high to low partial pressure (CHM101, chapter 8). The numbers are in mmHg, at rest, at sea level.
 
+![Real alveoli under the microscope. The white rooms were full of air. Their walls are very thin and carry capillaries. Oxygen crosses here. Photograph: Yale Rosen, CC BY-SA 2.0.](../../../img/ph-alveoli.jpg)
+
 ![Exchange in lung and tissue. Oxygen moves from the air sac into the blood and from the blood into the cells. Carbon dioxide moves the other way.](../../../img/ap06-exchange.svg)
 
 | Place | Oxygen | Carbon dioxide |

@@ -32,6 +32,8 @@ The heart is about the size of your closed fist. It lies behind the sternum, a l
 
 The heart lies between the sternum and the spine. **Chest compressions press it between these bones** (NUR102, chapter 1).
 
+![A real heart in the chest. The pericardium was opened. The heart lies between the lungs, on the diaphragm. The yellow layer is fat. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-heart.jpg)
+
 ## 2. Four rooms and four valves
 
 The heart is two pumps side by side. A wall, the **septum**, separates them.
@@ -72,6 +74,8 @@ Valves are doors that open one way. Thin cords hold the two valves between atria
 
 **Rheumatic fever** can damage the valves. It follows a sore throat with certain streptococci that was not treated, mostly in children of 5 to 15 years. The knees hurt for some weeks, but the valves can be scarred for life. **Treating a bacterial sore throat with the full course of the right antibiotic protects the heart.** Children who have had rheumatic fever need regular penicillin for years.
 
+![A real aortic valve, seen from above. Three thin pockets close the way back to the heart. The two coronary arteries begin just above them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-aorticvalve.jpg)
+
 ## 3. The heart feeds itself first
 
 The blood inside the rooms does not feed the thick muscle. Two **coronary arteries** leave the aorta just above its valve and spread over the surface. They fill mainly while the heart **rests** between two beats. A very fast heart has short rests, so it gets less blood just when it needs more.
@@ -88,6 +92,8 @@ The blood inside the rooms does not feed the thick muscle. Two **coronary arteri
 **His sister** had signs that are less known: tiredness, nausea, breathlessness, pain in the back or upper abdomen. They are more common in women, older people and people with diabetes. **Pain that is not typical does not make a heart attack harmless.**
 
 *First steps:* let the person sit and rest, call emergency help, do not let him walk or drive, stay with him, and be ready to start resuscitation. Aspirin is often given early, if there is no allergy or bleeding and the local protocol allows it.
+
+![The coronary arteries. A metal rod lifts the heart. The right and left coronary arteries run on its surface and feed the muscle. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-coronary.jpg)
 
 ## 4. The heart makes its own beat
 
