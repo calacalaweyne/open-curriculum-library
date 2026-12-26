@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2023,
+"top":[["A","Reading a research article","1",12,4,0],["B","Notes from several sources","2",4,6,0],["C","Building an argument","3",5,6,0],["D","Report and abstract","4–5",7,10,20],["E","English at work: email, meetings, applying, interview","6–8",7,8,0],["F","Explaining, presenting, answering","9–11",5,6,0]],
+"wr":{"41":["A",{"N":4}],"42":["B",{"A":4,"N":2}],"43":["C",{"A":3,"N":3}],"44":["D",{"R":4,"A":6}],"45":["E",{"A":8}],"46":["F",{"A":6}]},"cases":{"47":{"A":8,"N":12}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks. In this course the case is a short report."}

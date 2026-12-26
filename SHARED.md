@@ -80,7 +80,7 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | 5. The essay | ENG201 English Language III, chapter 3: From short essay to academic essay | Yes | Essays of 800 words |
 | 8. Using sources honestly | ENG201 English Language III, chapter 5: Paraphrase and summary | Yes | Quotation |
 | 9. Citation and reference lists | ENG201 English Language III, chapter 6: Citing sources | Yes | More types of source |
-| 11. Reports | ENG202 English Language IV, chapter 4: Writing a report | Not yet | A report with two tables |
+| 11. Reports | ENG202 English Language IV, chapter 4: Writing a report | Yes | A report with two tables |
 | 12. Editing and proofreading | ENG101 English Language I, chapter 12: Editing your own work | Yes | Final layout |
 
 ## ENG110 English for Health Professions
@@ -96,8 +96,8 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
 | 8. Graphs and results | ENG102 English Language II, chapter 8: Describing changes and percentages | Yes | Exact and approximate values; limits of data |
-| 10. The technical report | ENG202 English Language IV, chapter 4: Writing a report | Not yet | Method and results of a technical test |
-| 11. Email, meetings and site talk | ENG202 English Language IV, chapter 6: Email, letters and meetings at work | Not yet | Progress and delays on a site |
+| 10. The technical report | ENG202 English Language IV, chapter 4: Writing a report | Yes | Method and results of a technical test |
+| 11. Email, meetings and site talk | ENG202 English Language IV, chapter 6: Email, letters and meetings at work | Yes | Progress and delays on a site |
 
 ## ENG114 Public Speaking and Presentation
 

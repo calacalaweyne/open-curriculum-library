@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-9 courses are complete, 57 have an outline, and 338 are still to be written.
+10 courses are complete, 56 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -38,7 +38,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 4 | PHA202 | Pharmacology II | 3 (3-0-0) | Outline ready |
 | 4 | NUR203 | Adult Health Nursing II | 6 (3-0-3) | Outline ready |
 | 4 | NUR204 | Community Health Nursing I | 4 (2-0-2) | Outline ready |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete |
 | 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Outline ready |
 | 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Outline ready |
 | 5 | EPI201 | Epidemiology | 2 (2-0-0) | Outline ready |
@@ -90,7 +90,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | CSC205 | Object-Oriented Design | 3 (2-1-0) | To be written |
 | 3 | MAT201 | Linear Algebra | 3 (3-0-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | CSC204 | Operating Systems | 4 (3-1-0) | To be written |
 | 4 | CSC301 | Design and Analysis of Algorithms | 3 (3-0-0) | To be written |
 | 4 | CSC302 | Theory of Computation | 3 (3-0-0) | To be written |
@@ -137,7 +137,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | CSC404 | Human and Computer Interaction | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | BUS101 | Introduction to Business | 3 (3-0-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | CSC204 | Operating Systems | 4 (3-1-0) | To be written, shared with Computer Science |
 | 4 | CSC303 | Computer Networks | 4 (3-1-0) | To be written, shared with Computer Science |
 | 4 | CSC305 | Web Development | 3 (2-1-0) | To be written, shared with Computer Science |
@@ -184,7 +184,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | CSC205 | Object-Oriented Design | 3 (2-1-0) | To be written, shared with Computer Science |
 | 3 | MAT201 | Linear Algebra | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | CSC204 | Operating Systems | 4 (3-1-0) | To be written, shared with Computer Science |
 | 4 | CSC304 | Software Engineering | 3 (3-0-0) | To be written, shared with Computer Science |
 | 4 | CSC305 | Web Development | 3 (2-1-0) | To be written, shared with Computer Science |
@@ -232,7 +232,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | MGT202 | Organisational Behaviour | 3 (3-0-0) | To be written |
 | 3 | BUS110 | Business Communication | 3 (3-0-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | FIN201 | Financial Management | 3 (3-0-0) | To be written |
 | 4 | HRM201 | Human Resource Management | 3 (3-0-0) | To be written |
 | 4 | LAW201 | Business Law | 3 (3-0-0) | To be written |
@@ -277,7 +277,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | MIS201 | Management Information Systems | 3 (2-1-0) | To be written, shared with Business Administration |
 | 3 | BUS110 | Business Communication | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | ACC201 | Intermediate Accounting I | 3 (3-0-0) | To be written |
 | 4 | ACC203 | Cost Accounting | 3 (3-0-0) | To be written |
 | 4 | ACC303 | Accounting Information Systems | 3 (2-1-0) | To be written |
@@ -324,7 +324,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | MGT101 | Principles of Management | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | BUS110 | Business Communication | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | ECO202 | Intermediate Macroeconomics | 3 (3-0-0) | To be written |
 | 4 | ECO302 | Econometrics | 3 (2-1-0) | To be written |
 | 4 | ECO303 | Development Economics | 3 (3-0-0) | To be written |
@@ -372,7 +372,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | CIV203 | Construction Materials | 3 (2-1-0) | To be written |
 | 3 | CIV204 | Engineering Geology | 3 (2-1-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | ENR205 | Strength of Materials | 4 (3-1-0) | To be written |
 | 4 | ENR203 | Fluid Mechanics | 4 (3-1-0) | To be written |
 | 4 | CIV201 | Surveying | 4 (2-2-0) | To be written |
@@ -423,7 +423,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | ENR103 | Programming for Engineers | 3 (2-1-0) | To be written, shared with Civil Engineering |
 | 3 | ENR202 | Engineering Materials | 3 (2-1-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | EEE202 | Electric Circuits II | 4 (3-1-0) | To be written |
 | 4 | EEE203 | Digital Logic Design | 4 (3-1-0) | To be written |
 | 4 | EEE204 | Electronics I | 4 (3-1-0) | To be written |
@@ -475,7 +475,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | ENR103 | Programming for Engineers | 3 (2-1-0) | To be written, shared with Civil Engineering |
 | 3 | ENR202 | Engineering Materials | 3 (2-1-0) | To be written, shared with Electrical and Electronic Engineering |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | MEC201 | Dynamics | 3 (3-0-0) | To be written |
 | 4 | ENR205 | Strength of Materials | 4 (3-1-0) | To be written, shared with Civil Engineering |
 | 4 | ENR203 | Fluid Mechanics | 4 (3-1-0) | To be written, shared with Civil Engineering |
@@ -528,7 +528,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | EDU203 | Curriculum Studies | 3 (3-0-0) | To be written |
 | 3 | EDU204 | Educational Technology | 3 (2-1-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | PRI203 | Teaching Primary Science | 3 (2-1-0) | To be written |
 | 4 | PRI302 | Teaching Social Studies | 3 (2-1-0) | To be written |
 | 4 | PRI303 | Language and Literacy in Upper Primary | 3 (2-1-0) | To be written |
@@ -574,7 +574,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | EDU203 | Curriculum Studies | 3 (3-0-0) | To be written, shared with Primary Education |
 | 3 | EDU204 | Educational Technology | 3 (2-1-0) | To be written, shared with Primary Education |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | EGL301 | Introduction to Linguistics | 3 (3-0-0) | To be written |
 | 4 | EGL302 | World Literature in English | 3 (3-0-0) | To be written |
 | 4 | EGL303 | Teaching English I | 3 (2-1-0) | To be written |
@@ -620,7 +620,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | EDU201 | Educational Psychology | 3 (3-0-0) | To be written, shared with Primary Education |
 | 3 | EDU202 | General Teaching Methods | 3 (2-1-0) | To be written, shared with Primary Education |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | BIO110 | General Biology | 4 (3-1-0) | To be written |
 | 4 | SCE301 | Teaching Mathematics | 3 (2-1-0) | To be written |
 | 4 | EDU203 | Curriculum Studies | 3 (3-0-0) | To be written, shared with Primary Education |
@@ -668,7 +668,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | AGR203 | Agricultural Economics | 3 (3-0-0) | To be written |
 | 3 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | AGR204 | Plant Genetics and Breeding | 3 (2-1-0) | To be written |
 | 4 | AGR301 | Irrigation and Water Management | 3 (2-1-0) | To be written |
 | 4 | AGR302 | Plant Protection | 4 (3-1-0) | To be written |
@@ -713,7 +713,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | AGR203 | Agricultural Economics | 3 (3-0-0) | To be written, shared with Crop Science |
 | 3 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | ANS204 | Veterinary Microbiology and Parasitology | 4 (3-1-0) | To be written |
 | 4 | ANS301 | Cattle, Sheep and Goat Production | 3 (2-1-0) | To be written |
 | 4 | ANS305 | Rangeland and Fodder | 3 (2-1-0) | To be written |
@@ -757,7 +757,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | ENV203 | Weather and Climate | 3 (3-0-0) | To be written |
 | 3 | STA101 | Introduction to Statistics | 3 (3-0-0) | To be written, shared with Computer Science |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | ENV301 | Geographic Information Systems | 3 (1-2-0) | To be written, shared with Crop Science |
 | 4 | ENV303 | Pollution and Waste Management | 3 (2-1-0) | To be written |
 | 4 | ENV304 | Biodiversity and Conservation | 3 (2-1-0) | To be written |
@@ -805,7 +805,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | LAW205 | Family Law | 3 (3-0-0) | To be written |
 | 3 | LAW207 | Customary Law and Dispute Resolution | 3 (3-0-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | LAW302 | Criminal Procedure | 3 (3-0-0) | To be written |
 | 4 | LAW303 | Law of Evidence | 3 (3-0-0) | To be written |
 | 4 | LAW304 | Property and Land Law | 3 (3-0-0) | To be written |
@@ -849,7 +849,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | LAW101 | Introduction to Law | 3 (3-0-0) | To be written, shared with Law |
 | 3 | MGT101 | Principles of Management | 3 (3-0-0) | To be written, shared with Business Administration |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | PAD203 | Public Finance and Budgeting | 3 (3-0-0) | To be written |
 | 4 | PAD302 | Human Resources in Public Service | 3 (3-0-0) | To be written |
 | 4 | PAD303 | Digital Government | 3 (2-1-0) | To be written |
@@ -894,7 +894,7 @@ Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition a
 | 3 | SWK306 | Gender and Protection from Violence | 3 (3-0-0) | To be written |
 | 3 | SWK404 | Counselling Skills | 3 (2-1-0) | To be written |
 | 3 | CRT101 | Critical Thinking and Study Skills | 2 (2-0-0) | Outline ready, shared with Nursing |
-| 4 | ENG202 | English Language IV | 2 (2-0-0) | Outline ready, shared with Nursing |
+| 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete, shared with Nursing |
 | 4 | SWK203 | Social Work with Groups | 3 (2-1-0) | To be written |
 | 4 | SWK302 | Child Protection | 3 (3-0-0) | To be written |
 | 4 | SWK304 | Mental Health and Psychosocial Support | 3 (3-0-0) | To be written |

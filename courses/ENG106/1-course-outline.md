@@ -94,7 +94,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | 5. The essay | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 3: From short essay to academic essay (ready) | Essays of 800 words |
 | 8. Using sources honestly | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 5: Paraphrase and summary (ready) | Quotation |
 | 9. Citation and reference lists | [ENG201 English Language III](../../courses/ENG201/1-course-outline.md), chapter 6: Citing sources (ready) | More types of source |
-| 11. Reports | [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md), chapter 4: Writing a report | A report with two tables |
+| 11. Reports | [ENG202 English Language IV](../../courses/ENG202/1-course-outline.md), chapter 4: Writing a report (ready) | A report with two tables |
 | 12. Editing and proofreading | [ENG101 English Language I](../../courses/ENG101/1-course-outline.md), chapter 12: Editing your own work (ready) | Final layout |
 
 ## Assessment

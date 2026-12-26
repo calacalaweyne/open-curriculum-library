@@ -21,7 +21,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Adult Health Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Adult Nursing I | NUR202 Adult Health Nursing I | Outline ready |
 | Adult Nursing II | NUR203 Adult Health Nursing II | Outline ready |
-| Advanced Academic English | ENG202 English Language IV | Outline ready |
+| Advanced Academic English | ENG202 English Language IV | Complete |
 | Advanced Accounting | ACC402 Advanced Financial Reporting | To be written |
 | Advanced Algorithms | CSC301 Design and Analysis of Algorithms | To be written |
 | Advanced Composition | EGL204 Advanced Writing | To be written |
@@ -279,7 +279,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Communicative English I | ENG101 English Language I | Complete |
 | Communicative English II | ENG102 English Language II | Complete |
 | Communicative English III | ENG201 English Language III | Complete |
-| Communicative English IV | ENG202 English Language IV | Outline ready |
+| Communicative English IV | ENG202 English Language IV | Complete |
 | Community Development | SWK301 Community Development | To be written |
 | Community Health | NUR204 Community Health Nursing I | Outline ready |
 | Community Health Nursing I | NUR204 Community Health Nursing I | Outline ready |
@@ -596,11 +596,11 @@ Universities use different names for the same course. This list has 1767 titles 
 | English II | ENG102 English Language II | Complete |
 | English III | ENG201 English Language III | Complete |
 | English in One Semester | ENG103 Academic English | Outline ready |
-| English IV | ENG202 English Language IV | Outline ready |
+| English IV | ENG202 English Language IV | Complete |
 | English Language I | ENG101 English Language I | Complete |
 | English Language II | ENG102 English Language II | Complete |
 | English Language III | ENG201 English Language III | Complete |
-| English Language IV | ENG202 English Language IV | Outline ready |
+| English Language IV | ENG202 English Language IV | Complete |
 | English Phonetics and Phonology | EGL201 Phonetics and Pronunciation | To be written |
 | English Proficiency | ENG115 English Test Preparation | Outline ready |
 | English Structure | EGL202 English Structure | To be written |
@@ -714,7 +714,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Freshman English I | ENG101 English Language I | Complete |
 | Freshman English II | ENG102 English Language II | Complete |
 | Freshman English III | ENG201 English Language III | Complete |
-| Freshman English IV | ENG202 English Language IV | Outline ready |
+| Freshman English IV | ENG202 English Language IV | Complete |
 | Fruit and Vegetable Production | AGR303 Horticulture | To be written |
 | Full Stack Development | CSC305 Web Development | To be written |
 | Functional Grammar | EGL101 English Grammar in Use | To be written |
@@ -1423,7 +1423,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Professional Communication | BUS110 Business Communication | To be written |
 | Professional Communication in the Local Language | LAN101 Professional Communication in the Local Language | Outline ready |
 | Professional Development of Teachers | EDU404 The Professional Teacher | To be written |
-| Professional English | ENG202 English Language IV | Outline ready |
+| Professional English | ENG202 English Language IV | Complete |
 | Professional Ethics for Engineers | ENR401 Professional Practice and Safety | To be written |
 | Professional Ethics for Lawyers | LAW403 Legal Ethics | To be written |
 | Professional Issues in Computing | CSC410 Professional Practice in Computing | To be written |
