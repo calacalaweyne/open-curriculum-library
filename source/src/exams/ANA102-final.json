@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":50,"A":35,"N":15},"seed":91,
+"top":[["A","Blood and immunity","1, 4",8,6,0],["B","Heart and vessels","2–3",7,4,0],["C","Breathing","5–6",6,8,0],["D","Digestion, metabolism and temperature","7–9",8,6,0],["E","Kidneys, fluids and acid-base balance","10–11",6,12,0],["F","Reproduction, pregnancy and birth","12–13",5,4,20]],
+"wr":{"41":["A",{"R":6}],"42":["B",{"R":4}],"43":["C",{"A":4}],"44":["C",{"R":4}],"45":["D",{"R":6}],"46":["E",{"A":6}],"47":["E",{"A":6}],"48":["F",{"R":4}]},"cases":{"49":{"R":2,"A":5,"N":13}},
+"note":"The paper follows the balance for Year 1: remember and explain 50 marks, apply 35 marks, analyse and decide 15 marks."}

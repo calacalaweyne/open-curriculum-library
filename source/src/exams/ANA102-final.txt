@@ -1,0 +1,40 @@
+A|R|Which organ makes erythropoietin?|Kidney|Spleen|Stomach|Pancreas|This is why kidney failure leads to anaemia.
+A|A|A pregnant woman in the third trimester has a haemoglobin of 98 g/L. This is:|anaemia|normal in pregnancy|too much iron|a wrong unit|The limit in the third trimester is 110 g/L.
+A|R|Which vitamin do newborns receive by injection to prevent bleeding?|Vitamin K|Vitamin A|Vitamin C|Vitamin B12|The liver needs it to make clotting factors.
+A|A|A patient shivers and has back pain ten minutes after a transfusion begins. What is first?|Stop the transfusion|Slow the transfusion|Give a warm blanket|Give paracetamol|A few millilitres of wrong blood can be enough to harm.
+A|R|Which white cell comes first in large numbers to a bacterial infection?|Neutrophil|Eosinophil|Basophil|Plasma cell|It eats bacteria and is the main cell in pus.
+A|R|Which antibody passes the placenta?|IgG|IgM|IgA|IgE|It protects the newborn for some months.
+A|A|A man has an infected toe. Where do you expect a swollen lymph node?|In the groin|In the armpit|In the neck|Behind the ear|The nodes in the groin drain the leg.
+A|R|Why is the second immune answer faster?|Memory cells are ready|The skin is thicker|Fever is lower|There are more red cells|They divide at once and make many antibodies.
+B|R|What is the normal pacemaker of the heart?|Sinoatrial node|Atrioventricular node|Bundle of His|Purkinje fibres|It lies in the right atrium and gives 60 to 100 beats a minute.
+B|A|Heart rate 100, stroke volume 50 mL. What is the cardiac output?|5 litres a minute|2 litres a minute|50 litres a minute|0.5 litres a minute|100 × 50 = 5,000 mL.
+B|R|Which vessels carry blood from the lungs to the left atrium?|Pulmonary veins|Pulmonary arteries|Coronary arteries|Venae cavae|Veins lead to the heart, and these carry blood rich in oxygen.
+B|A|Which change comes early after blood loss in a healthy young adult?|A fast pulse|A low systolic pressure|Loss of consciousness|A slow pulse|Pressure falls late, because the body compensates.
+B|R|What do valves in leg veins do?|Stop blood from falling back|Make the pressure higher|Exchange oxygen|Produce the pulse|Together with the calf muscles they bring blood back.
+B|A|A thin child with severe malnutrition has swollen feet. The main reason is that the blood has too little:|albumin|glucose|calcium|oxygen|Albumin holds water in the vessels.
+B|N|After birth a woman has pulse 116, pressure 108/84 and cold hands. Half an hour ago she had 88 and 114/72. What is the best judgement?|She is probably bleeding; call for help now|She is only tired; let her sleep|Her pressure is normal; check in one hour|She has high pressure; give less fluid|Pulse and diastolic pressure rise and pulse pressure falls. This is compensation.
+C|R|Why does a foreign body often enter the right main bronchus?|It is wider and steeper|It is longer and thinner|It has no cartilage|It lies behind the heart|The left one leaves at a larger angle.
+C|A|A child with asthma was wheezing. Now the chest is silent, and he is sleepy. This means that he:|is close to stopping breathing|is getting better|needs a quiet room to sleep|has a normal reaction to fear|No sound means that hardly any air moves.
+C|R|In which form does most carbon dioxide travel in the blood?|As bicarbonate|Dissolved in fat|On albumin|As a gas bubble|About 70% travels in this way.
+C|A|A family is found after a night with burning charcoal in the bedroom. The oximeter shows 99%. What do they need?|Oxygen in high concentration|No treatment, because 99% is normal|Paracetamol and rest|Fluid by mouth only|The simple oximeter cannot tell carbon monoxide from oxygen.
+C|R|Which muscle does most of the work of quiet breathing in?|Diaphragm|Abdominal muscles|Neck muscles|Biceps|It moves down and makes the chest larger.
+C|A|A calm child of 8 months with a cough breathes 54 times a minute. By the WHO limits this is:|fast|normal|slow|only fast above 60|From 2 to 11 months the limit is 50.
+D|R|What do bile salts do?|Break large fat drops into small ones|Digest protein with acid|Take up vitamin C|Kill all bacteria in the colon|Then lipase can reach the fat.
+D|R|Where is most food taken up into the body?|Small intestine|Stomach|Large intestine|Oesophagus|Villi and microvilli give it a very large surface.
+D|A|A patient has yellow eyes, dark urine and pale stool. What is most likely?|A blocked bile duct|Too many broken red cells|Too much water|A stomach ulcer|Bilirubin cannot reach the gut and leaves with the urine.
+D|R|Which organ changes ammonia into urea?|Liver|Kidney|Spleen|Bladder|When it fails, the patient becomes confused.
+D|R|How much energy does 1 g of fat give?|9 kcal|4 kcal|7 kcal|2 kcal|More than twice as much as carbohydrate or protein.
+D|R|Which hormone frees glucose from the liver between meals?|Glucagon|Insulin|Gastrin|Oxytocin|It comes from the alpha cells of the pancreas.
+D|A|A worker is confused in the heat, and his temperature is 41 °C. What comes first?|Cool him quickly with water and wind|Give him paracetamol|Cover him with a blanket|Let him drink two litres|This is heatstroke. The thermostat is normal, so paracetamol does not help.
+D|A|A newborn is still wet one minute after birth. How does he lose most heat now?|By evaporation|By shivering|By feeding|By breathing in|Dry the baby at once.
+E|R|Which of these does not normally pass the filter of the kidney?|Albumin|Glucose|Urea|Sodium|Albumin and blood cells stay in the blood.
+E|R|What does ADH do?|It lets water return to the blood|It adds glucose to the urine|It makes red cells|It opens the bladder|Much ADH gives little, dark urine.
+E|A|A patient of 80 kg should pass at least how much urine in one hour?|40 mL|8 mL|160 mL|400 mL|80 × 0.5 = 40.
+E|R|Which ion is highest inside the cells?|Potassium|Sodium|Chloride|Bicarbonate|Sodium is the main ion outside.
+E|R|Why must potassium never be injected fast into a vein?|It can stop the heart|It can close the bowel|It turns the urine red|It causes fever|It is always diluted, given slowly and checked by two people.
+E|N|pH 7.18, CO₂ 68 mmHg, HCO₃⁻ 25 mmol/L in a very sleepy patient after an operation. What is the best judgement?|He breathes too little; support his breathing now|He has lost bicarbonate; give a drink|He breathes too fast; calm him|His kidneys are the cause; wait for days|High CO₂ explains the low pH: respiratory acidosis, perhaps from opioids.
+F|R|Where does fertilisation usually happen?|In the uterine tube|In the ovary|In the vagina|In the cervix|The embryo then travels to the uterus.
+F|R|Which hormone does a pregnancy test look for?|hCG|LH|FSH|Prolactin|It is sent by the embryo and later by the placenta.
+F|A|A boy of 14 has sudden strong pain in one testis. What do you do?|Send him to surgery at once|Give a pain tablet and see him tomorrow|Tell him that it is part of puberty|Advise a hot bath|The testis may be twisted and can die within about six hours.
+F|R|Which hormone lets the milk out of the breast?|Oxytocin|Prolactin|Progesterone|Insulin|Prolactin makes the milk.
+F|R|What is FGM type 3?|The vaginal opening is narrowed by a seal|Only the hood of the clitoris is pricked|A vaccine is given in the groin|The cervix is removed|It is also called infibulation.

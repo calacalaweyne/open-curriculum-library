@@ -69,10 +69,10 @@ Universities use different names for the same course. This list has 1767 titles 
 | Analysis of Algorithms | CSC301 Design and Analysis of Algorithms | To be written |
 | Analytic Geometry | MAT203 Geometry | To be written |
 | Anatomy and Physiology I | ANA101 Anatomy and Physiology I | Complete |
-| Anatomy and Physiology II | ANA102 Anatomy and Physiology II | Outline ready |
+| Anatomy and Physiology II | ANA102 Anatomy and Physiology II | Complete |
 | Anatomy and Physiology of Farm Animals | ANS201 Anatomy and Physiology of Farm Animals | To be written |
 | Anatomy I | ANA101 Anatomy and Physiology I | Complete |
-| Anatomy II | ANA102 Anatomy and Physiology II | Outline ready |
+| Anatomy II | ANA102 Anatomy and Physiology II | Complete |
 | Android Development | CSC307 Mobile Application Development | To be written |
 | Animal Behaviour and Welfare | ANS403 Animal Welfare and Handling | To be written |
 | Animal Breeding | ANS203 Animal Genetics and Breeding | To be written |
@@ -828,17 +828,17 @@ Universities use different names for the same course. This list has 1767 titles 
 | HRM | HRM201 Human Resource Management | To be written |
 | Human Anatomy | ANA101 Anatomy and Physiology I | Complete |
 | Human Anatomy and Physiology I | ANA101 Anatomy and Physiology I | Complete |
-| Human Anatomy and Physiology II | ANA102 Anatomy and Physiology II | Outline ready |
+| Human Anatomy and Physiology II | ANA102 Anatomy and Physiology II | Complete |
 | Human and Computer Interaction | CSC404 Human and Computer Interaction | To be written |
 | Human Behavior and the Social Environment | SWK201 Human Behaviour and Society | To be written |
 | Human Behaviour and Society | SWK201 Human Behaviour and Society | To be written |
 | Human Behaviour in the Social Environment | SWK201 Human Behaviour and Society | To be written |
 | Human Biology | BIO101 General Biology for Health Sciences | Complete |
 | Human Body Structure and Function I | ANA101 Anatomy and Physiology I | Complete |
-| Human Body Structure and Function II | ANA102 Anatomy and Physiology II | Outline ready |
+| Human Body Structure and Function II | ANA102 Anatomy and Physiology II | Complete |
 | Human Growth and Development | EDU102 Child and Adolescent Development | To be written |
 | Human Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
-| Human Physiology | ANA102 Anatomy and Physiology II | Outline ready |
+| Human Physiology | ANA102 Anatomy and Physiology II | Complete |
 | Human Resource Management | HRM201 Human Resource Management | To be written |
 | Human Resources | HRM201 Human Resource Management | To be written |
 | Human Resources in Public Service | PAD302 Human Resources in Public Service | To be written |

@@ -58,8 +58,8 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
 | 2. Inflammation, fever and healing | [NUR102 Fundamentals of Nursing II](../../courses/NUR102/1-course-outline.md), chapter 8: Wounds (ready) | Inflammation and fever |
-| 3. Disorders of immunity | [ANA102 Anatomy and Physiology II](../../courses/ANA102/1-course-outline.md), chapter 4: Lymph and immunity | Allergy, autoimmunity and immune deficiency |
-| 5. Fluid, electrolyte and acid-base disorders | [ANA102 Anatomy and Physiology II](../../courses/ANA102/1-course-outline.md), chapter 11: Fluids, electrolytes and acid-base balance | What happens when the balance fails |
+| 3. Disorders of immunity | [ANA102 Anatomy and Physiology II](../../courses/ANA102/1-course-outline.md), chapter 4: Lymph and immunity (ready) | Allergy, autoimmunity and immune deficiency |
+| 5. Fluid, electrolyte and acid-base disorders | [ANA102 Anatomy and Physiology II](../../courses/ANA102/1-course-outline.md), chapter 11: Fluids, electrolytes and acid-base balance (ready) | What happens when the balance fails |
 
 ## Assessment
 

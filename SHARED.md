@@ -204,8 +204,8 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
 | 2. Inflammation, fever and healing | NUR102 Fundamentals of Nursing II, chapter 8: Wounds | Yes | Inflammation and fever |
-| 3. Disorders of immunity | ANA102 Anatomy and Physiology II, chapter 4: Lymph and immunity | Not yet | Allergy, autoimmunity and immune deficiency |
-| 5. Fluid, electrolyte and acid-base disorders | ANA102 Anatomy and Physiology II, chapter 11: Fluids, electrolytes and acid-base balance | Not yet | What happens when the balance fails |
+| 3. Disorders of immunity | ANA102 Anatomy and Physiology II, chapter 4: Lymph and immunity | Yes | Allergy, autoimmunity and immune deficiency |
+| 5. Fluid, electrolyte and acid-base disorders | ANA102 Anatomy and Physiology II, chapter 11: Fluids, electrolytes and acid-base balance | Yes | What happens when the balance fails |
 
 ## PHA201 Pharmacology I
 

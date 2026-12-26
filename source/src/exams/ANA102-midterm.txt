@@ -1,0 +1,16 @@
+A|R|Which plasma protein holds water inside the vessels?|Albumin|Fibrinogen|Haemoglobin|Insulin|When albumin is low, water leaves the vessels and the patient swells.
+A|R|How long does a red cell usually live?|About 120 days|About 10 days|About 24 hours|About 5 years|Old cells are taken apart in the spleen and liver.
+A|A|A patient of group B needs red cells. Which group is safe?|O|A|AB|A or AB|He has anti-A, so cells with the A mark would be attacked. Group B would also be safe.
+B|R|Which chamber pumps blood into the aorta?|Left ventricle|Right ventricle|Left atrium|Right atrium|It has the thickest wall, because it feeds the whole body.
+B|R|What makes the first heart sound, "lub"?|The mitral and tricuspid valves close|The aortic valve opens wide|The atria fill with blood|The coronary arteries fill|Heart sounds are doors that close.
+B|A|A patient with a weak left ventricle becomes breathless when he lies flat. Where does blood wait?|In the lungs|In the legs|In the liver|In the brain|Blood waits behind the weak side.
+C|R|Which vessels are the main place of exchange?|Capillaries|Arteries|Veins|Arterioles|Their wall is only one flat cell.
+C|A|A pressure reads 130/70. What is the mean arterial pressure?|90 mmHg|100 mmHg|60 mmHg|110 mmHg|70 + 60 ÷ 3 = 90.
+C|R|Which hormone makes the kidneys keep sodium and water?|Aldosterone|Insulin|Glucagon|Gastrin|It is part of the chain renin, angiotensin II, aldosterone.
+D|R|Which cell is attacked by HIV?|Helper T cell|Red cell|Platelet|Neutrophil|Without it the other cells receive no orders.
+D|A|A nurse explains a vaccine to a mother. Which sentence is the best one?|It lets the body practise without the danger|It gives your child a small case of measles|It kills all germs in the blood|It replaces good food and sleep|A vaccine shows the antigen, and memory cells stay.
+E|R|What lowers the pull of water in the air sacs?|Surfactant|Saliva|Haemoglobin|Mucus|Babies born very early have too little of it.
+E|A|A patient breathes 20 times a minute with 350 mL. How much air reaches the air sacs in a minute?|4,000 mL|7,000 mL|3,000 mL|10,000 mL|(350 − 150) × 20 = 4,000.
+E|R|Which gas gives a healthy person the main order to breathe?|Carbon dioxide|Oxygen|Nitrogen|Carbon monoxide|Sensors in the medulla answer to rising carbon dioxide.
+F|R|What does intrinsic factor help the body to take up?|Vitamin B12|Vitamin C|Iron|Glucose|It is made by the stomach and works in the ileum.
+F|R|What do parietal cells of the stomach make?|Hydrochloric acid|Bile|Amylase|Mucus only|They also make intrinsic factor.

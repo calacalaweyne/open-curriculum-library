@@ -10,7 +10,7 @@ def blocks(p): return {int(m[1]): (m[2], m[3].strip('\n')) for m in re.finditer(
 def part(t, h):  # text under a heading, to the next heading of the same or higher level
     m = re.search(r'^(#+) ' + h + r'.*$', t, flags=re.M); lv = len(m[1]); e = re.search(r'^#{1,%d} ' % lv, t[m.end():], flags=re.M)
     return t[m.end(): m.end()+e.start()] if e else t[m.end():]
-TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ICT100'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ICT100') else 9, f.parent.name))}
+TEACH = {f.parent.name: json.loads(f.read_text()) for f in sorted((S/'materials').glob('*/course.json'), key=lambda f: (['NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ANA102', 'ICT100'].index(f.parent.name) if f.parent.name in ('NUR101', 'ANA101', 'BIO101', 'CHM101', 'NUR102', 'ANA102', 'ICT100') else 9, f.parent.name))}
 CHX, D = {}, []
 for code in TEACH:
     CF = TEACH[code]; ND = S/'notes'/code; NCH = len([f for f in ND.glob('*.md') if f.stem.isdigit()]); MINS = lambda n: CF.get('mins_by', {}).get(str(n), CF['mins']); LMIN = lambda n: CF.get('labmin_by', {}).get(str(n), CF['labmin']); CH = {n: (ND/f'{n:02d}.md').read_text() for n in range(1, NCH+1)}; assert NCH == len(by[code]['W']), (code, 'chapters written', NCH, 'in the outline', len(by[code]['W']))

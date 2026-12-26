@@ -1,0 +1,33 @@
+{
+ "mins": [90, 90],
+ "sess": "Laboratory session",
+ "labname": "laboratory manual",
+ "labmin": 120,
+ "lesson": "One plan for each chapter. Each covers two classes of 90 minutes, and points to the two-hour session in the laboratory manual. If you teach all three hours on one day, take a break of 15 minutes between the classes. Week 9 has two chapters, 8 and 9. In that week teach the opening case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.",
+ "labhead": [
+  "This manual contains the 13 laboratory sessions of the course. Each session lasts two hours. Bring it to every session. It is also your record of practice.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in clean, closed shoes, with long hair tied back.",
+  "2. No food or drink, except in the eating activity of session 7.",
+  "3. Tell the instructor about pregnancy, asthma, heart disease, illness, fasting, a history of fainting, latex or food allergy. You will be given a safe alternative.",
+  "4. Ask permission each time you touch a partner. Anyone may stop at any moment without giving a reason.",
+  "5. **No real blood and no real urine is used.** Work with artificial samples made by the instructor. Never take blood from a classmate.",
+  "6. A result measured in class is practice and not a diagnosis. If a value is far from normal, tell the instructor in private. Do not share the result of another student.",
+  "7. Wear gloves for animal organs. Clean the table with disinfectant and wash your hands afterwards.",
+  "8. Everybody uses an own mouthpiece in breathing activities.",
+  "9. Models of private parts of the body are treated with respect. No jokes, no photographs, no personal questions. **No student examines another.**",
+  "10. Report every injury, spill or broken item at once.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and preparation | At least 90% of sessions; pre-reading done | Required |",
+  "| Identification test 1 | 20 places, chapters 1 to 5, in week 6 | 7% of the course |",
+  "| Identification test 2 | 20 places, chapters 6 to 10, in week 12 | 8% of the course |",
+  "| Laboratory reports | Thirteen short reports, marked 0, 1 or 2 | 26, converted to 5% of the course |",
+  ""
+ ]
+}
