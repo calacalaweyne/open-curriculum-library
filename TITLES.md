@@ -134,11 +134,11 @@ Universities use different names for the same course. This list has 1767 titles 
 | Basic Nursing Skills | NUR101 Fundamentals of Nursing I | Complete |
 | Basic Science for Teachers | PRI101 Science for Primary Teachers | To be written |
 | Basic Statistics | STA101 Introduction to Statistics | To be written |
-| Behavioral Sciences | PSY201 Health Psychology | Outline ready |
+| Behavioral Sciences | PSY201 Health Psychology | Complete |
 | Behaviour in Organisations | MGT202 Organisational Behaviour | To be written |
 | Behaviour Management in Class | EDU302 Classroom Management | To be written |
-| Behavioural Medicine | PSY201 Health Psychology | Outline ready |
-| Behavioural Science | PSY201 Health Psychology | Outline ready |
+| Behavioural Medicine | PSY201 Health Psychology | Complete |
+| Behavioural Science | PSY201 Health Psychology | Complete |
 | Big Data Analytics | INT404 Data Analytics | To be written |
 | Bills of Quantities | CIV405 Quantity Surveying | To be written |
 | Biochemistry | BCH201 Biochemistry | Outline ready |
@@ -792,8 +792,8 @@ Universities use different names for the same course. This list has 1767 titles 
 | Health and Safety Engineering | ENR401 Professional Practice and Safety | To be written |
 | Health Assessment | NUR201 Health Assessment | Outline ready |
 | Health Assessment and Physical Examination | NUR201 Health Assessment | Outline ready |
-| Health Behavior and Behavior Change | PSY201 Health Psychology | Outline ready |
-| Health Behaviour | PSY201 Health Psychology | Outline ready |
+| Health Behavior and Behavior Change | PSY201 Health Psychology | Complete |
+| Health Behaviour | PSY201 Health Psychology | Complete |
 | Health Education | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Education and Clinical Teaching | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Education and Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
@@ -802,7 +802,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Health Law | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Health Mathematics | MAT103 Mathematics for Health Sciences | Outline ready |
 | Health Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
-| Health Psychology | PSY201 Health Psychology | Outline ready |
+| Health Psychology | PSY201 Health Psychology | Complete |
 | Health Research Methods | RES301 Research Methods in Nursing | Outline ready |
 | Health Sciences Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Health Services Management | NUR403 Nursing Leadership and Management | Outline ready |
@@ -1163,7 +1163,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
 | Medical Nursing | NUR202 Adult Health Nursing I | Outline ready |
 | Medical Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
-| Medical Psychology | PSY201 Health Psychology | Outline ready |
+| Medical Psychology | PSY201 Health Psychology | Complete |
 | Medical Sociology | SOC101 Medical Sociology | Outline ready |
 | Medical Sociology and Anthropology | SOC101 Medical Sociology | Outline ready |
 | Medical Statistics | STA201 Probability and Biostatistics | Outline ready |
@@ -1453,13 +1453,13 @@ Universities use different names for the same course. This list has 1767 titles 
 | Psychiatric Nursing | NUR305 Mental Health Nursing | Outline ready |
 | Psychiatry for Nurses | NUR305 Mental Health Nursing | Outline ready |
 | Psychology | PSY110 Introduction to Psychology | To be written |
-| Psychology for Health Professionals | PSY201 Health Psychology | Outline ready |
-| Psychology for Nurses | PSY201 Health Psychology | Outline ready |
+| Psychology for Health Professionals | PSY201 Health Psychology | Complete |
+| Psychology for Nurses | PSY201 Health Psychology | Complete |
 | Psychology I | PSY110 Introduction to Psychology | To be written |
 | Psychology of Education | EDU201 Educational Psychology | To be written |
-| Psychology of Health and Illness | PSY201 Health Psychology | Outline ready |
+| Psychology of Health and Illness | PSY201 Health Psychology | Complete |
 | Psychology of Learning | EDU201 Educational Psychology | To be written |
-| Psychosocial Aspects of Health | PSY201 Health Psychology | Outline ready |
+| Psychosocial Aspects of Health | PSY201 Health Psychology | Complete |
 | Psychosocial Support | SWK304 Mental Health and Psychosocial Support | To be written |
 | Public Administration | PAD101 Introduction to Public Administration | To be written |
 | Public Budgeting | PAD203 Public Finance and Budgeting | To be written |

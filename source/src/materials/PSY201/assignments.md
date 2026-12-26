@@ -81,15 +81,17 @@ Take the questions from the private question bank, and keep the papers private. 
 
 ### Two sample questions for chapter 3
 
-1. Many families know that mosquitoes bring malaria, but the net stays in its bag. What does this show? **a** Knowledge is not enough for behaviour. **b** The families did not listen. **c** Nets do not work. **d** Fear was too small.
-7. What is a social norm? Give an example.
+**1.** Many families know that mosquitoes bring malaria, but the net stays in its bag. What does this show? **a** Knowledge is not enough for behaviour. **b** The families did not listen. **c** Nets do not work. **d** Fear was too small.
+
+**7.** What is a social norm? Give an example.
 
 *Answers:* 1 a. 7: What people around me do and expect (1), for example "None of my friends wears a helmet" (1).
 
 ### Two sample questions for chapter 8
 
-2. After how long do we speak of long-term pain? **a** After one week. **b** After three weeks. **c** After more than three months. **d** After more than two years.
-8. Name one thing that opens the gate and one that closes it.
+**2.** After how long do we speak of long-term pain? **a** After one week. **b** After three weeks. **c** After more than three months. **d** After more than two years.
+
+**8.** Name one thing that opens the gate and one that closes it.
 
 *Answers:* 2 c. 8: For example fear (1) and rubbing (1).
 
@@ -140,13 +142,13 @@ The mark is for doing the task honestly. It is not for success and not for speak
 
 | Line | My plan |
 |---|---|
-| What I will do, exactly | |
-| When, where, how often, with whom | |
-| How sure am I, from 0 to 10? (at least 7) | |
-| *If* ... *then* I begin | |
-| *If* (a hard day) ... *then* | |
-| My small reward | |
-| What I count each day | |
+| What I will do, exactly | ________________________________________ |
+| When, where, how often, with whom | ________________________________________ |
+| How sure am I, from 0 to 10? (at least 7) | ________________________________________ |
+| *If* ... *then* I begin | ________________________________________ |
+| *If* (a hard day) ... *then* | ________________________________________ |
+| My small reward | ________________________________________ |
+| What I count each day | ________________________________________ |
 
 ### The diary: one line each day
 
