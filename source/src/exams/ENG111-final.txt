@@ -1,0 +1,40 @@
+A|R|What does the root nephr/o mean?|kidney|nerve|liver|bone|Nephritis is inflammation of the kidney. Nerve is neur/o.
+A|R|Which prefix means "around"?|peri-|pre-|para-|per-|The pericardium is the bag around the heart.
+A|R|What does eu- mean?|normal, good|too little|without|against|Euthyroid means that the thyroid works normally.
+A|R|What does -rrhoea mean?|flow|bursting out of blood|narrowing|stitching|Diarrhoea is a flow through. Bleeding is -rrhage.
+A|A|Which term means "repair of a joint"?|arthroplasty|arthrotomy|arthroscopy|arthrocentesis|-Plasty is repair by surgery.
+A|A|You know that neo- is new and nat/o is birth. What is a neonate?|A newborn baby|A baby before birth|A woman after birth|A second pregnancy|Read the parts together: new and born.
+A|R|What is the difference between -ectomy and -otomy?|-Ectomy is removal, and -otomy is cutting into|-Ectomy is cutting into, and -otomy is removal|-Ectomy is an opening, and -otomy is removal|There is no difference in meaning|Take it out: -ectomy. Cut into it: -otomy.
+A|R|What does -aemia tell you?|Something about the blood|Something about the urine|Something about breathing|Something about pain|Anaemia and glycaemia are about the blood. Urine is -uria.
+B|R|A person lies on the back with the face up. Which word fits?|supine|prone|lateral|sagittal|Prone is lying on the front, face down.
+B|R|Which plane divides the body into left and right?|sagittal|transverse|frontal|coronal|Frontal and coronal are two names for one plane: front and back.
+B|A|A wound is "5 cm distal to the left elbow". Where is it?|Below the elbow, toward the hand|Above the elbow, toward the shoulder|On the inner side of the elbow|On the back of the elbow|Distal is further from where the arm joins the trunk.
+B|R|What is a greenstick fracture?|The bone bends and breaks on one side only|The bone is broken in many pieces|The skin over the break is open|The break turns around the bone|It is seen in children.
+B|R|What is the difference between a sprain and a strain?|A sprain is a ligament; a strain is a muscle or tendon|A sprain is a muscle or tendon; a strain is a ligament|A sprain is a broken bone; a strain is a bruise|A sprain is old; a strain is new|Strain has a t, like tendon.
+B|A|Which term means "inflammation of muscle"?|myositis|myelitis|myopathy|mycosis|My/o is muscle and -itis is inflammation. Myelitis is the spinal cord or marrow.
+C|R|In 134/86 mmHg, what is 86?|the diastolic pressure|the systolic pressure|the heart rate|the difference of two pressures|The second number is the pressure when the heart rests and fills.
+C|R|What is an embolus?|Material that travels in the blood|A clot that stays where it was made|A weak place that bulges out|Fat in the wall of an artery|A clot that stays is a thrombus.
+C|A|A blood count shows too few platelets. Which term fits?|thrombocytopenia|thrombocytosis|leukopenia|anaemia|Thrombocyte is platelet, and -penia is too few.
+C|R|What is a cardiac arrest?|The heart has stopped pumping|A part of the heart muscle gets no blood|The heart is weak but still works|The heart beats too fast|A heart attack is a different emergency, although it can lead to an arrest.
+C|R|What does chronic mean?|lasting for a long time|very dangerous|sudden|coming in the night|Sudden or recent is acute.
+C|R|What does cholecyst/o mean?|gallbladder|bladder|pancreas|large intestine|Chol/e is bile, and a cyst is a bag.
+C|A|A patient has black, sticky stools with digested blood. Which word belongs in the record?|melaena|haematemesis|jaundice|haemorrhoids|Melaena is a danger sign. Haematemesis is vomiting blood.
+C|A|Which examination looks at the airways of the lung with a tool?|bronchoscopy|laparoscopy|colonoscopy|spirometry|Bronch/o is the large airway, and -scopy is looking with a tool.
+D|R|How many tubes with the name urethra does a person usually have?|One|Two|Three|Four|There are two ureters and one urethra.
+D|R|When is a baby born preterm?|Before 37 completed weeks|Before 40 completed weeks|After 42 weeks|With a low weight at any time|This is the definition of the World Health Organization for babies born alive.
+D|A|A record says G4 P2. What do you know?|She has been pregnant four times and has two counted births|She has four children, and two were boys|She has given birth four times, with two operations|She is in month four of her second pregnancy|Gravida counts pregnancies, and para counts births.
+D|R|What does -uria mean?|in the urine|in the blood|in the stool|in the milk|Haematuria is blood in the urine.
+D|R|Which word means "cannot move both legs"?|paraplegia|hemiplegia|monoplegia|quadriplegia|Hemiplegia is one side of the body.
+D|A|An older man was well yesterday and is very confused today. Which word fits better?|delirium|dementia|depression|syncope|Delirium is sudden, and he needs a doctor today. Dementia is slow.
+D|R|What does mening/o mean?|the covering of the brain and spinal cord|the largest part of the brain|the mind|a nerve|Meningitis is inflammation of this covering.
+D|R|What is a cataract?|The lens of the eye is cloudy|The pressure in the eye is high|The eyelid is inflamed|The eye sees double|Damage of the eye nerve, often with high pressure, is glaucoma.
+E|R|What does polydipsia mean?|great thirst|great hunger|much urine|much sugar|-Dipsia is thirst. Much urine is polyuria.
+E|R|Which of these is a cancer?|melanoma|lipoma|haematoma|adenoma|Melanoma is an exception: it ends only in -oma, but it is a cancer.
+E|R|An illness is always present in one area. Which word fits?|endemic|epidemic|pandemic|nosocomial|An epidemic is more cases than expected.
+E|R|In the TNM system, what does M1 mean?|The cancer was found in a distant part of the body|One lymph node nearby has cancer|The tumour is one centimetre large|No spread was found|M stands for metastasis.
+F|R|What does "sublingual" mean?|under the tongue|under the skin|into the cheek|into the nose|Lingu/o is tongue.
+F|R|Which picture is made with a strong magnet and without X-rays?|MRI|CT|mammography|radiograph|MRI is magnetic resonance imaging. CT uses X-rays.
+F|R|Why should you write "units" and not "U"?|U was read as 0 or 4|U is not an English letter|U means "urgent" in most hospitals|U takes more time to write|With a zero more, the amount becomes ten times too large.
+F|R|Which form is safe?|0.5 mg|.5 mg|0.50 mg|.50 mg|Put a zero before the point and no zero at the end after the point.
+F|A|A woman hears: "Your test for tuberculosis is positive." She says: "Good news!" What do you say first?|"Positive means that the test found the germ"|"Yes, a positive result is always good"|"Please wait until next year for a new test"|"You should read the paper again"|Many patients think that positive is good. Correct it kindly, and bring the person who explains the result.
+F|R|You read "Pt with MS". What do you do?|Ask the writer what MS means|Choose the illness that you see most often|Ask a classmate for the best guess|Leave the word out of your report|MS has several meanings. Never guess.

@@ -1,6 +1,6 @@
 # Chapters that courses share
 
-Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has 96 chapters. "Ready" means that the chapter to copy is already written.
+Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has 97 chapters. "Ready" means that the chapter to copy is already written.
 
 The list is made from `source/src/shared.txt`. The build checks every course code and every chapter title.
 
@@ -87,9 +87,15 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 2. The body and its parts | ENG111 Medical Terminology, chapter 4: The body as a whole | Not yet | Everyday words; saying where it hurts |
-| 7. Medicines | ENG111 Medical Terminology, chapter 11: Medicines, tests and abbreviations | Not yet | Speaking about side effects |
+| 2. The body and its parts | ENG111 Medical Terminology, chapter 4: The body as a whole | Yes | Everyday words; saying where it hurts |
+| 7. Medicines | ENG111 Medical Terminology, chapter 11: Medicines, tests and abbreviations | Yes | Speaking about side effects |
 | 10. Letters and reports | ENG102 English Language II, chapter 9: Email and formal letters | Yes | Referral and discharge letters |
+
+## ENG111 Medical Terminology
+
+| Chapter here | Take it from | Ready | Add or change |
+|---|---|---|---|
+| 4. The body as a whole | ANA101 Anatomy and Physiology I, chapter 1: Organisation of the body | Yes | The words: roots, spelling, pronunciation and plain language |
 
 ## ENG112 Technical English for Science and Engineering
 

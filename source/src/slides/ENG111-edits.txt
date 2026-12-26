@@ -1,0 +1,83 @@
+1|-|Answers
+1|-|Possible answers
+1|-|Possible answer
+1|-|Example
+1|+|✗
+1|+|✓
+2|-|Answers
+2|-|Possible answers
+2|-|Possible answer
+2|-|Example
+2|+|✗
+2|+|✓
+3|-|Answers
+3|-|Possible answers
+3|-|Possible answer
+3|-|Example
+3|+|✗
+3|+|✓
+4|-|Answers
+4|-|Possible answers
+4|-|Possible answer
+4|-|Example
+4|+|✗
+4|+|✓
+5|-|Answers
+5|-|Possible answers
+5|-|Possible answer
+5|-|Example
+5|+|✗
+5|+|✓
+6|-|Answers
+6|-|Possible answers
+6|-|Possible answer
+6|-|Example
+6|+|✗
+6|+|✓
+7|-|Answers
+7|-|Possible answers
+7|-|Possible answer
+7|-|Example
+7|+|✗
+7|+|✓
+8|-|Answers
+8|-|Possible answers
+8|-|Possible answer
+8|-|Example
+8|+|✗
+8|+|✓
+9|-|Answers
+9|-|Possible answers
+9|-|Possible answer
+9|-|Example
+9|+|✗
+9|+|✓
+10|-|Answers
+10|-|Possible answers
+10|-|Possible answer
+10|-|Example
+10|+|✗
+10|+|✓
+11|-|Answers
+11|-|Possible answers
+11|-|Possible answer
+11|-|Example
+11|+|✗
+11|+|✓
+1|H|Part
+2|H|Part
+3|H|Part
+4|H|Part
+5|H|Part
+6|H|Part
+7|H|Part
+8|H|Part
+9|H|Part
+10|H|Part
+11|H|Part
+10|H|Letter
+10|-|When a patient asks
+10|-|"That is a very important question.
+10|-|This is honest.
+8|-|WHO uses this name
+7|-|32 breaths

@@ -1,12 +1,13 @@
 # Glossary
 
-1138 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+1181 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## A
 
 | Term | Meaning | Your language |
 |---|---|---|
 | Abbreviation | A short form of a word or name | |
+| Abdomen | The belly | |
 | Abduction | Movement away from the midline | |
 | Abscess | A collection of pus in a tissue | |
 | Absolute address | Stays the same, with $ signs | |
@@ -69,6 +70,7 @@
 | Anaphylaxis | A sudden allergic reaction that threatens life | |
 | Anatomy | Study of body structure | |
 | Antenatal | During pregnancy, before birth | |
+| Anterior | Toward the front | |
 | Antibiotic | A medicine that kills bacteria or stops their growth | |
 | Antibody | A protein made by the immune system that recognises a specific target | |
 | Antigen | Mark that the immune system can recognise | |
@@ -133,13 +135,16 @@
 | Basal metabolism | Energy that the body uses at rest | |
 | Base | Letter of the genetic message | |
 | Bath | Washing the whole body | |
+| Benign | Not cancer | |
 | Bereavement | The time after a death | |
 | Bevel | The slanted opening of the needle | |
 | Bias | A tendency that moves a judgement or result away from the truth | |
 | Bicarbonate | HCO₃⁻, the main base in blood | |
+| Bilateral | On both sides | |
 | Bile | Green-yellow liquid from the liver | |
 | Bilirubin | Yellow waste from old red cells | |
 | Biomagnification | Poison that becomes stronger along a food chain | |
+| Biopsy | A small piece of tissue taken for a test | |
 | Blood glucose | Amount of sugar in the blood | |
 | Blood pressure | Force of blood on artery walls | |
 | Body | The middle part, with the reasons and examples | |
@@ -213,6 +218,7 @@
 | Closed question | A question with a short answer, such as yes or no | |
 | Closed system | Catheter and bag that are not opened | |
 | Closing | The last part of a talk or letter | |
+| Clot | Blood that has become thick or solid | |
 | Cloud | Computers of another organisation that you use through the internet | |
 | Cochlea | Hearing organ in the inner ear | |
 | Code | Letters that stand for a kind of error | |
@@ -224,9 +230,12 @@
 | Collocation | (language) Words that often stand together | |
 | Colon | The mark **:** before a list or an explanation | |
 | Colonisation | Presence of organisms without illness | |
+| Colostomy | An opening from the large intestine to the skin | |
 | Colostrum | First milk | |
 | Column | A line of a table from top to bottom | |
 | Coma | Deep unconsciousness | |
+| Combining form | A root with its combining vowel, such as *cardi/o* | |
+| Combining vowel | A vowel, usually *o*, that joins two word parts | |
 | Comma | (language) The mark , that separates parts of a sentence | |
 | Common knowledge | A fact that most readers already know | |
 | Community | Group sharing a place or identity | |
@@ -315,11 +324,14 @@
 | Definition | A sentence that says exactly what a word means | |
 | Dehydration | Lack of body water | |
 | Deinfibulation | Operation that opens the narrowed area | |
+| Delirium | Sudden confusion, often because of another illness | |
 | Delivery | Bringing something to a person or a place | |
 | Deltoid | Shoulder muscle | |
+| Dementia | Slow loss of memory and thinking | |
 | Denaturation | Loss of protein shape | |
 | Dentures | Removable false teeth | |
 | Dependent part | (grammar) A part of a sentence that cannot stand alone | |
+| Depression | An illness with low mood or loss of interest | |
 | Dermatome | Skin area served by one spinal nerve | |
 | Dermis | Strong inner layer with vessels, nerves and glands | |
 | Describe | To say what somebody or something is like | |
@@ -331,6 +343,7 @@
 | Diaphragm | Main muscle for breathing in | |
 | Diarrhoea | Frequent loose stool | |
 | Diastole | The heart rests and fills | |
+| Diastolic | About the time when the heart rests and fills | |
 | Diastolic pressure | Pressure in arteries when the heart relaxes | |
 | Differ | To be or to say something different | |
 | Difference | What makes one thing not the same as others | |
@@ -368,6 +381,7 @@
 | Dysentery | Diarrhoea with blood | |
 | Dysphagia | Difficulty in swallowing | |
 | Dyspnoea | Difficult or uncomfortable breathing | |
+| Dysuria | Pain when passing urine | |
 
 ## E
 
@@ -380,6 +394,7 @@
 | Ecosystem | Living things and their surroundings | |
 | Edit | To look at a text again and make it better | |
 | Effect | What happens because of a cause | |
+| Electrocardiogram | A record of the electricity of the heart | |
 | Electrolyte | A charged mineral in body fluid, such as sodium or potassium | |
 | Electron | Light negative particle around the nucleus | |
 | Element | Substance with one kind of atom | |
@@ -388,6 +403,7 @@
 | Employer | A person or company that gives work | |
 | Encrypted | Written in a secret form for the journey | |
 | Endometrium | Lining of the uterus | |
+| Endoscopy | Looking inside the body with a tool | |
 | Enema | Fluid that is put into the rectum | |
 | Entry | All the facts about one word in a dictionary or notebook | |
 | Enzyme | Protein that speeds up one reaction | |
@@ -395,9 +411,11 @@
 | Epidemiology | Study of how disease is distributed and what influences it | |
 | Epidermis | Outer layer of the skin | |
 | Epithelium | Tissue that covers and lines | |
+| Eponym | A word made from the name of a person | |
 | Equity | Fair opportunity for health according to need | |
 | Errand | A small task for which you have to go somewhere | |
 | Error log | A list of your own errors and repairs | |
+| Erythema | Redness of the skin | |
 | Essay | A short text that answers a question with a point and support | |
 | Essential amino acid | Must come from food | |
 | Ester | Bond formed from an acid and an alcohol | |
@@ -488,6 +506,7 @@
 | Generative AI | AI that makes new text, pictures or sound | |
 | Generic name | Name of the substance, not of the brand | |
 | Genotype | The alleles a person has | |
+| Gestation | Time in the womb | |
 | GFR | Volume filtered in one minute | |
 | Give up | To stop trying to do something | |
 | Gland | Organ that makes and releases a substance | |
@@ -512,10 +531,12 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Haematocrit | Share of the blood that is red cells | |
+| Haematoma | A collection of blood in the tissue | |
 | Haemoglobin | Protein in red cells that carries oxygen | |
 | Haemolysis | Bursting of red blood cells | |
 | Haemorrhage | Heavy bleeding | |
 | Half-life | Time in which half of the atoms change | |
+| Hallucination | Seeing or hearing something that is not there | |
 | Hand over | Here: to give the next part of a talk to another speaker | |
 | Handout | Paper or file with the details | |
 | Handover | Passing responsibility and information | |
@@ -528,6 +549,7 @@
 | Heading | The title of one part of a text | |
 | Health | Well-being of body, mind and social life | |
 | Health centre | Facility giving primary care | |
+| Heart attack | A part of the heart muscle gets no blood | |
 | Heatstroke | Dangerous overheating with a change in the brain | |
 | Helminth | Parasitic worm | |
 | Helping verb | (grammar) A verb such as *do, did* or *have* that helps the main verb | |
@@ -640,7 +662,9 @@
 | Label | The words on a box, bottle or packet | |
 | Lactate | Product of glycolysis when oxygen use is too slow | |
 | Lancet | Small sharp point for a finger prick | |
+| Laparotomy | An operation that opens the belly | |
 | Larynx | Voice box | |
+| Lateral | Further from the middle line of the body | |
 | Lateral reading | Leave the page and see what others say about it | |
 | Laxative | Medicine that helps to pass stool | |
 | Layout | Ready places for title, text and picture | |
@@ -648,6 +672,7 @@
 | Leader | The person who guides a group | |
 | Legend | Explains colours or lines | |
 | Lens | Part that focuses light | |
+| Lesion | A changed or damaged place in tissue | |
 | Ligament | Joins bone to bone | |
 | Likely | Probable | |
 | Limit | Here: a border that makes a topic smaller | |
@@ -670,6 +695,7 @@
 | Main idea | What the writer says about the topic, in one sentence | |
 | Main part | The part of the sentence that can stand alone | |
 | Main point | Your answer to the question in one sentence | |
+| Malignant | Cancer; can grow into other tissue and spread | |
 | Malnutrition | Too little, too much or unbalanced nutrition | |
 | Malware | Harmful software | |
 | Margin | Empty space at the side of the page | |
@@ -683,6 +709,7 @@
 | Mbps | Million bits per second | |
 | Mean | The average | |
 | Mean, average | Sum divided by the number of values | |
+| Medial | Nearer to the middle line of the body | |
 | Median | Value in the middle of a sorted list | |
 | Megabyte, gigabyte | About a million bytes; about a thousand million bytes | |
 | Meiosis | Division that makes eggs or sperm | |
@@ -692,8 +719,10 @@
 | Memory (RAM) | Short-term work space, empty without power | |
 | Memory cell | Cell that remembers an antigen | |
 | Meninges | Three membranes around brain and cord | |
+| Meningitis | Inflammation of the covering of the brain and spinal cord | |
 | Meniscus | Curve on the surface of a liquid in glass | |
 | Menopause | End of monthly periods | |
+| Menstruation | Monthly bleeding | |
 | Message | The one thing that they should remember | |
 | Metabolism | Chemical processes that keep the body alive | |
 | Metastasis | Spread of cancer to another place | |
@@ -730,6 +759,7 @@
 |---|---|---|
 | Nasal prongs | Small tube with two openings for the nose | |
 | Nasogastric tube | Tube through the nose into the stomach | |
+| Nausea | Feeling that you want to vomit | |
 | Near miss | Event that could have caused harm but did not | |
 | Nebuliser | Machine that turns liquid into mist | |
 | Necessary | That must be done or must be there | |
@@ -775,6 +805,7 @@
 | Opponent | A person who is against an idea | |
 | Opposite | A word with a completely different meaning, such as *hot* and *cold* | |
 | Option | One of the things that you can choose | |
+| Oral | By mouth | |
 | Oral rehydration solution | Exact mixture of glucose, salts and water to drink | |
 | Order | What comes first, second and last | |
 | Organ | Tissues joined for one task | |
@@ -812,6 +843,7 @@
 | Pallor | Pale colour, seen in the eyelids, tongue or palms | |
 | Pancreatitis | Inflammation of the pancreas | |
 | Paragraph | Text up to the next Enter | |
+| Paralysis | Not able to move a part of the body | |
 | Paraphrase | Say an idea in your own words | |
 | Parasympathetic | Rests, digests and saves | |
 | Parathyroid | Small glands that control calcium | |
@@ -869,6 +901,8 @@
 | Position | Placement of the body | |
 | Possible | That can happen or can be true | |
 | Post | Here: a job in an organisation | |
+| Posterior | Toward the back | |
+| Postoperative | After an operation | |
 | Postpartum | After birth | |
 | Postural hypotension | Fall of blood pressure on standing | |
 | Potassium | Main salt inside the cells | |
@@ -887,6 +921,7 @@
 | Press | To push hard on something | |
 | Pressure | Force of particles on a surface | |
 | Pressure injury | Skin and tissue damage from pressure | |
+| Preterm | Born before 37 completed weeks | |
 | Prevalence | Number or share of people with a condition at a given time | |
 | Prevention | Action that stops disease or limits harm | |
 | Preview | To look at the title and headings before you read | |
@@ -932,6 +967,7 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| Quadrant | One of four parts of the abdomen | |
 | Quantity | How much or how many | |
 | Quarantine | Separation of people who were exposed but are not ill | |
 | Question word | (grammar) A word such as *who, when* or *why* | |
@@ -948,6 +984,7 @@
 | Ransomware | Malware that locks files and asks for money | |
 | Reabsorption | Taking back into the blood | |
 | Reactant | Substance at the start of a reaction | |
+| Read-back | The listener repeats a message, so that a mistake can be found | |
 | Reason | Why something is so | |
 | Rebuttal | An answer to an objection | |
 | Receptor | Place on a cell where a chemical fits | |
@@ -962,6 +999,7 @@
 | Refeeding | Starting food again after starvation | |
 | Reference | The full address of a source in the list | |
 | Reference list | The list of all sources at the end of a text | |
+| Reference range | The values of most healthy people | |
 | Referral | Sending a patient to another service | |
 | Referred pain | Pain felt away from its cause | |
 | Reflex | Fast automatic response | |
@@ -1001,6 +1039,7 @@
 | Rise | To go up; an upward change | |
 | Risk | The chance that something bad happens | |
 | Role | The work that one person has in a group | |
+| Root | The main part of a word | |
 | Route | The way a medicine enters the body | |
 | Router | Device that sends data the right way | |
 | Routine | Things that you do again and again in the same order | |
@@ -1072,6 +1111,7 @@
 | Spam | Unwanted mail to many people | |
 | Speaker | The person who is talking | |
 | Speaker notes | Text that only the speaker sees | |
+| Specialist | A person with extra training in one field | |
 | Species | Group of living things that can have young together | |
 | Specimen | Material from the body for a test | |
 | Spinal nerve | Nerve that leaves the spinal cord | |
@@ -1089,6 +1129,7 @@
 | Stigma | Shame or rejection attached to a person because of a condition | |
 | Stock | What you have in the box or bottle | |
 | Stock solution | Strong solution from which others are made | |
+| Stoma | An opening that a surgeon makes to the skin | |
 | Stool | Solid waste from the bowel | |
 | Storage | Long-term place for files and programs | |
 | Storm | Very bad weather with strong wind and rain | |
@@ -1131,6 +1172,7 @@
 | Synovial fluid | Slippery fluid inside a joint | |
 | Synthesis | A text that joins several sources around one idea | |
 | Systole | The heart squeezes | |
+| Systolic | About the time when the heart squeezes | |
 | Systolic pressure | Pressure in arteries when the heart contracts | |
 
 ## T
@@ -1194,6 +1236,7 @@
 | Ulcer | An open sore on skin or inside the body | |
 | Umbilical cord | Cord with two arteries and one vein | |
 | Unfriendly | Not kind | |
+| Unilateral | On one side | |
 | Unit | What is counted or measured, such as litres or people | |
 | Unity | All sentences are about the same point | |
 | Unless | If not; except if | |

@@ -807,7 +807,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Health Sciences Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Health Services Management | NUR403 Nursing Leadership and Management | Outline ready |
 | Health Statistics | STA301 Mathematics and Biostatistics | Outline ready |
-| Healthcare Terminology | ENG111 Medical Terminology | Outline ready |
+| Healthcare Terminology | ENG111 Medical Terminology | Complete |
 | Heat and Mass Transfer | MEC303 Heat Transfer | To be written |
 | Heat Transfer | MEC303 Heat Transfer | To be written |
 | Heating, Ventilation and Air Conditioning | MEC401 Refrigeration and Air Conditioning | To be written |
@@ -1013,7 +1013,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Language Communication Skills | LAN100 Communication in the Local Language | To be written |
 | Language Communication Skills | LAN101 Professional Communication in the Local Language | Outline ready |
 | Language Learning | EGL305 Second Language Learning | To be written |
-| Language of Medicine | ENG111 Medical Terminology | Outline ready |
+| Language of Medicine | ENG111 Medical Terminology | Complete |
 | Language Testing | EGL306 English Tests and Materials | To be written |
 | Large and Multigrade Classes | PRI401 Large and Multigrade Classes | To be written |
 | Law Clinic | LAW480 Legal Attachment | To be written |
@@ -1168,9 +1168,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Sociology and Anthropology | SOC101 Medical Sociology | Outline ready |
 | Medical Statistics | STA201 Probability and Biostatistics | Outline ready |
 | Medical Statistics | STA301 Mathematics and Biostatistics | Outline ready |
-| Medical Terminology | ENG111 Medical Terminology | Outline ready |
-| Medical Terms | ENG111 Medical Terminology | Outline ready |
-| Medical Vocabulary | ENG111 Medical Terminology | Outline ready |
+| Medical Terminology | ENG111 Medical Terminology | Complete |
+| Medical Terms | ENG111 Medical Terminology | Complete |
+| Medical Vocabulary | ENG111 Medical Terminology | Complete |
 | Medical-Surgical Nursing I | NUR202 Adult Health Nursing I | Outline ready |
 | Medical-Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Mental Health | NUR305 Mental Health Nursing | Outline ready |
@@ -1702,7 +1702,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | TEFL II | EGL304 Teaching English II | To be written |
 | Telecommunication Engineering | EEE307 Communication Systems | To be written |
 | Telecommunications | EEE307 Communication Systems | To be written |
-| Terminology for Health Professionals | ENG111 Medical Terminology | Outline ready |
+| Terminology for Health Professionals | ENG111 Medical Terminology | Complete |
 | TESOL I | EGL303 Teaching English I | To be written |
 | TESOL II | EGL304 Teaching English II | To be written |
 | Testing and Verification | SWE302 Software Testing and Quality | To be written |

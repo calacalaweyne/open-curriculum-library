@@ -90,8 +90,8 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 2. The body and its parts | [ENG111 Medical Terminology](../../courses/ENG111/1-course-outline.md), chapter 4: The body as a whole | Everyday words; saying where it hurts |
-| 7. Medicines | [ENG111 Medical Terminology](../../courses/ENG111/1-course-outline.md), chapter 11: Medicines, tests and abbreviations | Speaking about side effects |
+| 2. The body and its parts | [ENG111 Medical Terminology](../../courses/ENG111/1-course-outline.md), chapter 4: The body as a whole (ready) | Everyday words; saying where it hurts |
+| 7. Medicines | [ENG111 Medical Terminology](../../courses/ENG111/1-course-outline.md), chapter 11: Medicines, tests and abbreviations (ready) | Speaking about side effects |
 | 10. Letters and reports | [ENG102 English Language II](../../courses/ENG102/1-course-outline.md), chapter 9: Email and formal letters (ready) | Referral and discharge letters |
 
 ## Assessment

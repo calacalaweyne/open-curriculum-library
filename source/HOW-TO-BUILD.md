@@ -118,7 +118,7 @@ Students have the lecture notes. The lecturer teaches with the slides. A slide h
 - When a part stays in the notes, the slide shows a hint, for example "More in your notes: section 3". The full text is in the speaker notes for the lecturer.
 - Write a formula or a web address between backticks, for example `=B2*C2`. It then stays whole on slides, in Word and on the website.
 - `ICONS` in `slides.js` gives a course outside health its own icons.
-- The build chooses what stays. Check its choice, and correct it in `src/slides/<CODE>-edits.txt`: `9|+|Start of a paragraph` keeps it on the slide, `9|-|Start of a paragraph` leaves it in the notes, and `9|T|Title` keeps every slide with that title. The first number is the chapter.
+- The build chooses what stays. Check its choice, and correct it in `src/slides/<CODE>-edits.txt`: `9|+|Start of a paragraph` keeps it on the slide, `9|-|Start of a paragraph` leaves it in the notes, and `9|T|Title` keeps every slide with that title. `9|H|Part` keeps every table whose first column has the heading Part. The first number is the chapter.
 - A deck opens with the class plan. Every slide has its minutes in the speaker notes, and the minutes add up to the class time.
 - Each part of the lesson plan becomes a "Your turn" slide after its section. The last slides say what to read at home.
 - A very full chapter gets a demonstration class at the start of the practical session. In `lessons.txt`, put `++` on its own line after the plan, then one row: `30|Demonstration: name|Lecturer|Students|Title of a slide;Title of another slide`. These slides move to the end of the deck. A `+` before a title shows the slide again and also leaves it in class. The demonstration uses laboratory time, so the credits stay the same.

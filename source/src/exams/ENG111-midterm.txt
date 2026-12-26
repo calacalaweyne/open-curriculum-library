@@ -1,0 +1,16 @@
+A|R|Which part of a medical word usually stands at the end and tells you what happens to the body part?|The suffix|The prefix|The root|The linking vowel|You read a term from the suffix first.
+A|A|Which spelling is right for "study of the kidney"?|nephrology|nephrlogy|nephritis|nephroslogy|The suffix -logy begins with a consonant, so the linking vowel o stays.
+B|R|What does the prefix tachy- mean?|fast|slow|much or many|difficult|Tachycardia is a fast heart rate. Slow is brady-.
+B|R|Which prefix means "under"?|sub-|supra-|inter-|peri-|Subcutaneous means under the skin. Supra- is above.
+B|A|A word begins with the prefix an-, and the root means "urine". What does the word say?|There is almost no urine|There is too much urine|There is blood in the urine|Passing urine hurts|A- and an- mean without. Anuria is almost no urine.
+C|R|What does -megaly mean?|too large|narrowing|pain|softening|Hepatomegaly is a liver that is too large.
+C|R|Which suffix means "looking inside with a tool"?|-scopy|-graphy|-gram|-metry|Gastroscopy is looking into the stomach. -Graphy is recording.
+C|A|A patient has a gastrostomy. What did the surgeon do?|Made an opening into the stomach|Removed the whole stomach|Looked into the stomach with a tool|Fixed the stomach in its place|-Ostomy is an opening. Removal is -ectomy.
+D|R|Which word means "further from the middle line of the body"?|lateral|medial|proximal|superior|Later/o is side. Medial is nearer to the middle line.
+D|R|In which quadrant is the appendix?|RLQ|RUQ|LLQ|LUQ|The appendix lies in the right lower quadrant.
+E|R|What does chondr/o mean?|cartilage|rib|joint|tendon|Chondritis is inflammation of cartilage. Rib is cost/o.
+E|A|A note says "myelitis". Which part of the body can be affected?|The spinal cord|A muscle|A joint|A tendon|Myel/o is spinal cord or bone marrow. Muscle is my/o, and its inflammation is myositis.
+F|R|Which part means "clot"?|thromb/o|ather/o|phleb/o|angi/o|A thrombus is a clot that stays where it was made.
+F|R|What does leukocytosis mean?|There are more white blood cells than usual|There is a cancer of the blood cells|There are too few white blood cells|There are too few platelets|-Cytosis is often too many cells. It is not the same as leukaemia.
+G|R|Which word means "coughing up blood"?|haemoptysis|haematemesis|epistaxis|melaena|-Ptysis is spitting or coughing up. Haematemesis is vomiting blood.
+G|R|What does dysphagia mean?|difficulty in swallowing|difficulty with language|difficult breathing|discomfort after eating|-Phagia is eating or swallowing. Dysphasia is difficulty with language.

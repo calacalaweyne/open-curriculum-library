@@ -82,6 +82,14 @@ The course has 11 chapters. The schedule fits a 15-week semester, with a midterm
 | 13–14 | – | Presentations and quizzes | Patient words: students translate a real type of report into plain language; quiz on the chapters after the midterm |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 4. The body as a whole | [ANA101 Anatomy and Physiology I](../../courses/ANA101/1-course-outline.md), chapter 1: Organisation of the body (ready) | The words: roots, spelling, pronunciation and plain language |
+
 ## Assessment
 
 | Component | Weight |

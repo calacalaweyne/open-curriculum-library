@@ -135,7 +135,7 @@ def number(out):
             for k, y in enumerate(same): y['k'], y['of'] = k, len(same)
 def plainof(x): return clean('. '.join(' | '.join(map(str, r)) for r in x['rows']) if 'rows' in x else ' '.join(i if isinstance(i, str) else ': '.join(i) for i in x['items']))
 def edits(code, n):
-    """src/slides/<CODE>-edits.txt: a hand-made choice for a paragraph. 9|-|Start of the paragraph leaves it in the notes, 9|+|Start keeps it on the slide, 9|T|Title keeps every slide with this title."""
+    """src/slides/<CODE>-edits.txt: a hand-made choice for a paragraph. 9|-|Start of the paragraph leaves it in the notes, 9|+|Start keeps it on the slide, 9|T|Title keeps every slide with this title, 9|H|Heading keeps every table whose first column has this heading."""
     f = pathlib.Path(__file__).parent/f'src/slides/{code}-edits.txt'; e = {}
     for l in (f.read_text().splitlines() if f.exists() else []):
         a, b, c = l.split('|', 2)
@@ -151,7 +151,7 @@ def leave(out, x, text=None):
 def present(out, ed):
     """A slide is for teaching in front of a class. Long explanation stays in the lecture notes, and the slide gives a hint where to read it."""
     for x in out:
-        if x['title'] in ed.get('T', []): x['must'] = 1
+        if x['title'] in ed.get('T', []) or x['kind'] == 'table' and x['head'][0] in ed.get('H', []): x['must'] = 1
     for x in [x for x in out if x['kind'] == 'text' and x.get('part') != 'Practice']:
         rows, gone = [], []
         for p in x['items']:                      # a paragraph stays or goes as a whole, so that no sentence loses its meaning.

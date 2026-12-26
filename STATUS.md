@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-11 courses are complete, 55 have an outline, and 338 are still to be written.
+12 courses are complete, 54 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -13,7 +13,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | Semester | Code | Course | Credits | Status |
 |---|---|---|---|---|
 | 1 | ENG101 | English Language I | 3 (3-0-0) | Complete |
-| 1 | ENG111 | Medical Terminology | 2 (2-0-0) | Outline ready |
+| 1 | ENG111 | Medical Terminology | 2 (2-0-0) | Complete |
 | 1 | LAN101 | Professional Communication in the Local Language | 2 (2-0-0) | Outline ready |
 | 1 | BIO101 | General Biology for Health Sciences | 3 (2-1-0) | Complete |
 | 1 | CHM101 | Chemistry for Health Sciences | 3 (2-1-0) | Complete |
