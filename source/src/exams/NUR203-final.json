@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2303,
+"top":[["A","Care before and during surgery","1–2",5,5,2],["B","Recovery and care after surgery","3–4",6,6,3],["C","Abdomen, kidneys and men's health","5–7",6,6,0],["D","Nervous system","8–9",6,6,5],["E","Bones, joints, skin and burns","10–11",7,6,5],["F","Eyes, ears, nose and throat","12–13",5,5,0],["G","Cancer nursing","14",5,6,5]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":2,"A":3,"N":1}],"43":["C",{"R":3,"A":3}],"44":["D",{"R":2,"A":3,"N":1}],"45":["E",{"R":3,"A":2,"N":1}],"46":["F",{"R":2,"A":3}],"47":["G",{"R":2,"A":2,"N":2}]},"cases":{"48":{"A":3,"N":7},"49":{"A":3,"N":7}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}

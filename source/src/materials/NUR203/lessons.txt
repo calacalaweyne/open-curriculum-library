@@ -1,0 +1,152 @@
+#1|Consent form and a ward checklist, skin marker, a clock face, a clear carbohydrate drink or its picture, role-play cards
+6|Opening case: two patients for the morning list|Read the case of Mr. Quispe and Mrs. Adeyemi|Name in pairs what they would report, and to whom
+20|Assessment before surgery and risk scores|Recall NUR102 chapter 13, then show the nursing history table and the ASA classes|Take a short history from a partner and find two risks
+20|Consent: the nurse checks that consent is real|Show the consent figure and the five stop situations|Role-play the consent check of Mrs. Adeyemi in threes
+20|Preparation of the body: fasting, skin, warmth, and anxiety, faith and modesty|Show the fasting timeline and the faith and modesty points|Calculate fasting times for three list times; plan care for a patient who asks for a female carer
+9|Nursing care before surgery: marking, checklist and handover|Show a wrong mark on a drawing and read the SBAR of Mr. Quispe|Complete a ward checklist for a case card and give the handover
+10|Class activity: three ward problems|Walk round the pairs|Solve the three tasks in pairs|Class activity
+5|Check and close|Ask self-test questions 2, 3 and 5|Write one rule they will use on the ward
+#2|Sterile gloves and gown, a swab pack and count board, an arm board or chair, a printed WHO Surgical Safety Checklist, drapes
+6|Opening case: the missing swab|Read the case of Mrs. Khoury|Say in pairs what should have happened at the start and what happens now
+20|The theatre team and asepsis in theatre|Show the theatre figure and demonstrate closed gloving|Practise hand rub steps and closed gloving in pairs
+20|The WHO Surgical Safety Checklist|Show the three pauses and the study results|Act the Sign In and Time Out in threes with the printed checklist
+18|Counting swabs, sharps and instruments|Show the five moments and the wrong-count steps|Count a swab pack aloud in pairs; search for a hidden swab
+11|Positioning the patient and nursing care during surgery|Position a volunteer on a chair with an arm board|Find the risks to nerves, skin and dignity
+10|Class activity: act the Time Out and the count|Walk round the groups|Solve the three tasks in threes|Class activity
+5|Check and close|Ask self-test questions 1, 2 and 6|Write the one sentence they will say if a count is wrong
+#3|Airway manikin or a volunteer, suction catheter, face mask, pulse oximeter, thermometer, pictures of a laryngeal mask and spinal needle, Aldrete score cards
+10|Opening case: three patients in recovery|Read the case, write the observations on the board|Decide in pairs whom to help first and what to do in 30 seconds
+20|Types of anaesthesia and what to watch after each|Show the table and the spinal needle picture|Match six patients to their main risk
+20|Receiving the patient in recovery: handover and monitoring|Act a handover from the anaesthetist|List what was missing from the handover
+30|Airway and breathing|Show the airway figure and demonstrate chin lift and jaw thrust|Practise chin lift, jaw thrust and side position on a partner or manikin
+10|Check|Give three airway sounds|Students say the cause and the first action
+--
+25|Circulation, fluids and temperature|Show the blood pressure table and the NICE temperature rules|Decide for three observation sets: bleeding, spinal or pain
+20|Pain, nausea and confusion, and care after a spinal or epidural|Explain opioid checks and the Apfel score|Calculate the Apfel score of Ms. Choi and plan care
+20|Nursing care in recovery and discharge to the ward|Show the Aldrete figure and the AAGBI criteria|Score Mrs. Silva and write the SBAR handover
+15|Class activity: four recovery patients|Give the four patients|Solve the tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 6|Write one rule they will follow in recovery
+#4|Observation charts with a rising pulse, a fluid balance chart, a drain bag with coloured water, a pillow, anti-embolism stockings and tape measure, pictures of a wound infection and a DVT
+10|Opening case: three patients on the morning shift|Read the case of Mr. Diallo, Mrs. Petrova and Mr. Menon|Decide in pairs who is seen first and why
+25|Back on the ward: the first 24 hours|Show the observation plan, fluid balance and urine rules|Fill a fluid balance chart for Mr. Diallo and find the problem
+35|Bleeding and shock|Draw the pulse trend and show early and late signs|Find the bleeding patient in four charts; give the SBAR for Mr. Diallo
+10|Breathing and early walking|Demonstrate supported coughing with a pillow|Practise supported coughing on a partner
+10|Check|Give three short trends|Students say: call now, watch, or normal
+--
+15|Eating, catheters, drains and the first walk|Explain early food, catheter removal and the first walk|Plan Mrs. Petrova's first walk in pairs
+25|Infection after surgery|Show the fever table and the wound picture|Name causes for fevers on day 1, day 4 and day 8; plan care for Mr. Menon
+20|Clots in the legs and lungs, and nursing care on the ward|Show the clot figure; measure a leg for stockings|Measure a partner's leg; list when stockings must not be used
+20|Class activity: four ward patients|Give the four patients|Solve the tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 6|Write the discharge danger signs from memory
+#5|Nasogastric tube and drainage bag, a wound drain with bag and a suction bottle, coloured water in three bags, stoma pouches and measuring guides, paper stomas, scissors, fluid balance charts
+10|Opening case: three patients at 22:00|Read the case and write the observations on the board|Decide in pairs which patient is seen first and why
+20|The acute abdomen: first look, first actions|Explain the first actions with reasons and the sepsis hour|Put six first actions in order and give a reason for each
+25|Appendicitis and peritonitis|Show the appendix picture and the care before and after the operation|List the signs that the appendix has burst or an abscess has formed
+25|Bowel obstruction: drip and suck|Show the X-ray, the tube and the table of actions|Complete a fluid balance chart for Mr. Castillo and find the danger signs
+10|Check|Give three short situations: a laxative order, pain that suddenly goes, a constant pain with pulse 118|Decide what the nurse does first
+--
+15|Hernia: reducible, stuck or strangulated|Compare the three kinds and the care after repair|Sort six patients into planned repair, urgent review or emergency
+20|Drains and tubes|Show the drain, the bottle and the colour list|Check a drain on a partner step by step and name the colours to report
+20|Stomas: checking, emptying and changing|Show the stoma diagram and a pouch|Measure a paper stoma, cut a plate and say what to teach
+10|Nursing care after abdominal surgery|Build the care table on the board|Add one action with a reason for each priority
+15|Class activity: pulse, drain, ileostomy and hole size|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one teaching sentence for a patient going home with a stoma
+#6|A catheter with bag and sampling port, a clean jug, gauze or a sieve for straining urine, fluid balance and weight charts, an ECG with tall T waves, calculators, a picture of a fistula arm
+10|Opening case: three patients on the kidney ward|Read the case and list the three problems|Decide in pairs what to stop, what is urgent and what to calculate
+30|Urinary infection and the catheter|Show the catheter and the seven checks with the diagram|Find the errors in a catheter set up badly at the front of the class
+35|Stones and the blocked kidney|Explain renal colic, straining and the infected blocked kidney|Write the SBAR call for Mrs. Hosseini and the prevention teaching
+15|Check|Give three short situations: a bag on the floor, cloudy urine without fever, loin pain with shivering|Decide what the nurse does first
+--
+25|Acute kidney injury: KDIGO staging and what the nurse does|Show the staging diagram and the dangers table|Calculate mL/kg each hour for three patients and give the stage
+15|Chronic kidney disease|Explain the G and A categories and the nurse's role|Classify two patients and write one teaching point for each
+15|Dialysis: fistula, catheter and peritoneal dialysis|Show the fistula picture and describe a cloudy bag|List the arm rules and what to do with cloudy fluid
+10|Nursing care of the patient with kidney failure|Build the priorities table on the board|Add one action with a reason for each priority
+15|Class activity: urine, sepsis, creatinine and fluid allowance|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 3, 4 and 6|Write one sentence to teach a dialysis patient about fluid
+#7|A three-way catheter or picture, two bags of pink and red coloured water, a frequency-volume chart, irrigation fluid charts, calculators, a curtain or screen for role play
+10|Opening case: three men on the urology ward|Read the case and ask the discuss questions|Decide in pairs who needs help first, and how to respect Mr. Demir's wish
+25|Privacy, dignity and consent|Show the seven rules and the chaperone record|Role-play consent and a request for a male carer in groups of three
+35|The enlarged prostate and acute retention|Show the picture, the symptom table and the medicine table|Sort symptoms into voiding and storage, then put the retention steps in order
+20|Check|Give three short situations: a man who cannot pass urine, dizziness on tamsulosin, a foreskin left back|Decide what the nurse does first
+--
+30|Prostate surgery and bladder irrigation|Show the irrigation diagram and the coloured bags|Calculate the true urine output on three charts and name the blocked-catheter signs
+20|Prostate cancer and PSA testing|Explain the two guidelines and the treatment table|Write balanced PSA information for a man of 55
+15|Infections and testicular torsion, and nursing care of men with prostate and genital conditions|Show the scrotum diagram and the care table|Tell torsion from infection in two short cases
+15|Class activity: irrigation, blockage, PSA and SBAR|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 3, 5 and 6|Write one sentence that protects a man's dignity
+#8|Clock or watch, pen torch, GCS and neurological observation charts, cup of water and spoon, pillow, eye ointment tube and gauze, soft toothbrush
+10|Opening case: two patients at 05:10|Read the case, write both sets of findings on the board|Decide in pairs the time last known well and what Tendai says to the nurse aide
+30|Stroke: the first hour|Show the time window diagram and act the first hour with two students|Put the eight steps in order and give a reason for each
+25|Nursing care in the first days after a stroke|Show the stop signs of a swallow screen and the weak shoulder|Practise helping a partner sit up without pulling the arm
+15|Check|Give three short situations: a thirsty patient, a high pressure, a weak arm|Students decide what the nurse does first
+10|Teaching and discharge after a stroke|Ask what the family must know|Write three teaching points for Mr. Sato's wife
+--
+10|Back to Mr. Parata|Read his observations again|Say which sign is early and which is late
+30|Raised pressure in the skull and neurological observations|Show the climbing signs, then the GCS chart|Score two GCS sets by part and mark the change to report
+25|Care of the unconscious patient|Show the diagram, then show eye care and mouth care on a partner with a pen torch|Plan the care of one shift in groups of three
+15|Class activity: time, sips, order and eyes|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 6|Write the SBAR call for Mr. Parata in four sentences
+#9|Floor mat and pillow, watch with a second hand, empty buccal medicine syringe, medicine chart of a fasting patient, medical masks, a bed or table and a sheet for the log roll, cervical collar if available
+10|Opening case: the spoon and the board|Read the case|List in pairs the first three actions for Abebech and the harm to Mr. Aydin
+25|Seizures: care during and after|Act a seizure on the mat with a student|Do the first aid in pairs and write a seizure description
+25|Status epilepticus|Show the seizure clock and the empty syringe|Say what happens at 0, 5, 15 and 30 minutes
+20|Caring for a person with epilepsy on a surgical ward|Show a medicine chart with "nothing by mouth"|Write the plan for Abebech's tablets on the day of surgery
+10|Check|Give three short situations: a spoon, a 6-minute seizure, a missed dose|Students decide what the nurse does first
+--
+15|Epilepsy without stigma|Read the myths one by one|Answer each myth with a fact in their own words
+20|Bacterial meningitis: the first hours|Show the table of actions and the mask|Put on a mask and plan the room for droplet precautions
+30|Spinal injury and the log roll, and nursing care after spinal cord injury|Show the log roll diagram, then lead a log roll|Practise the log roll in teams of five, changing roles
+15|Class activity: clock, visitors, antibiotic and headache|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 2, 5 and 6|Write one sentence they will say to a family who fears epilepsy
+#10|Roll of bandage and padding, a wooden splint and cloth, a pen torch for capillary refill, a weight and rope or a picture of traction, a short arm cast or picture, an elastic bandage for stump wrapping, neurovascular observation charts
+10|Opening case: the tight cloth and the weight on the floor|Read the case|List in pairs what to check first in Chinedu's hand and what is wrong with Mrs. Rao's traction
+25|Fractures: first care and healing|Show the order of care for an open fracture|Splint a partner's forearm with padding and check below it
+35|Neurovascular observations and compartment syndrome|Show the diagram, then check a partner's fingers|Do a full check on a partner, then fill in the chart
+10|Check|Give three short situations: pain 9 of 10 in a cast, a pale cold hand, a pulse present with severe pain|Students decide what the nurse does first
+10|Fat embolism and clots|Describe a breathless patient on day 2 after a femur fracture|Say what the nurse does first and why
+--
+25|Traction and casts|Show the traction diagram and a cast|Find the traction errors and practise cast care teaching with teach-back
+20|Harm from tight traditional splints|Read the grandmother's words again|Role-play the talk with the family in pairs
+20|Osteomyelitis, and nursing care before and after amputation|Show stump positioning and wrapping|Practise wrapping a partner's leg and say the reason for each step
+15|Class activity: Chinedu, the cast, the traction and the grandmother|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 6|Write one danger sign to teach the community
+#11|Pictures of an abscess and of burn depths, a skin pen, a bowl of water, plastic food wrap, body outline drawings, calculators, fluid balance charts
+10|Opening case: the kerosene stove|Read the case and write on the board what Lucas missed|Name the first three actions for Mrs. Rahman in pairs
+25|Skin infections on the surgical ward: cellulitis, abscess and danger signs|Show the abscess picture and mark a drawn edge of cellulitis on a volunteer's arm|Decide which of three patients needs the surgeon now and write the SBAR
+15|Scabies on a surgical ward|Ask what MIC201 taught, then add the four ward tasks|Plan the treatment day for a household of five, with crusted scabies in one person
+30|Burns: causes and first aid|Act the five first-aid steps with a bowl of water and plastic wrap|Put the steps in order and strike the "never" items from a list
+10|Check|Give three short situations|Students say what the nurse does first
+--
+30|Assessing a burn: area, depth and danger|Show the rule of nines, the palm method and the depth table|Shade body outlines and calculate the burned area; find the signs of inhalation injury in a story
+25|The first 24 hours: Parkland formula and urine output|Work the example of Mrs. Rahman step by step on the board|Calculate two more patients and check each other's answers
+10|Nursing care of the patient with burns|Show the priorities table and the positions against contracture|Show the positions on a partner and give the reason for each
+15|Class activity: area, fluid and urine|Give the three tasks and walk round the groups|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Write one thing they will never put on a burn, and why
+#12|Vision chart, torch, empty eye-drop bottle and ointment tube, eye shield, a jug of water and a bowl, pictures of trachoma
+6|Opening case: three patients in the eye clinic|Read the case and ask which words worry most|Rank the three patients and give a reason
+20|The red or painful eye: what cannot wait, and a chemical in the eye|Show the list, then act the eye wash with a jug and bowl|Sort five red eyes into "today" and "can wait"; practise holding the lids open
+22|Cataract and care around eye surgery|Show the home-care figure and the shield|Teach a partner the home care with teach-back
+20|Glaucoma and trachoma: the SAFE strategy|Compare the two glaucomas in two columns, then show the trachoma figure|Explain to a partner why the drops are for life; match the SAFE letters to actions
+7|Nursing care of patients with eye conditions: drops and poor sight|Show the drop steps with an empty bottle|Guide a partner with closed eyes to the door
+10|Class activity: rank and wash|Walk round the pairs|Solve the two tasks in pairs|Class activity
+5|Check and close|Ask self-test questions 2, 3 and 5|Write one danger sign they will teach after cataract surgery
+#13|Ear picture or otoscope, cotton wool for a wick, empty dropper bottle, bowl and timer, airway danger sign cards
+6|Opening case: quinsy and a nosebleed|Read the case and ask who comes first|Name the danger for each patient
+20|Ear infection and ear discharge, and hearing loss|Show the ear picture, make a wick and show the ear drop positions|Make a wick and show the ear drop positions on a partner; explain a dressing to a partner with ear plugs
+15|Nosebleed first aid|Show the diagram and act the four steps|Practise leaning forward and pinching in pairs, with a timer
+15|Sore throat, tonsillitis and quinsy, and bleeding after tonsillectomy|Compare tonsillitis and quinsy on the board|List the signs of a secondary bleed and what the family must do
+14|Airway danger signs and nursing care of the patient with an ENT condition|Imitate stridor and show the airway diagram|Give the SBAR call for Ms. Dlamini in pairs
+10|Class activity: nosebleed, tonsillectomy and hearing|Give the three tasks|Solve them in pairs, then compare|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 5|Write one airway danger sign and the first action
+#14|Picture of cancer spread, chemotherapy gloves and a gown, spill kit or its picture, thermometer, pain charts, breast picture or model, cervical screening chart, role-play cards
+10|Opening case: fever and a secret|Read the case and stop at the two questions|List what worries them about each patient
+20|Warning signs and early diagnosis|Show the spread picture and read the warning signs|Sort ten complaints into "see a doctor now" and "can wait"
+20|Treatment and the nurse's role, and side effects|Explain the treatment table|Match each side effect with a nursing action in pairs
+30|Chemotherapy safety and neutropenic fever: protection, extravasation and the fever rule|Show gloves and gown, act the extravasation steps, show the fever diagram|Put on and remove protective equipment in pairs; act the fever phone call
+10|Check|Give three short situations: a burning cannula, 38.2 °C on day 8, vomit on the floor after treatment|Decide what the nurse does first
+--
+25|Cancer pain and the WHO principles|Show the four principles and a pain chart with gaps|Write a pain plan for constant pain with breakthrough pain
+20|Communication: bad news and support with SPIKES|Show the SPIKES diagram and act the steps with a student|Role-play Mr. Azar's request in groups of three
+20|Breast and cervical cancer, and nursing care of the person with cancer|Show the breast picture and the 90-70-90 diagram|Explain breast self-awareness and the HPV test to a partner
+15|Class activity: fever, burning cannula and morphine|Give the three tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 3, 4 and 6|Write the fever rule in one sentence for a patient

@@ -1,0 +1,4 @@
+{"mc":16,"short":16,"case":8,"levels":{"R":14,"A":16,"N":10},"seed":2308,
+"top":[["A","Care before and during surgery","1–2",2,4,0],["B","Anaesthesia and recovery","3",3,0,0],["C","Care after surgery","4",3,0,4],["D","Abdominal surgery","5",2,0,4],["E","Kidney and urinary conditions","6",2,4,0],["F","Men's urinary and reproductive health","7",2,4,0],["G","Stroke, raised skull pressure and the unconscious patient","8",2,4,0]],
+"wr":{"17":["A",{"R":2,"A":2}],"18":["E",{"A":4}],"19":["F",{"R":2,"N":2}],"20":["G",{"R":2,"A":2}]},"cases":{"21":{"A":4,"N":4}},
+"note":"The paper follows the balance for Year 2: remember and explain 14 marks, apply 16 marks, analyse and decide 10 marks."}

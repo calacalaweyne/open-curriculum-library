@@ -1,0 +1,434 @@
+#1
+= The nurse is the last safety check on the ward
+- Right patient, operation and side
+- Not hungry, thirsty, cold or frightened
+- Every risk written before the anaesthetic
+N: Recall NUR102 chapter 13 in one minute, then read the case of Mr. Quispe and Mrs. Adeyemi.
+= A signature alone is not consent @sg01-consent
+- Capacity :: understand, remember, weigh, communicate
+- Information :: what, why, risks, other choices
+- Free choice :: no pressure from anyone
+- Any doubt: stop and call the surgeon
+N: Ask a student to play Mrs. Adeyemi. Another student checks her consent with the four questions.
+= Clear fluids until 2 hours before @sg01-fasting
+- Light meal and milk: 6 hours
+- Fatty food and meat: 8 hours
+- Slow stomach: the anaesthetist decides
+- List late? Ask: "May she drink now?"
+N: Give a list time of 15:00. Students calculate the last meal and last drink.
+= Calm patients recover better
+- Ask: "What worries you most?"
+- Teach breathing and leg exercises now
+- Ask about carer gender, prayer, head cover
+N: Role-play two minutes of teaching with teach-back in pairs.
+= No mark, no transfer
+- Surgeon marks, patient awake and taking part
+- Patient states operation and side
+- Hand over fasting times, glucose, worries
+N: Show a wrong mark on a drawing. Ask what the nurse does first.
+#2
+= Every member of the team can stop unsafe care @sg02-theatre
+- Scrub nurse :: sterile, hands instruments, counts
+- Circulating nurse :: supplies, counts, records, speaks up
+- Doors shut, people few
+N: Ask students to place the team on a drawn theatre floor. Then read the opening case.
+= Sterile touches only sterile
+- Hand rub or 2 to 5 minute scrub
+- Hands above the waist, in front
+- Alcohol skin preparation must dry first
+- Say it when sterility breaks
+N: Demonstrate closed gloving. Ask what to do if a glove touches the drape edge.
+= Three pauses, one minute each
+- Sign In :: before the anaesthetic
+- Time Out :: before the skin is cut
+- Sign Out :: before leaving the theatre
+- Deaths 1.5% to 0.8% in eight hospitals
+N: Three students act the Time Out. The class checks each item against the table.
+= "It is in the bin" is not a count @sg02-count
+- Two people, aloud, seeing each item
+- Never subtract; nothing leaves the room
+- Wrong count: stop closing and search
+- Not found: X-ray before closing
+N: Hide a swab in a pile of drapes. Students search in the right order.
+= The sleeping patient cannot protect the body
+- Arms abducted less than 90°
+- Legs into stirrups together, slowly
+- Pad bony points; no skin on metal
+- Uncover only what is needed
+N: Position a volunteer supine with an arm board. Ask what could injure a nerve.
+#3
+= Each anaesthetic leaves its own risks
+- General :: airway, breathing, vomiting, cold
+- Spinal :: low pressure, numb legs, bladder
+- Nerve block :: protect the numb limb
+- Toxicity :: numb mouth, metallic taste
+N: Show the spinal needle picture. Ask what Mrs. Silva's numb legs mean for the nurse.
+= One nurse, one patient, until the patient can talk
+- Look at A, B, C during the handover
+- Oximeter, pressure, ECG; capnography with a device
+- Record temperature, pain and nausea too
+N: Act a handover from anaesthetist to recovery nurse. Students list what was missing.
+= The sound shows the airway problem @sg03-airway
+- Snoring :: chin lift or jaw thrust
+- Gurgling :: suction, side position
+- Crowing :: call, 100% oxygen
+- Good SpO₂ on oxygen is not good breathing
+N: Practise chin lift and jaw thrust in pairs. Play the three sounds and ask for the action.
+= The pulse speaks before the pressure falls
+- Compare with the value before surgery
+- Look under the patient and at drains
+- Below 36.0 °C: warm, do not transfer
+N: Give three sets of observations. Students say: bleeding, spinal, or pain?
+= Breathing 8 or less after an opioid is an emergency
+- Score pain at rest and on coughing
+- Apfel :: female, non-smoker, PONV history, opioids
+- Rescue anti-sickness from another group
+N: Calculate the Apfel score of Ms. Choi. Ask what to check before the next opioid.
+= Score 9 is a help, not the whole decision @sg03-aldrete
+- Activity, breathing, circulation, consciousness, oxygen
+- Plus pain, nausea, bleeding, temperature controlled
+- Hand over with SBAR at the bedside
+N: Score Mrs. Silva before and after fluid. Ask: may she go now?
+#4
+= Look at the patient first, then the papers
+- Bedside handover: what to watch, whom to call
+- Observations by plan and NEWS2
+- Fluid balance; urine within 6 to 8 hours
+N: Read the opening case. Ask who is seen first and why.
+= The pulse speaks before the pressure falls @sg04-trend
+- Restless, thirsty, "I feel strange"
+- Drain filling; look under the patient
+- Call, flat, oxygen, nothing by mouth
+N: Draw Mr. Diallo's pulse on the board, one point at a time. Stop when a student says "call".
+= Out of bed on the first day
+- Deep breaths and supported cough hourly
+- Early food and early catheter removal
+- First walk: sit, check dizziness, two people
+N: Practise supported coughing with a pillow. Plan the first walk of Mrs. Petrova.
+= Never explain a fever away
+- Look at wound, chest, urine, cannula, calves
+- Clean hands; aseptic dressings; saline 48 hours
+- No antibiotics after surgery "just in case"
+N: Give a fever on day 1, day 4 and day 8. Students name the likely causes.
+= Prevent clots, then recognise them @sg04-vte
+- Risk assessment on admission and on change
+- Walk, drink, stockings or pump sleeves
+- Sudden breathlessness after surgery: think PE
+N: Show the DVT picture. Ask why the calf is never rubbed.
+= Discharge is taught, not told
+- Wound, pain, food, activity, clot prevention
+- Danger signs and where to go
+- Teach-back with the family
+N: Pairs teach the danger signs to each other with teach-back.
+#5
+= An acute abdomen needs a fast first look, not a diagnosis
+- Nothing by mouth, cannula, fluid by order
+- Pain relief early :: it hides nothing
+- No laxative with a possible block
+- Septic shock :: antibiotic within 1 hour
+N: Read the opening case. Ask which patient Zahra sees first and why.
+= Drip and suck rests a blocked bowel @ph-obstructionx
+- Tube on free drainage, drip with potassium
+- Count every loss in the chart
+- Waves turn constant :: strangulation, call now
+N: Show the X-ray. Ask what each fluid level means for the fluid balance.
+= Read the drain from the skin to the bag @sg05-drain
+- Site, fixing, tube, bag below wound
+- Fresh red or rising :: bleeding
+- Green or brown :: bowel or bile leak
+N: Show three bags of coloured water. Students say expected or call.
+= A healthy stoma is red, moist and shiny @sg05-stoma
+- Pale, dusky or black :: report at once
+- Cut the hole 1 to 3 mm larger
+- Empty at one third to one half full
+N: Give each pair a stoma guide and a paper stoma to measure and cut.
+= An ileostomy can dry a patient out in a day
+- High output :: over 1.5 L for 2 days
+- Dizzy, dry mouth, little urine
+- Strict chart, fluid and salts by order
+N: Return to Mr. Fifita. Ask what to report and to whom.
+#6
+= The best catheter is the one removed today @sg06-catheter
+- Ask daily :: still needed?
+- Closed system, bag below bladder
+- Never on the floor
+- Sample from the port
+N: Walk the class through the seven checks. Ask which one is most often forgotten on your ward.
+= A blocked and infected kidney needs drainage within hours @tb-kidneystones
+- Loin pain with fever or shivering
+- Antibiotics alone do not work
+- Nephrostomy or stent, urgently
+N: Return to Mrs. Hosseini. Ask the class to write the SBAR call.
+= Little urine is acute kidney injury before the creatinine rises @sg06-aki
+- Below 0.5 mL/kg/h for 6 hours
+- Check the catheter and bladder first
+- Stop kidney-harming medicines by order
+N: Calculate Mr. Wang's urine on the board with the class.
+= High potassium can stop the heart without warning
+- 6.0 to 6.4 :: moderate
+- 6.5 or more :: severe
+- ECG, monitor, report at once
+N: Show an ECG with tall T waves. Ask what the nurse does in the first minute.
+= Protect the fistula arm: it is the patient's lifeline
+- No cuff, no needle, no tight sleeve
+- Feel the thrill every day
+- No thrill :: report at once
+N: Let students feel a partner's radial pulse, then describe a thrill. Stop the nurse in the opening case.
+#7
+= Dignity first: explain, ask, offer a chaperone
+- Ask which carer he prefers
+- Cover all but the part examined
+- He may stop you at any time
+- Return the foreskin :: prevents paraphimosis
+N: Role-play Mr. Demir's refusal. Ask how the team keeps both safety and dignity.
+= A full bladder needs a catheter now @tb-bph
+- Slow stream, waiting, dribbling, night urine
+- Catheterise, measure, watch the output
+- Alpha-blocker before the trial without catheter
+N: Show the picture. Ask which symptoms are voiding and which are storage.
+= Keep irrigation pink and count the true urine @sg07-irrigation
+- Darker or clots :: run faster
+- No drainage with pain :: stop and call
+- Drained minus given equals urine
+- New confusion :: think of low sodium
+N: Give three charts and let pairs calculate the true urine output.
+= PSA is a choice, not a simple screening test
+- Can find early cancer
+- Also raised without cancer
+- Guidelines differ by age and risk
+- Back pain with weak legs :: emergency
+N: Ask two students to role-play balanced PSA information for a man of 55.
+= Sudden testicular pain is torsion until proven otherwise @sg07-scrotum
+- Sudden pain, vomiting, teenager
+- Surgeon now; no scan delay
+- Within 6 hours most testes are saved
+N: Return to Kojo. Ask the class to write the SBAR call in one minute.
+#8
+= Count from the time last known well @sg08-timewindow
+- Found at 05:10 is not onset
+- Medicine to dissolve the clot :: up to 4.5 h
+- Clot removal :: up to 6 h, some 24 h
+- The team decides, the nurse calls fast
+N: Draw the time line of Mr. Sato on the board. Ask how many minutes are left at 05:10.
+= Nothing by mouth before the swallow screen
+- No water, food or tablets
+- Trained person, within 4 hours
+- Stop at cough or wet voice
+- Mouth care while nil by mouth
+N: Ask what Tendai says to the nurse aide. Let a student say it aloud.
+= The first change is a change of mind @sg08-pressure
+- Restless, confused, sleepy: early
+- Headache and vomiting
+- Large fixed pupil, Cushing: late
+- Head up 30°, neck straight
+N: Act Mr. Parata's SBAR call with one student as the doctor.
+= Report the parts, not only the total
+- E3 V4 M6 = 13
+- Any fall, above all motor :: call
+- New pupil difference :: call now
+N: Give two patients with GCS 13 made of different parts. Ask who worries you more.
+= The nurse does what the patient cannot @sg08-unconscious
+- Airway, eyes, mouth, skin
+- Food, bladder, bowel, safety
+- Say the name before each touch
+- Let the family help
+N: Ask students to plan one shift for an unconscious patient, hour by hour.
+#9
+= Nothing goes into the mouth during a seizure
+- Note the time
+- Protect the head, then the side position
+- Glucose and injuries afterwards
+- Describe it in writing
+N: Act a seizure with a student on a mat. Ask the class to time it aloud.
+= Five minutes means status epilepticus @sg09-status
+- Call the team at 5 minutes
+- First benzodiazepine by protocol
+- Second dose after 5 to 10 minutes
+- Watch the breathing after each dose
+N: Point to each box. Ask what Marisol Quintero does at 09:05 and at 09:15.
+= Anti-seizure tablets are time-critical
+- Fasting :: usually a sip of water, if agreed
+- Cannot swallow :: ask for another route
+- Never stop them suddenly
+N: Return to Abebech. Ask who should have written the plan for her tablets.
+= Epilepsy is an illness, not a curse
+- Not infectious
+- Up to 70% can be free of seizures
+- Say "a person with epilepsy"
+N: Let pairs answer the visitor who says "cursed" in one kind sentence.
+= The antibiotic does not wait for the puncture
+- First dose in the first hour
+- Droplet precautions for 24 hours of treatment
+- Hearing test before discharge
+N: Ask what the nurse says when the antibiotic is delayed.
+= One leader, one body, one command @sg09-logroll
+- The person at the head leads
+- Hard board only to get out
+- Dysreflexia :: sit up, check the bladder
+N: Practise a log roll with five students on a table or bed.
+#10
+= An open fracture needs an antibiotic within the hour
+- Ideally within 1 hour of injury
+- Photograph once, saline gauze and film
+- Do not push the bone back
+- Ask about tetanus
+N: Show a picture of a dressing on a leg. Ask why the wound is not opened again and again.
+= Do not wait for the pulse to go @sg10-nvcheck
+- Early :: pain out of proportion
+- Early :: pain on passive stretch
+- Release to skin, heart level, call
+N: Return to Chinedu. Ask which of his signs are early and which are late.
+= Traction works only when the weight hangs free @sg10-traction
+- Weight off the floor and bed
+- Rope in the groove
+- Never lift the weight without an order
+- Check heels and tapes
+N: Ask students to find the errors in Mrs. Rao's traction.
+= Speak to the family without blame
+- Tight cloth stops the blood
+- Loosen by order, check again
+- "You did what your family trusted"
+N: Let pairs role-play Farhan and the grandmother for two minutes.
+= After amputation the stump lies flat
+- No pillow under the stump
+- Lie on the stomach if allowed
+- Phantom pain is real pain
+N: Ask why a bent hip makes a prosthesis hard to use.
+#11
+= Mark the edge of cellulitis @tb-abscess
+- Pen line with date and time
+- Raise the limb; antibiotic on time
+- Pain worse than it looks :: deep infection
+- Pus :: open and drain it
+N: Draw a line on a volunteer's arm. Ask what a line passed tomorrow means, and who you call.
+= Cool the burn for 20 minutes
+- Stop the burning safely
+- Cool running water, no ice
+- Keep the rest of the patient warm
+- Never toothpaste, oil or pastes
+N: Ask what families put on burns. Answer without blame, then act the five steps with a bowl of water.
+= Count the area with the rule of nines @sg11-ruleofnines
+- Arm 9%, leg 18%, trunk 18% per side
+- Patient's own hand :: about 1%
+- Red skin without blisters :: not counted
+N: Shade Mrs. Rahman's burns on a body outline and add them up.
+= Depth decides healing @tb-burns
+- Pink, moist, blisters :: partial thickness
+- White or black, no pain :: full thickness
+- Full thickness needs a skin graft
+N: Ask why the deepest burn hurts the least.
+= The fluid clock starts at the burn @sg11-fluidplan
+- Parkland :: 4 mL × kg × % in 24 h
+- Half by 8 hours after the burn
+- Newer protocols start at 2 mL
+- Urine 0.5 mL/kg/h guides the rate
+N: Work the example on the board. Ask what the rate is if she had come 4 hours after the burn.
+= The comfortable position becomes a contracture
+- Neck slightly extended, no pillow
+- Arms away from the body
+- Elbows and knees straight
+- Ankles at a right angle
+N: Students show the positions on each other and say which scar each prevents.
+#12
+= Pain or less sight means the eye doctor today @tb-eye
+- Itch, sticky, normal sight :: often conjunctivitis
+- Pain, less sight, light hurts
+- Odd pupil or hazy cornea
+- Injury, chemical, after surgery
+N: Read five short stories. Students say "today" or "can wait".
+= Wash a chemical out before any question
+- Running water or saline, at once
+- At least 15 to 20 minutes
+- Hold the lids open; lenses out
+- Alkalis burn deepest
+N: Act the eye wash with a jug and a bowl on a volunteer.
+= After cataract surgery, more pain is danger @sg12-aftercataract
+- Shield at night, drops as prescribed
+- No rubbing, lifting or swimming
+- Worse pain or sight :: come at once
+N: Students teach the home care to a partner with teach-back.
+= Glaucoma takes sight without pain
+- Open angle :: slow, painless, side vision first
+- Acute closure :: pain, vomiting, halos
+- Lost sight does not return
+- Drops every day for life
+N: Ask why Mr. Kumar could be sent to the medical ward by mistake.
+= Trachoma blinds slowly, and SAFE stops it @sg12-trachoma
+- Repeated infection scars the lid
+- Lashes rub the cornea
+- Surgery, antibiotics, face washing, environment
+N: Ask which letters a nurse can start in a school this week.
+= One drop, no touch, press the corner
+- Check patient, medicine and eye
+- Pocket in the lower lid
+- Press the inner corner 1 to 2 minutes
+- 5 minutes between drops; ointment last
+N: Show the steps with an empty bottle. Students check each other.
+#13
+= Dry the ear before the drops @tb-ear
+- CSOM :: pus for more than 2 weeks
+- Dry mop until the wick is dry
+- Adult :: pull the ear up and back
+- Child :: pull it down and back
+N: Make a wick in front of the class. Ask why drops fail in a wet ear.
+= Face the person who hears poorly
+- Light on your face
+- Clear and slower, never shout
+- Write key words
+- Check the hearing aid
+N: One student plays a patient with ear plugs. Another explains a dressing. The class says what helped.
+= Lean forward and pinch the soft part @sg13-nosebleed
+- Sit up, lean forward
+- Pinch 10 to 15 minutes
+- Breathe through the mouth, spit
+- Never tip the head back
+N: Ask what was wrong with Mr. Rahimi. Time 10 minutes of pressure in pairs.
+= A bleed can come ten days after tonsillectomy
+- Primary :: first 24 hours
+- Secondary :: up to 14 days, often days 6 to 10
+- Frequent swallowing is blood
+N: Ask what the family must be taught before discharge.
+= Stridor and drooling: call now, do not look @sg13-airway
+- Keep the patient sitting
+- No tongue depressor, no swab
+- Anaesthetist and airway trolley
+N: Return to Ms. Dlamini. Two students give the SBAR call.
+#14
+= A sign that lasts needs a doctor @tb-metastasis
+- Lump, or a sore that does not heal
+- Unusual bleeding
+- Lasting cough or bowel change
+- Found early, often cured
+N: Ask what makes people in your community come late, and how a nurse can help.
+= Two pairs of gloves, a gown, and 48 hours
+- Prepared in a safety cabinet
+- Gown closed at the back
+- Body fluids :: gloves for 48 hours
+- Spill kit near
+N: Put on and take off the equipment in front of the class.
+= Burning at the cannula: stop, leave, aspirate
+- Stop and send for help
+- Leave the cannula, aspirate
+- Do not flush
+- Cold or warm pack by protocol
+N: Act the steps with a student. Ask why the cannula is not flushed.
+= Fever after chemotherapy cannot wait @sg14-fever
+- 38 °C, shivering or feeling unwell
+- Antibiotic before the results
+- Target :: within 1 hour
+N: Return to Mrs. Bankole. Two students act the phone call.
+= Pain medicine by mouth and by the clock
+- For the individual, with attention to detail
+- Rescue dose for breakthrough pain
+- Laxative with every opioid
+N: Show a pain chart with gaps between doses. Ask what went wrong.
+= Ask the patient how much to tell @sg14-spikes
+- Setting, perception, invitation
+- Knowledge, emotions, strategy
+- The patient's wish decides
+N: Role-play Mr. Azar's request in groups of three.
+= Vaccinate, screen, treat @sg14-cervix
+- HPV vaccine :: girls 9 to 14
+- HPV test :: from 30, with HIV from 25
+- Screen and treat the same day
+N: Ask where the nearest screening clinic is, and who goes.

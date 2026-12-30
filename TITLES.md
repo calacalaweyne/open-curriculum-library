@@ -18,9 +18,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Administrative Ethics | PAD305 Ethics, Accountability and Anti-Corruption | To be written |
 | Administrative Law | LAW307 Administrative Law | To be written |
 | Adult Health Nursing I | NUR202 Adult Health Nursing I | Complete |
-| Adult Health Nursing II | NUR203 Adult Health Nursing II | Outline ready |
+| Adult Health Nursing II | NUR203 Adult Health Nursing II | Complete |
 | Adult Nursing I | NUR202 Adult Health Nursing I | Complete |
-| Adult Nursing II | NUR203 Adult Health Nursing II | Outline ready |
+| Adult Nursing II | NUR203 Adult Health Nursing II | Complete |
 | Advanced Academic English | ENG202 English Language IV | Complete |
 | Advanced Accounting | ACC402 Advanced Financial Reporting | To be written |
 | Advanced Algorithms | CSC301 Design and Analysis of Algorithms | To be written |
@@ -1148,10 +1148,10 @@ Universities use different names for the same course. This list has 1767 titles 
 | Mechatronics | MEC406 Mechatronics and Control | To be written |
 | Mechatronics and Control | MEC406 Mechatronics and Control | To be written |
 | Med-Surg Nursing I | NUR202 Adult Health Nursing I | Complete |
-| Med-Surg Nursing II | NUR203 Adult Health Nursing II | Outline ready |
+| Med-Surg Nursing II | NUR203 Adult Health Nursing II | Complete |
 | Mediation and Arbitration | LAW207 Customary Law and Dispute Resolution | To be written |
 | Medical and Surgical Nursing I | NUR202 Adult Health Nursing I | Complete |
-| Medical and Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
+| Medical and Surgical Nursing II | NUR203 Adult Health Nursing II | Complete |
 | Medical Anthropology | SOC101 Medical Sociology | Complete |
 | Medical Arabic | ARB101 Arabic Language | Outline ready |
 | Medical Biochemistry | BCH201 Biochemistry | Complete |
@@ -1172,7 +1172,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Terms | ENG111 Medical Terminology | Complete |
 | Medical Vocabulary | ENG111 Medical Terminology | Complete |
 | Medical-Surgical Nursing I | NUR202 Adult Health Nursing I | Complete |
-| Medical-Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
+| Medical-Surgical Nursing II | NUR203 Adult Health Nursing II | Complete |
 | Mental Health | NUR305 Mental Health Nursing | Outline ready |
 | Mental Health and Psychosocial Support | SWK304 Mental Health and Psychosocial Support | To be written |
 | Mental Health Nursing | NUR305 Mental Health Nursing | Outline ready |
@@ -1655,7 +1655,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Stylistics | EGL403 Discourse and Style | To be written |
 | Substantive Criminal Law | LAW203 Criminal Law | To be written |
 | Supply Chain Management | MGT301 Operations and Supply Chain Management | To be written |
-| Surgical Nursing | NUR203 Adult Health Nursing II | Outline ready |
+| Surgical Nursing | NUR203 Adult Health Nursing II | Complete |
 | Surveying | CIV201 Surveying | To be written |
 | Surveying and Levelling | CIV201 Surveying | To be written |
 | Sustainable Energy | ENV405 Energy and Environment | To be written |
