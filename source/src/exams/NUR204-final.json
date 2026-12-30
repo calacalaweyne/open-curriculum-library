@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2404,
+"top":[["A","Primary health care and community health nursing","1–2",5,5,0],["B","Community assessment, diagnosis and planning","3–4",5,6,0],["C","Family health, home visits and health education","5–6",5,6,2],["D","Immunisation","7",5,5,2],["E","Water, sanitation, environment and vectors","8–9",9,6,5],["F","Community care of mothers and children","10",6,6,6],["G","Remote, mobile and displaced communities","11",5,6,5]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":2,"A":3,"N":1}],"43":["C",{"R":3,"A":2,"N":1}],"44":["D",{"R":2,"A":3}],"45":["E",{"R":3,"A":2,"N":1}],"46":["F",{"R":2,"A":3,"N":1}],"47":["G",{"R":2,"A":3,"N":1}]},"cases":{"48":{"A":3,"N":7},"49":{"A":3,"N":7}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}

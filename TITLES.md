@@ -281,13 +281,13 @@ Universities use different names for the same course. This list has 1766 titles 
 | Communicative English III | ENG201 English Language III | Complete |
 | Communicative English IV | ENG202 English Language IV | Complete |
 | Community Development | SWK301 Community Development | To be written |
-| Community Health | NUR204 Community Health Nursing I | Outline ready |
-| Community Health Nursing I | NUR204 Community Health Nursing I | Outline ready |
+| Community Health | NUR204 Community Health Nursing I | Complete |
+| Community Health Nursing I | NUR204 Community Health Nursing I | Complete |
 | Community Health Nursing II | NUR402 Community Health Nursing II | Outline ready |
 | Community Health Practice | NUR402 Community Health Nursing II | Outline ready |
 | Community Mental Health | SWK304 Mental Health and Psychosocial Support | To be written |
 | Community Mobilisation | SWK301 Community Development | To be written |
-| Community Nursing | NUR204 Community Health Nursing I | Outline ready |
+| Community Nursing | NUR204 Community Health Nursing I | Complete |
 | Community Organisation | SWK301 Community Development | To be written |
 | Community Work | SWK301 Community Development | To be written |
 | Company Law | LAW401 Company Law | To be written |
@@ -653,7 +653,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Extension and Farmer Education | AGR305 Extension and Farmer Education | To be written |
 | Extensive Reading | ENG104 Reading and Vocabulary | Outline ready |
 | Faith, Ethics and Society | ETH100 Faith, Ethics and Society | To be written |
-| Family Health Nursing | NUR204 Community Health Nursing I | Outline ready |
+| Family Health Nursing | NUR204 Community Health Nursing I | Complete |
 | Family Law | LAW205 Family Law | To be written |
 | Family Law and Succession | LAW205 Family Law | To be written |
 | Farm Business Management | AGR403 Farm Management | To be written |
@@ -1368,7 +1368,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Pre-Registration Practice | NUR407 Nursing Internship | Outline ready |
 | Preparatory English | ENG091 General English I | Outline ready |
 | Presentation Skills | ENG114 Public Speaking and Presentation | Outline ready |
-| Primary Health Care | NUR204 Community Health Nursing I | Outline ready |
+| Primary Health Care | NUR204 Community Health Nursing I | Complete |
 | Primary Health Care II | NUR402 Community Health Nursing II | Outline ready |
 | Primary Mathematics | PRI102 Mathematics for Primary Teachers | To be written |
 | Primary Mathematics Methods I | PRI202 Teaching Primary Mathematics I | To be written |
@@ -1468,7 +1468,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Public Financial Management | PAD203 Public Finance and Budgeting | To be written |
 | Public Health Engineering | CIV402 Water Supply and Sanitation | To be written |
 | Public Health Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Public Health Nursing I | NUR204 Community Health Nursing I | Outline ready |
+| Public Health Nursing I | NUR204 Community Health Nursing I | Complete |
 | Public Health Nursing II | NUR402 Community Health Nursing II | Outline ready |
 | Public Health Problems | EPI304 Communicable and Non-communicable Diseases | Outline ready |
 | Public International Law | LAW305 International Law | To be written |
