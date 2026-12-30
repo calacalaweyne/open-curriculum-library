@@ -1,0 +1,252 @@
+#1
+= Two boxes, one medicine
+- Large letters :: The brand
+- Small letters :: The generic name
+- She took both, and fell
+N: Pass two real boxes round. Ask who can find the generic name first.
+= The ending tells you the group
+- -pril :: ACE inhibitor
+- -olol :: Beta blocker
+- -cillin :: Penicillin
+N: Give six names and let the class answer aloud.
+= A key opens, a blocker keeps the key out @tb-agonist
+- Agonist :: Opens the lock
+- Antagonist :: Blocks the lock
+- No key fits only one lock
+N: Use a real lock with two keys. Ask for one example of each.
+= Five half-lives, then the level is steady @pm01-window
+- Below: no effect
+- Above: poisoning
+- Two forgotten doses together: never
+N: Follow the line with a finger. Ask where the patient is safe.
+#2
+= The same dose, and now he is poisoned
+- A new antibiotic
+- Weak kidneys
+- Old, light, eats little
+N: Let students collect reasons before you explain.
+= You cannot take an IV dose back
+- Mouth :: Slow and safest
+- Muscle :: Slow in shock
+- Vein :: Everything, at once
+N: Lay cards of the routes on the outline of a body.
+= The liver takes its part first @pm02-firstpass
+- Swallowed: 30 of 100 arrive
+- Vein: all arrive
+- New route, new order
+N: Ask why morphine by mouth has a larger number.
+= The gut sends its blood to the liver @tb-portal
+- Stomach and gut
+- Portal vein
+- Liver, then the body
+N: Show the way with a finger. Link it with ANA102, chapter 8.
+#3
+= .5 looks like 5
+- Write 0.5
+- Write 5, not 5.0
+- Write micrograms and units in full
+N: Write .5 small on the board and ask the last row what they read.
+= Estimate before you calculate
+- More or less than one ampoule?
+- Then the formula
+- Does the answer fit?
+N: Refuse an answer that comes without an estimate.
+= One percent is 10 mg in 1 mL
+- 1% :: 10 mg in 1 mL
+- 1 in 1,000 :: 1 mg in 1 mL
+- 0.9% :: 9 mg in 1 mL
+N: Let students explain it from grams in 100 mL.
+= One dose, or one day?
+- Weigh today
+- Read: dose or day?
+- Compare with the highest dose
+N: Do one example of each kind. Ask what the word "day" changes.
+#4
+= Was this an independent double check?
+- She said: "Six, all right?"
+- The other one nodded
+- The pump ran ten times too fast
+N: Play the scene. Then play it again in the right way.
+= Three steps from mg to mL
+- How much in one hour?
+- How much in 1 mL?
+- Divide the first by the second
+N: Use three colours. Keep the same order in every example.
+= More water, same medicine @pm04-dilution
+- The amount stays
+- The strength falls
+- Label it at once
+N: Count the dots together. Then calculate the new strength.
+= Independent means: do not tell your answer
+- Second person calculates alone
+- Looks at patient, label and pump
+- Then compare
+N: Practise with one order. The first nurse must stay silent.
+#5
+= Four medicines for a cold
+- None was needed
+- One slowed his breathing
+- One may be false
+N: Let students count the problems. There are more than five.
+= The nurse is the last wall @pm05-way
+- Each step has its error
+- Each step has its wall
+- If it does not fit, ask
+N: Ask for one story, without names, for one step.
+= Say it with respect, and do not give it
+- "I am worried about this dose."
+- Give the number from the formulary
+- "Please check it with me."
+N: Everyone says the sentence aloud once.
+= First the patient, then the paper
+- Look and measure
+- Call and act
+- Tell, write, report
+N: Say clearly that hiding an error is worse than the error.
+#6
+= He snores, so he is asleep?
+- Hard to wake
+- Seven breaths a minute
+- Pupils like a pin
+N: Keep one minute of silence. Then ask for the first action.
+= Prostaglandins hurt, and they protect @tb-ulcer
+- Stomach lining
+- Blood flow of the kidney
+- Block them, and both suffer
+N: Ask who must not take ibuprofen, and why.
+= Paracetamol: four grams from all boxes together
+- Paracetamol tablets
+- Cold powder with paracetamol
+- Tablets with codeine and paracetamol
+N: Show three boxes. Let students add the grams.
+= Severe pain does not start at step one @pm06-ladder
+- Slow pain :: Step by step up
+- Sharp severe pain :: Begin high
+- Always a laxative with opioids
+N: Place six patients on the stairs.
+#7
+= Which bed is more urgent?
+- Bed 1 :: An old word: allergy
+- Bed 2 :: "Please speak louder"
+- Lost hearing does not come back
+N: Vote first. Then explain why bed 2 cannot wait.
+= A virus has no wall to break @pm07-targets
+- Wall
+- Protein factory
+- DNA
+N: Ask why an antibiotic does nothing against a cold.
+= A clear ring means: it works @ph-discs
+- Large ring :: Sensitive
+- No ring :: Resistant
+- The culture comes before the dose
+N: Ask students to choose the best disc for the patient.
+= Nine of ten are not allergic
+- What happened?
+- How soon?
+- Did you need treatment?
+N: Play the patient. Let students find out which answer is dangerous.
+#8
+= Orange is harmless, yellow is not
+- Orange urine :: Rifampicin
+- Yellow eyes :: Liver
+- Stop, and see a doctor today
+N: Ask what a frightened patient needs to hear.
+= Four medicines, then two @pm08-tb
+- Two months of four
+- Four months of two
+- Each one has its question
+N: Let students ask one question for each bar.
+= One medicine alone feeds resistance
+- A few germs survive
+- They multiply
+- Two or three together catch them all
+N: Use the beans in the bag.
+= Malaria: test, treat, watch for danger @tb-malarialife
+- Simple :: ACT for three days
+- Severe :: Artesunate injection
+- Danger signs: now
+N: Follow the parasite, then ask where the medicine acts.
+#9
+= A white cloud is a lost dose
+- Two puffs at once
+- No closed lips
+- Out at once
+N: Show the error with an empty training inhaler.
+= Blue opens, brown calms
+- Reliever :: Minutes
+- Preventer :: Days to weeks
+- Blue alone is not a treatment
+N: Colours differ between countries. Teach the names, too.
+= One puff, closed lips, slow breath @tb-spacer
+- Shake
+- One puff at a time
+- Hold for ten seconds
+N: Every student does it once and is corrected by a partner.
+= Thigh first, vein later @tb-thigh
+- Adult :: 0.5 mL of 1 mg in 1 mL
+- Lay flat, legs up
+- Again after five minutes
+N: Let the class say dose, place and route together.
+#10
+= "Healthy salt" can stop a heart
+- Potassium salt
+- Enalapril and spironolactone
+- Ibuprofen
+N: Pass the packet round. Ask which question was not asked.
+= Three ways down @pm10-map
+- Heart
+- Vessels
+- Water
+N: Students place twelve medicines.
+= Water follows salt, and potassium goes too
+- Furosemide :: Potassium falls
+- Thiazide :: Potassium falls
+- Spironolactone :: Potassium rises
+N: Ask what happens when digoxin is added to low potassium.
+= Count first, then give
+- Beta blocker :: Pulse and asthma
+- Digoxin :: One full minute
+- Nitrate :: Sit down first
+N: Count a pulse of 48 with a pencil on the table.
+#11
+= "It is nothing," he says
+- Red toothbrush
+- Black stool
+- A bump on the head
+N: Vote. Then explain why he goes to hospital, although he feels well.
+= Three steps, three groups @pm11-clot
+- Stick :: Aspirin
+- Net :: Heparin, warfarin
+- Dissolve :: Alteplase
+N: Build the clot with cards.
+= INR 2 to 3
+- Below :: Clots
+- Above 4 :: Bleeding
+- New medicine :: New test
+N: Give five values and let students decide.
+= Three hours, not later
+- After an accident
+- After birth
+- 1 g in ten minutes
+N: Start a clock. Ask at which minute they would have given it.
+#12
+= Frost kills in silence
+- −2 °C in the night
+- The vial looks normal
+- Hepatitis B is gone
+N: Ask how you could find out.
+= The place in the refrigerator matters @pm12-fridge
+- Nothing at the cold wall
+- Middle :: Five-in-one, hepatitis B
+- Twice a day: read and write
+N: Let students correct a wrongly filled drawing.
+= Look at the square @pm12-vvm
+- Lighter than the circle :: Use
+- Same or darker :: Throw away
+- It does not show frost
+N: Show eight printed monitors.
+= Late is not lost
+- Continue, do not start again
+- A cold is no reason to wait
+- Bring the card every time
+N: Plan the next three visits of Bilal together.

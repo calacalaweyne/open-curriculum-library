@@ -1,0 +1,122 @@
+#1|Empty medicine boxes (two brands of one medicine), a lock with two keys, water and glasses
+10|Opening case: two boxes|Read the case; pass two boxes round|Find the small name on both boxes
+30|One medicine, three names|Show the endings; collect more examples|Sort 18 names into nine groups
+25|How a medicine acts|Use the lock and two keys|Explain agonist and antagonist to a partner
+25|Half-life and steady level|Pour half of the water away again and again|Calculate three half-lives
+--
+20|The safe range|Draw the three areas|Name five medicines with a narrow range and the check
+30|Unwanted effects|Play a patient who says "I am allergic"|Ask the four questions
+25|Five questions about each medicine|Fill in one card together|Solve the five tasks|Class activity
+15|Check and close|Ask self-test questions 2, 3 and 5|Exit note: one sentence for Mrs. Ruiz
+#2|Outline of a body on paper, cards with routes, picture of the portal vein
+10|Opening case: yellow rings|Read slowly; collect ideas|Name one reason each
+30|The way in: routes|Lay the route cards on the body|Choose a route for eight patients
+30|Four steps in the body|Walk the way of one tablet|Draw the way from memory
+20|The first-pass effect|Show the portal vein, then the two rows|Explain why the oral dose is larger
+--
+30|Interactions|Read ten pairs aloud|Decide: too much, too little, or danger
+30|People who need more care|Give one person to each group|Tell the class two rules for this person
+20|Solve five problems|Listen, and correct unsafe answers at once|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 4|Return to Mr. Novak: name all reasons
+#3|Syringes of 1, 2, 5 and 10 mL, water, labels, simple calculators
+10|Opening case: half an ampoule for a baby|Write .5 on the board from far away|Say what they read
+25|Six steps and one formula|Do two examples aloud, with the estimate first|Do three more alone
+25|Units and strengths|Show 1% as grams in a bottle|Change ten units; say mg in 1 mL for six labels
+30|Powders and small volumes|Mix sugar with water and look at the volume|Draw up five volumes in the right syringe
+--
+30|Doses by weight|Do one dose, one day and one highest dose|Calculate for four children
+20|The tenfold error|Tell how Karim asked|Practise the sentence in pairs
+30|Calculate and decide|Walk round and look at the way, not only the result|Calculate alone, then compare|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 4|Write the own most common error on a card
+#4|Coloured water, syringes, labels, watch, a pump or a picture of one
+10|Opening case: 6.0 or 60?|Play the two nurses|Say what was missing
+30|Rate and time|Do each formula once on the board|Solve four; count drops with a watch
+30|From mg or micrograms to mL|Write the three steps in three colours|Solve three with a partner
+20|Dilution|Dilute coloured water before the class|Calculate the new strength; write a label
+--
+20|Fluids for children|Do 14 kg together|Calculate for 8, 17 and 23 kg
+25|The independent double check|Hide the own answer and ask for a check|Check seven things in pairs
+35|Six calculations|Give time for quiet work; then show the way|Calculate alone, compare, correct|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 5|Plan the training for the calculation examination
+#5|Copies of ten invented prescriptions, an example register, boxes with faults
+10|Opening case: four medicines for a cold|Read the case|Count the problems
+25|Where errors happen|Follow one tablet through five steps|Name one wall for each step
+30|The prescription|Give out ten prescriptions|Accept, ask or refuse, with a respectful sentence
+25|Controlled medicines|Show a register; hide one ampoule|Count in pairs and sign
+--
+25|Storage, heat and fake medicines|Pass round boxes with faults|Find the faults; plan a medicine cupboard
+15|Selling without a prescription|Play the friendly neighbour|Answer without blame
+20|After an error|Tell of an error of your own, if you can|Put the seven steps in order
+20|Five decisions|Listen for the patient first|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 5|Write one habit that you will change
+#6|Pain scales, a bag and mask, picture of an ulcer, empty boxes with paracetamol
+10|Opening case: he even snores|Read the numbers; be silent for one minute|Decide what to do first
+20|Look at pain first|Show three pain scales|Ask a partner about an own pain
+25|Paracetamol|Show three boxes that all contain it|Calculate the daily total
+35|NSAIDs|Draw what prostaglandins protect|Say yes, ask or no for ten patients
+--
+35|Opioids|Show the three signs; practise the airway|Act the overdose in groups of four
+20|The pain ladder and its limits|Draw the stairs and the second way|Place six patients
+25|Choose and explain|Correct the answer about addiction with care|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 4|Return to Mr. Chen: write the first minute
+#7|Picture of the plate with rings, cards of antibiotic groups, a clock
+10|Opening case: two beds|Read both patients|Say which one is more urgent
+25|Where they attack|Draw one bacterium|Put each group at its target
+35|Penicillins and cephalosporins|Play Mrs. Alvarez|Ask, and decide: allergy or not
+20|Other groups|Give one card to each pair|Teach the class one danger and one advice
+--
+30|Injections that need monitoring|Show the time of vancomycin on the clock|Make a daily check list for gentamicin
+25|Resistance and stewardship|Play the bacteria with coloured paper|Say what a nurse does on day 3
+25|Five tasks|Ask for the reason each time|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Answer the man who wants to share his tablets
+#8|Three colours of beans in a bag, a calendar for six months, a map of the parasite
+10|Opening case: orange or yellow?|Read the case|Say what is harmless and what is not
+15|Why more than one medicine?|Draw beans: one medicine takes one colour|Explain what is left in the bag
+35|Tuberculosis|Lay the four bars on the calendar|Match medicine, danger and question
+30|HIV|Explain "undetectable" in plain words|Practise the words; decide about PEP
+--
+35|Malaria|Follow the parasite, then the two ways of treatment|Calculate artesunate for four weights
+20|Months and years of tablets|Play a tired patient|Ask the open question, find one help
+25|Five decisions|Listen for words that blame|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 4|Plan the day of Ms. Dlamini
+#9|Training inhalers without medicine, spacers, a plastic bottle, training pen, 1 mL syringes, water
+10|Opening case: a white cloud|Show the errors of Tomás|Find three errors
+25|Two jobs: open and calm|Sort inhalers on the table|Explain reliever and preventer to a mother
+40|The inhaler and the spacer|Show each step once, slowly|Teach a partner; tick the seven steps
+15|Steroids|Explain why the adrenal gland sleeps|Write three lines for the patient card
+--
+15|Allergy, cough and cold|Compare old and new antihistamines|Answer a parent about cough syrup
+40|Anaphylaxis: adrenaline|Show the first five minutes|Act in fours; draw up 0.5, 0.3 and 0.15 mL of water
+25|Five tasks|Watch the time in task 3|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 4|Say the adult dose, place and route from memory
+#10|Blood pressure cuff, watch, cards of the groups, empty salt packet
+10|Opening case: the healthy salt|Pass the packet round|Count what raises potassium
+35|How pressure is lowered|Fill the three boxes on the board|Place 12 medicines; name one check each
+30|Diuretics|Show where each one works in the kidney|Predict weight, potassium and pressure
+15|Angina and heart attack|Show how to sit and use the spray|Say when to call the ambulance
+--
+30|Heart failure and rhythm|Count a slow pulse with the class|Decide about digoxin for four patients
+20|"But I feel well"|Play Mrs. Haddad's neighbour|Teach in four sentences; say it back
+30|Five decisions|Ask first: give, ask or stop?|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 4|Exit note: one check before each group
+#11|Tea, iron box, training pad for injections, picture of platelets, clock
+10|Opening case: it is nothing|Read the three signs|Vote: which one worries you most?
+25|Medicines that build blood|Show tea and orange juice|Teach a mother about iron and safety
+25|Three ways against a clot|Build a clot with cards|Put seven medicines at the right step
+30|Heparin, warfarin and the newer tablets|Show the injection without rubbing|Read five INR values and decide
+--
+25|Living without bleeding|Give the head injury again|Make a card for a patient on warfarin
+25|Tranexamic acid|Start the clock at birth|Decide for four times: give or too late
+30|Five tasks|Check the two calculations|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Write the first ten minutes for Mr. Olsen
+#12|Thermometer, vaccine carrier, printed vial monitors, the national schedule, an empty card
+10|Opening case: minus two degrees|Show the thermometer|Name the vaccines in danger
+20|How a vaccine works|Compare practice and a real fire|Sort ten vaccines by kind
+35|The cold chain|Put boxes in a drawn refrigerator|Correct the errors; read eight vial monitors
+25|The schedule|Hand out the national schedule|Plan for three late children
+--
+20|Reactions, and reasons to wait|Read ten sentences of parents|Lift a card: real or false
+25|Talk with worried parents|Play a worried father|Use the six steps in pairs
+10|Other biological products|Compare vaccine and immunoglobulin|Decide for a dog bite
+25|Five tasks|Listen for respect|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 4|Say one true sentence for Mrs. Khan

@@ -251,7 +251,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Clinical Nursing Skills | NUR102 Fundamentals of Nursing II | Complete |
 | Clinical Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Clinical Pathophysiology | PAT201 Pathophysiology | Complete |
-| Clinical Pharmacology I | PHA201 Pharmacology I | Outline ready |
+| Clinical Pharmacology I | PHA201 Pharmacology I | Complete |
 | Clinical Pharmacology II | PHA202 Pharmacology II | Outline ready |
 | Clinical Practicum | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Practicum | NUR407 Nursing Internship | Outline ready |
@@ -461,7 +461,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Drama | EGL401 Drama and Oral Skills | To be written |
 | Drama and Oral Skills | EGL401 Drama and Oral Skills | To be written |
 | Drama in English Teaching | EGL401 Drama and Oral Skills | To be written |
-| Drugs and Therapeutics | PHA201 Pharmacology I | Outline ready |
+| Drugs and Therapeutics | PHA201 Pharmacology I | Complete |
 | Dryland Agriculture | AGR306 Dryland Farming | To be written |
 | Dryland Farming | AGR306 Dryland Farming | To be written |
 | Dynamics | MEC201 Dynamics | To be written |
@@ -744,7 +744,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | General Mathematics | MAT105 College Mathematics | Outline ready |
 | General Methods of Teaching | EDU202 General Teaching Methods | To be written |
 | General Pathology | PAT201 Pathophysiology | Complete |
-| General Pharmacology | PHA201 Pharmacology I | Outline ready |
+| General Pharmacology | PHA201 Pharmacology I | Complete |
 | General Physics I | PHY101 Physics I | To be written |
 | General Physics II | PHY102 Physics II | To be written |
 | General Psychology | PSY110 Introduction to Psychology | To be written |
@@ -956,7 +956,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Introduction to Nursing | NUR101 Fundamentals of Nursing I | Complete |
 | Introduction to Nursing Research | RES301 Research Methods in Nursing | Outline ready |
 | Introduction to Pathology | PAT201 Pathophysiology | Complete |
-| Introduction to Pharmacology | PHA201 Pharmacology I | Outline ready |
+| Introduction to Pharmacology | PHA201 Pharmacology I | Complete |
 | Introduction to Physics | PHY101 Physics I | To be written |
 | Introduction to Political Science | POL101 Introduction to Political Science | To be written |
 | Introduction to Politics | POL101 Introduction to Political Science | To be written |
@@ -1316,10 +1316,10 @@ Universities use different names for the same course. This list has 1767 titles 
 | Personal Status Law | LAW205 Family Law | To be written |
 | Personnel Management | HRM201 Human Resource Management | To be written |
 | Pest Management | AGR302 Plant Protection | To be written |
-| Pharmacology | PHA201 Pharmacology I | Outline ready |
-| Pharmacology for Nurses I | PHA201 Pharmacology I | Outline ready |
+| Pharmacology | PHA201 Pharmacology I | Complete |
+| Pharmacology for Nurses I | PHA201 Pharmacology I | Complete |
 | Pharmacology for Nurses II | PHA202 Pharmacology II | Outline ready |
-| Pharmacology I | PHA201 Pharmacology I | Outline ready |
+| Pharmacology I | PHA201 Pharmacology I | Complete |
 | Pharmacology II | PHA202 Pharmacology II | Outline ready |
 | Pharmacotherapy | PHA202 Pharmacology II | Outline ready |
 | Philosophy of Education | EDU101 Foundations of Education | To be written |

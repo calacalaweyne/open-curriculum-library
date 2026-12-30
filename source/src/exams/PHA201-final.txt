@@ -1,0 +1,40 @@
+A|R|Which name of a medicine should a nurse use in handover and records?|Generic name|Brand name|Chemical formula|Name of the company|It is the same in most countries.
+A|R|After about how many half-lives is the steady level reached?|Five|One|Two|Twelve|The same number is needed until nearly nothing is left.
+A|R|Which of these medicines has a narrow safe range?|Digoxin|Amoxicillin|Paracetamol syrup|Loratadine|A small change can poison the patient.
+A|R|Which route acts fastest?|Into a vein|Into a muscle|By mouth|Skin patch|It also cannot be taken back.
+A|A|A man takes ciprofloxacin with a glass of milk each morning. What happens?|Less is absorbed, so it may not work|He becomes allergic to both of them|The kidney cannot remove the medicine|The milk makes the medicine too strong|Milk binds it in the gut.
+A|A|A patient cannot swallow well. The order is a slow-release tablet. What do you do?|Ask for another form or medicine|Crush it and mix it with yoghurt|Cut it into four small pieces|Let the patient chew it slowly|Crushing would give the dose of many hours at once.
+B|R|Which of these is written safely?|0.5 mg|.5 mg|5.0 mg|5 µg|A zero stands before the point, and none after a whole number.
+B|R|How much adrenaline is in 1 mL of a 1 in 1,000 solution?|1 mg|10 mg|0.1 mg|100 mg|1 g in 1,000 mL.
+B|A|1,000 mL must run in 8 hours by pump. What is the rate?|125 mL each hour|80 mL each hour|250 mL each hour|12.5 mL each hour|1,000 ÷ 8.
+B|A|A child weighs 18 kg. The order is 10 mg/kg for one dose. The syrup has 100 mg in 5 mL. How many mL?|9 mL|18 mL|3.6 mL|1.8 mL|180 ÷ 100 × 5.
+B|A|An ampoule has 20 mg in 2 mL. You make it up to 20 mL. How many mL contain 3 mg?|3 mL|0.3 mL|6 mL|1.5 mL|The new strength is 1 mg in 1 mL.
+C|R|What is the first thing after a medicine error?|Look at the patient|Fill in the error form|Call the family|Find out who is guilty|Then call, act, tell and report.
+C|R|What is needed before you report suspected harm from a medicine?|A suspicion|A laboratory proof|The permission of the company|Two patients with the same harm|Small reports from many places protect others.
+C|R|Which medicine is the antidote for morphine?|Naloxone|Vitamin K|Acetylcysteine|Protamine|It often works for a shorter time than the opioid.
+C|R|Which substances does ibuprofen reduce?|Prostaglandins|Antibodies|Red blood cells|Stomach acids|They cause pain, but they also protect stomach and kidney.
+C|A|A boy of 7 has influenza with fever. His grandmother offers aspirin. What do you advise?|No aspirin; give paracetamol by weight|Half an adult tablet of aspirin after food|Aspirin together with paracetamol|Aspirin only if the fever is above 39 °C|Aspirin can cause Reye syndrome in children.
+C|N|Four patients ask for ibuprofen. For whom is it the best choice?|A healthy man of 24 with a swollen ankle|A woman in week 33 of pregnancy with back pain|A man of 70 who takes warfarin, with knee pain|A woman with heart failure and a headache|The others are in danger of bleeding, kidney failure or harm to the baby.
+C|N|At the change of shift the register says 9 ampoules of morphine, and you count 8. Your colleague says, "I broke one, I will write it tomorrow." What do you do?|Report it now and correct the record with a witness|Wait until tomorrow, because she is honest|Write 8 in the register, so that it fits|Put in an ampoule from another ward|It protects both the patients and the colleague.
+D|R|Which side effect must you ask about every day during gentamicin?|Hearing and balance|Hair loss|Taste of metal|Colour of the skin|Damage often stays for ever.
+D|R|Which antibiotic group has the first choice medicines with little resistance?|Access|Watch|Reserve|Restricted|WHO wants at least 70% of use from this group.
+D|R|Which tuberculosis medicine can harm the eye?|Ethambutol|Rifampicin|Isoniazid|Pyrazinamide|Ask about red and green.
+D|R|Within what time must PEP after contact with HIV begin?|72 hours|7 days|14 days|28 days|Better within the first hours. It is taken for 28 days.
+D|R|Which medicine is the first choice for severe malaria?|Artesunate by injection|Quinine tablets|Primaquine tablets|Doxycycline capsules|A full course of ACT by mouth follows.
+D|A|A child of 16 kg has severe malaria. The dose of artesunate is 3 mg/kg. How much is one dose?|48 mg|38 mg|32 mg|54 mg|Under 20 kg: 3 mg/kg.
+D|N|A man has taken tuberculosis tablets for four weeks. His urine is orange, and his eyes are yellow. What is the best decision?|Stop the tablets, and he sees a doctor today|Continue, because orange urine is harmless|Stop only rifampicin, and continue the others|Give vitamin B6 and see him in two weeks|Yellow eyes mean that the liver is harmed.
+D|N|A woman has had a cold for three days: runny nose, no fast breathing, no fever today. She wants amoxicillin. What is best?|No antibiotic; explain, and say when to return|Amoxicillin for three days, to please her|A broad antibiotic, to be on the safe side|Amoxicillin only if she becomes angry|A cold comes from a virus.
+E|R|Which medicine is a preventer in asthma?|Inhaled budesonide|Salbutamol|Ipratropium|Adrenaline|It calms the inflammation over days to weeks.
+E|R|What must a patient do after a puff of an inhaled steroid?|Rinse the mouth and spit|Drink a glass of milk|Lie down for ten minutes|Brush the spacer with a towel|This prevents fungi and a hoarse voice.
+E|A|A girl of 8 has anaphylaxis. Her dose is 300 micrograms of adrenaline. The ampoule has 1 mg in 1 mL. How many mL?|0.3 mL|3 mL|0.03 mL|0.15 mL|300 micrograms = 0.3 mg.
+E|N|A man with asthma has used three salbutamol inhalers in the last six weeks. Today he feels well. What is best?|Refer him, because he needs a preventer|Give him two more, so that he has a store|Praise him, because he treats himself well|Tell him to stop salbutamol from today|Much salbutamol means that the asthma is not controlled.
+F|R|Which medicine often causes a dry cough?|Enalapril|Amlodipine|Furosemide|Atenolol|It can be changed to a -sartan.
+F|R|Which value rises with spironolactone?|Potassium|Haemoglobin|INR|Calcium|So no potassium salt without an order.
+F|A|The order is digoxin. The pulse is 48, and the patient feels sick. What do you do?|Do not give it, and call|Give half of the tablet|Give it with food|Give it, and count again tomorrow|These are signs of poisoning.
+F|N|A patient has diarrhoea and vomiting for two days. He takes enalapril, furosemide and metformin. Pressure is 96/58. What is the best action?|Give none now, and call the doctor today|Give all three, because they are ordered|Give furosemide only, because his feet are cold|Give double fluid tablets to protect the kidney|Without water these medicines can harm the kidney.
+G|R|What is the usual INR target in atrial fibrillation?|2 to 3|0 to 1|4 to 5|6 to 8|Above 4 bleeding becomes more likely.
+G|R|Which vaccine is destroyed by freezing?|Hepatitis B|Oral polio|BCG powder|Measles powder|The vial monitor does not show it.
+G|R|How long may a measles vaccine be used after mixing?|At most 6 hours|24 hours|3 days|28 days|Germs can grow, and the vaccine becomes weak.
+G|A|A woman takes iron tablets with her morning tea. What do you advise?|Take them with water or orange juice|Take them with milk, and tea at noon|Crush the tablets into the tea|Take a double dose with the tea|Tea binds iron.
+G|A|A child of 8 months has had only one five-in-one dose, at 6 weeks. What do you do today?|Give the second dose|Start again with the first dose|Wait until the first birthday|Give two doses, in both legs|Late is not lost.
+G|N|Four people come at the same time. Who must be seen first?|A man on warfarin who hit his head an hour ago|A woman with black stool since she takes iron|A baby with a small ulcer six weeks after BCG|A man with a blue mark after enoxaparin|He feels well, but a bleeding can begin later.
