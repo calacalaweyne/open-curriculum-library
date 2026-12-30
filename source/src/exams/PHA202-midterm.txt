@@ -1,0 +1,16 @@
+A|R|A patient's feet swell from amlodipine, and he receives furosemide for it. What is this called?|Prescribing cascade|Medicine allergy|Tolerance to a medicine|Steady level|A new medicine treats the side effect of an old one.
+A|A|The order is 45 mg. The ampoule has 60 mg in 2 mL. How many mL do you draw up?|1.5 mL|1.3 mL|0.75 mL|2.7 mL|45 ÷ 60 × 2.
+B|R|Which insulin may run into a vein?|Clear regular insulin|Cloudy NPH insulin|Insulin glargine|A mixed insulin of two kinds|Cloudy and long-acting kinds are only for under the skin.
+B|A|NPH insulin is given at 21:00. At what time do you check most carefully for low sugar?|At 2 to 3 at night|At 21:30|At 22:00|At noon on the next day|It is strongest after about 4 to 12 hours.
+C|R|How long should levothyroxine be kept apart from iron tablets?|4 hours|10 minutes|30 minutes|24 hours|Iron binds it in the gut.
+C|A|A man on carbimazole calls: "I have a fever and a sore throat." What do you tell him?|Stop it, and come for a blood count today|Take it with warm milk until the throat is better|Take half of it, and come in two weeks|Take it in the evening, together with aspirin|White cells can disappear.
+D|R|When is omeprazole taken?|30 minutes before breakfast|Together with dinner|Only when it burns|Two hours after lunch|The pumps wake up with the meal.
+D|R|What does zinc do for a child with diarrhoea?|It helps the gut wall to heal|It kills the virus in the gut|It stops the movement of the gut|It replaces the lost water|The illness is shorter and returns less often.
+D|A|A child of 11 kg has "some dehydration". Plan B is 75 mL for each kg in 4 hours. How much ORS is this?|825 mL|275 mL|440 mL|1,650 mL|11 × 75.
+D|N|Four patients ask for a laxative. Who must not receive one, but needs a doctor now?|A man with vomiting, a hard belly and no wind|A woman who takes iron tablets in pregnancy|A man who began morphine tablets yesterday|A student who drinks little during exams|This can be a blocked bowel.
+E|R|Which medicine is the antidote for magnesium sulfate?|Calcium gluconate|Potassium chloride|Naloxone|Vitamin K|1 g = 10 mL of 10%, slowly into a vein.
+E|A|An oxytocin drip runs before birth. You count six contractions in ten minutes. What is your first action?|Stop the drip|Give 10 units into a muscle|Double the rate|Wait for one hour|Then lay her on the left side and call.
+F|R|Which method also protects against HIV?|Condom|Implant|Copper IUD|Injection|Advise it together with another method when there is a risk.
+F|A|A woman takes rifampicin and wants no child for five years. Which method keeps its full strength?|Copper IUD|Combined pill|Implant|Patch|Rifampicin makes hormones in pill, patch and implant weak.
+F|N|Four women ask for the combined pill. For whom is it the best choice?|A woman of 22 with painful periods|A woman of 30 with migraine with aura|A woman of 39 who smokes 20 cigarettes a day|A woman three weeks after birth who breastfeeds|For the others oestrogen is dangerous.
+G|R|How long does an antidepressant need until the mood improves?|2 to 6 weeks|2 to 6 hours|1 to 2 days|About one year|Side effects come first.

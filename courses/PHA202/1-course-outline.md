@@ -49,6 +49,18 @@ The course has 12 chapters. The schedule fits a 15-week semester, with a midterm
 | 14 | – | Presentations and quizzes | Student presentations; quiz on the chapters after the midterm; work returned with feedback |
 | 15 | – | Review | Integrated review, course evaluation and preparation for the final examination |
 
+## Chapters shared with another course
+
+Do not write these chapters from the beginning. Copy the chapter from the other course, and then add or change only what the last column says. If the other chapter is not written yet, write it there first.
+
+| Chapter here | Take it from | Add or change |
+|---|---|---|
+| 1. Review and prescription checking | [PHA201 Pharmacology I](../../courses/PHA201/1-course-outline.md), chapter 4: Calculations II (ready) | Rates and dilution, now with insulin and magnesium sulfate; the ten questions are new |
+| 2. Diabetes medicines | [PAT201 Pathophysiology](../../courses/PAT201/1-course-outline.md), chapter 12: Endocrine disorders (ready) | Why sugar rises and falls; ketoacidosis |
+| 5. Medicines in pregnancy and birth | [PHA201 Pharmacology I](../../courses/PHA201/1-course-outline.md), chapter 11: Blood and clotting medicines (ready) | Tranexamic acid after birth |
+| 8. Seizure and other nervous system medicines | [PAT201 Pathophysiology](../../courses/PAT201/1-course-outline.md), chapter 13: Nervous system disorders (ready) | What happens in a seizure, and first aid without medicines |
+| 10. Emergency medicines | [PHA201 Pharmacology I](../../courses/PHA201/1-course-outline.md), chapter 9: Medicines for the lungs and allergy (ready) | Anaphylaxis: the first five minutes and the dose of adrenaline |
+
 ## Assessment
 
 | Component | Weight |

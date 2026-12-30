@@ -167,3 +167,32 @@ tb-platelets|PHA201-11|Platelets wake up|Smooth when at rest. When activated the
 tb-afib|PHA201-11|Atrial fibrillation|Above: a normal, regular beat. Below: an irregular beat, without clear P waves|Atrial Fibrillation.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-vaccine|PHA201-12|A vaccine|Weak, dead or partial germs teach the defence|Vaccine.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-thighchild|PHA201-12|Where a baby receives an injection|The outer middle thigh. The mother holds the child|Injection Sites Intramuscular Thigh Child.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-insulindevices|PHA202-2|Ways to give insulin|Syringe, pen, jet injector and pump. The syringe and the pen are the most common|Insulin Delivery Devices.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-insulinroll|PHA202-2|Roll cloudy insulin|Roll the vial gently between the hands. Do not shake it|Insulin Step 1 Roll Bottle.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-insulinsites|PHA202-2|Places for insulin|Blue: belly, outer upper arms and thighs. Keep some distance from the navel|Diabetes Anterior Insulin Injection.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-insulinpinch|PHA202-2|Lift a fold and inject|The fold keeps the needle out of the muscle|Insulin Pinch & Inject.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-cushing|PHA202-3|Too much steroid in the whole body|Tablets, and also strong creams on large areas, can do this|Cushing's syndrome.png|Mikael Häggström|CC0
+tb-gerd|PHA202-4|Acid flows back|Above: the lower ring is closed. Below: it is open, and acid burns the oesophagus|GERD.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+ph-ors|PHA202-4|Oral rehydration salts|Read on the packet how much water it needs|Oral rehydration salts - Packet.jpg|Cjp24|CC BY-SA 4.0
+tb-pregnant|PHA202-5|Mother and child|What is in the blood of the mother mostly reaches the child through the placenta|Blausen 0747 Pregnancy.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+tb-pill|PHA202-6|Pills for one month|One tablet each day|Birth Control Pills.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-iud|PHA202-6|An IUD in the uterus|The strings hang through the cervix, so she can feel that it is in place|Blausen 0585 IUD.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+ph-implant|PHA202-6|An implant|About 4 cm long and as thin as a match. It lies under the skin of the upper arm|Implanon 04.jpg|Vera de Kok|CC BY-SA 4.0
+tb-condom|PHA202-6|A condom|Unrolled and rolled|Male Condom.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-tubes|PHA202-6|Closing the tubes|Blue: the tubes are cut or closed, so egg and sperm cannot meet. Green and purple show other operations|Fallopian Tube Surgical Procedures.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-serotonin|PHA202-7|The ways of serotonin|It comes from a small place in the brainstem and reaches almost the whole brain|Serotonin (Illustration).png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-gaba|PHA202-7|Where benzodiazepines act|They sit beside alcohol on the same brake of the nerve cell. Together they can stop breathing|Cell GABA Receptor.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-dopamine|PHA202-7|The ways of dopamine|One way serves thoughts and reward, and one way serves movement|Dopamine Pathway.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-parkinson|PHA202-8|Parkinson's disease|The dark cells of the substantia nigra are lost, so dopamine is missing|Blausen 0704 ParkinsonsDisease.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+tb-epidural|PHA202-9|Epidural anaesthesia in labour|The thin tube lies outside the dura|Epidural Anesthesia.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-spinalneedle|PHA202-9|The needle between two vertebrae|This picture shows a lumbar puncture. A spinal anaesthetic uses the same place|Spinal Tap.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+tb-headtilt|PHA202-9|Tilt the head, lift the chin|The tongue moves away from the throat|CPR Adult Airway.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-compression|PHA202-10|Chest compressions|Both hands on the lower half of the breastbone, arms straight|CPR Adult Chest Compression.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-aed|PHA202-10|Where the pads go|One below the right collarbone, one at the left side of the chest|Automated External Defibrillator.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-port|PHA202-12|A port|A small chamber under the skin leads into a large vein near the heart|Venous Access Port Catheter.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-eczema|PHA202-12|Eczema|Red, with small blisters, later dry and flaking. On dark skin it looks grey, purple or dark brown|Eczema.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+ph-ringworm|PHA202-12|Ringworm on an arm|The edge is active, and the middle looks healed|Ringworm on the arm, or tinea corporis due to Trichophyton mentagrophytes PHIL 2938 lores.jpg|CDC/ Dr. Lucille K. Georg|Public domain
+tb-scabieslife|PHA202-12|The life of the scabies mite|She digs into the skin and lays eggs. So the treatment is repeated after 7 days|Scabies life cycle.png|Mikael Häggström|Public domain
+tb-pinkeye|PHA202-12|Conjunctivitis|Above: healthy. Below: the white of the eye is red|Pink Eye.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-earpull|PHA202-12|Pull the ear up and back|For adults and older children. Under 3 years: down and back|Ear Drops - Pull Up and Back (Step 1).png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-earpress|PHA202-12|Press the small flap|This pushes the drops inwards|Ear Drops - Press Ear Flap (Step 2).png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0

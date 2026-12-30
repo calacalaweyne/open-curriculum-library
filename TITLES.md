@@ -30,7 +30,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Advanced Financial Accounting | ACC402 Advanced Financial Reporting | To be written |
 | Advanced Financial Management | FIN301 Corporate Finance | To be written |
 | Advanced Financial Reporting | ACC402 Advanced Financial Reporting | To be written |
-| Advanced Pharmacology | PHA202 Pharmacology II | Outline ready |
+| Advanced Pharmacology | PHA202 Pharmacology II | Complete |
 | Advanced Programming Practice | SWE303 Software Construction | To be written |
 | Advanced Writing | EGL204 Advanced Writing | To be written |
 | Advocacy Skills | LAW405 Mock Trial | To be written |
@@ -252,7 +252,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Clinical Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Clinical Pathophysiology | PAT201 Pathophysiology | Complete |
 | Clinical Pharmacology I | PHA201 Pharmacology I | Complete |
-| Clinical Pharmacology II | PHA202 Pharmacology II | Outline ready |
+| Clinical Pharmacology II | PHA202 Pharmacology II | Complete |
 | Clinical Practicum | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Practicum | NUR407 Nursing Internship | Outline ready |
 | Clinical Teaching | NUR406 Health Education and Clinical Teaching | Outline ready |
@@ -1318,10 +1318,10 @@ Universities use different names for the same course. This list has 1767 titles 
 | Pest Management | AGR302 Plant Protection | To be written |
 | Pharmacology | PHA201 Pharmacology I | Complete |
 | Pharmacology for Nurses I | PHA201 Pharmacology I | Complete |
-| Pharmacology for Nurses II | PHA202 Pharmacology II | Outline ready |
+| Pharmacology for Nurses II | PHA202 Pharmacology II | Complete |
 | Pharmacology I | PHA201 Pharmacology I | Complete |
-| Pharmacology II | PHA202 Pharmacology II | Outline ready |
-| Pharmacotherapy | PHA202 Pharmacology II | Outline ready |
+| Pharmacology II | PHA202 Pharmacology II | Complete |
+| Pharmacotherapy | PHA202 Pharmacology II | Complete |
 | Philosophy of Education | EDU101 Foundations of Education | To be written |
 | Philosophy of Law | LAW402 Jurisprudence | To be written |
 | Phonetics and Pronunciation | EGL201 Phonetics and Pronunciation | To be written |
@@ -1661,7 +1661,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Sustainable Energy | ENV405 Energy and Environment | To be written |
 | System Administration | INT301 Systems Administration | To be written |
 | System Analysis and Design | INT302 Systems Analysis and Design | To be written |
-| Systemic Pharmacology | PHA202 Pharmacology II | Outline ready |
+| Systemic Pharmacology | PHA202 Pharmacology II | Complete |
 | Systems Administration | INT301 Systems Administration | To be written |
 | Systems Analysis and Design | INT302 Systems Analysis and Design | To be written |
 | Systems Design | INT302 Systems Analysis and Design | To be written |

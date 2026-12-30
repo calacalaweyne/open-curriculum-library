@@ -1,6 +1,6 @@
 # Chapters that courses share
 
-Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has 100 chapters. "Ready" means that the chapter to copy is already written.
+Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has 105 chapters. "Ready" means that the chapter to copy is already written.
 
 The list is made from `source/src/shared.txt`. The build checks every course code and every chapter title.
 
@@ -222,6 +222,16 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | 8. Tuberculosis, HIV and malaria medicines | MIC201 Microbiology and Parasitology, chapter 5: Antimicrobials and resistance | Not yet | The medicines and their side effects |
 | 9. Medicines for the lungs and allergy | PAT201 Pathophysiology, chapter 3: Disorders of immunity | Yes | Anaphylaxis: the signs and why adrenaline works |
 | 12. Vaccines and other biological products | ANA102 Anatomy and Physiology II, chapter 4: Lymph and immunity | Yes | How the body remembers a germ |
+
+## PHA202 Pharmacology II
+
+| Chapter here | Take it from | Ready | Add or change |
+|---|---|---|---|
+| 1. Review and prescription checking | PHA201 Pharmacology I, chapter 4: Calculations II | Yes | Rates and dilution, now with insulin and magnesium sulfate; the ten questions are new |
+| 2. Diabetes medicines | PAT201 Pathophysiology, chapter 12: Endocrine disorders | Yes | Why sugar rises and falls; ketoacidosis |
+| 5. Medicines in pregnancy and birth | PHA201 Pharmacology I, chapter 11: Blood and clotting medicines | Yes | Tranexamic acid after birth |
+| 8. Seizure and other nervous system medicines | PAT201 Pathophysiology, chapter 13: Nervous system disorders | Yes | What happens in a seizure, and first aid without medicines |
+| 10. Emergency medicines | PHA201 Pharmacology I, chapter 9: Medicines for the lungs and allergy | Yes | Anaphylaxis: the first five minutes and the dose of adrenaline |
 
 ## PSY201 Health Psychology
 

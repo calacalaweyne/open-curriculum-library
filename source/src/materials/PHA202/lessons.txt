@@ -1,0 +1,122 @@
+#1|A plastic bag with empty boxes, eye drop bottle, sticky notes, simple calculators, prescription forms
+10|Opening case: the plastic bag|Open the bag slowly on the table|Find three medicines that slow the heart
+30|What you bring from Pharmacology I|Call a group; time each answer|Name danger and check in ten seconds
+35|Calculation: warm up|Give six tasks; ask for an estimate first|Calculate alone, then compare
+15|Ten questions|Point at the numbers|Say all ten questions in pairs
+--
+30|Check the prescription|Hand out four invented orders|Mark what is missing or wrong
+20|One true list|Play a patient who forgets the eye drops|Ask until the list is complete
+30|Five tasks|Listen to the telephone calls|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 4|Write one gap to repair this week
+#2|Insulin syringes and normal syringes, coloured water, training pen, empty vials, sugar, cups, printed curves
+10|Opening case: about 1 mL|Show 0.1 mL and 1 mL|Work out how many units he received
+35|Insulin: four kinds|Draw the curves on the board|Mark the most dangerous hours
+35|Draw up, mix, store|Show clear before cloudy|Mix 14 and 22 units of coloured water
+10|Insulin in a hot place|Show a clay pot or its picture|Plan storage for one family
+--
+20|Metformin and the others|Compare five groups|Say when each one is paused
+25|Low sugar|Stop the time|Act awake and unconscious patients in pairs
+15|A day of illness|Play a worried grandmother|Give four rules in plain words
+20|Five tasks|Check the mL|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 4|Say aloud what 10 units look like
+#3|Empty levothyroxine box, steroid card, cream boxes from the market, blood pressure cuff
+10|Opening case: the clear skin|Read without blame|Say what is new since she stopped
+30|Too little and too much thyroid hormone|Build a day with iron and coffee|Teach a neighbour the morning rule
+15|Fever with carbimazole|Read the warning aloud|Write it on the box
+35|Steroids|Show the equal doses|Convert three doses; list six harms
+--
+25|Never stop suddenly|Play brain, gland and tablet|Explain the sleeping gland to a patient
+25|Creams for lighter skin|Show how to ask alone and calmly|Practise the first two sentences
+30|Five tasks|Check the numbers|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 4|Write three rules for a steroid card
+#4|ORS packets, clean water, litre jug, small cups and spoons, salt, empty zinc packet
+10|Opening case: so that it is stronger|Hold up one glass and one litre|Say what each of the three things did
+20|Acid|Ask for the date to stop|Plan tablets around breakfast
+30|Vomiting and the stiff neck|Describe the face of the patient|Choose medicines for four causes; calm a mother
+30|Constipation and a blocked bowel|Read five patients|Decide: laxative, or call?
+--
+40|Diarrhoea: water, salt, zinc|Mix one packet with the class|Mix, taste, calculate plan B for three weights
+10|Liver and worms|Explain two to three soft stools|Answer: "He has stool, so I leave it out"
+30|Five tasks|Check the volumes|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 5|Say the mixing rule in one sentence
+#5|Reflex hammer or edge of the hand, watch, urine bag with coloured water, empty ampoules, measuring bowl
+10|Opening case: the knee does not jump|Take a vote|Give a reason for the vote
+25|Two patients, one medicine|Read ten medicines|Sort them: stop, ask or continue
+30|Oxytocin|Show the ampoule before and after birth|Make the table from memory
+25|She bleeds|Pour 500 mL of red water on a cloth|Guess the volume; choose the second medicine
+--
+40|Magnesium sulfate|Show the three checks|Tap knees, count breaths, calculate 4 g and 10 g
+15|A baby that comes early|Tell when steroids harm|Decide for three hospitals
+25|Five tasks|Ask for the first step each time|Solve the five tasks|Class activity
+10|Check and close|Ask three self-test questions|Name the antidote, dose and place
+#6|Sample methods or pictures, condoms, a wooden model, calendar, blood pressure cuff
+10|Opening case: three packs|Read the two missing questions|Discuss why nobody asked
+20|Which method works?|Collect guesses first|Compare the guesses with the bars
+30|Is it safe for her?|Read eight women|Give a category and a reason
+30|The methods, one by one|Pass the samples round|Teach one method in two minutes
+--
+15|After unprotected sex|Show the five days on a calendar|Decide for four women
+30|A good talk|Play a girl of 17|Talk in threes: nurse, client, watcher
+35|Five tasks|Count questions and advice|Solve the five tasks|Class activity
+10|Check and close|Ask three self-test questions|Write one sentence they will never say
+#7|Cards with side effects, clock, a list of local help numbers
+10|Opening case: the spirit and the medicine|Read calmly|Say what the mother needs first
+20|Messengers and antidepressants|Draw the two curves|Teach day one in four sentences
+25|Asking about suicide|Show the direct question|Practise it in pairs; stopping is allowed
+35|Anxiety, sleep and the trap|Compare a good and a bad reason|Plan how a man reduces diazepam
+--
+40|Antipsychotics and movement|Act four movement problems|Name each one and its help
+15|Lithium|Tell a week of heat and diarrhoea|Find what raised the level
+25|Five tasks|Listen for respect|Solve the five tasks|Class activity
+10|Check and close|Ask three self-test questions; name places of help|Write one word they will no longer use
+#8|Large clock, empty syringe without a needle, cushion, seven-day tablet box
+10|Opening case: seven minutes|Start the clock|Say what they do now
+35|The clock decides|Act the first fifteen minutes|Work in fours: airway, medicine, time, family
+20|Phenytoin into a vein|Show fluid, filter and time|Calculate the shortest time for two patients
+25|Every day against epilepsy|Read six medicines|Match medicine and warning
+--
+20|Epilepsy and pregnancy; stigma|Play the aunt|Answer her with respect
+20|Parkinson's disease|Compare his times with the ward times|Plan a day before an operation
+10|Headache and nerve pain|Read six headaches|Find the red flags
+30|Five tasks|Check the mL|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 5|Say what to do at minute 0, 5 and 10
+#9|Coloured water as lidocaine 1% and 2%, syringes, model or picture of a spine, bag and mask
+10|Opening case: the taste of metal|Write the weight on the board|Calculate 200 mg and 60 mg
+35|Local anaesthesia|Give four weights and two strengths|Calculate the highest volume
+25|Spinal and epidural|Show how a block climbs|Match sign, reason and action
+20|General anaesthesia|Build it from three cards|Name one danger of each medicine
+--
+30|Sedation|Cover the saturation value|Watch a chest; use bag and mask on a model
+20|Reversal and recovery|Read six patients in recovery|Say what is checked first
+30|Five tasks|Check the mL|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 4|Write the own highest dose of lidocaine
+#10|Emergency trolley or five boxes, list, empty ampoules, manikin or firm cushion, soft ball
+10|Opening case: signed for today|Show the list|Name what still can save him
+25|Hands first, then medicines|Count two minutes|Compress without a break; change over
+30|Adrenaline and the others|Show both strengths|Say complete orders; calculate for a child
+25|High potassium|Lay three cards in the wrong order|Put them right, and explain
+--
+20|Fluid is a medicine|Describe three kinds of shock|Decide: fast, small portions or none
+30|The trolley and the closed loop|Hide three faults in the trolley|Find them; practise the closed loop
+30|Five tasks|Listen for name, medicine, dose, way|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 4|Promise what they will never sign
+#11|Gloves, aprons, soap, empty drinking bottle, stick and scarves, clean glass tube, number of the poison centre
+10|Opening case: three patients|Read all three|Decide who comes first, and why
+25|First the patient|Ask about charcoal for eight poisons|Lift yes or no cards
+20|The poison writes on the body|Act four patients|Name the group from eyes and skin
+35|Six poisonings|Double atropine on the board|Calculate mg/kg; write the doses with times
+--
+25|Snake bite|Tell about local beliefs without laughing|Splint a leg; explain the 20-minute test
+20|She wanted to die|Show the first three sentences|Practise in pairs; stopping is allowed
+35|Five tasks|Listen for blame|Solve the five tasks|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 3; name places of help|Say what they will lock away at home
+#12|Gloves, gown, spill kit or its picture, plain cream, eye drop bottle with water, cards of skin problems
+10|Opening case: day nine|Read the temperature|Say what one hour would have changed
+35|Medicines against cancer|Show how to put on gown and gloves|List what the family must know
+35|Skin|Measure one fingertip unit|Treat four skin problems on cards
+10|Scabies|Name a family of eight|Plan the two treatment days
+--
+25|Eyes and ears|Show pocket, drop and finger|Teach a partner with a closed bottle
+25|Everything together|Give one patient with seven medicines|Say the seven things for each
+20|Five tasks|Check the card of 25 words|Solve the five tasks|Class activity
+20|Check and close|Ask all self-test questions; look back at the course|Name the strongest and the weakest chapter
