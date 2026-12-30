@@ -62,7 +62,8 @@ The course has 12 chapters. The schedule fits a 15-week semester, with a midterm
 - Abdomen
 - Nervous system
 - Joints
-- Child assessment on models
+- Breast and pregnancy examination on models
+- Child and older person assessment, children on models
 - Complete examination
 
 ## Assessment

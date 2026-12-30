@@ -1,0 +1,377 @@
+#1
+= Nobody asked the right questions
+- Pain in the upper stomach
+- It spread to the left arm
+- She has diabetes
+N: Read the case slowly. Ask the class what they would ask in the first minute.
+= Danger first, papers later
+- Emergency :: patient in danger now
+- Comprehensive :: admission, first visit
+- Focused :: one problem
+- Follow-up :: every shift, after care
+N: Give one example of each from the ward, and ask the class for another.
+= Look, feel, tap, listen @nh01-techniques
+- The abdomen is different: look, listen, tap, feel
+- Compare left and right
+N: Demonstrate percussion on the table and on your thigh. Let students hear the difference.
+= The history has nine parts @nh01-history
+- Open questions first
+- Closed questions to fill gaps
+- No leading questions
+N: Ask students to say the nine parts in order before moving on.
+= Eight questions for every symptom
+- Site, onset, character, radiation
+- Associated signs, time course
+- Worse or better, severity
+- Then: what worries you most?
+N: Ask the eight questions about a headache with a volunteer.
+= Sensitive questions, asked in private
+- Explain why you ask
+- Plain words, calm voice
+- Never judge
+- A yes about suicide: stay, and call the nurse in charge
+N: Model one question about violence. Keep your voice the same as for any other question.
+#2
+= The pulse rose while the pressure fell
+- Pulse 80, then 118
+- Pressure 130/80, then 98/60
+- Both "normal", together dangerous
+N: Draw the two lines on the board. Ask who would call, and when.
+= Know the usual ranges @nh02-vitals
+- Breathing 12 to 20
+- Pulse 60 to 100
+- SpO2 95 to 100% in air
+- Compare with the last value
+N: Ask the class for the limits of your own hospital's early warning score.
+= Breathing rate: count it, never guess it
+- Count without telling the patient
+- 30 seconds × 2, or a full minute
+- It often changes first
+N: Let pairs count each other's breathing secretly, then compare.
+= Eight steps to a true blood pressure @nh02-bp
+- Rest 5 minutes, arm at heart level
+- The right cuff
+- Feel first, deflate slowly
+N: Show what a small cuff does to the number.
+= BMI = kg ÷ (m × m)
+- 68 kg, 1.65 m: 68 ÷ 2.72 = 25.0
+- Below 18.5 underweight; 30 or more obesity
+- MUAC under 11.5 cm in a child: severe
+N: Work one example on the board. Let students calculate one more.
+= Pain: ask, measure, ask again @nh02-pain
+- 0 to 10 for adults
+- Behaviour scale when the patient cannot speak
+- Again 30 to 60 minutes after a medicine
+N: Ask why a quiet patient may still have severe pain.
+= The core ward check @nh02-core
+- First look, breathing, circulation
+- Abdomen, consciousness
+- Act: compare, record, SBAR
+N: Perform it on a student in five minutes, saying each step aloud.
+#3
+= Her face looked well, her eyelid did not
+- Dark skin hides pallor
+- Look where pigment is little
+- Haemoglobin 6.8 g/dL
+N: Show two photographs of the conjunctiva, one pale and one normal.
+= Where to look for colour @nh03-colour
+- Pallor :: eyelid, lips, palms, nail beds
+- Jaundice :: white of the eye, palate
+- Central cyanosis :: lips and tongue
+N: Ask the students to look at each other's lower eyelid and palms.
+= Feel what you cannot see
+- Warmth, swelling and pain show redness in dark skin
+- Turgor under the collarbone
+- Oedema: write depth and level
+N: Demonstrate pitting on a model or with a photograph.
+= Describe it so others see it @nh03-lesions
+- Type, size in mm, colour
+- Shape, edge, number, place
+- Itch, pain, bleeding, since when
+N: Describe one lesion in full as an example.
+= Redness that stays is a pressure injury
+- Blanch test: press for 3 seconds
+- In dark skin: darker, purple, shiny, warm or hard
+- Look at sacrum, heels, ears, under tubes
+N: Show the stages with photographs, including dark skin.
+= Skin signs that cannot wait
+- Spots that do not fade under a glass, with fever
+- Blisters with mouth sores after a new medicine
+- Swollen lips and tongue
+- Grey, cold, sweaty skin
+N: Ask for the action for each sign.
+#4
+= Two findings, one urgent
+- Poor vision he did not notice
+- A hard node above the collarbone
+N: Ask which finding worries the class more, and why.
+= Nine groups, one order @nh04-nodes
+- Front of ear to above the collarbone
+- Head bent toward the side
+- Describe size, hardness, movement
+N: Let each student feel the groups on the own neck.
+= Nodes that need a doctor
+- Hard, fixed or matted
+- Above the collarbone
+- More than four weeks
+- With weight loss or night sweats
+N: Link with tuberculosis questions from chapter 5.
+= Test each eye alone @nh04-chart
+- 6/6 normal
+- Worse than 6/12: pinhole, refer
+- People with diabetes need eye checks
+N: Write 6/18 on the board and ask what it means.
+= Whispered voice test
+- Behind the patient, arm's length
+- Other ear blocked
+- Three numbers and letters
+N: Demonstrate with a student, and show why you stand behind.
+= Head and neck danger signs
+- Sudden worst headache
+- Fever with stiff neck
+- Sudden loss of vision
+- Stridor or drooling
+N: Ask what to do for a chemical in the eye.
+#5
+= Breathing 32, saturation 94%
+- He leans on his arms
+- Neck muscles work
+- He speaks three words
+N: Ask which number is most important, and why oxygen hides the danger.
+= Find the places on the chest @nh05-landmarks
+- Sternal angle: 2nd rib
+- Midclavicular and axillary lines
+- C7 and the tip of the shoulder blade
+N: Let students find their own sternal angle and count down two spaces.
+= Percuss and listen like a ladder @nh05-ladder
+- Left, then right, at each level
+- One full breath at each place
+- Most of the lower lobes are at the back
+N: Walk through the order on a student in a vest.
+= Normal and added sounds
+- Vesicular :: soft, over most of the lung
+- Crackles :: fluid in small air sacs
+- Wheeze :: narrow airways
+- Stridor :: blocked upper airway, emergency
+N: Play each sound twice. Ask the class to name it.
+= Signs of respiratory distress
+- 25 or more breaths a minute
+- Neck muscles, indrawing, nose flaring
+- Short phrases, sits forward
+- Drowsy and slower: tired, not better
+N: Act one patient and let the class find six signs.
+#6
+= Three sounds like a galloping horse
+- Night breathlessness, three pillows
+- Swollen legs, full neck veins
+- An S3 in an adult: heart failure
+N: Play a gallop rhythm. Ask what links the findings.
+= Chest pain can be the heart
+- Pressing, heavy, behind the breastbone
+- Spreads to arm, jaw or back
+- Sweating, breathlessness
+- Act first, ask later
+N: Remind the class that women and people with diabetes may have less typical pain.
+= Five places to listen @nh06-areas
+- Aortic and pulmonic :: 2nd spaces
+- Erb's point :: 3rd space left
+- Tricuspid :: 4th or 5th left
+- Mitral :: 5th space, midclavicular
+N: Mark the five areas on a drawing with the class.
+= S1 comes with the carotid pulse
+- S1 "lub" loudest at the apex
+- S2 "dub" loudest at the base
+- Any diastolic murmur is abnormal
+N: Let students feel their own carotid and say "lub" with it.
+= Feel the pulses, compare both sides @nh06-pulses
+- Grade 0 to 3+
+- Carotid: one side at a time
+- Mark a hard pulse with a pen
+N: Demonstrate dorsalis pedis and posterior tibial on a student.
+= A limb without blood: the 6 P's
+- Pain, pallor, pulseless
+- Perishing cold, pins and needles, paralysis
+- Call now
+N: Contrast with a swollen warm calf, which suggests a clot in a vein.
+#7
+= Pain that moved to the lower right
+- Began around the navel
+- Last period seven weeks ago
+- Appendix or ectopic pregnancy?
+N: Ask which question changes the plan most.
+= Four quarters, many organs @nh07-regions
+- The patient's right is on your left
+- Pain may be felt far from the organ
+N: Draw the quarters on a student in a vest.
+= Look, listen, then touch
+- Listen at least one minute
+- Absent only after 2 to 5 minutes
+- Bowel sounds alone tell little
+N: Ask why we listen before we touch.
+= Start far from the pain
+- Warm hands
+- Light first, then deep
+- Watch the face
+N: Demonstrate light palpation while watching the student's face.
+= Abdominal signs that mean: call now @nh07-emergency
+- Rigid, guarding, pain on coughing
+- Blocked bowel, bleeding
+- Pain with possible pregnancy
+N: Ask what to do while waiting: nothing by mouth, observations, urine.
+#8
+= Talking at first, sleepy three hours later
+- A head injury can bleed slowly
+- One pupil became larger
+- Repeat the checks, report a fall
+N: Ask how often the checks should have been repeated.
+= Score E, V and M separately @nh08-gcs
+- Total 3 to 15
+- 8 or less: airway at risk
+- A fall of 2: report at once
+N: Act three patients and let the class score each.
+= A new large pupil is an emergency
+- Check size, shape, reaction
+- Pinpoint: opioids or pesticides
+- Ask about eye drops first
+N: Show pictures of pinpoint, unequal and fixed pupils.
+= Strength from 0 to 5
+- 0 none, 1 flicker, 2 without gravity
+- 3 against gravity, 4 some resistance, 5 normal
+- Pronator drift finds mild weakness
+N: Demonstrate pronator drift with a student.
+= Four reflexes and the sole @nh08-reflexes
+- Biceps, triceps, knee, ankle
+- 2+ is normal
+- Toes up in an adult: Babinski sign
+N: Show how to hold the hammer loosely and let it swing.
+= Stroke: BE FAST @nh08-befast
+- Balance, eyes, face, arm, speech
+- Time: note it and call now
+- Always check the glucose
+N: Act a patient with stroke signs. Ask the class to find all of them.
+#9
+= He cries out at one exact point
+- Back edge of the outer ankle bone
+- Cannot take four steps now
+- He needs an X-ray
+N: Ask what to check in his foot before he leaves the room.
+= Look, feel, move @nh09-lfm
+- Active first, then passive
+- Never force a painful joint
+- Compare with the other side
+N: Demonstrate at the knee, then let students try at the wrist.
+= Name the movement @nh09-rom
+- Flexion and extension
+- Abduction and adduction
+- Dorsiflexion and plantar flexion
+N: Show each movement and ask the class to name it.
+= Timed Up and Go
+- Stand, walk 3 m, turn, return, sit
+- 12 seconds or more: higher risk of falls
+- Walk beside the patient
+N: Time a student, then ask what else you saw.
+= Ottawa ankle rules @nh09-ottawa
+- Bone tenderness at a point
+- Or cannot take four steps
+- Then: X-ray
+N: Apply the rules to three patients.
+= Compartment syndrome: pain out of proportion
+- Worse when toes or fingers are moved
+- A normal pulse does not exclude it
+- Limb at heart level, call now
+N: Act the patient and ask for the first sign.
+#10
+= She is quiet; her pressure is 152/100
+- Swollen face for three days
+- She sees small lights
+- Talk with her alone
+N: Ask how to make space without offending the mother-in-law.
+= Consent, chaperone, privacy
+- Explain before you touch
+- Accept a refusal
+- Offer a nurse of the same sex
+N: Practise the words aloud in pairs.
+= Vertical strips, three pressures @nh10-breast
+- Collarbone to below the breast
+- Include the tail and the armpit
+- Describe a lump by the clock
+N: Demonstrate on the breast model with hidden lumps.
+= Sudden pain in a testicle: call now
+- Torsion in a boy or young man
+- Saved only within hours
+N: Explain why waiting until morning is dangerous.
+= Female genital mutilation: four types
+- Record the type, without blame
+- Use her words when you talk
+- Plan deinfibulation early in pregnancy
+- Never perform it, never re-close it
+N: Speak calmly. Allow students to step out if they need.
+= Fundal height by weeks @nh10-fundus
+- 12 weeks: above the pubic bone
+- 20 to 22 weeks: navel
+- From 24 weeks: cm ≈ weeks, within 2 cm
+N: Measure the model with the numbers hidden.
+= Fetal heart 110 to 160
+- Feel the mother's pulse at the same time
+- Count one full minute
+N: Ask why the mother's pulse is felt.
+= Six danger signs of pregnancy
+- Bleeding, fits, severe headache with blurred vision
+- Fever and too weak, severe abdominal pain
+- Fast or difficult breathing
+N: Ask the class to teach the signs to a pretend family in one minute.
+#11
+= Two patients who should not wait
+- A child who cannot breastfeed
+- An older woman confused since yesterday
+N: Ask who goes first, and why both may be emergencies.
+= Look for danger signs first @nh11-danger
+- Cannot drink, vomits everything
+- Convulsions, lethargic
+- Fast breathing by age
+N: Count a baby's breathing from a video for one full minute.
+= One point is a photograph, a line is a film
+- Plot on the WHO chart for the right sex
+- Below −2: wasting or stunting
+- MUAC under 11.5 cm or both feet swollen: severe
+N: Plot two points with the class.
+= A sudden change is never "only age" @nh11-older
+- Frailty, memory, new confusion, falls
+- Delirium: find the cause today
+N: Ask the class for three causes of delirium.
+= Mini-Cog in three minutes
+- Three words
+- Clock showing ten past eleven
+- 0 to 2 of 5: full assessment
+N: Score a drawn clock with the class.
+= Open the bag of medicines
+- Five or more medicines: more harm
+- Sleeping tablets, many pressure tablets
+- Report, do not stop
+N: Show six boxes and ask which raise the risk of falls.
+#12
+= Twelve correct findings, one hidden emergency
+- Fever, fast breathing, low saturation
+- Fast pulse, low pressure, new confusion
+- Possible sepsis
+N: List all twelve findings, then group them with the class.
+= Head to toe in six positions @nh12-order
+- Sitting, lying, standing
+- Covered and informed
+- Stop at any danger sign
+N: Show the order with a student as the patient.
+= Five steps of clinical reasoning @nh12-reasoning
+- Collect, group, think, check, decide
+- Always name the worst possibility
+N: Work through Mr. Hassan with the five steps.
+= Write it so the next nurse sees it
+- S :: what the patient says
+- O :: what you measure and see
+- A :: your judgement
+- P :: what you did and will do
+N: Show one poor record and rewrite it together.
+= SBAR, then write the call
+- Situation, background
+- Assessment, recommendation
+- Call again if the answer does not fit the danger
+N: Model an SBAR call for Mr. Hassan.

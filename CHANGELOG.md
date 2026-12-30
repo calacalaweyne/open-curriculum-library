@@ -25,7 +25,8 @@ The first public release of the Open Curriculum Library.
 - PHA202 Pharmacology II has a practice calculation test of 20 questions, 20 further medicine cards and a prescription review. It uses the advice of WHO from 2024 and 2025 on zinc, contraception and bleeding after birth. National guidelines can differ, so check each dose in your national formulary.
 - MAT103 Mathematics for Health Sciences has a course outline, lecture notes, slides, lesson plans and assignments, with ten problem sheets, two calculation tests, eight sets of workshop problems and 33 drawings.
 - SOC101 Medical Sociology has a course outline, lecture notes, slides, lesson plans and assignments, with a community study in groups, a reading response and 20 drawings.
-- The other 31 nursing courses have a course outline.
+- NUR201 Health Assessment has a course outline, lecture notes, slides, lesson plans, assignments and a skills laboratory manual of 12 sessions, with the core ward check that students pass before the Adult Health Nursing I placement, a practical examination of the complete head-to-toe examination, and 29 drawings. It shows how to find pallor, jaundice, cyanosis and redness in dark skin, and how to care for women living with female genital mutilation without blame.
+- The other 30 nursing courses have a course outline.
 
 **Textbook pictures**
 

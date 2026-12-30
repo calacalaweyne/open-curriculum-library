@@ -1,0 +1,4 @@
+{"mc":16,"short":16,"case":8,"levels":{"R":14,"A":16,"N":10},"seed":2201,
+"top":[["A","History and techniques","1",3,4,0],["B","General survey and measurement","2",4,4,0],["C","Skin, hair and nails","3",2,0,0],["D","Head and neck","4",2,4,0],["E","Respiratory assessment","5",2,0,8],["F","Cardiovascular assessment","6",2,4,0],["G","Abdominal assessment","7",1,0,0]],
+"wr":{"17":["A",{"R":2,"A":2}],"18":["B",{"A":4}],"19":["D",{"R":2,"N":2}],"20":["F",{"R":2,"A":2}]},"cases":{"21":{"A":2,"N":6}},
+"note":"The paper follows the balance for Year 2: remember and explain 14 marks, apply 16 marks, analyse and decide 10 marks."}

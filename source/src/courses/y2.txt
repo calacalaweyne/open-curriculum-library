@@ -136,7 +136,7 @@ W: Muscles, bones and joints|Movement; injury; walking
 W: Breast, genital and pregnancy assessment|Consent; privacy; female genital mutilation; abdominal examination in pregnancy
 W: Children and older people|Approach; danger signs; growth; frailty and memory
 W: Putting it together|Head-to-toe examination; clinical reasoning; referral note
-P: History; measurement; core ward check (breathing, circulation, abdomen and consciousness), passed before the NUR202 placement starts; skin; head and neck; chest; heart; abdomen; nervous system; joints; child assessment on models; complete examination
+P: History; measurement; core ward check (breathing, circulation, abdomen and consciousness), passed before the NUR202 placement starts; skin; head and neck; chest; heart; abdomen; nervous system; joints; breast and pregnancy examination on models; child and older person assessment, children on models; complete examination
 A: Recorded health history; complete head-to-toe practical examination
 R: OpenStax, Clinical Nursing Skills, assessment chapters, free
 R: Open RN, Nursing Skills 2e, free online

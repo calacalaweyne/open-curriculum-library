@@ -239,7 +239,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Climate-Smart Agriculture | AGR404 Climate and Agriculture | To be written |
 | Climatology | ENV203 Weather and Climate | To be written |
 | Climatology and Meteorology | ENV203 Weather and Climate | To be written |
-| Clinical Assessment | NUR201 Health Assessment | Outline ready |
+| Clinical Assessment | NUR201 Health Assessment | Complete |
 | Clinical Attachment | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Biochemistry for Nurses | BCH201 Biochemistry | Outline ready |
 | Clinical Epidemiology | EPI201 Epidemiology | Outline ready |
@@ -790,8 +790,8 @@ Universities use different names for the same course. This list has 1767 titles 
 | Hardware and Technical Support | INT201 Computer Hardware and Support | To be written |
 | Health and Safety at School | PRI306 Health and Safety at School | To be written |
 | Health and Safety Engineering | ENR401 Professional Practice and Safety | To be written |
-| Health Assessment | NUR201 Health Assessment | Outline ready |
-| Health Assessment and Physical Examination | NUR201 Health Assessment | Outline ready |
+| Health Assessment | NUR201 Health Assessment | Complete |
+| Health Assessment and Physical Examination | NUR201 Health Assessment | Complete |
 | Health Behavior and Behavior Change | PSY201 Health Psychology | Complete |
 | Health Behaviour | PSY201 Health Psychology | Complete |
 | Health Education | NUR406 Health Education and Clinical Teaching | Outline ready |
@@ -1247,7 +1247,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Nursing Administration | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Arts I | NUR101 Fundamentals of Nursing I | Complete |
 | Nursing Arts II | NUR102 Fundamentals of Nursing II | Complete |
-| Nursing Assessment | NUR201 Health Assessment | Outline ready |
+| Nursing Assessment | NUR201 Health Assessment | Complete |
 | Nursing Clinical Internship | NUR407 Nursing Internship | Outline ready |
 | Nursing Education | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Nursing Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
@@ -1325,9 +1325,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Philosophy of Education | EDU101 Foundations of Education | To be written |
 | Philosophy of Law | LAW402 Jurisprudence | To be written |
 | Phonetics and Pronunciation | EGL201 Phonetics and Pronunciation | To be written |
-| Physical Assessment | NUR201 Health Assessment | Outline ready |
+| Physical Assessment | NUR201 Health Assessment | Complete |
 | Physical Education | PRI304 Arts, Play and Physical Education | To be written |
-| Physical Examination | NUR201 Health Assessment | Outline ready |
+| Physical Examination | NUR201 Health Assessment | Complete |
 | Physical Geography | ENV102 Earth Science | To be written |
 | Physics | PHY101 Physics I | To be written |
 | Physics I | PHY101 Physics I | To be written |

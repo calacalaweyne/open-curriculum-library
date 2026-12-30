@@ -1,0 +1,40 @@
+{
+ "mins": [
+  120
+ ],
+ "sess": "Skills session",
+ "labname": "skills laboratory manual",
+ "labmin": 120,
+ "lesson": "One plan for each chapter. Each covers a class of two hours (120 minutes) and points to the skills session of the same number in the laboratory manual. **The core ward check is taught in session 2 and tested in session 3, before the Adult Health Nursing I placement begins in week 4.** Chapters 1 and 10 touch private and painful things, such as violence, suicide, intimate examination and female genital mutilation. Say this at the beginning, allow students to step out, and name a person who can help. If the class has only 90 minutes, keep the case, one activity in each half and the closing check, and give the rest as reading.",
+ "labhead": [
+  "This manual contains the 12 skills sessions of the course. They last two or three hours, 27 hours in all. Three more hours in the last week are for the practical examination. Bring the manual, a watch with a second hand and a stethoscope to every session. The manual is also your record of practice.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Arrive on time in a clean uniform, closed shoes and short nails, without rings, watch or bracelets on the hands during examination. A watch with a second hand may be pinned to the uniform.",
+  "2. No food, drink or phones in the practice area.",
+  "3. **Ask permission each time you touch a partner.** Say what you will do before you do it. Anyone may stop at any moment, or choose not to be examined, without giving a reason. A student who does not want to be examined works with a model or as the observer, without any loss of marks.",
+  "4. Partners wear a vest or a sports top for the chest, heart and abdomen. **Breasts and genitals are never examined on a partner.** They are practised only on models, with the same words and respect as for a patient.",
+  "5. **What you find in a partner stays private.** If you find something that worries you, such as a very high blood pressure or a lump, tell the instructor quietly, not the group. The instructor will advise your partner in private.",
+  "6. Tell the instructor in private about pregnancy, injury, pain, a medical condition or anything that makes an examination difficult for you. You will be given a safe alternative.",
+  "7. Clean your hands before and after each examination. Wipe the stethoscope, the ear tips and the thermometer with alcohol between partners.",
+  "8. Painful stimuli for the Glasgow Coma Scale are **described, not applied** on partners. Practise them on the manikin.",
+  "9. Use single-use items for sharp and dull sensation, and throw them away after one partner. Never use a needle.",
+  "10. Report every injury, broken item or faulty device at once.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and reports | At least 90% of sessions; 12 short reports signed | Required |",
+  "| Core ward check (Skill 2.3) | Session 3; all critical steps correct | Required before the NUR202 placement |",
+  "| Skills record | Reports 1 to 12, marked 0, 1 or 2 | 24, converted to 5% of the course |",
+  "| Practical examination | Complete head-to-toe examination (Skill 12.1) with SBAR, in the last week | 40, converted to 15% of the course |",
+  ""
+ ],
+ "labmin_by": {
+  "2": 180,
+  "3": 180,
+  "12": 180
+ }
+}

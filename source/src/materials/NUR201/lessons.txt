@@ -1,0 +1,133 @@
+#1|A blood pressure device, a stethoscope, role cards for three patients, a large sheet with the nine parts of the history
+10|Opening case: Mrs. Halima|Read the case aloud with the class as the hurried nurse|Name the questions that would have found the danger
+10|Why nurses assess|Show the four types with one example each|Choose the type for four short situations
+15|Preparing for assessment|Show the equipment tray and ask what is missing|Say how to give privacy, consent and a chaperone in a small clinic
+15|The four techniques|Demonstrate percussion on the table, the thigh and the chest|Percuss the back of the own hand, then the table, and name the sounds
+15|The structure of the health history|Walk through the nine parts on the sheet|Put nine cards in the right order
+5|Break||
+15|Eight questions for every symptom|Ask the eight questions about a headache, with a student as patient|Ask the eight questions about a cough, in pairs
+10|Sensitive topics|Model one question about violence and one about suicide, calmly|Rewrite three blaming questions as neutral ones
+5|Family and social history|Draw a genogram of an invented family|Draw a genogram of three generations, invented
+10|Class activity: Mrs. Halima's pain|Collect answers in the SOCRATES table|Ask and answer in pairs, then name the danger sign
+10|Check and close|Ask self-test questions 2, 4 and 5|Write the main problem of a classmate's role card in the patient's words
+#2|Thermometer, blood pressure devices with three cuff sizes, pulse oximeter, scale, height board, MUAC tapes, pain scale card
+10|Opening case: Mr. Farah|Draw the pulse and pressure of two days on the board|Say which two numbers belong together, and why
+10|The general survey|Show three photographs of patients for one minute each|Write one sentence of general survey for each
+25|Vital signs|Demonstrate a full set on a student, with one deliberate error|Find the error; give the usual range of each sign
+10|Blood pressure|Show the effect of a small cuff and an arm that hangs down|Say how each error changes the reading
+5|Break||
+15|Weight, height and arm circumference|Calculate one BMI step by step; show the MUAC midpoint|Calculate two BMIs and read one MUAC tape
+10|Pain|Show the numeric scale and the FLACC items|Say when to measure pain again after a tablet and an injection
+20|The core ward check|Perform it on a student in five minutes, speaking each step|Tick each step on the checklist while watching
+5|Class activity: three patients|Show the table of three patients|Sort each: normal, watch, call now
+10|Check and close|Ask self-test questions 1, 4 and 6|Say the five steps of the core ward check without notes
+#3|Photographs of six skin lesions (three in dark skin), a clear glass, a ruler, pictures of pressure injury stages
+10|Opening case: Amina|Show a photograph of a pale conjunctiva and a normal one|Say where else to look for pallor
+10|How to examine the skin|Show the table of features|Test turgor and capillary refill on the own hand
+20|Colour in light and in dark skin|Show photographs of pallor, jaundice and cyanosis in dark skin|Match each with the best place to look
+10|Temperature, moisture, turgor and swelling|Show pitting on a model or a photograph|Describe oedema by depth and level
+5|Break||
+15|Describing a skin lesion|Describe one lesion in full as an example|Describe two lesions with type, size, colour, shape and place
+15|Pressure injury|Show photographs of each stage; do the blanch test with a glass|Name the stage of four photographs
+10|Hair and nails|Show the window test|Do the window test on the own fingers
+15|Class activity: six photographs|Show the six photographs one by one|Describe and decide: today, soon, or no action
+10|Check and close|Ask self-test questions 1, 3 and 6|Name three skin signs that need help today
+#4|Vision chart, pinhole card, near card, pen torch, tongue depressors, a diagram of the neck nodes
+10|Opening case: Mr. Yusuf|Read the case|Say which finding worries more, and why
+5|Head and face|Show photographs of a stroke face and Bell's palsy|Say how the forehead tells them apart
+20|Lymph nodes of the head and neck|Palpate the nine groups on a student, naming each|Palpate the own neck in order, naming each group
+10|Thyroid gland and trachea|Demonstrate the swallow and palpation from behind|Watch a partner swallow and find the thyroid
+15|Eyes|Demonstrate the chart, pinhole and pupil reactions|Write 6/18 and 6/60 in words
+5|Break||
+10|Ears and hearing|Demonstrate the whispered voice test|Say why the examiner stands behind
+10|Nose, mouth and throat|Show the order of looking in the mouth with the torch|List what to look for in five parts of the mouth
+10|Danger signs of the head and neck|Read eight danger signs aloud|Hold up a card: call now or soon
+15|Class activity: four patients|Present the four patients|Decide what to do next and how urgent
+10|Check and close|Ask self-test questions 1, 2 and 5|Write the nine node groups from memory
+#5|Stethoscope, recordings of breath sounds, a skeleton or chest picture, washable marker, vest
+10|Opening case: Mr. Ali|Read the case; show a man leaning on his arms|Name the most important finding
+10|The respiratory history|Ask the questions about a cough of three weeks|Say which answer means tuberculosis testing
+15|Landmarks of the chest|Find the sternal angle and count ribs on a student in a vest|Find the own sternal angle and 2nd space
+15|Inspection|Show four videos or pictures of breathing|Count breathing for one minute and name the pattern
+5|Break||
+15|Palpation and percussion|Demonstrate expansion and the ladder pattern|Percuss the back of a partner over a thin vest
+20|Auscultation|Play normal and added breath sounds|Name each sound and its likely cause
+10|Signs of respiratory distress|List the signs, and act out one patient|Find six signs in the acted patient
+10|Class activity: three patients|Present the three patients|Name the problem and the most urgent action for each
+10|Check and close|Ask self-test questions 1, 4 and 6|Say what to do first for a patient in distress
+#6|Stethoscope with bell and diaphragm, recordings of heart sounds, pen torch, a ruler, a picture of the five areas
+10|Opening case: Mrs. Grace|Read the case; play a gallop rhythm|Say what links the swollen legs, the neck veins and the night breathlessness
+10|The cardiovascular history|Ask the chest pain questions with a student as patient|Say which pain is a heart attack until proven otherwise
+10|Inspection and palpation of the chest|Find the apex beat on a student|Find the own apex beat, lying on the left side if needed
+25|Heart sounds|Play S1, S2, S3 and two murmurs|Mark the five areas on a drawing; say "lub" and "dub" while feeling the carotid
+5|Break||
+15|Pulses|Feel all pulses on a student, one carotid at a time|Find radial, brachial and dorsalis pedis on a partner
+15|Neck veins and swelling|Show the jugular pulse at 45° with a side light|Measure a drawn JVP from the sternal angle
+10|Circulation in the limbs|Compare arterial and venous problems on the board|Name the 6 P's
+10|Class activity: four patients|Present the four patients|Match each with the problem and the first action
+10|Check and close|Ask self-test questions 1, 3 and 6|Write the place of the apex beat from memory
+#7|Stethoscope, a model or picture of the organs, washable marker, a tape measure
+10|Opening case: Hodan|Read the case|Name two serious causes and the question that changes the plan
+10|The abdominal history|Ask about stool and vomiting with a student|Describe four kinds of vomit and stool that are dangerous
+10|Quarters, regions and organs|Draw the quarters on a student in a vest|Name the organs under each quarter
+5|Preparing the patient|Show the position and warm hands|Say why the bladder is emptied first
+20|Inspection and auscultation|Demonstrate listening before touching|Say how long to listen before calling sounds absent
+5|Break||
+25|Percussion and palpation|Demonstrate liver span and light and deep palpation, watching the face|Measure a drawn liver span; describe the order of palpation
+15|Signs of an abdominal emergency|Demonstrate cough tenderness instead of rebound|Match six signs with their meaning
+10|Class activity: Hodan|Return to the case|List findings for appendicitis and ectopic pregnancy; write four actions
+10|Check and close|Ask self-test questions 1, 4 and 6|Write the order of the abdominal examination
+#8|Pen torch with pupil scale, tendon hammer, cotton wool, tuning fork, monofilament, a manikin
+10|Opening case: Mr. Abdi|Read the case|Say what should have been repeated, and how often
+5|History of the nervous system|Ask a witness about a fit|List four questions for a witness
+20|Consciousness|Show the GCS table; act three patients|Score each patient E, V and M
+10|Pupils|Show pinpoint, unequal and fixed pupils in pictures|Say which one means call now
+10|Mental state, speech and cranial nerves|Demonstrate the screen of the cranial nerves|Tell dysarthria from aphasia in two recordings or role plays
+5|Break||
+20|Strength, sensation, coordination and walking|Demonstrate pronator drift, grading, the monofilament and Romberg|Grade the strength of three described patients
+10|Reflexes|Demonstrate the four reflexes and the plantar response|Hold the hammer correctly and find the knee tendon on a partner
+5|Class activity: three GCS scores|Read the three patients|Score each and say what to do
+15|Neurological emergencies|Teach BE FAST with one acted patient|Find all signs in the acted patient and say the time
+10|Check and close|Ask self-test questions 1, 5 and 6|Say what a fall from 15 to 13 means
+#9|Goniometer, elastic bandage, a chair with arms, a tape on the floor at 3 metres, a stopwatch
+10|Opening case: Faisal|Read the case|Say whether he needs an X-ray, and why
+10|History|Ask about morning stiffness and falls|Name four back pain red flags
+15|Look, feel, move|Demonstrate the three steps at the knee|Do the three steps at the wrist of a partner
+15|Range of movement|Show each movement and the goniometer|Name the movement shown by the lecturer
+15|Spine, walking and falls|Demonstrate the forward bend and the Timed Up and Go|Time a partner in the Timed Up and Go
+5|Break||
+20|The injured limb|Teach the Ottawa ankle rules with the drawing|Apply the rules to the three patients of the class activity
+15|Emergencies|Act a patient with compartment syndrome|Find the sign that comes first
+5|Class activity: three ankles|Check the answers|Explain each decision in one sentence
+10|Check and close|Ask self-test questions 2, 5 and 6|Write the checks below an injury
+#10|Breast model, pregnancy model or belt, tape measure, Pinard stethoscope or Doppler, a calendar, the WHO danger sign poster
+10|Opening case: Saida|Read the case|Say how to make space to talk alone, and name the danger sign
+15|Preparing an intimate examination|Show how to offer a chaperone and accept a refusal|Practise the words in pairs
+15|The breasts|Demonstrate the vertical strip pattern on the model|Find the hidden lumps and describe one by clock position
+10|The male genitals and hernia|Explain torsion as an emergency with a picture|Say what to do for sudden pain in a testicle
+5|The female external genitals|Show the table of discharges and sores|Match three findings with their meaning
+5|Break||
+15|Female genital mutilation|Present the four types with a neutral diagram; model respectful words|Rewrite two shaming sentences as respectful ones
+30|The pregnant abdomen|Demonstrate fundal height, the four steps and the fetal heart on the model|Calculate two expected dates; measure and plot a fundal height
+5|Class activity: dates and fundal height|Check the answers|Explain gravida and para for the second case
+10|Check and close|Ask self-test questions 3, 6 and 7|Say the six danger signs of pregnancy
+#11|Baby and child models, scale, length board, MUAC tapes, WHO growth charts for both sexes, a clock drawing sheet, a bag with six medicine boxes
+10|Opening case: Musa and Mrs. Fadumo|Read both cases|Say who needs help first and why both may be emergencies
+20|Assessing children|Show the general danger signs and the breathing limits|Count breathing of a baby in a video for one minute
+15|Growth and development|Plot one child on the WHO chart|Plot two points and read the z-score
+5|Break||
+15|Assessing older people|Compare normal ageing and illness|Sort eight changes: age or illness
+20|Frailty, memory, confusion and falls|Demonstrate the Mini-Cog and the 4AT with a student|Score a Mini-Cog from a drawn clock
+15|Medicines in older people|Open the bag of six boxes|Find the medicines that raise the risk of falls
+10|Class activity: three people|Check the answers|Explain the Mini-Cog score
+10|Check and close|Ask self-test questions 1, 3 and 5|Write the three falls questions
+#12|Full set of equipment for a head-to-toe examination, the checklist of Skill 12.1, two paper cases
+10|Opening case: Mr. Hassan|Read the case and list twelve findings on the board|Group the findings and find the emergency
+10|Full or focused?|Present five situations|Choose the examination for each
+20|The head-to-toe examination|Show the order by position, with a student as patient|Say the order of the positions without notes
+20|Clinical reasoning|Work through Mr. Hassan with the five steps|Apply the five steps to a second case
+5|Break||
+15|Recording the examination|Show one poor and one good record|Rewrite the poor record with SOAP
+20|The referral note and the handover|Model an SBAR call and a referral note|Give an SBAR in pairs from the case
+10|Class activity: Mrs. Laila|Present the cues|Group, name the danger, write SBAR
+10|Check and close|Ask self-test questions 2, 3 and 5|Name one thing to practise before the practical examination
