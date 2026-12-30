@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-19 courses are complete, 47 have an outline, and 338 are still to be written.
+20 courses are complete, 46 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -26,7 +26,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 2 | PSY201 | Health Psychology | 2 (2-0-0) | Complete |
 | 2 | NUR102 | Fundamentals of Nursing II | 5 (2-1-2) | Complete |
 | 2 | SOC101 | Medical Sociology | 2 (2-0-0) | Complete |
-| 3 | MIC201 | Microbiology and Parasitology | 3 (2-1-0) | Outline ready |
+| 3 | MIC201 | Microbiology and Parasitology | 3 (2-1-0) | Complete |
 | 3 | BCH201 | Biochemistry | 2 (2-0-0) | Outline ready |
 | 3 | PHA201 | Pharmacology I | 3 (3-0-0) | Complete |
 | 3 | NUR201 | Health Assessment | 3 (2-1-0) | Complete |

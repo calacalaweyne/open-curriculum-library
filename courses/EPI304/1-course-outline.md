@@ -76,10 +76,10 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 3. Diseases from water and food | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 7: Intestinal infections | Public health control; rehydration at home |
-| 4. Diseases through the air | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 6: Respiratory infections | Contacts; ventilation; reporting |
-| 5. Diseases from insects and animals | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 12: Animal-related and emerging infections | Nets, vector control and animal bites |
-| 6. HIV, hepatitis B and C, and sexually transmitted infections | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 8: Blood-borne and sexually transmitted infections | Treatment support; stigma |
+| 3. Diseases from water and food | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 7: Intestinal infections (ready) | Public health control; rehydration at home |
+| 4. Diseases through the air | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 6: Respiratory infections (ready) | Contacts; ventilation; reporting |
+| 5. Diseases from insects and animals | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 12: Animal-related and emerging infections (ready) | Nets, vector control and animal bites |
+| 6. HIV, hepatitis B and C, and sexually transmitted infections | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 8: Blood-borne and sexually transmitted infections (ready) | Treatment support; stigma |
 | 7. Outbreaks | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 13: Surveillance and outbreak investigation | The role of the health worker; talking with the community |
 
 ## Assessment

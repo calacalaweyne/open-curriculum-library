@@ -115,7 +115,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Automatic Control | EEE306 Control Systems | To be written |
 | Automobile Engineering | MEC402 Engines and Vehicles | To be written |
 | Automotive Engineering | MEC402 Engines and Vehicles | To be written |
-| Bacteriology and Virology | MIC201 Microbiology and Parasitology | Outline ready |
+| Bacteriology and Virology | MIC201 Microbiology and Parasitology | Complete |
 | Bank Management | FIN302 Banking and Financial Institutions | To be written |
 | Banking | FIN302 Banking and Financial Institutions | To be written |
 | Banking and Financial Institutions | FIN302 Banking and Financial Institutions | To be written |
@@ -247,7 +247,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Clinical Internship | NUR407 Nursing Internship | Outline ready |
 | Clinical Internship | NUR480 Nursing Internship Year | Outline ready |
 | Clinical Internship for Health Professions | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Clinical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
+| Clinical Microbiology | MIC201 Microbiology and Parasitology | Complete |
 | Clinical Nursing Skills | NUR102 Fundamentals of Nursing II | Complete |
 | Clinical Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Clinical Pathophysiology | PAT201 Pathophysiology | Complete |
@@ -1160,9 +1160,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Medical Law | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Medical Mathematics | MAT103 Mathematics for Health Sciences | Complete |
-| Medical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
+| Medical Microbiology | MIC201 Microbiology and Parasitology | Complete |
 | Medical Nursing | NUR202 Adult Health Nursing I | Outline ready |
-| Medical Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
+| Medical Parasitology | MIC201 Microbiology and Parasitology | Complete |
 | Medical Psychology | PSY201 Health Psychology | Complete |
 | Medical Sociology | SOC101 Medical Sociology | Complete |
 | Medical Sociology and Anthropology | SOC101 Medical Sociology | Complete |
@@ -1183,9 +1183,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Methods of Teaching Science | SCE302 Teaching Science | To be written |
 | Methods of Teaching Science in Primary School | PRI203 Teaching Primary Science | To be written |
 | MHPSS | SWK304 Mental Health and Psychosocial Support | To be written |
-| Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
-| Microbiology and Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
-| Microbiology for Nurses | MIC201 Microbiology and Parasitology | Outline ready |
+| Microbiology | MIC201 Microbiology and Parasitology | Complete |
+| Microbiology and Parasitology | MIC201 Microbiology and Parasitology | Complete |
+| Microbiology for Nurses | MIC201 Microbiology and Parasitology | Complete |
 | Microcontrollers | EEE304 Microprocessors and Embedded Systems | To be written |
 | Microeconomic Theory | ECO201 Intermediate Microeconomics | To be written |
 | Microeconomics | ECO101 Microeconomics | To be written |
@@ -1297,7 +1297,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Paediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Paediatrics I | NUR302 Child Health Nursing I | Outline ready |
 | Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
-| Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
+| Parasitology | MIC201 Microbiology and Parasitology | Complete |
 | Pastoral Economics | ANS402 Livestock Marketing and Pastoral Economy | To be written |
 | Pastoralism | ANS402 Livestock Marketing and Pastoral Economy | To be written |
 | Pathology | PAT201 Pathophysiology | Complete |

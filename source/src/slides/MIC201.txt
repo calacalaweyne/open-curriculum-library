@@ -1,0 +1,375 @@
+#1
+= Clean hands saved lives before anyone saw a germ
+- 1847 :: Semmelweis: hand cleaning before births
+- 1867 :: Lister: carbolic acid in surgery
+- 1882 :: Koch: the tuberculosis bacterium
+- 1928 :: Fleming: the mould that kills bacteria
+N: Ask which of these discoveries still saves the most lives on the ward today.
+= Most microbes live with us and protect us
+- About 38 trillion bacteria, mostly in the bowel
+- Lactobacilli keep the vagina acid
+- Blood and CSF normally hold none
+- Wrong place or antibiotics turn friends harmful
+N: Ask students where E. coli is harmless and where it causes disease.
+= Break one link and the infection stops @mb01-chain
+- Organism, reservoir, way out
+- Way of spread, way in, host
+- Hands break the commonest link
+N: Return to the surgical ward case and let groups place each finding on a link.
+= Hospitals can spread infection
+- 7 in 100 patients :: high-income countries
+- 15 in 100 patients :: low- and middle-income countries
+- Hand hygiene is the cheapest answer
+N: Ask what the empty hand rub bottle in the case cost the three patients.
+= Oil keeps the light in the lens @mb01-oil
+- Lowest power first
+- One drop of oil, look from the side
+- Never turn ×40 through oil
+- Wipe the ×100 lens at once
+N: Demonstrate on one microscope, then watch each pair do it.
+#2
+= The wall makes bacteria different from us @mb02-cell
+- Peptidoglycan :: target of penicillins
+- Capsule :: hides from white cells
+- Plasmid :: can carry resistance
+- Biofilm :: remove the catheter
+N: Ask why an antibiotic can kill a bacterium without killing the patient's cells.
+= Gram-positive walls hold the purple @mb02-gram
+- Crystal violet, iodine, decolouriser, safranin
+- Thick wall :: stays purple
+- Outer membrane :: turns pink
+- Watch step 3: seconds only
+N: Show a stained slide of each kind under the camera microscope, then ask students to predict the colour of E. coli.
+= Warmth, water and food make bacteria double
+- E. coli :: about every 20 minutes
+- M. tuberculosis :: once in 18 to 24 hours
+- Cooked food :: not over 2 hours warm
+N: Let students calculate 100 bacteria after two hours before you show the answer.
+= Spores survive boiling and alcohol
+- Clostridium and Bacillus form spores
+- Soap and water after C. difficile
+- Autoclave, not boiling, sterilises
+- Check tetanus vaccine after every wound
+N: Return to Samuel and ask which question the nurse should have asked on day one.
+= A stain in one hour can change treatment
+- Gram stain :: less than one hour
+- Culture and sensitivity :: days
+- Gram-negative diplococci in CSF :: emergency
+N: Return to Leila and act the phone call from the laboratory.
+#3
+= A virus is genes in a coat, and needs our cells
+- Genes :: DNA or RNA, never both
+- Capsid :: protein coat
+- Envelope :: fatty layer, alcohol breaks it
+- Spikes :: key for the cell's lock
+N: Pass a virus model round and ask which part soap destroys.
+= The virus makes the cell copy it @mb03-cycle
+- Attach, enter, uncoat
+- Copy, assemble, release
+- Antibiotics have no target here
+N: Let six students act one step each, then ask where an antiviral could act.
+= Some viruses stay, and some hide @mb03-course
+- Acute :: cleared in days or weeks
+- Chronic :: hepatitis B, HIV untreated
+- Latent :: herpes, then shingles
+- Hepatitis B vaccine within 24 hours of birth
+N: Return to Kenji and ask how a childhood illness came back at 71.
+= Yeasts bud, moulds make threads
+- Candida, Cryptococcus :: yeasts
+- Aspergillus, ringworm fungi :: moulds
+- Antibiotics make fungal infection likelier
+N: Show a slide of budding yeast and one of hyphae side by side.
+= Thrush, ringworm and yeast infection are common and treatable
+- Mouth :: white patches that do not wipe off
+- Scalp ringworm :: medicine by mouth
+- Vaginal thrush :: not usually sexual
+N: Return to Fatima and Kofi and ask what to teach each family.
+= Prions survive ordinary sterilisation
+- Folded protein, no genes
+- CJD about 1 to 2 per million each year
+- Brain and eye instruments need special steps
+N: Ask why standard precautions are still enough at the bedside.
+#4
+= A microbe wins by escaping one line of defence
+- Capsule :: cells that eat cannot grip it
+- Inside the cell :: tuberculosis hides in macrophages
+- New coat :: old antibodies no longer fit
+- Toxin :: harms far from the germ
+N: Name a microbe and let students say which line it escapes. Then link each trick to a vaccine type.
+= Above the threshold, each case infects fewer than one @mb04-herd
+- Threshold = 1 − 1/R₀
+- Measles, R₀ 15 :: about 93% immune
+- Divide by vaccine effectiveness
+- One dose can never stop measles
+N: Work the three steps on the board. Let pairs repeat them for diphtheria with R₀ = 6.
+= Vaccinated children among the sick do not prove failure
+- Village: 4 of 15 sick were vaccinated
+- Risk if vaccinated :: 1.25%
+- Risk if not :: 13.75%
+- Unvaccinated: 11 times the risk
+N: Return to Mr. Kamau. Ask students to explain the numbers to him in two sentences.
+= Heat adds up, frost damages at once @mb04-coldchain
+- Heat :: read the VVM
+- Frost :: shake test
+- Light :: keep BCG and measles in the box
+- Read the thermometer morning and evening
+N: Show the empty chart from the opening case. Ask what Ingrid must do first.
+= A square as dark as the circle means discard
+- Lighter :: use, darker ones first
+- Same colour or darker :: do not use
+- The VVM never shows freezing
+N: Hold up picture cards one by one. Students raise a green or red card.
+#5
+= Antibiotics hit what bacteria have and we lack
+- Cell wall :: penicillins, cephalosporins
+- Ribosome :: gentamicin, doxycycline, azithromycin
+- DNA gyrase :: ciprofloxacin
+- Folic acid :: co-trimoxazole
+- Viruses have none of these targets
+N: Ask why an antibiotic cannot touch a cold virus. Let students point to each target on a drawing of the bacterial cell from chapter 2.
+= The antibiotic chooses who survives @mb05-select
+- A few are resistant by chance
+- The medicine kills the sensitive ones
+- The resistant fill the space
+- Normal flora is selected too
+N: Play the bean game for one round before this slide, then explain what students saw.
+= Bacteria resist in four ways
+- Destroy :: beta-lactamase, ESBL, carbapenemase
+- Change the target :: MRSA, VRE
+- Keep out :: fewer doors in the membrane
+- Pump out :: efflux pumps
+N: Give each group one way and ask them to act it out in ten seconds.
+= Read the letter, not the size of the zone @mb05-plate
+- Measure the diameter in millimetres
+- Compare with the table for this bacterium
+- S works; I needs more; R fails
+N: Show two zones: 22 mm marked R and 15 mm marked S. Ask which drug may work.
+= Every dose on time, for exactly the days prescribed
+- Keep none, share none
+- Ask on day 2 or 3: narrow, tablets, stop?
+- Remove catheters early
+- Clean hands stop resistant spread
+N: Return to Mr. Sato and his neighbour. Ask what each person on the ward must do today.
+#6
+= Tuberculosis floats; droplets fall within a metre
+- Airborne :: TB, measles; respirator
+- Droplet :: diphtheria, pertussis, influenza; medical mask
+- Every coughing patient :: mask, seat apart, open window
+N: Ask students to sort the four patients of the opening case before you show the answer.
+= A waxy wall keeps the red dye @mb06-zn
+- Hot carbol fuchsin enters the wall
+- Acid-alcohol removes red from other cells
+- Methylene blue colours the background
+- Red rods on blue :: acid-fast bacilli
+N: Show a prepared slide on the screen. Ask why a negative smear does not exclude TB.
+= A rapid molecular test comes first
+- Finds TB DNA and rifampicin resistance
+- Smear :: cheap, needs many bacteria
+- Culture :: slow, full sensitivity
+N: Return to Juan. Ask which test you request and what you tell him about the mask.
+= Diphtheria antitoxin cannot wait for the laboratory
+- Grey membrane that bleeds
+- Bull neck, stridor :: airway danger
+- Swab beneath the membrane first
+- Report at once
+N: Return to Nadia. Let students list the steps of the first hour.
+= Babies with pertussis stop breathing without a whoop @mb06-pertussis
+- Most infectious in the first 3 weeks
+- Nasopharyngeal swab
+- Culture first 2 weeks; PCR to 3–4 weeks
+- Vaccine in pregnancy protects the newborn
+N: Return to Mei. Ask who at home needs preventive treatment.
+= Influenza changes its coat every year
+- Drift :: small changes, new vaccine yearly
+- Shift :: sudden change, possible pandemic
+- Antibiotics do not treat viruses
+N: Compare with measles, which does not change. Ask why one vaccine lasts and the other does not.
+#7
+= Stool reaches the mouth by five ways @mb07-froute
+- Fingers, fluids, flies, fields, food
+- Latrines stop stool at the start
+- Hands, water and food guard the mouth
+N: Ask students to trace one germ from a latrine to a child's mouth in the camp of the opening case.
+= Severe dehydration needs fluid into the vein now
+- Very sleepy or unconscious
+- Drinks poorly or cannot drink
+- Sunken eyes
+- Skin pinch back after more than 2 seconds
+N: Show photographs and let students classify Omar and Mr. Mwale before you give the answer.
+= One suspected cholera case is an alert
+- Rice-water stool :: toxin, no blood
+- Can kill within hours
+- ORS first; report the same day
+- Stool before the first antibiotic
+N: Role-play the phone call to the district surveillance officer.
+= A fever for a week may be typhoid, not malaria
+- Fever rises step by step
+- Blood culture, not Widal
+- Week 2 to 3 :: perforation, bleeding
+- Carriers who cook spread it
+N: Ask why Ravi must stop cooking, and who decides when he returns.
+= Hepatitis E is dangerous in late pregnancy
+- Yellow eyes, dark urine, pale stool
+- Spread by polluted water
+- Up to 20–25% die in late pregnancy
+N: Compare hepatitis A and E on the board, line by line.
+= Chlorine protects only above 0.2 mg/L @mb07-chlorine
+- Usual target :: 0.2 to 0.5 mg/L
+- Outbreak :: at least 0.5 mg/L
+- Wait 30 minutes; settle cloudy water first
+N: Show three coloured tubes and let students read them aloud.
+#8
+= Most infected people look well, so protect everyone the same
+- Blood and genital fluids carry them
+- Not by touch, food, toilets or mosquitoes
+- Standard precautions for every patient
+N: Ask students to list ways HIV does not pass; correct each myth kindly.
+= After a needle-stick, every hour counts @mb08-needle
+- Wash; do not squeeze or scrub
+- Report at once, day or night
+- PEP no later than 72 hours
+- Hepatitis B vaccine protects you
+N: Play Mr. Petrov's case and let students stop him from waiting until tomorrow.
+= The hepatitis B birth dose protects for life
+- Infected at birth :: about 95% stay infected
+- Hepatitis C :: no vaccine, but cure above 95%
+- Both scar the liver silently
+N: Compare B and C line by line on the board.
+= Most sexually transmitted infections have no signs
+- Syphilis :: painless sore, then hides
+- Gonorrhoea :: diplococci inside white cells
+- Chlamydia :: lives inside cells
+- Test in pregnancy; treat partners
+N: Show a prepared Gram stain photograph of urethral pus.
+= Respect brings people back for testing
+- Say "person living with HIV"
+- Consent, privacy, counselling
+- Results only to the patient
+N: Role-play Lucía and Thandi twice: once with blame, once with respect.
+= Three layers keep a specimen safe on the road @mb08-triple
+- Leakproof tube with absorbent
+- Sealed secondary bag
+- Rigid box with UN3373 mark
+N: Pack one water-filled tube in front of the class and name each layer.
+#9
+= Fever starts when parasites burst red cells
+- Bite :: sporozoites to the liver
+- Liver :: no signs, no test yet
+- Red cells :: fever, chills, anaemia
+- Gametocytes :: infect the next mosquito
+N: Draw the cycle with the class and ask which step each prevention tool blocks.
+= Seizures or poor waking mean severe malaria
+- Repeated seizures, confusion
+- Hard breathing, dark urine
+- Yellow eyes, bleeding
+- Injectable artesunate first; refer
+N: Return to Musa and ask what must happen in the next ten minutes.
+= No control line, no result @mb09-rdt
+- Control only :: negative
+- Control and Pf :: falciparum
+- Control and pan :: another species
+- Read at the leaflet's time
+N: Show photographs of real cassettes and let students call each result aloud.
+= The thick film finds, the thin film names @mb09-films
+- Thick :: many layers, not fixed
+- Thin :: one layer, fixed in methanol
+- Repeat films before ruling malaria out
+N: Show a prepared film of each under the projector microscope if one is available.
+= Long fever with a big spleen may be kala-azar
+- Sandfly carries Leishmania
+- Fever on and off for weeks
+- rK39 test; misses some in East Africa
+- Fatal without treatment
+N: Return to Bilal and ask why two negative malaria tests do not end the search.
+#10
+= Soil worms always pass through the soil @mb10-soil
+- Eggs ripen about 3 weeks in soil
+- Roundworm :: eggs swallowed
+- Hookworm :: larvae through bare feet
+- Break it :: latrines, shoes, hands, deworming
+N: Ask students to trace Amina's hookworm from the field to her gut, then name where they would break the cycle.
+= Deworming works only with latrines and shoes
+- One dose, no test, for groups at risk
+- Children, girls and women, risky jobs
+- Pregnant women after the first three months
+- Reinfection within months without latrines
+N: Ask: why does a school that deworms every year still find anaemic children? Let pairs answer in one sentence.
+= Blood in a boy's urine is disease @mb10-schisto
+- Cercariae enter skin in fresh water
+- Eggs left in tissue do the harm
+- Midday urine, last part, 30 mL
+- Praziquantel for all forms
+N: Read Juma's words aloud. Ask how you would answer him without shame.
+= Giardia floats, amoeba bleeds
+- Giardia :: greasy, floating stool, no blood
+- Amoeba :: blood and mucus, liver abscess
+- Boil water at least one minute
+- Look for dehydration first
+N: Describe two stools and let students vote: giardia or amoeba.
+= Scabies is treated in the whole house on one day
+- Itch worse at night, between fingers
+- Repeat treatment: eggs survive
+- Wash bedding, dry in sun
+- Itch may last 1 to 2 weeks
+N: Role-play the mother of five who wants cream for one child only.
+#11
+= Hands carry staphylococci between patients
+- Gram-positive cocci in clusters
+- About 30% carry it in the nose
+- Abscess :: drain the pus
+- Red line or fever :: spread, report
+N: Show a boil and an abscess picture; ask what the nurse does before the first antibiotic.
+= Tetanus lives in soil and kills through a toxin
+- Spores grow without oxygen
+- Lockjaw, spasms from noise and touch
+- Newborn stops sucking, days 4 to 14
+- Six vaccine doses, clean cord, ask at every wound
+N: Ask Mr. Kowalski's story: what question was missed when he stepped on the nail?
+= Give the antibiotic before the lumbar puncture result @mb11-gram
+- Stiff neck, fever, headache, confusion
+- Baby :: bulging fontanelle, poor feeding
+- Purple spots that do not fade
+- CSF to the laboratory warm, at once
+N: Show the four fields and let students name each germ before you reveal it.
+= Measles hangs in the air for two hours
+- Infectious 4 days before to 4 after rash
+- Separate at once, airborne precautions
+- Vitamin A for every child under 5
+- Report and check contacts' vaccines
+N: Ask where Ana should wait in your own clinic, and who may care for her.
+= One danger sign in a newborn is enough @mb11-danger
+- Not feeding, convulsions, breathing 60+
+- Chest indrawing, 38 °C+ or below 35.5 °C
+- Moves only when touched
+- First antibiotic, warm, breastfeed, refer
+N: Let students read the seven signs aloud in turn, then decide for Baby Noor.
+#12
+= Sick animals are the first warning @mb12-onehealth
+- Over 60% of emerging infections come from animals
+- People, animals, environment share germs
+- Nurse, vet and environment officer talk early
+N: Ask which three events in Hodan's village are linked, and whom she should phone.
+= Boil the milk to stop brucellosis
+- Raw milk and fresh cheese
+- Placenta and aborted young
+- Fever, sweats, joint pain for weeks
+- Write "suspected brucellosis" on the request
+N: Ask a student to explain to Hassan's family why boiling milk matters.
+= Heavy rain brings Rift Valley fever
+- Mosquitoes breed, animals abort
+- People infected by animal blood
+- Most mild; bleeding form kills half
+- Vaccinate animals before, not during
+N: Let students draw the chain from rain to a sick herder.
+= Fifteen minutes of washing saves lives @mb12-rabies
+- Category I :: wash, no vaccine
+- Category II :: wash, vaccine at once
+- Category III :: wash, vaccine, immunoglobulin
+- Never wait to watch the dog
+N: Run a timer for one full minute in class, then ask students to imagine fifteen.
+= Never open an animal that died suddenly
+- Anthrax spores live in soil for decades
+- Painless sore with a black centre
+- Burn or bury as the vet directs
+- Report it the same day
+N: Ask what the nurse says to Mr. Ruiz, who wants to share the meat.

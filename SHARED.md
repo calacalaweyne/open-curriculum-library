@@ -168,10 +168,10 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 3. Diseases from water and food | MIC201 Microbiology and Parasitology, chapter 7: Intestinal infections | Not yet | Public health control; rehydration at home |
-| 4. Diseases through the air | MIC201 Microbiology and Parasitology, chapter 6: Respiratory infections | Not yet | Contacts; ventilation; reporting |
-| 5. Diseases from insects and animals | MIC201 Microbiology and Parasitology, chapter 12: Animal-related and emerging infections | Not yet | Nets, vector control and animal bites |
-| 6. HIV, hepatitis B and C, and sexually transmitted infections | MIC201 Microbiology and Parasitology, chapter 8: Blood-borne and sexually transmitted infections | Not yet | Treatment support; stigma |
+| 3. Diseases from water and food | MIC201 Microbiology and Parasitology, chapter 7: Intestinal infections | Yes | Public health control; rehydration at home |
+| 4. Diseases through the air | MIC201 Microbiology and Parasitology, chapter 6: Respiratory infections | Yes | Contacts; ventilation; reporting |
+| 5. Diseases from insects and animals | MIC201 Microbiology and Parasitology, chapter 12: Animal-related and emerging infections | Yes | Nets, vector control and animal bites |
+| 6. HIV, hepatitis B and C, and sexually transmitted infections | MIC201 Microbiology and Parasitology, chapter 8: Blood-borne and sexually transmitted infections | Yes | Treatment support; stigma |
 | 7. Outbreaks | EPI201 Epidemiology, chapter 13: Surveillance and outbreak investigation | Not yet | The role of the health worker; talking with the community |
 
 ## MAT105 College Mathematics
@@ -191,7 +191,7 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 7. Immunisation | MIC201 Microbiology and Parasitology, chapter 4: Host defence and immunisation | Not yet | National schedule; missed children |
+| 7. Immunisation | MIC201 Microbiology and Parasitology, chapter 4: Host defence and immunisation | Yes | National schedule; missed children |
 
 ## NUR306 Older Adult, Rehabilitation and Palliative Nursing
 
@@ -219,7 +219,7 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 |---|---|---|---|
 | 3. Calculations I | NUR102 Fundamentals of Nursing II, chapter 4: Dose calculation | Yes | Children and body weight; review of MAT103 Dose calculations |
 | 4. Calculations II | MAT103 Mathematics for Health Sciences, chapter 9: Concentration, dilution and infusion rates | Yes | Rates by weight, fluids for children and the independent double check |
-| 8. Tuberculosis, HIV and malaria medicines | MIC201 Microbiology and Parasitology, chapter 5: Antimicrobials and resistance | Not yet | The medicines and their side effects |
+| 8. Tuberculosis, HIV and malaria medicines | MIC201 Microbiology and Parasitology, chapter 5: Antimicrobials and resistance | Yes | The medicines and their side effects |
 | 9. Medicines for the lungs and allergy | PAT201 Pathophysiology, chapter 3: Disorders of immunity | Yes | Anaphylaxis: the signs and why adrenaline works |
 | 12. Vaccines and other biological products | ANA102 Anatomy and Physiology II, chapter 4: Lymph and immunity | Yes | How the body remembers a germ |
 

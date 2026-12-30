@@ -70,7 +70,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 7. Immunisation | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 4: Host defence and immunisation | National schedule; missed children |
+| 7. Immunisation | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 4: Host defence and immunisation (ready) | National schedule; missed children |
 
 ## Assessment
 

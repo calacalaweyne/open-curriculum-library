@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2612,
+"top":[["A","Microbes, bacteria and laboratory safety","1–2",6,5,0],["B","Viruses, fungi, defence and vaccines","3–4",6,6,0],["C","Antimicrobials and resistance","5",5,5,0],["D","Respiratory and intestinal infections","6–7",6,6,0],["E","Blood-borne and sexually transmitted infections","8",5,6,10],["F","Blood parasites, worms and skin parasites","9–10",6,6,0],["G","Skin, brain, newborn and animal-related infections","11–12",6,6,10]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":2,"A":4}],"43":["C",{"R":2,"A":1,"N":2}],"44":["D",{"R":2,"A":2,"N":2}],"45":["E",{"R":2,"A":2,"N":2}],"46":["F",{"R":2,"A":2,"N":2}],"47":["G",{"R":2,"A":3,"N":1}]},"cases":{"48":{"R":2,"A":3,"N":5},"49":{"R":1,"A":4,"N":5}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}
