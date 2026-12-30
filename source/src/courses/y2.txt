@@ -210,6 +210,7 @@ W: Numbers, cause and effect|Percentages, small samples, averages and graphs; co
 W: Clinical reasoning|Cues, patterns, options and checking; a deteriorating patient
 W: Decision making and problem solving|Options, risks and values; deciding with incomplete information; five whys and fishbone diagram; lost laboratory results
 W: Creative and group thinking|Brainstorming; disagreeing respectfully; avoiding groupthink
+L: 4,8
 X: Debate: Prepared debate on a health policy question
 A: Analysis of a viral health claim; study log; debate; two quizzes
 R: Open textbooks on critical thinking from the Open Textbook Library, free at open.umn.edu

@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":1012,
+"top":[["A","Thinking and learning","1–2",6,5,0],["B","Claims, reasons and evidence","3",5,5,0],["C","Bias and faulty reasoning","4",6,6,0],["D","Judging sources","5",6,6,0],["E","Numbers, cause and effect","6",6,6,0],["F","Clinical reasoning","7",5,6,10],["G","Decisions, problems and groups","8–9",6,6,10]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":3,"A":2}],"43":["C",{"R":3,"A":3}],"44":["D",{"R":3,"A":2,"N":1}],"45":["E",{"R":2,"A":2,"N":2}],"46":["F",{"R":2,"A":2,"N":2}],"47":["G",{"R":2,"A":2,"N":2}]},"cases":{"48":{"A":4,"N":6},"49":{"A":5,"N":5}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}

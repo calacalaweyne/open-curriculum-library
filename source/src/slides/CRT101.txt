@@ -1,0 +1,281 @@
+#1
+= A new confusion is a danger sign, not "old age"
+- Fast thought :: old people are confused at night
+- Slow thought :: is this new for him? What else could it be?
+- In the morning :: fever 39 °C, sugar 2.9 mmol/L
+N: Read the case. Ask what Amal could have asked at 2 a.m.
+= Fast thinking is quick; slow thinking checks @cr01-systems
+- Fast :: automatic, right in what we know well
+- Slow :: careful, finds errors
+- Slow down when it is new, when you are tired, when a first idea stops you
+N: Give the bat-and-ball puzzle. Let students answer in ten seconds, then check slowly. The answer is 0.05.
+= Critical thinking is careful thinking about what to believe and do
+- Ask for reasons and evidence
+- Look for other explanations
+- Change your mind when evidence changes
+- Decide and act, not only doubt
+N: Stress that it is not criticising people.
+= Check thinking with nine standards @cr01-standards
+- Clarity, accuracy, precision
+- Relevance, depth, breadth
+- Logic, significance, fairness
+N: Rewrite "He is not well" together using clarity and precision.
+= Humility is a strength: "I may be wrong, but..."
+- Say "I don't know yet. Let me check."
+- Separate what you saw from what you think
+- A humble question is a way to speak up
+N: Practise Amal's sentence aloud.
+= Better questions open better thinking @cr01-questions
+- Open, not leading
+- No hidden blame
+- Who, what, when, where, why, how
+N: Ask students to rewrite "You don't smoke, do you?"
+#2
+= Feeling ready is not the same as being ready
+- Hodan reread and copied: it felt familiar
+- Faisal recalled, spaced and slept
+- Faisal got the higher mark
+N: Read the case. Ask who felt more ready and why.
+= We forget fast, unless we use the memory @cr02-forgetting
+- Each recall makes the memory stronger
+- Meaning slows forgetting
+- Familiar is not known
+N: A drawing of the idea, after Ebbinghaus, 1885.
+= Recall and spacing work best @cr02-methods
+- High :: practice testing, spacing
+- Moderate :: explaining why, self-explanation, interleaving
+- Low :: summarising, highlighting, rereading
+N: Dunlosky and colleagues, 2013. Ask students which methods they use most.
+= Close the book and write what you remember
+- Blank page, then check
+- Questions before answers
+- Cards, teaching, drawing
+N: Do a five-minute blank page on chapter 1 now.
+= Four short sessions beat one long night @cr02-spacing
+- Day 0, day 2 or 3, day 7, day 21 to 28
+- 45 minutes in all
+- Mix topics when you practise
+N: Cepeda and colleagues, 2006.
+= Sleep 7 to 9 hours: the brain stores learning at night
+- A night without sleep harms memory and judgement
+- Protect a fixed block of sleep after night shifts
+N: Hirshkowitz and colleagues, 2015.
+#3
+= What does the message want you to believe?
+- Claim :: no vaccine before two
+- Reasons :: one fever, "natural is better", "doctors are paid"
+- Evidence :: one story
+N: Read the message aloud. Do not mock it.
+= Fact, opinion, assumption, conclusion @cr03-kinds
+- Fact :: can be checked, and is true
+- Opinion :: what a person thinks or prefers
+- Assumption :: taken as true without checking
+- Conclusion :: what you are asked to accept
+N: Sort six statements with the class.
+= An argument is a claim held up by reasons @cr03-parts
+- Reasons need evidence
+- The hidden link is often the weak point
+- Name the best counter-argument
+N: After Toulmin, 1958.
+= Draw it, then find the weakest box @cr03-map
+- Claim at the top
+- Reasons with arrows, evidence below
+- Hidden assumptions in dashed boxes
+N: Ask: if this box falls, does the claim fall?
+= Valid is about form; sound is about truth too
+- Valid :: the claim must follow if reasons are true
+- Sound :: valid, and the reasons are true
+- In health, much reasoning is about what is likely
+N: Give one valid argument with a false reason.
+= A clear argument has five parts
+- Claim, reasons, evidence
+- Answer an objection
+- Say the limit
+N: Read the reply to the mother. Point to the respect in it.
+#4
+= Three clinic stories, three thinking errors
+- Torn clothes :: a heart attack missed
+- New gel :: "infections rose, so it is useless"
+- Fridays :: "close or burn out"
+N: Read the three stories. Ask where the thinking goes wrong.
+= Find the hidden assumption
+- Ask :: what must be true for this to be right?
+- Then :: have we checked it?
+N: Work through "She has not complained, so she has no pain."
+= Everyone has biases, including experts @cr04-bias
+- Confirmation, anchoring, availability
+- Premature closure, first impression
+- Stereotyping, overconfidence
+N: Croskerry, 2003. Match seven case cards.
+= Fairness is a clinical skill
+- Same questions and observations for the same complaint
+- Pain believed, whoever the patient is
+- Ask: would I think the same if the patient were different?
+N: Speak with respect. Nobody has to share a personal story.
+= Eight faulty arguments @cr04-fallacies
+- False cause, false choice
+- Attack on the person, appeal to popularity
+- False authority, straw man
+- Hasty generalisation, slippery slope
+N: Ask for one example of each from social media.
+= Reply with respect, not with a label
+- Show you heard
+- Ask a question that shows the gap
+- Offer a better way to find out
+N: Practise a reply to the hand gel claim.
+= Repetition is not evidence
+- Feeds show more of what we already like
+- Follow a source you sometimes disagree with
+- Strong feelings are a signal to slow down
+N: Ask students to name one such source.
+#5
+= A rumour can kill: two children came late
+- Source :: "a nurse", no name
+- Claim :: ORS makes cholera worse
+- Effect :: fewer children treated in time
+N: Read the case. Ask what you would need to know.
+= Stop, investigate, find, trace @cr05-sift
+- Leave the page: read what others say
+- Two minutes before you share
+N: Caulfield; Wineburg and McGrew, 2019. Do lateral reading on one site.
+= Expertise, evidence, interests @cr05-three
+- Does this person know this field?
+- What is the claim based on?
+- Who gains if I believe it?
+N: Judge the garlic post with the three questions.
+= Not all evidence is equal @cr05-ladder
+- Reviews and trials at the top
+- Stories at the bottom
+- A story is a reason to ask, not to answer
+N: Adapted from the Oxford levels of evidence, 2011.
+= Answer rumours with a truth sandwich
+- Listen and agree with what is true
+- Correct briefly, with a source
+- Give a clear action, then the truth again
+N: Read the reply about cholera. Tell the health office too.
+#6
+= "Halves the risk" from what, to what?
+- Old tablet :: 2 in 100 strokes in 5 years
+- New tablet :: 1 in 100
+- "9 out of 10" :: only 10 patients
+N: Read the advertisement. Ask whether it is lying.
+= Percent and percentage points
+- 60% to 75% :: 15 points
+- 15 ÷ 60 × 100 = 25% rise
+- Ask which one is meant
+N: Calculate one more example together.
+= Relative risk sounds big; absolute risk tells the size @cr06-risk
+- Relative reduction 50%
+- Absolute reduction 1 point
+- Number needed to treat 100
+N: Let students calculate a second drug.
+= Ask how many people stand behind a percentage @cr06-sample
+- 2 of 4 is 50%, but chance decides it
+- 40 of 400 is more stable
+N: Add several months before you judge.
+= The median shows the usual case when values are extreme
+- Incomes 100, 120, 130, 150, 2,000
+- Mean 500; median 130
+N: Calculate both together.
+= Look where the axis starts @cr06-axis
+- Cut axis, chosen time, different scales
+N: Redraw the graph from zero.
+= Linked is not caused
+- Ice cream and drowning :: hot weather
+- Vitamins and health :: other habits
+- Coincidence is common
+N: Ask the five questions before accepting a cause.
+= A fair test compares similar groups @cr06-fair
+- Chance decides who gets what
+- Blinding and a placebo
+- Enough people, all results reported
+N: Tell the story of Semmelweis, 1847.
+#7
+= Each number was "only a little abnormal"
+- Fever 38.4, pulse 112, breathing 24
+- BP 98/60, down from 132/80
+- Little urine, "I feel strange"
+N: Read the numbers one by one, then together.
+= Eight steps from cues to action @cr07-cycle
+- Consider, collect, process, identify
+- Set goals, act, evaluate, reflect
+N: Levett-Jones and colleagues, 2010. Walk through with Mrs Ayan.
+= Trends matter more than single numbers
+- Compare with yesterday
+- Listen to "she is not herself"
+- Ask: does this cue change what I do?
+N: Sort ten cues into relevant and not relevant.
+= Cues together make a pattern @cr07-pattern
+- Then ask: what else could it be?
+- Rule out the most dangerous first
+N: Name the pattern for three groups of cues.
+= An early warning score shows how worried to be @cr07-news
+- 5 to 6 :: urgent response
+- 7 or more :: emergency response
+- 3 in one parameter :: urgent ward review
+N: RCP, 2017. Use the chart of your own hospital. Score Mrs Ayan: 8 or more.
+= Call for help with SBAR
+- Situation, background
+- Assessment, recommendation
+- Write down what was agreed
+N: Act the call with a student as the doctor.
+#8
+= A warning to one nurse will not fix the system
+- Three dangerous results missed in a month
+- Ask why before you decide
+N: Read the case. Ask what a warning would and would not change.
+= Six steps of a good decision @cr08-steps
+- Define, collect, list options
+- Weigh, choose and act, check
+- Judge how it was made, not only the result
+N: Put the steps in order for a simple decision.
+= A decision table shows why you prefer an option @cr08-table
+- Score × weight, then add
+- Option C: 23
+N: Let students question the weights.
+= Risk is likelihood times impact @cr08-risk
+- Rare but terrible can matter most
+- Your hospital sets the bands
+N: Score two risks together.
+= Decide together: team, option, decision talk
+- What matters most to the patient?
+- Respect a choice you would not make
+N: Elwyn and colleagues, 2017. Act the three talks.
+= Decide safely without all the facts
+- Rule out the worst first
+- Prefer steps that can be undone
+- Time-limited plan and safety net
+N: Plan for a feverish child at night.
+= Find the cause you can change @cr08-fishbone
+- Five whys
+- Fishbone with six bones
+- Ask the people who do the work
+N: Build the fishbone with sticky notes.
+= Test a change small @cr08-pdsa
+- Plan, do, study, act
+- Measure before and after
+N: Langley and colleagues, 2009.
+#9
+= Posters failed because one idea was never said
+- The director spoke first
+- The health worker knew about the market
+N: Read the case. Ask what the director could have done.
+= Many ideas first, judging later @cr09-brainstorm
+- No judging, many ideas, wild ideas, build on ideas
+- Brainwriting when some stay quiet
+N: Osborn, 1953. Run a five-minute brainstorm.
+= Disagree with the idea, not the person
+- "I see it differently. Can I explain why?"
+- Title, fact, concern, question
+- Safety comes before hierarchy
+N: Model disagreeing with a senior about a dose.
+= Groupthink: agreement that harms the decision @cr09-groupthink
+- The leader speaks last
+- Ask what could go wrong
+- Devil's advocate, secret votes
+N: Janis, 1972; Edmondson, 1999.
+= The debate: 18 minutes, two sides @cr09-debate
+- Claim, reasons, evidence
+- Check every number
+- Attack arguments, never people
+N: Explain the format and the marking guide for weeks 13 and 14.

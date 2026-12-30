@@ -76,7 +76,7 @@ CIV402|Sanitary Engineering; Public Health Engineering; Water and Wastewater Eng
 CIV403|Design of Steel Structures; Structural Steel Design
 CIV404|Construction Project Management; Construction Planning
 CIV405|Estimating and Costing; Bills of Quantities; Cost Estimation
-CRT101|Critical Thinking; Study Skills; Logic and Critical Thinking; Learning Skills; University Study Skills
+CRT101|Critical Thinking; Study Skills; Learning Skills; University Study Skills
 CSC100|Introduction to Computer Science; Fundamentals of Computing; Computing Concepts
 CSC101|Introduction to Programming; Computer Programming I; Fundamentals of Programming; Programming in Python
 CSC102|Computer Programming II; Object-Oriented Programming; Intermediate Programming

@@ -1,6 +1,6 @@
 # Find a course by its title
 
-Universities use different names for the same course. This list has 1767 titles for 404 courses. Find your title, then open the course with that code.
+Universities use different names for the same course. This list has 1766 titles for 404 courses. Find your title, then open the course with that code.
 
 | Title | Course in this library | Status |
 |---|---|---|
@@ -375,8 +375,8 @@ Universities use different names for the same course. This list has 1767 titles 
 | Criminal Litigation | LAW302 Criminal Procedure | To be written |
 | Criminal Procedure | LAW302 Criminal Procedure | To be written |
 | Critical Care Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
-| Critical Thinking | CRT101 Critical Thinking and Study Skills | Outline ready |
-| Critical Thinking and Study Skills | CRT101 Critical Thinking and Study Skills | Outline ready |
+| Critical Thinking | CRT101 Critical Thinking and Study Skills | Complete |
+| Critical Thinking and Study Skills | CRT101 Critical Thinking and Study Skills | Complete |
 | Crop Botany | AGR102 Crop Botany | To be written |
 | Crop Genetics | AGR204 Plant Genetics and Breeding | To be written |
 | Crop Improvement | AGR204 Plant Genetics and Breeding | To be written |
@@ -1030,7 +1030,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Leadership | MGT402 Leadership and Change | To be written |
 | Leadership and Change | MGT402 Leadership and Change | To be written |
 | Leadership in Nursing | NUR403 Nursing Leadership and Management | Outline ready |
-| Learning Skills | CRT101 Critical Thinking and Study Skills | Outline ready |
+| Learning Skills | CRT101 Critical Thinking and Study Skills | Complete |
 | Learning Theories | EDU201 Educational Psychology | To be written |
 | Legacy Systems | SWE403 Software Maintenance and Evolution | To be written |
 | Legal Aspects of Social Work | SWK402 Ethics and Law in Social Work | To be written |
@@ -1071,7 +1071,6 @@ Universities use different names for the same course. This list has 1767 titles 
 | Local Government Administration | PAD202 Local Government | To be written |
 | Local Language | LAN100 Communication in the Local Language | To be written |
 | Local Language for Health Workers | LAN101 Professional Communication in the Local Language | Outline ready |
-| Logic and Critical Thinking | CRT101 Critical Thinking and Study Skills | Outline ready |
 | Logic Design | EEE203 Digital Logic Design | To be written |
 | Logistics | MGT301 Operations and Supply Chain Management | To be written |
 | M&E | PAD401 Monitoring and Evaluation | To be written |
@@ -1651,7 +1650,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Student Teaching | EDU480 Teaching Practice II | To be written |
 | Study Abroad English | ENG115 English Test Preparation | Outline ready |
 | Study of Language | EGL301 Introduction to Linguistics | To be written |
-| Study Skills | CRT101 Critical Thinking and Study Skills | Outline ready |
+| Study Skills | CRT101 Critical Thinking and Study Skills | Complete |
 | Stylistics | EGL403 Discourse and Style | To be written |
 | Substantive Criminal Law | LAW203 Criminal Law | To be written |
 | Supply Chain Management | MGT301 Operations and Supply Chain Management | To be written |
@@ -1734,7 +1733,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | University English | ENG103 Academic English | Outline ready |
 | University Physics I | PHY101 Physics I | To be written |
 | University Physics II | PHY102 Physics II | To be written |
-| University Study Skills | CRT101 Critical Thinking and Study Skills | Outline ready |
+| University Study Skills | CRT101 Critical Thinking and Study Skills | Complete |
 | Usability | CSC404 Human and Computer Interaction | To be written |
 | User Experience Design | SWE304 User Interface Design | To be written |
 | User Interface Design | SWE304 User Interface Design | To be written |
