@@ -1,6 +1,6 @@
 # Find a course by its title
 
-Universities use different names for the same course. This list has 1767 titles for 404 courses. Find your title, then open the course with that code.
+Universities use different names for the same course. This list has 1766 titles for 404 courses. Find your title, then open the course with that code.
 
 | Title | Course in this library | Status |
 |---|---|---|
@@ -1071,7 +1071,6 @@ Universities use different names for the same course. This list has 1767 titles 
 | Local Government Administration | PAD202 Local Government | To be written |
 | Local Language | LAN100 Communication in the Local Language | To be written |
 | Local Language for Health Workers | LAN101 Professional Communication in the Local Language | Outline ready |
-| Logic and Critical Thinking | CRT101 Critical Thinking and Study Skills | Complete |
 | Logic Design | EEE203 Digital Logic Design | To be written |
 | Logistics | MGT301 Operations and Supply Chain Management | To be written |
 | M&E | PAD401 Monitoring and Evaluation | To be written |

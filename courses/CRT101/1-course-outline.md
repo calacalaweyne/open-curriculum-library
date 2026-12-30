@@ -2,7 +2,7 @@
 
 | Item | Detail |
 |---|---|
-| Other titles | Critical Thinking; Study Skills; Logic and Critical Thinking; Learning Skills; University Study Skills |
+| Other titles | Critical Thinking; Study Skills; Learning Skills; University Study Skills |
 | Example program | Bachelor of Science in Nursing |
 | Year and semester in that program | Year 2, semester 4 |
 | Credits | 2 (2-0-0) |
