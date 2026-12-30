@@ -131,8 +131,8 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 4. Measuring death and disability | STA201 Probability and Biostatistics, chapter 1: Data in health | Not yet | Rates, standardisation and healthy life years |
-| 12. Screening | STA201 Probability and Biostatistics, chapter 5: Diagnostic and screening tests | Not yet | When a screening program is justified; harms |
+| 4. Measuring death and disability | STA201 Probability and Biostatistics, chapter 1: Data in health | Yes | Rates, standardisation and healthy life years |
+| 12. Screening | STA201 Probability and Biostatistics, chapter 5: Diagnostic and screening tests | Yes | When a screening program is justified; harms |
 
 ## EPI301 Epidemiology and Communicable Disease Control
 
@@ -250,11 +250,11 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
 | 1. Mathematics review | MAT103 Mathematics for Health Sciences, chapter 3: Percentages | Yes | Fractions, ratios and equations from MAT103, in one week |
-| 2. Data and variables | STA201 Probability and Biostatistics, chapter 1: Data in health | Not yet | Coding and cleaning |
-| 4. Averages and spread | STA201 Probability and Biostatistics, chapter 2: Describing data | Not yet | Growth z-scores |
-| 6. Probability | STA201 Probability and Biostatistics, chapter 3: Rules of probability | Not yet | Screening tests from STA201 Diagnostic and screening tests |
-| 7. Normal distribution and sampling | STA201 Probability and Biostatistics, chapter 8: Normal distribution | Not yet | Sampling from STA201 Sampling and standard error |
-| 8. Confidence intervals | STA201 Probability and Biostatistics, chapter 10: Confidence intervals | Not yet | Shorter examples |
-| 9. Hypothesis testing | STA201 Probability and Biostatistics, chapter 11: Testing a hypothesis | Not yet | Shorter examples |
-| 10. Comparing means and proportions | STA201 Probability and Biostatistics, chapter 12: Comparing groups | Not yet | t-test and chi-square test only |
-| 11. Correlation and regression | STA201 Probability and Biostatistics, chapter 13: Relationships | Not yet | Shorter examples |
+| 2. Data and variables | STA201 Probability and Biostatistics, chapter 1: Data in health | Yes | Coding and cleaning |
+| 4. Averages and spread | STA201 Probability and Biostatistics, chapter 2: Describing data | Yes | Growth z-scores |
+| 6. Probability | STA201 Probability and Biostatistics, chapter 3: Rules of probability | Yes | Screening tests from STA201 Diagnostic and screening tests |
+| 7. Normal distribution and sampling | STA201 Probability and Biostatistics, chapter 8: Normal distribution | Yes | Sampling from STA201 Sampling and standard error |
+| 8. Confidence intervals | STA201 Probability and Biostatistics, chapter 10: Confidence intervals | Yes | Shorter examples |
+| 9. Hypothesis testing | STA201 Probability and Biostatistics, chapter 11: Testing a hypothesis | Yes | Shorter examples |
+| 10. Comparing means and proportions | STA201 Probability and Biostatistics, chapter 12: Comparing groups | Yes | t-test and chi-square test only |
+| 11. Correlation and regression | STA201 Probability and Biostatistics, chapter 13: Relationships | Yes | Shorter examples |

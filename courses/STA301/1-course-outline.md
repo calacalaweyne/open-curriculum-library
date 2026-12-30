@@ -75,14 +75,14 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
 | 1. Mathematics review | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages (ready) | Fractions, ratios and equations from MAT103, in one week |
-| 2. Data and variables | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 1: Data in health | Coding and cleaning |
-| 4. Averages and spread | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 2: Describing data | Growth z-scores |
-| 6. Probability | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 3: Rules of probability | Screening tests from STA201 Diagnostic and screening tests |
-| 7. Normal distribution and sampling | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 8: Normal distribution | Sampling from STA201 Sampling and standard error |
-| 8. Confidence intervals | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 10: Confidence intervals | Shorter examples |
-| 9. Hypothesis testing | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 11: Testing a hypothesis | Shorter examples |
-| 10. Comparing means and proportions | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 12: Comparing groups | t-test and chi-square test only |
-| 11. Correlation and regression | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 13: Relationships | Shorter examples |
+| 2. Data and variables | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 1: Data in health (ready) | Coding and cleaning |
+| 4. Averages and spread | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 2: Describing data (ready) | Growth z-scores |
+| 6. Probability | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 3: Rules of probability (ready) | Screening tests from STA201 Diagnostic and screening tests |
+| 7. Normal distribution and sampling | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 8: Normal distribution (ready) | Sampling from STA201 Sampling and standard error |
+| 8. Confidence intervals | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 10: Confidence intervals (ready) | Shorter examples |
+| 9. Hypothesis testing | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 11: Testing a hypothesis (ready) | Shorter examples |
+| 10. Comparing means and proportions | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 12: Comparing groups (ready) | t-test and chi-square test only |
+| 11. Correlation and regression | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 13: Relationships (ready) | Shorter examples |
 
 ## Assessment
 

@@ -1,0 +1,41 @@
+# topic|level|question|correct|wrong|wrong|wrong|reason
+A|R|What is a sample?|The part of the population that is measured|The whole group that we want to know about|A true value of the whole population|A full list of all people in the district|We use the sample to estimate the population.
+A|R|Which graph suits the blood groups of 300 donors?|A bar chart|A histogram|A scatter plot|A line graph|Blood group is categorical.
+A|A|What is the median of 2, 4, 4, 5 and 10?|4|5|4.5|10|The middle of the five ordered values is 4. The mean is 5.
+A|A|The values 4, 6 and 8 have distances −2, 0 and 2 from the mean. What is their SD?|2|4|0|8|(4 + 0 + 4) ÷ 2 = 4, and √4 = 2.
+A|N|A report gives a mean stay of 9 days and a median stay of 4 days. What is most likely?|A few patients stayed very long|Most patients stayed about 9 days|The data have no extreme values|The mean must have been calculated wrongly|A long right tail pulls the mean above the median.
+B|R|What is the gambler's fallacy?|Believing past results change an independent chance|Believing that every event is equally likely|Adding probabilities that overlap|Ignoring how common a disease is|The sex of earlier children does not change the next.
+B|A|With P(boy) = 0.5, what is the probability that all three children of a family are girls?|0.125|0.5|0.25|0.375|0.5 × 0.5 × 0.5 = 0.125.
+B|R|40 of 100 smokers and 20 of 100 non-smokers have a cough. What is P(cough given smoker)?|0.40|0.20|0.30|0.67|Look only at the 100 smokers.
+B|R|In Bayes' theorem, what is the prior?|What we believed before the new evidence|What we believe after the new evidence|The probability of the evidence alone|The sensitivity of the test used|The posterior is the belief after the evidence.
+B|N|"Most drivers in accidents had drunk no alcohol, so drinking is safe." What is wrong?|It ignores that most drivers drink no alcohol|It multiplies events that are linked|It uses a sample that is far too large|Nothing: the reasoning is correct|Compare the risk in drinking and sober drivers, not the share among accidents.
+B|A|60% of samples come from ward A (5% contaminated) and 40% from ward B (10% contaminated). What is P(contaminated)?|0.07|0.15|0.075|0.05|0.60 × 0.05 + 0.40 × 0.10 = 0.07.
+C|R|Which value depends strongly on the prevalence?|The positive predictive value|The sensitivity|The specificity|The likelihood ratio|With a rare disease, most positive results are false.
+C|A|A test has a sensitivity of 0.95 and a specificity of 0.95. What is its positive likelihood ratio?|19|0.95|1.9|0.05|0.95 ÷ (1 − 0.95) = 19.
+C|R|What does serial testing, where both tests must be positive, do?|Raises specificity and lowers sensitivity|Raises sensitivity and lowers specificity|Raises both sensitivity and specificity|Lowers both sensitivity and specificity|Fewer false alarms, but more missed cases.
+C|A|What is C(6, 2)?|15|12|30|6|(6 × 5) ÷ (2 × 1) = 15.
+C|A|Events happen at 2 a month. What is λ for 6 months?|12|2|3|0.33|Scale λ to the time: 2 × 6 = 12.
+C|N|Monthly cases of a disease have a mean of 2 and a variance of 9. What does this suggest?|The cases cluster, for example in outbreaks|The cases follow a Poisson distribution|There are no unusual months in the data|A binomial would fit better than a Poisson|In a Poisson, the variance is about equal to the mean.
+D|R|About what share of values lie within 2 SD of the mean of a normal distribution?|95%|68%|99.7%|50%|The 68–95–99.7 rule.
+D|A|Haemoglobin is N(150, 10) g/L. What is the z-score of 165?|1.5|15|−1.5|0.15|(165 − 150) ÷ 10 = 1.5.
+D|A|For N(150, 10), what share lies below 130? (The share below z = 2 is 0.977.)|0.023|0.977|0.05|0.159|z = −2, and 1 − 0.977 = 0.023.
+D|R|How is a reference range usually made?|From the middle 95% of healthy people|From the values of all hospital patients|From the values above which disease is certain|From the middle 68% of everyone tested|So 5% of healthy people fall outside it.
+D|N|A child's weight-for-height z-score is −3.4. What does it show?|Severe wasting|Moderate wasting|Stunting|A normal weight for height|Below −3 for weight-for-height is severe wasting (WHO, 2006).
+E|R|Which sampling method chooses whole villages at random?|Cluster sampling|Stratified sampling|Systematic sampling|Convenience sampling|Clusters are whole groups, such as villages.
+E|A|The SD is 20 and n is 100. What is the standard error of the mean?|2|0.2|20|200|20 ÷ √100 = 2.
+E|R|What does the central limit theorem say?|Means of large samples are close to normal|All health data are normally distributed|Large samples can never be biased|The SD of people falls as samples grow|It holds even when the values themselves are skewed.
+E|A|A large sample has a mean of 50 and an SE of 2. What is the 95% CI?|46.1 to 53.9|48 to 52|44 to 56|49.6 to 50.4|50 ± 1.96 × 2 = 50 ± 3.92.
+E|R|How many people are needed to estimate a proportion within 5 points with 95% confidence, if p is unknown?|385|100|1,068|50|3.8416 × 0.25 ÷ 0.0025 = 384.2, rounded up.
+E|N|A survey of 10,000 people, all from the private clinics of one city, gives a very narrow CI. What is the main problem?|The sample may be biased|The interval is too narrow to use|The sample is too small|The interval should be 99%|A narrow interval shows precision, not freedom from bias.
+F|R|What is a p-value?|The chance of data this extreme if H₀ is true|The probability that H₀ is true|The probability that the result is important|The probability of a type II error|It is calculated assuming the null hypothesis.
+F|R|What is a type I error?|Rejecting a null hypothesis that is true|Not rejecting a null hypothesis that is false|Choosing the wrong test for the data|Using a sample that is too small|A false alarm.
+F|A|A 95% CI for a difference is −1.2 to 3.4. Is p below 0.05?|No, because the interval includes 0|Yes, because the interval includes 0|Yes, because the upper limit is above 3|It cannot be known from an interval|An interval that includes no difference matches p above 0.05.
+F|R|What raises the power of a study most?|A larger sample|A smaller sample|A lower level of α|Doing many tests|Power grows with the sample size.
+F|A|Blood pressure is measured in the same patients before and after a program. Which test fits?|A paired t-test|A t-test for two independent groups|A chi-square test|Analysis of variance|Each patient is compared with themselves.
+F|A|A 2 × 2 table has row totals 100 and 100, and column totals 32 and 168. What is the expected count in the top-left cell?|16|32|50|84|100 × 32 ÷ 200 = 16.
+F|N|A huge trial finds a fall of 0.5 mmHg in blood pressure, with p < 0.001. What is the best judgement?|Real, but probably too small to matter|Large and very important for patients|Probably due to chance alone|Proof that the drug is unsafe|Significant is not the same as important.
+G|R|What does r = −0.8 show?|A strong negative straight-line relationship|A weak negative relationship|No relationship at all|That one variable causes the other|r measures the strength of a straight-line link, not cause.
+G|A|With BP = 98 + 0.6 × age, what is the predicted BP at age 50?|128|98|130|108|98 + 0.6 × 50 = 128.
+G|A|The risk is 0.30 in the exposed and 0.10 in the unexposed. What is the risk ratio?|3.0|0.2|0.33|30|0.30 ÷ 0.10 = 3.0.
+G|R|What is a confounder?|A third variable linked with exposure and outcome|A variable that is measured twice|An error in a single measurement|The outcome of a study|It can make a link look stronger, weaker or reversed.
+G|R|Patients chosen for very high blood pressure have lower values a month later without treatment. What is this called?|Regression to the mean|The placebo effect only|Confounding by age|A Poisson pattern|Part of a single high value is chance.

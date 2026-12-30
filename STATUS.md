@@ -39,7 +39,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 4 | NUR203 | Adult Health Nursing II | 6 (3-0-3) | Complete |
 | 4 | NUR204 | Community Health Nursing I | 4 (2-0-2) | Complete |
 | 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete |
-| 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Outline ready |
+| 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Complete |
 | 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Outline ready |
 | 5 | EPI201 | Epidemiology | 2 (2-0-0) | Outline ready |
 | 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Outline ready |
