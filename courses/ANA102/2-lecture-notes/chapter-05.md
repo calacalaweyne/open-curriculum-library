@@ -22,7 +22,7 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 
 ## 1. The way of the air
 
-![The way of the air. Nose, throat, larynx, trachea, bronchi and lungs above the diaphragm. The right main bronchus is wider and steeper than the left.](../../../img/ap05-airways.svg)
+![The organs of breathing. Air passes nose, pharynx, larynx, trachea and bronchi. The right main bronchus is wider and steeper. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-airways.jpg)
 
 | Part | What it does | In practice |
 |---|---|---|
@@ -38,7 +38,9 @@ Tiny hairs, the **cilia**, move a carpet of mucus upward to the throat. Tobacco 
 
 **The right main bronchus is wider, shorter and steeper.** A peanut, a tooth or a tube that goes too deep usually lands on the **right**.
 
-![The larynx from behind. The throat was opened from the back. The epiglottis stands behind the root of the tongue. The entrance to the airway is below it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-larynx.jpg)
+![The larynx. Above: from the front. Below: from the right side. The vocal folds are inside. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-larynx.jpg)
+
+![Nose, mouth and throat from the side. The epiglottis protects the airway. The trachea lies in front of the oesophagus. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-throat.jpg)
 
 ### Children are different
 
@@ -58,13 +60,15 @@ A thin double membrane, the **pleura**, covers the lung and lines the chest. Bet
 
 If air enters between the sheets, the lung falls together: **pneumothorax**. If the air cannot leave again, the pressure rises with each breath. This **tension pneumothorax** presses on the heart and kills within minutes. Signs are severe breathlessness, one side that does not move, and falling pressure. **Shout for help.**
 
-![A real right lung. The right lung has three lobes: upper, middle and lower. The coloured lines show the ten segments. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-rightlung.jpg)
+![The lungs and their lobes. The right lung has three lobes. The left lung has two, because the heart needs room. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-lungs.jpg)
 
 ### Surfactant
 
 Water wants to pull each air sac shut. Special cells make **surfactant**, a kind of soap that lowers this pull. A baby makes enough only near the end of pregnancy, from about 34 to 36 weeks. **A baby born early may have to open the lungs again with every breath**, and becomes tired. Steroid injections for the mother before an early birth help the baby's lungs to ripen, when the conditions for safe care are met.
 
 ![Chest X-ray of a healthy person. Air is dark, and bone is white. The white shape in the middle is the heart. The domes at the bottom are the diaphragm. Photograph: Mikael Häggström, CC0.](../../../img/ph-xray.jpg)
+
+![The pleura. Two thin layers with a little fluid between them. They let the lung slide on the chest wall. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pleura.jpg)
 
 ## 3. How air moves
 
@@ -89,6 +93,8 @@ Two things make breathing hard.
 **In practice:** let the patient **sit up**. The abdomen falls away from the diaphragm, and it can move. Treat pain, because a patient with broken ribs or an abdominal wound breathes shallowly, the lower lungs collapse, and pneumonia follows. **Deep breaths, coughing with a pillow held on the wound, and early walking prevent it.**
 
 ### Signs of hard work
+
+![Breathing in and breathing out. In: the diaphragm goes down and the ribs go up. Out: they return. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-breathing.jpg)
 
 | In adults and children | Also in babies |
 |---|---|

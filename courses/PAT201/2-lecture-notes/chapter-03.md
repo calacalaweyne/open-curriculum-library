@@ -114,6 +114,8 @@ Normally T and B cells that attack the own body are removed or kept quiet. In so
 
 ## 3. Missing: immune deficiency
 
+![A normal knee and osteoarthritis. The smooth cartilage is worn away, and bone meets bone. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-oa.jpg)
+
 | | Born with it (primary) | Comes later (secondary) |
 |---|---|---|
 | How common | Rare | **Common** |
@@ -145,6 +147,8 @@ A healthy person has about 500 to 1,500 CD4 cells/mm³.
 ![Kaposi sarcoma. Purple and red-brown raised spots on the skin. They do not become pale when you press them. Photograph: OpenStax College, CC BY 3.0.](../../../img/ph-kaposi.jpg)
 
 ### Treatment changes everything
+
+![The virus HIV. The knobs on the surface hold on to CD4 cells. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-hiv.jpg)
 
 Medicines (**ART**) stop the virus from copying itself. They are started for **every** person with HIV, as soon as possible, and taken **every day for life**. CD4 cells rise again. The life of a treated person can be nearly as long as that of others.
 

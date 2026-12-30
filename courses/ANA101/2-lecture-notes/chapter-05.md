@@ -22,6 +22,8 @@ The shoulder moves more than any other joint in the body. It pays for this freed
 
 ## 1. The upper limb
 
+![The skeleton from the front and from behind. Green: the bones of the limbs. Cream: the skull, spine and chest. Picture: OpenStax, CC BY 4.0.](../../../img/tb-skeleton.jpg)
+
 | Bone | Number in both limbs | Place and landmark |
 |---|---|---|
 | Clavicle | 2 | Collarbone; often broken in a fall on the hand or shoulder |
@@ -76,11 +78,11 @@ Some joints have extra cushions. The knee has two **menisci**, which are pads of
 
 Cartilage has no blood. It is fed when movement presses fluid in and out. **A joint that does not move is a joint that starves.** After a few days without movement a joint becomes stiff. After weeks the soft tissue shortens, and the joint can stay bent. This is called a **contracture**.
 
-![A real elbow joint, opened from the front. White, smooth cartilage covers the ends of the bones. Strong ligaments hold the joint at both sides. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-elbow.jpg)
+![A synovial joint. Smooth cartilage covers both bones. The capsule holds a thin fluid that lets them slide. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-synovial.jpg)
 
 ## 4. Six types of synovial joint
 
-![Six types of synovial joint. Simple drawings of ball and socket, hinge, pivot, condyloid, saddle and gliding joints with an example and the movement of each.](../../../img/an05-joints.svg)
+![Six types of synovial joint. Each small model shows how the joint moves. The arrows show where it is in the body. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-jointtypes.jpg)
 
 | Type | Movement | Example |
 |---|---|---|
@@ -102,7 +104,7 @@ Compare the two ball and socket joints:
 
 This answers the case of Mr. Yusuf. The muscles are the main support of the shoulder. After a stroke they are weak, and pulling the arm draws the bone out of its shallow socket.
 
-![The socket of the hip joint. The deep cup is the acetabulum. Three bones meet here: ilium, ischium and pubis. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hip.jpg)
+![The hip joint. The round head of the femur sits deep in the socket. Strong ligaments hold it. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-hipjoint.jpg)
 
 ## 5. Words for movement
 
@@ -137,6 +139,8 @@ In labour the baby must turn to pass through, because the widest line of the ope
 A broken pelvis can bleed heavily and hide the blood inside. Do not rock or press the pelvis to test it.
 
 ## 7. When joints are ill
+
+![The knee joint. (a) from the side, cut open, (b) the menisci from above, (c) from the front. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-knee.jpg)
 
 | Problem | What happens | Usual picture |
 |---|---|---|

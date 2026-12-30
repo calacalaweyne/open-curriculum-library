@@ -33,7 +33,7 @@ A **tumour** or **neoplasm** is new growth that does not follow the rules of the
 | Returns after removal | Rarely | Possible |
 | Danger | Pressure, bleeding, hormones; in the skull any tumour is dangerous | Can kill |
 
-![Cancer in a breast. A slice of a breast. The dark, hard lump has no clean border. It grows into the yellow fat around it. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-breastca.jpg)
+![Melanoma of the skin. A dark mark with uneven edges and several colours. It can spread early. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-melanoma.jpg)
 
 | Tissue | Benign | Malignant |
 |---|---|---|
@@ -85,7 +85,7 @@ Only about 5 to 10% of cancers come mainly from an inherited gene. **Cancer is n
 3. It enters **blood** → lung, liver, bone, brain.
 4. It drops into a cavity, for example from the ovary into the abdomen.
 
-![Metastases in the liver. A cut liver. Each pale ball is a daughter tumour. The first cancer was in the pancreas. Photograph: Haymanj, Public domain.](../../../img/ph-metastases.jpg)
+![How cancer spreads. Cells leave the first tumour, enter a vessel, travel with the blood, and begin a second tumour. Picture: Jane Hurd, National Cancer Institute, Public domain.](../../../img/tb-metastasis.jpg)
 
 | Cancer of | Often goes to |
 |---|---|
@@ -136,7 +136,7 @@ Only about 5 to 10% of cancers come mainly from an inherited gene. **Cancer is n
 | **Bowel** | Blood in stool, new bowel habit, anaemia | Stool test from about 45–50 years | Fibre, movement, little processed meat |
 | **Liver** | Late: pain, weight loss, jaundice | Ultrasound twice a year with cirrhosis or some hepatitis B | Hepatitis B vaccine |
 
-![Cancer of the bowel. A piece of large bowel, opened and laid flat. The cancer has raised edges and a deep, bleeding centre. Photograph: Emmanuelm, CC BY 3.0.](../../../img/ph-colonca.jpg)
+![Cancer of the large bowel. Two circles show tumours inside the bowel, seen through a camera tube. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-bowelcancer.jpg)
 
 **Prostate:** weak stream, back pain; often slow. **Childhood:** cancer in children is rare and often curable. A **white pupil**, a large belly, lumps, pale skin with bruises, or a headache with vomiting in the morning must be examined within days.
 

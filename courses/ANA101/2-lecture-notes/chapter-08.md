@@ -26,9 +26,9 @@ When a vessel to the brain is blocked, close to **two million neurons die every 
 
 The adult brain weighs about 1.3 to 1.4 kg and is as soft as firm yoghurt.
 
-![A real brain, cut in the middle. 1 cerebrum, 2 thalamus, 3 hypothalamus, 4 midbrain, 5 pons, 6 cerebellum, 7 medulla, 8 spinal cord. Photograph: John A. Beal, Louisiana State University, CC BY 2.5.](../../../img/ph-brain.jpg)
+![The brain in the head. Seen from the side. The brainstem joins the brain with the spinal cord. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-brainmiddle.jpg)
 
-![The brain from the left side. Four lobes, the cerebellum and the brainstem, with the work of each and two speech areas. The front of the head is on the left.](../../../img/an08-brain.svg)
+![The lobes of the brain. Frontal: red. Parietal: blue. Temporal: yellow. Occipital: green. The cerebellum lies below. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-brainlobes.jpg)
 
 ### Cerebrum
 
@@ -75,7 +75,7 @@ It lies at the back, below the cerebrum. It controls **balance and smooth moveme
 
 A network in the brainstem keeps us awake. Damage to the brainstem can cause coma and stop breathing.
 
-![Cerebellum and brainstem from below. The cranial nerves leave the brainstem like white threads. Find the vagus nerve. Photograph: Adrian Halga, CC BY-SA 3.0.](../../../img/ph-cerebellum.jpg)
+![The brainstem. Three parts: midbrain, pons and medulla. The medulla controls breathing and the heart beat. Picture: OpenStax, CC BY 4.0.](../../../img/tb-brainstem.jpg)
 
 ## 2. Protection
 
@@ -95,6 +95,8 @@ After a blow to the head a person may wake up, talk and seem well, and then beco
 
 **Meningitis** is infection of these membranes: fever, headache, stiff neck, dislike of light, confusion. A rash that does not fade when pressed with a glass is a danger sign, and in dark skin look at the palms, soles and inner eyelids. Babies may only be sleepy, feed badly, cry in a high voice or have a bulging fontanelle. **It can kill within hours.**
 
+![The three meninges. From outside to inside: dura mater, arachnoid mater, pia mater. In meningitis they are inflamed. Picture: OpenStax, CC BY 4.0.](../../../img/tb-meninges.jpg)
+
 ### Cerebrospinal fluid (CSF)
 
 CSF is a clear fluid made in spaces inside the brain called **ventricles**. It flows around the brain and cord and returns to the blood. An adult has about 125 to 150 mL and makes about 500 mL a day, so it is renewed three or four times daily. It cushions the brain, carries substances and removes waste.
@@ -102,6 +104,8 @@ CSF is a clear fluid made in spaces inside the brain called **ventricles**. It f
 If the flow is blocked, fluid collects. This is **hydrocephalus**. In a baby the head grows too fast, because the sutures are open. Measure the head and compare it with the growth chart.
 
 Clear fluid that runs from the nose or ear after a head injury may be CSF. **Do not pack the nose or ear, and do not put a tube through the nose.** Cover loosely and report.
+
+![The way of the CSF. It is made in the ventricles, flows around the brain and cord, and returns to the blood at the top. Picture: OpenStax, CC BY 4.0.](../../../img/tb-csf.jpg)
 
 ### Blood supply
 
@@ -127,7 +131,7 @@ There are **31 pairs** of spinal nerves.
 
 To remember: **C3, 4, 5 keep the diaphragm alive.**
 
-![The spinal cord in the spine. The back of the spine was opened. The dura (a strong skin) was cut and pulled to the sides. The cord lies inside, and nerves leave it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-cord.jpg)
+![The spinal cord, cut across. Above: a drawing. Below: a real slide. The grey matter in the middle looks like a butterfly. Picture: OpenStax, CC BY 4.0.](../../../img/tb-cord.jpg)
 
 ## 4. Reflexes
 

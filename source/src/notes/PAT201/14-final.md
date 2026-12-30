@@ -56,7 +56,7 @@ The presentation is a part of the participation mark in the course outline.
 |---|---|
 | 180 min, week 14 | Presentations, and the last quiz |
 | 90 min, week 15 | Integrated case |
-| 60 min, week 15 | "Which organ is it?" Real photographs from all chapters; students name the organ, the disease and the first nursing action |
+| 60 min, week 15 | "Which organ is it?" Pictures from all chapters; students name the organ, the disease and the first nursing action |
 | 30 min, week 15 | Course feedback and personal study plan |
 
 ## 4. Final written examination
@@ -81,7 +81,7 @@ Students answer without writing their names.
 |---|---|---|---|
 | I knew what I was expected to learn in each chapter | | | |
 | I can explain why a sign appears | | | |
-| The photographs helped me to recognise the disease | | | |
+| The pictures helped me to recognise the disease | | | |
 | I was warned before difficult pictures | | | |
 | The calculations were explained clearly | | | |
 | I was treated with respect | | | |

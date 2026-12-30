@@ -36,6 +36,8 @@ If a tube of blood stands or is spun, it separates into layers.
 
 The share of red cells is called the **haematocrit**. It is lower in anaemia. It is higher when a person has lost plasma water, as in burns and dehydration.
 
+![Blood in a tube. The red cells sink. The red part is the haematocrit: normal, too low in anaemia, too high in polycythaemia. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-bloodtube.jpg)
+
 ### Plasma proteins
 
 | Protein | Main work | When it is low |
@@ -49,6 +51,8 @@ The **liver** makes almost all of them, except antibodies. This is why a patient
 **Serum** is plasma without the clotting factors. It is what remains above a clot.
 
 ## 2. Red cells
+
+![The cells of the blood. Red cells carry oxygen, white cells defend, and platelets help to stop bleeding. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-formed.jpg)
 
 A red cell is a soft disc without a nucleus. The middle is thin, so oxygen passes quickly, and the cell can fold to pass a narrow capillary. It is filled with **haemoglobin**: four protein chains, each with one **iron** atom that holds one oxygen molecule.
 

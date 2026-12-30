@@ -34,7 +34,7 @@ Receptors get used to a steady stimulus. This is **adaptation**. You stop feelin
 
 ## 2. The eye
 
-![The eye. Section of the eye: cornea, iris, pupil, lens, vitreous body, retina, macula, optic nerve and sclera. Light is focused on the retina.](../../../img/an10-eye.svg)
+![The eye. Light passes the cornea, the pupil and the lens, and falls on the retina. The fovea sees best. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-eye.jpg)
 
 | Part | Work | When it is ill |
 |---|---|---|
@@ -74,7 +74,7 @@ Rods need **vitamin A**. A child who cannot see at dusk may lack it. Severe lack
 
 ## 3. The ear
 
-![The ear. Outer ear with canal, middle ear with three small bones and a tube to the throat, inner ear with semicircular canals, cochlea and nerve.](../../../img/an10-ear.svg)
+![The ear. Sound moves the eardrum, then three small bones, then the fluid in the cochlea. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-ear.jpg)
 
 | Region | Parts | Work |
 |---|---|---|
@@ -112,6 +112,8 @@ When the head moves, fluid moves in the three semicircular canals and bends tiny
 **Touch.** The skin has receptors for light touch, pressure, vibration, heat and cold. They are close together on the fingertips and lips, and far apart on the back.
 
 **Position sense.** Receptors in muscles and joints tell you where your arm is when your eyes are closed. This sense is called **proprioception**.
+
+![The tongue and the taste buds. Taste buds sit in small bumps called papillae. Picture: OpenStax, CC BY 4.0.](../../../img/tb-tongue.jpg)
 
 ## 5. Pain
 

@@ -23,14 +23,6 @@ The doctor says, "If we had seen you at six, we could have saved much more of th
 
 ### Section 1. The words of disease
 
-#### Dead heart muscle does not come back
-
-![A dead area in the heart wall. A slice of a human heart. The thick ring is the left ventricle. A blocked artery killed a part of this muscle. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-infarct.jpg)
-
-- Pain began at 5, help came at 11
-- Each hour costs more muscle
-- Time is muscle
-
 #### The words of disease (1 of 3)
 
 | Word | Meaning | In Mr. Haddad |
@@ -61,6 +53,14 @@ Find the words in a second patient.
 
 ### Section 2. Cells adapt
 
+#### Dead heart muscle does not come back
+
+![A heart attack. A blocked coronary artery. The dark area is heart muscle without blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartattack.jpg)
+
+- Pain began at 5, help came at 11
+- Each hour costs more muscle
+- Time is muscle
+
 #### Cells change before they die
 
 ![How cells answer a new load. Six pictures: normal cells, smaller cells in atrophy, larger cells in hypertrophy, more cells in hyperplasia, another kind of cell in metaplasia, and disordered cells in dysplasia.](../../../img/pt01-adapt.svg)
@@ -85,7 +85,7 @@ A cell that receives a new load changes, so that it can live with it. **Adaptati
 
 #### Cells adapt (3 of 4)
 
-![Hypertrophy of the left ventricle. A heart that was opened, from a person with high blood pressure. The cut wall of the left ventricle (left side of the picture) is very thick, and the room inside is narrow. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-hypertrophy.jpg)
+![Four hearts, cut open. Normal, dilated (wide and weak), hypertrophic (thick wall, small room) and restrictive (stiff). Picture: Npatchett, CC BY-SA 4.0.](../../../img/tb-cardiomyopathy.jpg)
 
 #### Cells adapt (4 of 4)
 
@@ -169,7 +169,7 @@ Close the book and rebuild it with a partner.
 
 | Minutes | Part | What you do |
 |---|---|---|
-| 0–25 | How cells die | Name the kind of necrosis in four photographs |
+| 0–25 | How cells die | Name the kind of necrosis in four pictures |
 | 25–45 | What a blood test shows | Read three results |
 | 45–70 | Protect the cell | Choose the action and say the mechanism |
 | 70–90 | Check and close | Exit note: one sentence for Mr. Haddad's family |
@@ -199,7 +199,7 @@ Close the book and rebuild it with a partner.
 
 #### What necrosis looks like (2 of 3)
 
-![Dry gangrene of the foot. A preserved foot. The arteries were too narrow. The toes and the front of the foot are dark, dry and shrunken, and the border is clear. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-gangrene.jpg)
+![Where pressure ulcers begin. Bone lies close under the skin at these points. Look at each one every day. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-pressuresites.jpg)
 
 #### What necrosis looks like (3 of 3)
 
@@ -221,7 +221,7 @@ Pressure closes small vessels. In a person who does not move, the skin over the 
 
 ### Your turn: How cells die
 
-Name the kind of necrosis in four photographs.
+Name the kind of necrosis in four pictures.
 
 *15 minutes*
 
@@ -350,7 +350,7 @@ At 4 in the afternoon her mother says, "She is not herself. She answers slowly."
 - **Swollen:** Vessels leak
 - **Pus:** White cells and dead bacteria
 
-#### Acute inflammation (1 of 2)
+#### Acute inflammation (1 of 3)
 
 It begins within seconds and usually ends within days.
 
@@ -363,9 +363,13 @@ It begins within seconds and usually ends within days.
 | 5. Eating and cleaning | Neutrophils in the first 1 to 2 days, then macrophages | Dead tissue disappears |
 | 6. End | Other messengers stop the process | Healing |
 
-#### Acute inflammation (2 of 2)
+#### Acute inflammation (2 of 3)
 
 ![Acute inflammation under the microscope. Heart muscle after an infarct. The pink bands are muscle cells. The small dark dots between them are neutrophils that have left the blood. Photograph: Monika Kujdowicz, CC BY-SA 4.0.](../../../img/ph-acute.jpg)
+
+#### Acute inflammation (3 of 3)
+
+![Acute inflammation step by step. Germs enter through the broken skin, messengers open the vessel, and white cells come out and attack. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-inflammation.jpg)
 
 #### The messengers (1 of 2)
 
@@ -381,7 +385,7 @@ It begins within seconds and usually ends within days.
 
 **Steroids** block several steps at once. So they help in asthma and arthritis. **But they also hide the signs of infection and slow healing.** A patient with steroids may have a serious infection with little fever and little pain.
 
-#### The fluid tells a story (1 of 2)
+#### The fluid tells a story (1 of 3)
 
 | Fluid | Look | Meaning |
 | --- | --- | --- |
@@ -390,21 +394,25 @@ It begins within seconds and usually ends within days.
 | Purulent | Thick, yellow or green | Bacteria and dead neutrophils |
 | Bloody | Red | Broken vessels |
 
-#### The fluid tells a story (2 of 2)
+#### The fluid tells a story (2 of 3)
 
 An **abscess** is pus with a wall. Antibiotics reach it badly. **It needs an opening.** Never squeeze it, above all not in the face.
+
+#### The fluid tells a story (3 of 3)
+
+![An abscess. Pus collects under the skin inside a wall. It needs an opening. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-abscess.jpg)
 
 ### Your turn: Acute inflammation
 
 Explain red, hot, swollen and painful with a reason.
 
-*14.5 minutes*
+*12 minutes*
 
 ### Your turn: Messengers and medicines
 
 Predict which signs disappear.
 
-*14.5 minutes*
+*11.5 minutes*
 
 ### Section 2. Chronic inflammation
 
@@ -432,7 +440,7 @@ A **granuloma** is a wall of macrophages around something that they cannot destr
 
 Compare the two in a table from memory.
 
-*14.5 minutes*
+*11.5 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -557,7 +565,11 @@ Practise the call for Grace in pairs.
 
 ### Section 5. Healing
 
-#### Healing (1 of 5)
+#### Healing (1 of 6)
+
+![How a wound heals. A clot closes the wound, new tissue with vessels fills it, and a scar remains. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-repair.jpg)
+
+#### Healing (2 of 6)
 
 | Tissue | Can it make new cells? | Heals with |
 | --- | --- | --- |
@@ -565,13 +577,13 @@ Practise the call for Grace in pairs.
 | Liver, kidney tubules | When needed | New tissue, if the frame is still there |
 | Heart muscle, most neurons | Almost never | Scar |
 
-#### Healing (2 of 5)
+#### Healing (3 of 6)
 
 **Four phases** (NUR102, chapter 8): bleeding stops, inflammation, building, strengthening. After three weeks a wound has only about 20% of the strength of healthy skin, and after three months about 70 to 80%.
 
 **It never reaches 100%.** This is why patients should not lift heavy things for weeks after an abdominal operation.
 
-#### Healing (3 of 5)
+#### Healing (4 of 6)
 
 | What slows healing | Mechanism |
 | --- | --- |
@@ -582,7 +594,7 @@ Practise the call for Grace in pairs.
 | Steroids | Fewer new vessels and less collagen |
 | Tension, movement, a stitch or dirt left inside | Opens again and again |
 
-#### Healing (4 of 5)
+#### Healing (5 of 6)
 
 | Problem | Meaning | Care |
 | --- | --- | --- |
@@ -593,7 +605,7 @@ Practise the call for Grace in pairs.
 | Contracture | Scar pulls a joint | Splint and movement from the beginning, above all in burns |
 | Adhesions | Threads between loops of bowel | Can block the bowel years later |
 
-#### Healing (5 of 5)
+#### Healing (6 of 6)
 
 ![Keloids on a shoulder. Too much scar tissue. It is raised, hard and shiny, and it grows past the edge of the old wound. Photograph: Htirgan, CC BY-SA 3.0.](../../../img/ph-keloid.jpg)
 
@@ -856,7 +868,11 @@ Decide for four hands.
 
 ### Section 3. Missing: immune deficiency
 
-#### Missing: immune deficiency
+#### Missing: immune deficiency (1 of 2)
+
+![A normal knee and osteoarthritis. The smooth cartilage is worn away, and bone meets bone. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-oa.jpg)
+
+#### Missing: immune deficiency (2 of 2)
 
 |  | Born with it (primary) | Comes later (secondary) |
 | --- | --- | --- |
@@ -902,7 +918,11 @@ A healthy person has about 500 to 1,500 CD4 cells/mm³.
 
 ![Kaposi sarcoma. Purple and red-brown raised spots on the skin. They do not become pale when you press them. Photograph: OpenStax College, CC BY 3.0.](../../../img/ph-kaposi.jpg)
 
-#### Treatment changes everything (1 of 2)
+#### Treatment changes everything (1 of 3)
+
+![The virus HIV. The knobs on the surface hold on to CD4 cells. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-hiv.jpg)
+
+#### Treatment changes everything (2 of 3)
 
 Medicines (**ART**) stop the virus from copying itself. They are started for **every** person with HIV, as soon as possible, and taken **every day for life**. CD4 cells rise again.
 
@@ -912,7 +932,7 @@ The life of a treated person can be nearly as long as that of others.
 
 HIV is passed by sex without protection, blood and needles, and from mother to child in pregnancy, birth and breastfeeding. With treatment the risk for the baby falls from about 15–45% to **below 5%**, and often below 1%.
 
-#### Treatment changes everything (2 of 2)
+#### Treatment changes everything (3 of 3)
 
 HIV is **not** passed by touching, sharing food, toilets, coughs or mosquitoes.
 
@@ -1050,7 +1070,7 @@ She asks the nurse, "Is it my fault, because I waited?"
 
 #### Benign stays, malignant travels
 
-![Metastases in the liver. A cut liver. Each pale ball is a daughter tumour. The first cancer was in the pancreas. Photograph: Haymanj, Public domain.](../../../img/ph-metastases.jpg)
+![How cancer spreads. Cells leave the first tumour, enter a vessel, travel with the blood, and begin a second tumour. Picture: Jane Hurd, National Cancer Institute, Public domain.](../../../img/tb-metastasis.jpg)
 
 - **Benign:** Smooth, can be moved
 - **Malignant:** Fixed, uneven, spreads
@@ -1070,7 +1090,7 @@ A tumour or neoplasm is new growth that does not follow the rules of the body.
 
 #### Benign or malignant? (2 of 4)
 
-![Cancer in a breast. A slice of a breast. The dark, hard lump has no clean border. It grows into the yellow fat around it. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-breastca.jpg)
+![Melanoma of the skin. A dark mark with uneven edges and several colours. It can spread early. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-melanoma.jpg)
 
 #### Benign or malignant? (3 of 4)
 
@@ -1251,7 +1271,7 @@ Match five emergencies with the first step.
 
 #### Five common cancers (2 of 3)
 
-![Cancer of the bowel. A piece of large bowel, opened and laid flat. The cancer has raised edges and a deep, bleeding centre. Photograph: Emmanuelm, CC BY 3.0.](../../../img/ph-colonca.jpg)
+![Cancer of the large bowel. Two circles show tumours inside the bowel, seen through a camera tube. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-bowelcancer.jpg)
 
 #### Five common cancers (3 of 3)
 
@@ -2006,7 +2026,7 @@ Pressure 178/104, pulse 108, breathing 28, saturation 90%, crackles in both lung
 
 #### This is inside an artery
 
-![Atherosclerosis of the aorta. The aorta was opened to show its inner side. It should be smooth and pale. Here it is rough, with yellow plaques and open sores. Photograph: CDC / Dr. Edwin P. Ewing, Jr., Public domain.](../../../img/ph-athero.jpg)
+![A normal and a diseased artery. Fat and cells form a plaque. When it breaks, a clot closes the vessel. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-diseasedartery.jpg)
 
 - Fat, cells and scar in the wall
 - The cap breaks
@@ -2072,7 +2092,7 @@ Explain why a small plaque can kill.
 
 #### Angina and heart attack (3 of 6)
 
-![The coronary arteries. A metal rod lifts the heart. The right and left coronary arteries run on its surface and feed the muscle. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-coronary.jpg)
+![A heart attack. A blocked coronary artery. The dark area is heart muscle without blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartattack.jpg)
 
 #### Angina and heart attack (4 of 6)
 
@@ -2107,7 +2127,7 @@ Practise the first ten minutes.
 
 #### High pressure makes a thick wall
 
-![A heart after years of high pressure. This heart is much larger and heavier than a normal heart of the size of a fist. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-lvh.jpg)
+![High pressure harms heart and vessels. The heart works too hard and grows. The artery wall becomes thick and fatty. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-highbp.jpg)
 
 - The heart pushes against pressure
 - The wall becomes thick, later weak
@@ -2179,7 +2199,7 @@ The heart cannot pump enough blood for the need of the body, or can do so only w
 
 > **Key point:** When he lies flat, blood from the legs returns to the heart, the weak left side cannot move it on, and the lungs fill.
 
-#### Left and right (1 of 2)
+#### Left and right (1 of 3)
 
 | Left side weak: blood waits in the lungs | Right side weak: blood waits in the body |
 | --- | --- |
@@ -2188,11 +2208,15 @@ The heart cannot pump enough blood for the need of the body, or can do so only w
 | Wakes up at night breathless | Large, painful liver; ascites |
 | Crackles, pink foam in lung oedema | No appetite, passes urine at night |
 
-#### Left and right (2 of 2)
+#### Left and right (2 of 3)
 
 **The most common cause of right failure is left failure.** Severe lung disease can also cause it (**cor pulmonale**).
 
 **Why pillows?** When he lies flat, blood from the legs returns to the heart, the weak left side cannot move it on, and the lungs fill.
+
+#### Left and right (3 of 3)
+
+![Signs of heart failure. Swollen legs and abdomen, water around the lungs, full neck veins, a large liver, tiredness and short breath. Picture: myUpchar, CC BY-SA 4.0.](../../../img/tb-failuresigns.jpg)
 
 #### Defence that harms (1 of 3)
 
@@ -2218,7 +2242,7 @@ Less flow → the kidney thinks that the body is dry → renin, aldosterone, sym
 
 Sort twelve signs: left or right.
 
-*11.5 minutes*
+*9.5 minutes*
 
 ### Section 5. Valves, rheumatic fever and infection
 
@@ -2233,7 +2257,7 @@ Sort twelve signs: left or right.
 
 #### Valves, rheumatic fever and infection (2 of 4)
 
-![Narrow mitral valve. The valve seen from the left atrium. Rheumatic fever made its flaps thick and joined them. Only a narrow slit is left. Photograph: CDC / Dr. Edwin P. Ewing, Jr., Public domain.](../../../img/ph-valve.jpg)
+![A narrow mitral valve. Blood cannot pass easily from the left atrium, and waits in the lungs. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-mitral.jpg)
 
 #### Valves, rheumatic fever and infection (3 of 4)
 
@@ -2256,7 +2280,7 @@ Each new attack injures the valves more. **Prevention:** treat a streptococcal s
 
 Make a plan for a girl after rheumatic fever.
 
-*11 minutes*
+*9 minutes*
 
 #### Common errors
 
@@ -2379,7 +2403,7 @@ Trigger (dust, pollen, cold, infection, smoke, exercise, aspirin in some people)
 
 #### Asthma (2 of 4)
 
-![Mucus in an airway. The trachea and the two main bronchi, cut open. Thick mucus fills them like a cork, and air cannot pass. Photograph: Yale Rosen, CC BY-SA 2.0.](../../../img/ph-mucus.jpg)
+![A normal and an inflamed airway. The wall is swollen, the muscle is tight, and mucus fills the tube. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-airwayasthma.jpg)
 
 #### Asthma (3 of 4)
 
@@ -2396,7 +2420,7 @@ In an attack a patient breathes fast, so CO₂ should be **low**. **A normal CO�
 
 #### Holes where alveoli were
 
-![Emphysema. A cut lung. Each black hole was once a group of small alveoli. Their walls are gone. Photograph: CDC / Dr. Edwin P. Ewing, Jr., Public domain.](../../../img/ph-emphysema.jpg)
+![Emphysema. Above: normal alveoli. Below: the walls are broken, and large empty spaces remain. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-emphysema.jpg)
 
 - Walls are destroyed
 - Air stays inside
@@ -2427,7 +2451,7 @@ Compare both in a table.
 
 #### A lung as firm as liver
 
-![Lobar pneumonia. A cut lung. The brown part is firm like liver, because pus and fluid fill the alveoli. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-pneumonia.jpg)
+![Pneumonia. Above: air in the alveoli. Below: they are full of fluid and pus. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-pneumonia.jpg)
 
 - Alveoli are full of pus
 - Blood passes without taking oxygen
@@ -2488,7 +2512,7 @@ Mycobacterium tuberculosis travels in the air when a person with TB of the lung 
 
 #### Tuberculosis (2 of 3)
 
-![Tuberculosis with cavities. Two lungs, cut open. The right side of the picture shows large holes where tuberculosis destroyed the lung. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-tb.jpg)
+![Chest X-ray in tuberculosis. White arrows: diseased lung on both sides. Black arrows: a cavity. Picture: CDC, Public Health Image Library, Public domain.](../../../img/tb-tbxray.jpg)
 
 #### Tuberculosis (3 of 3)
 
@@ -2517,7 +2541,11 @@ Greet a patient with a mask, kindly.
 
 ### Section 4. Water, air and clots in the wrong place
 
-#### Water, air and clots in the wrong place (1 of 4)
+#### Water, air and clots in the wrong place (1 of 6)
+
+![Pleural effusion. Water around the lung. The lung has no room to open. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-effusion.jpg)
+
+#### Water, air and clots in the wrong place (2 of 6)
 
 | Problem | Mechanism | Signs | First step |
 | --- | --- | --- | --- |
@@ -2525,7 +2553,7 @@ Greet a patient with a mask, kindly.
 | Pleural effusion | Fluid around the lung: heart failure, TB, cancer | Dull, no breath sounds below | X-ray, needle |
 | Pneumothorax | Air between lung and chest wall | Sudden pain, no breath sounds, hollow sound | X-ray, drain |
 
-#### Water, air and clots in the wrong place (2 of 4)
+#### Water, air and clots in the wrong place (3 of 6)
 
 | Problem | Mechanism | Signs | First step |
 | --- | --- | --- | --- |
@@ -2533,21 +2561,25 @@ Greet a patient with a mask, kindly.
 | Atelectasis | Alveoli closed, often on days 1–2 after surgery | Low saturation, mild fever | Sit up, deep breaths, pain relief |
 | Pulmonary embolism | Clot from a leg vein blocks a lung artery | Sudden breathlessness, chest pain, fast pulse, clear lungs | Oxygen, call, scan, anticoagulant |
 
-#### Water, air and clots in the wrong place (3 of 4)
+#### Water, air and clots in the wrong place (4 of 6)
 
-![Clot in the arteries of the lung. The large lung arteries were opened. A long dark clot (arrows) lies across both. It came from a vein in the leg or pelvis. Photograph: Bakerstmd, CC BY-SA 4.0.](../../../img/ph-pe.jpg)
+![A clot in an artery of the lung. Small box: the clot closes the vessel, and no blood reaches this part of the lung. Picture: scientificanimations.com, CC BY-SA 4.0.](../../../img/tb-clotlung.jpg)
 
-#### Water, air and clots in the wrong place (4 of 4)
+#### Water, air and clots in the wrong place (5 of 6)
 
 **Three reasons for clots (Virchow):** blood that **stands still**, a **damaged wall**, blood that **clots easily**.
 
 So think of an operation, bed rest, a long journey, pregnancy and the weeks after birth, cancer, oestrogen tablets. **A nurse prevents them: move the patient early, fluids, stockings and injections by order.**
 
+#### Water, air and clots in the wrong place (6 of 6)
+
+![Pneumothorax. Air between the lung and the chest wall. The lung falls together. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-pneumothorax.jpg)
+
 ### Your turn: Water, air and clots
 
 Match signs and first steps.
 
-*15 minutes*
+*11 minutes*
 
 ### Section 5. Respiratory failure and oxygen
 
@@ -2587,7 +2619,7 @@ Farah receives a Venturi mask of 24 to 28%, and a blood gas after 30 to 60 minut
 
 Choose mask and target for four people.
 
-*15 minutes*
+*11 minutes*
 
 #### Common errors
 
@@ -2747,7 +2779,7 @@ Sort nine causes; read MCV in four people.
 
 #### Cells that bend and block
 
-![Sickle cells. Red cells under an electron microscope. Some are still round. Others are long and pointed, and block small vessels. Photograph: NIDDK, Public domain.](../../../img/ph-sickle.jpg)
+![Sickle cells block a small vessel. Normal cells pass one by one. Sickle cells are stiff, stick together and stop the blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-sicklevessel.jpg)
 
 - Low oxygen makes them bend
 - They close small vessels
@@ -2899,7 +2931,7 @@ Decide: platelets or factors?
 
 #### Clots where they should not be (2 of 5)
 
-![Clot in a deep vein of the right leg. The right leg (arrow) is swollen and red. Compare it with the other leg. Photograph: James Heilman, MD, CC BY-SA 3.0.](../../../img/ph-dvt.jpg)
+![A clot in a deep vein of the leg. The clot sits near a valve. If it breaks loose, it can travel to the lung. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-dvt.jpg)
 
 #### Clots where they should not be (3 of 5)
 
@@ -3082,9 +3114,9 @@ Choose the first action.
 
 ### Section 2. Chronic kidney disease (CKD)
 
-#### A small, scarred kidney feels no pain
+#### A failing kidney feels no pain
 
-![Kidneys in chronic kidney disease. Two small kidneys. The surface is rough, because scars pull it in between the last working nephrons. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-ckd.jpg)
+![A normal and a polycystic kidney. Many cysts take the place of healthy tissue. It is an inherited cause of chronic kidney disease. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-polycystic.jpg)
 
 - It is ill for years in silence
 - Blood, bone and heart suffer
@@ -3163,23 +3195,23 @@ Link lost work with signs.
 
 Decide for four children.
 
-*14 minutes*
+*9.5 minutes*
 
 ### Section 4. Stones and blocked urine
 
 #### Blocked and infected is an emergency
 
-![Hydronephrosis. Left side of the picture: urine could not leave, and the kidney became a thin bag with large rooms. Right side: a small, shrunken kidney. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-hydro.jpg)
+![A blocked ureter. One side is normal. On the other side the urine cannot leave, and the ureter and the kidney become wide. Picture: NIDDK, National Institutes of Health, Public domain.](../../../img/tb-hydronephrosis.jpg)
 
 - Urine stretches the kidney
 - Fever and flank pain
 - The pus must come out within hours
 
-#### Stones and blocked urine (1 of 3)
+#### Stones and blocked urine (1 of 4)
 
-![Kidney stones. One whole stone, and small pieces of a stone that sound waves broke. The whole stone is only about 4 mm wide, and a stone of this size already gives terrible pain. Photograph: Arconsoli, CC BY-SA 4.0.](../../../img/ph-stones.jpg)
+![Stones in the kidney. A stone at the exit blocks the urine and causes very strong pain. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-kidneystones.jpg)
 
-#### Stones and blocked urine (2 of 3)
+#### Stones and blocked urine (2 of 4)
 
 Stones form when urine is too **concentrated**. Most contain **calcium oxalate**. Risk: heat, too little to drink, much salt and meat, gout, infection.
 
@@ -3189,21 +3221,29 @@ Stones form when urine is too **concentrated**. Most contain **calcium oxalate**
 
 **Prevent:** enough to drink that urine is pale, at least 2 to 2.5 litres of urine a day, less salt, **normal calcium in food**.
 
-#### Stones and blocked urine (3 of 3)
+#### Stones and blocked urine (3 of 4)
 
 **Hydronephrosis:** urine is dammed up and stretches the kidney. If both sides, or a single kidney, are blocked: AKI.
 
 **Blocked + infected = emergency.** Flank pain with fever and shivering: the pus must be let out within hours. Antibiotics alone are not enough.
 
+#### Stones and blocked urine (4 of 4)
+
+![A large prostate blocks the urethra. This growth is not cancer. The bladder cannot empty, and urine can press back on the kidneys. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-bph.jpg)
+
 ### Your turn: Stones, block and infection
 
 Tell colic from peritonitis.
 
-*14.5 minutes*
+*10.5 minutes*
 
 ### Section 5. Infection of the urinary tract
 
-#### Infection of the urinary tract (1 of 3)
+#### Infection of the urinary tract (1 of 4)
+
+![Infection of the bladder. Germs climb through the urethra. The wall is red and painful. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-cystitis.jpg)
+
+#### Infection of the urinary tract (2 of 4)
 
 |  | Bladder (cystitis) | Kidney (pyelonephritis) |
 | --- | --- | --- |
@@ -3211,7 +3251,7 @@ Tell colic from peritonitis.
 | Whole body | Well | Ill |
 | Danger | Low | Sepsis, scars, early labour |
 
-#### Infection of the urinary tract (2 of 3)
+#### Infection of the urinary tract (3 of 4)
 
 About 80% are caused by ***E. coli*** from the own bowel. Women are ill more often, because their urethra is only about 4 cm long and lies near the anus.
 
@@ -3221,7 +3261,7 @@ FGM type III, stones, large prostate, diabetes, pregnancy and **catheters** incr
 
 In **old people with a catheter** bacteria are almost always found: treat signs, and not the smell or the test strip alone. **Men** with infection need a search for the cause.
 
-#### Infection of the urinary tract (3 of 3)
+#### Infection of the urinary tract (4 of 4)
 
 **A clean sample:** wash, begin into the toilet, catch the middle part, close, to the laboratory within 2 hours or into the refrigerator.
 
@@ -3317,7 +3357,7 @@ He was told ten years ago that he had hepatitis B. "But I felt well, so I did no
 
 #### An ulcer is a hole in the wall
 
-![Ulcer of the stomach. A stomach, opened and laid flat. The pale hole in the middle is the ulcer. The folds of the wall run towards it. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-ulcer.jpg)
+![An ulcer of the stomach. A hole in the inner wall. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-ulcer.jpg)
 
 - H. pylori or pain tablets
 - Black stool: bleeding
@@ -3395,7 +3435,7 @@ Opening blocked → pressure → no blood → bacteria → hole. Pain begins at 
 
 #### Appendicitis (2 of 3)
 
-![Acute appendicitis. An appendix, cut along its length. The wall is thick, and blood and pus fill the inside. Photograph: Ed Uthman, CC BY 2.0.](../../../img/ph-appendix.jpg)
+![Where the appendix is. At the start of the large intestine, low on the right side. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-appendix.jpg)
 
 #### Appendicitis (3 of 3)
 
@@ -3479,7 +3519,7 @@ Make a plan for a newborn.
 
 #### Years of scars
 
-![Cirrhosis of the liver. The back of a liver. Its surface should be smooth. Scars have divided it into hundreds of small nodules. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-cirrhosis.jpg)
+![A normal liver and cirrhosis. Scars and lumps replace the smooth, soft liver. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-cirrhosis.jpg)
 
 - Nodules in the whole liver
 - Blood cannot pass
@@ -3558,7 +3598,7 @@ Gallstones: of cholesterol or pigment. Usually silent.
 
 #### Gallbladder and pancreas (2 of 3)
 
-![Gallstones. Stones from one gallbladder. They have flat sides, because they pressed on each other. Photograph: George Chernilevsky, CC BY-SA 4.0.](../../../img/ph-gallstones.jpg)
+![Gallstones. One stone lies in the gallbladder. Another blocks the common bile duct. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-gallstones.jpg)
 
 #### Gallbladder and pancreas (3 of 3)
 
@@ -3685,7 +3725,7 @@ mmol/L × 18 = mg/dL. Example: 29 × 18 = **522**.
 
 Explain thirst, urine and weight loss.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Section 2. Three emergencies
 
@@ -3703,7 +3743,11 @@ Explain thirst, urine and weight loss.
 - Ketones: deep, fruity breath
 - Very high: very dry
 
-#### Three emergencies
+#### Three emergencies (1 of 2)
+
+![Diabetes type 2. The pancreas makes insulin, but the cells do not answer well, and sugar stays in the blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-type2.jpg)
+
+#### Three emergencies (2 of 2)
 
 |  | Low sugar | Ketoacidosis (DKA) | Very high sugar (HHS) |
 | --- | --- | --- | --- |
@@ -3745,7 +3789,7 @@ In children the sugar and the fluid must not change too fast: **the brain can sw
 
 Act low sugar: measure, treat, measure.
 
-*9 minutes*
+*8 minutes*
 
 ### Section 3. What sugar does in years
 
@@ -3764,7 +3808,7 @@ Act low sugar: measure, treat, measure.
 
 #### A foot that does not feel
 
-![Ulcer on a foot in diabetes. A deep, round wound on the heel. The patient has no feeling there and did not notice it. The examiner wears gloves. Photograph: Jonathan Moore, CC BY 3.0.](../../../img/ph-foot.jpg)
+![Ulcers on a foot in diabetes. They begin where the shoe or the ground presses. The patient may feel nothing. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-footulcer.jpg)
 
 - No pain, no warning
 - Look every day
@@ -3796,7 +3840,7 @@ Test the feeling with a 10 g thread. Feel both pulses. **A hot, swollen, painles
 
 Examine a shoe and teach foot care.
 
-*8 minutes*
+*7 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -3839,7 +3883,7 @@ Examine a shoe and teach foot care.
 
 #### Thyroid (4 of 7)
 
-![Goitre. A thyroid that is much too large, seen from the front. It hides the trachea. The larynx is at the top. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-goitre.jpg)
+![The thyroid gland from the front. It lies on the trachea, below the larynx. When it grows, the neck becomes thick (goitre). Picture: OpenStax College, CC BY 3.0.](../../../img/tb-thyroid.jpg)
 
 #### Thyroid (5 of 7)
 
@@ -4005,7 +4049,7 @@ A granddaughter of 12 has learned something in school. She looks at the clock, a
 
 #### Blood in a closed box
 
-![Bleeding inside the brain. A slice of a preserved brain. The black area is blood. It broke through the brain and into the ventricle. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-haemorrhage.jpg)
+![Bleeding inside the brain. (a) a drawing, (b) a CT scan. Fresh blood is white on the scan. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-bleed.jpg)
 
 - The skull cannot grow
 - The mind changes first
@@ -4027,7 +4071,7 @@ A granddaughter of 12 has learned something in school. She looks at the clock, a
 
 #### Stroke (3 of 4)
 
-![Brain after a blocked artery. A slice of a brain, seen from the front. One middle artery was blocked. Compare the two sides: one side is swollen, soft and pale, and its borders are lost. Photograph: Marvin 101, CC BY-SA 3.0.](../../../img/ph-infarctbrain.jpg)
+![A clot blocks an artery of the brain. This is an ischaemic stroke. The cells behind the clot receive no blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-stroke.jpg)
 
 #### Stroke (4 of 4)
 
@@ -4067,11 +4111,15 @@ Removing the clot by catheter: up to **6 hours**, for some patients 24 hours.
 
 Practise F-A-S-T and the first hour.
 
-*8.5 minutes*
+*8 minutes*
 
 ### Section 2. Raised pressure in the skull
 
-#### Raised pressure in the skull (1 of 5)
+#### Raised pressure in the skull (1 of 6)
+
+![Blood between the skull and the brain. Left: normal. Right: a haematoma presses on the brain. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-haematoma.jpg)
+
+#### Raised pressure in the skull (2 of 6)
 
 The skull is a closed box: **brain 80%, blood 10%, CSF 10%**. If one becomes larger, another must become smaller. When this is no longer possible, the pressure rises steeply.
 
@@ -4081,11 +4129,11 @@ Example: MAP 80, skull 30. 80 − 30 = **50 mmHg**. Too low; at least about 60 i
 
 **Causes:** injury and bleeding, stroke, tumour, meningitis, abscess, blocked CSF.
 
-#### Raised pressure in the skull (2 of 5)
+#### Raised pressure in the skull (3 of 6)
 
 ![Blood under the dura on a CT scan. The white ring is the skull. The blood (arrow) presses the brain, and the middle line moves to the other side. Photograph: Glitzy queen00 at English Wikipedia, Public domain.](../../../img/ph-subdural.jpg)
 
-#### Raised pressure in the skull (3 of 5)
+#### Raised pressure in the skull (4 of 6)
 
 | Early | Late |
 | --- | --- |
@@ -4094,7 +4142,7 @@ Example: MAP 80, skull 30. 80 − 30 = **50 mmHg**. Too low; at least about 60 i
 | Double vision | Abnormal bending or stretching of the limbs |
 | In babies: full fontanelle, high cry | Cushing: high pressure, slow pulse, irregular breathing |
 
-#### Raised pressure in the skull (4 of 5)
+#### Raised pressure in the skull (5 of 6)
 
 The Cushing signs mean that the brainstem is being pressed. Minutes are left.
 
@@ -4104,7 +4152,7 @@ The Cushing signs mean that the brainstem is being pressed. Minutes are left.
 | Subdural | Veins | Old people, alcohol, anticoagulants; days to weeks after a small fall |
 | Subarachnoid | Aneurysm | "The worst headache of my life", within seconds |
 
-#### Raised pressure in the skull (5 of 5)
+#### Raised pressure in the skull (6 of 6)
 
 **Care:** head up 30° and straight, quiet, no straining, treat fever and pain, normal CO₂ and sugar, no glucose 5% drip, mannitol or strong saline by order. **No lumbar puncture before the scan**, if the pressure may be raised.
 
@@ -4112,7 +4160,7 @@ The Cushing signs mean that the brainstem is being pressed. Minutes are left.
 
 Calculate perfusion pressure for three people.
 
-*8.5 minutes*
+*8 minutes*
 
 ### Section 3. The Glasgow Coma Scale
 
@@ -4135,7 +4183,7 @@ From 3 to 15. **8 or less: the airway is not safe.** **A fall of 2 points: call 
 
 Score two patients.
 
-*5.5 minutes*
+*5 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -4202,7 +4250,7 @@ Say do or do not for ten actions.
 
 #### Meningitis: antibiotic first
 
-![Brain in bacterial meningitis. The brain from above. Pus covers it and hides the grooves. The vessels are swollen and full of blood. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-meningitis.jpg)
+![The three meninges. From outside to inside: dura mater, arachnoid mater, pia mater. In meningitis they are inflamed. Picture: OpenStax, CC BY 4.0.](../../../img/tb-meninges.jpg)
 
 - Pus lies on the brain
 - A baby may have no stiff neck

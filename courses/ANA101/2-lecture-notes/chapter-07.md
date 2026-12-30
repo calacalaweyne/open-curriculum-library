@@ -36,11 +36,13 @@ The peripheral system has two directions:
 
 To remember: **a**fferent **a**rrives, **e**fferent **e**xits.
 
+![The nervous system. Central: brain and spinal cord. Peripheral: all nerves and ganglia outside them. Picture: OpenStax, CC BY 4.0.](../../../img/tb-nervoussystem.jpg)
+
 ## 2. The neuron
 
-![A neuron. Nerve cell with dendrites, cell body, axon with myelin and nodes, and terminals. The signal travels from the cell body to the terminals.](../../../img/an07-neuron.svg)
+![A neuron. Dendrites receive the signal, the axon carries it, and the synapse passes it on. Myelin makes it fast. Picture: OpenStax, CC BY 4.0.](../../../img/tb-neuron.jpg)
 
-![Real motor neurons. Nerve cells of the spinal cord, spread on glass. The dark points with long arms are the neurons. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-neuron.jpg)
+![The helper cells. Four kinds in the brain and spinal cord, and two kinds in the nerves outside. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-glia.jpg)
 
 | Part | Work |
 |---|---|
@@ -107,6 +109,8 @@ In **multiple sclerosis** the immune system damages myelin in the CNS. In **Guil
 Medicines such as lidocaine close sodium channels. No sodium enters, so no signal starts, and the patient feels no pain in that place.
 
 ## 5. The synapse
+
+![A chemical synapse. Small bags release the neurotransmitter. It crosses the gap and opens channels on the next cell. Picture: OpenStax, CC BY 4.0.](../../../img/tb-synapse.jpg)
 
 Neurons do not touch. The place where one passes its message to the next is a **synapse**.
 

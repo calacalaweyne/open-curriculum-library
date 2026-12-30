@@ -39,13 +39,17 @@ The urine then flows through the **ureter** (25 to 30 cm, with waves of muscle) 
 
 A kidney **stone** in the ureter causes one of the strongest pains there is. It comes in waves, from the back to the groin, and the patient cannot lie still. (In peritonitis the patient lies very still.)
 
-![A real kidney, cut open. Outside: the cortex. Inside: the medulla with its pyramids. Urine flows through the calyces to the renal pelvis and the ureter. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-kidney.jpg)
+![A kidney, cut open. Cortex outside, medulla with pyramids inside. The renal pelvis collects the urine. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-kidney.jpg)
 
 ### Emptying the bladder
+
+![The urinary system. Two kidneys, two ureters, one bladder and one urethra. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-urinary.jpg)
 
 The first wish comes at about 150 to 200 mL. At 400 to 500 mL it is strong. Parasympathetic nerves squeeze the bladder. **The outer ring muscle obeys our will**, usually from the age of two to four years.
 
 **Retention:** the bladder is full, but urine does not come. The person is restless and has pain above the pubic bone, or a confused person only shouts. **Think of a full bladder in every restless patient who cannot tell you.**
+
+![The bladder. A muscle bag with two openings for the ureters. Two sphincters keep it closed. Right: the wall under the microscope. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-bladder.jpg)
 
 ## 2. The nephron
 
@@ -53,7 +57,7 @@ Each kidney has about one million **nephrons**. New ones are not made after birt
 
 ![One nephron and its three steps. Blood is filtered in the glomerulus. The tubule takes back glucose, water and salt, adds acid and potassium, and the collecting duct sends urine on.](../../../img/ap10-nephron.svg)
 
-![A real glomerulus under the microscope. The round ball of capillaries lies in its capsule. The white space around it receives the filtrate. Tubules lie outside. Photograph: Ed Uthman, CC BY-SA 2.0.](../../../img/ph-corpuscle.jpg)
+![A nephron and its blood vessels. The filter is at the top. The tubule goes down, turns, and ends in the collecting duct. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-nephron.jpg)
 
 **Step 1. Filtration.** Blood enters a knot of capillaries, the **glomerulus**, under pressure. Water and small things pass into the capsule. Cells and proteins stay.
 

@@ -52,9 +52,7 @@ An adult usually has **206 bones**. A baby is born with more, about 270 to 300 s
 
 ### A long bone
 
-![A real thigh bone (femur). Above: from the front. Below: from the back. The round head on the right fits into the hip. The left end belongs to the knee. Photograph: MAKY.OREL, CC0.](../../../img/ph-femurs.jpg)
-
-![A long bone. Long bone cut open, with ends, shaft, growth plates, compact and spongy bone, marrow cavity and periosteum.](../../../img/an04-longbone.svg)
+![A long bone (femur). The two ends hold spongy bone and red marrow. The shaft is compact bone around a cavity with yellow marrow. Picture: OpenStax, CC BY 4.0.](../../../img/tb-femur.jpg)
 
 - **Diaphysis:** the shaft. It is a tube of hard, compact bone.
 - **Epiphysis:** each end. It has a thin shell of compact bone around spongy bone.
@@ -72,7 +70,7 @@ Bone is about one-third organic material, mostly **collagen**, and about two-thi
 - A child's bone has relatively more collagen, so it may bend and crack on one side only. This is a **greenstick** fracture, as in Amina's grandson.
 - An old bone has less of both, so it breaks with little force.
 
-![Compact bone under the microscope. A thin slice of bone. Each large hole is a canal for blood vessels. Bone cells lie in rings around it. Photograph: Athikhun.suw, CC BY-SA 4.0.](../../../img/ph-bone.jpg)
+![Inside compact bone. Bone is built of round columns called osteons. A canal with vessels runs through the centre of each one. Picture: OpenStax, CC BY 4.0.](../../../img/tb-compact.jpg)
 
 ### The cells
 
@@ -159,13 +157,13 @@ The joints between skull bones are called **sutures**. In a baby they are open, 
 | Sunken | Dehydration |
 | Bulging when the baby is quiet and held upright | Raised pressure in the skull. Refer urgently |
 
-![A human skull. Find the forehead bone, the two eye sockets, the cheekbone, the upper jaw and the lower jaw. The thin line at the side is a suture. The jaw was cut to show the roots of the teeth. Photograph: Grey Geezer and MagentaGreen, CC BY-SA 4.0.](../../../img/ph-skull.jpg)
+![The skull from the front. Each colour is another bone. The lower jaw (mandible) is the only bone that moves freely. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-skullfront.jpg)
 
-![The floor of the skull, seen from above. The brain lies here. The large hole at the bottom is the foramen magnum, where the spinal cord passes. The thin plate at the top lets the smell nerves through. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-skullbase.jpg)
+![The skull from the side. Find the frontal, parietal, temporal and occipital bones. The bones meet at sutures. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-skullside.jpg)
 
 ## 6. The spine
 
-![Regions of the spine. Side view with the front of the body on the left. The spine has 7 cervical, 12 thoracic and 5 lumbar vertebrae, the sacrum and the coccyx.](../../../img/an04-spine.svg)
+![The regions of the spine. 7 neck, 12 chest and 5 lower back vertebrae, then the sacrum and the coccyx. From the side you see the curves. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-spine.jpg)
 
 The spine has 33 vertebrae in a child. In an adult the lowest ones have joined, so 26 bones remain.
 
@@ -185,9 +183,11 @@ In the adult the spinal cord ends at about the level of the **first or second lu
 
 **In practice:** after a high fall or a road crash, treat the neck as broken until it has been checked. Do not let the person sit up or turn the head. Keep the head in line with the body, and move the person with several helpers together.
 
-![A lumbar vertebra from above. The thick body (top) carries the weight. Behind it is the hole for nerves. Three processes point to the sides and to the back. Photograph: MAKY.OREL, CC0.](../../../img/ph-vertebra.jpg)
+![Vertebrae from above and from the side. The spinal cord runs through the hole. Nerves leave between two vertebrae. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-vertebra.jpg)
 
 ## 7. The chest
+
+![The chest. Left: the sternum. Right: 12 pairs of ribs. The sternal angle helps you to find the second rib. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-ribs.jpg)
 
 The **sternum** (breastbone) has three parts: the manubrium, the body and the xiphoid process. Twelve pairs of ribs join the thoracic vertebrae behind.
 

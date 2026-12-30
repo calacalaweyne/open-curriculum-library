@@ -46,6 +46,8 @@ Without insulin glucose cannot enter muscle and fat. **The cells starve in the m
 
 ## 2. Three emergencies
 
+![Diabetes type 2. The pancreas makes insulin, but the cells do not answer well, and sugar stays in the blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-type2.jpg)
+
 ![Three emergencies of sugar. Three columns compare low sugar, ketoacidosis and very high sugar by value, speed, skin, breathing and first treatment.](../../../img/pt12-emergencies.svg)
 
 | | **Low sugar** | **Ketoacidosis (DKA)** | **Very high sugar (HHS)** |
@@ -93,7 +95,7 @@ In children the sugar and the fluid must not change too fast: **the brain can sw
 
 **No feeling + bad blood flow + a small wound + bacteria = amputation.** Most amputations begin with a small ulcer that nobody saw.
 
-![Ulcer on a foot in diabetes. A deep, round wound on the heel. The patient has no feeling there and did not notice it. The examiner wears gloves. Photograph: Jonathan Moore, CC BY 3.0.](../../../img/ph-foot.jpg)
+![Ulcers on a foot in diabetes. They begin where the shoe or the ground presses. The patient may feel nothing. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-footulcer.jpg)
 
 **Teach:**
 
@@ -123,7 +125,7 @@ Test the feeling with a 10 g thread. Feel both pulses. **A hot, swollen, painles
 
 **Why is TSH high when the thyroid is weak?** The pituitary shouts louder, because nobody answers (ANA101, chapter 13).
 
-![Goitre. A thyroid that is much too large, seen from the front. It hides the trachea. The larynx is at the top. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-goitre.jpg)
+![The thyroid gland from the front. It lies on the trachea, below the larynx. When it grows, the neck becomes thick (goitre). Picture: OpenStax College, CC BY 3.0.](../../../img/tb-thyroid.jpg)
 
 A **goitre** is a large thyroid. The gland can work too much, too little or normally. **Danger:** difficulty in breathing or swallowing, hoarse voice, a hard nodule that grows.
 

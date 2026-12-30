@@ -47,6 +47,8 @@ A man of 70 kg has about 42 litres.
 
 A baby is in more danger than an adult. It has more water **outside** the cells, which is lost first. It loses more through its large surface and fast breathing. Its kidneys cannot save water well. And it cannot say "I am thirsty". **An older person** has less water to start with, feels less thirst, and often takes water tablets.
 
+![Water in the organs. The numbers show how much of each part is water. Muscle holds much water, and bone holds little. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-water.jpg)
+
 ### In and out in a day, adult at rest
 
 | In | mL | Out | mL |

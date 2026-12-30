@@ -41,7 +41,7 @@ Airways become narrow in three ways: **muscle** pulls together, the **wall** swe
 
 Trigger (dust, pollen, cold, infection, smoke, exercise, aspirin in some people) → mast cells → muscle spasm in minutes, swelling and mucus in hours. **An inhaler that only opens the airways does not treat the inflammation.** Many people died with a blue inhaler in the hand. International advice (GINA) no longer recommends salbutamol alone for adults and adolescents. They need a steroid to inhale.
 
-![Mucus in an airway. The trachea and the two main bronchi, cut open. Thick mucus fills them like a cork, and air cannot pass. Photograph: Yale Rosen, CC BY-SA 2.0.](../../../img/ph-mucus.jpg)
+![A normal and an inflamed airway. The wall is swollen, the muscle is tight, and mucus fills the tube. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-airwayasthma.jpg)
 
 | Danger in asthma | Meaning |
 |---|---|
@@ -61,7 +61,7 @@ In an attack a patient breathes fast, so CO₂ should be **low**. **A normal CO�
 
 Most patients have both.
 
-![Emphysema. A cut lung. Each black hole was once a group of small alveoli. Their walls are gone. Photograph: CDC / Dr. Edwin P. Ewing, Jr., Public domain.](../../../img/ph-emphysema.jpg)
+![Emphysema. Above: normal alveoli. Below: the walls are broken, and large empty spaces remain. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-emphysema.jpg)
 
 Air stays inside: **barrel chest**, flat diaphragm. Breathing out through nearly closed lips keeps the airways open longer. **Stopping tobacco is the only step that clearly slows the loss of lung function**, and it is never too late.
 
@@ -69,7 +69,7 @@ Air stays inside: **barrel chest**, flat diaphragm. Breathing out through nearly
 
 **Pneumonia** is an infection of the alveoli. Germ → inflammation → fluid, red cells and neutrophils fill the alveoli → the lung becomes firm like liver. Blood flows past, but takes no oxygen (**shunt**).
 
-![Lobar pneumonia. A cut lung. The brown part is firm like liver, because pus and fluid fill the alveoli. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-pneumonia.jpg)
+![Pneumonia. Above: air in the alveoli. Below: they are full of fluid and pus. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-pneumonia.jpg)
 
 ![Chest X-rays: normal (A) and pneumonia (B). A: the lungs are dark, because they are full of air. B: a white shadow at the bottom of the right lung, on the left side of the picture. Photograph: FDA and CDC, Public domain.](../../../img/ph-pneumoniaxray.jpg)
 
@@ -100,7 +100,7 @@ Air stays inside: **barrel chest**, flat diaphragm. Breathing out through nearly
 3. **Disease:** about 5 to 10% of them become ill during life. With HIV, malnutrition, diabetes, tobacco or steroids it is much more.
 4. The centre becomes liquid and breaks into an airway → a **cavity**, blood in the sputum, many bacteria in the air.
 
-![Tuberculosis with cavities. Two lungs, cut open. The right side of the picture shows large holes where tuberculosis destroyed the lung. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-tb.jpg)
+![Chest X-ray in tuberculosis. White arrows: diseased lung on both sides. Black arrows: a cavity. Picture: CDC, Public Health Image Library, Public domain.](../../../img/tb-tbxray.jpg)
 
 **Think of TB:** cough for **2 weeks or more**, fever, night sweats, weight loss. In children: does not grow, contact at home. TB can also reach nodes, spine, brain, kidneys.
 
@@ -109,6 +109,8 @@ Air stays inside: **barrel chest**, flat diaphragm. Breathing out through nearly
 **Protect:** patient with a surgical mask, staff with an N95 or FFP2 mask, open windows. **Greet the patient, and explain that the mask is for some weeks and is no punishment.**
 
 ## 4. Water, air and clots in the wrong place
+
+![Pleural effusion. Water around the lung. The lung has no room to open. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-effusion.jpg)
 
 | Problem | Mechanism | Signs | First step |
 |---|---|---|---|
@@ -119,9 +121,11 @@ Air stays inside: **barrel chest**, flat diaphragm. Breathing out through nearly
 | **Atelectasis** | Alveoli closed, often on days 1–2 after surgery | Low saturation, mild fever | Sit up, deep breaths, pain relief |
 | **Pulmonary embolism** | Clot from a leg vein blocks a lung artery | **Sudden** breathlessness, chest pain, fast pulse, **clear lungs** | Oxygen, call, scan, anticoagulant |
 
-![Clot in the arteries of the lung. The large lung arteries were opened. A long dark clot (arrows) lies across both. It came from a vein in the leg or pelvis. Photograph: Bakerstmd, CC BY-SA 4.0.](../../../img/ph-pe.jpg)
+![A clot in an artery of the lung. Small box: the clot closes the vessel, and no blood reaches this part of the lung. Picture: scientificanimations.com, CC BY-SA 4.0.](../../../img/tb-clotlung.jpg)
 
 **Three reasons for clots (Virchow):** blood that **stands still**, a **damaged wall**, blood that **clots easily**. So think of an operation, bed rest, a long journey, pregnancy and the weeks after birth, cancer, oestrogen tablets. **A nurse prevents them: move the patient early, fluids, stockings and injections by order.**
+
+![Pneumothorax. Air between the lung and the chest wall. The lung falls together. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-pneumothorax.jpg)
 
 ## 5. Respiratory failure and oxygen
 

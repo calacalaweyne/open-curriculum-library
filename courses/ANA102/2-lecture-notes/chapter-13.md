@@ -47,7 +47,7 @@ The placenta is also a gland.
 
 The **cord** has **two arteries and one vein**. The vein carries oxygen **to** the baby. The baby swims in about 800 to 1,000 mL of **amniotic fluid**, which protects it and lets it move. In the second half of pregnancy it is mainly the baby's urine.
 
-![A real placenta after birth. The side of the baby. The vessels meet at the cord. The midwife checks that no part is missing. Photograph: Habj, Public domain.](../../../img/ph-placenta.jpg)
+![The placenta. The mother's blood flows around the villi. The two bloods come very near, but they do not mix. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-placenta.jpg)
 
 ## 2. The mother's body
 
@@ -96,6 +96,8 @@ Nobody knows the exact start signal. Oestrogen makes the uterus sensitive. The b
 
 Fear raises adrenaline, and adrenaline holds oxytocin back. **A calm room, a person she trusts, walking, drinking and free choice of position help the birth.** Respect is part of the treatment.
 
+![The three stages of birth. 1: the cervix opens. 2: the baby is born. 3: the placenta comes out. Picture: OpenStax College, CC BY 4.0.](../../../img/tb-birthstages.jpg)
+
 ### Bleeding after birth
 
 At the place of the placenta many vessels are open. **They are closed by the muscle of the uterus, not mainly by clotting.** If the uterus stays soft, she can lose a litre in a few minutes.
@@ -132,6 +134,8 @@ A healthy baby is often blue for the first minutes. The saturation may be only a
 
 If a short way stays open, or if the heart was built differently, the baby may breathe fast, sweat and tire while feeding, or grow badly. **A murmur with these signs, or a tongue that becomes blue, needs a heart examination.** A simple oxygen test on the right hand and a foot after 24 hours finds many of these babies.
 
+![The circulation before birth. Oxygen comes from the placenta. Three short ways lead most of the blood past the liver and the lungs. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-fetal.jpg)
+
 ### Why the midwife waited
 
 Until the cord stops beating, blood flows from the placenta to the baby: up to about 80 to 100 mL, a third of his blood. WHO advises **not to clamp earlier than one minute** after birth if the baby breathes. The extra iron protects him from anaemia for months. If he does not breathe after drying and rubbing the back, he needs help with a mask **within the first minute**.
@@ -150,6 +154,8 @@ During pregnancy progesterone stops the milk. When the placenta is out, progeste
 > **More sucking makes more milk.** If other milk is given without need, the breast makes less.
 
 WHO advises: begin in the **first hour**; only breast milk for **six months**, not even water; then other food as well, and breast milk up to two years or longer.
+
+![The breast during breastfeeding. Milk is made in the alveoli and flows through ducts to the nipple. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-breast.jpg)
 
 ### A good position
 

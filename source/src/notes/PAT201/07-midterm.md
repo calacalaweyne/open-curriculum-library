@@ -12,7 +12,7 @@ This examination checks learning from chapters 1 to 7. It shows each student wha
 |---|---|
 | 25 min | The chain game: each group receives cards of one disease and lays them in order, from the cause to the first danger. Another group checks the arrows |
 | 25 min | Calculations: shock index, mean pressure, pulse pressure, anion gap |
-| 25 min | Real pictures: show six photographs from chapters 1 to 7. For each one, students say the organ, the change, and one sign that the patient has |
+| 25 min | Pictures: show six pictures from chapters 1 to 7. For each one, students say the organ, the change, and one sign that the patient has |
 | 15 min | Questions that are still open, and a study plan for the week |
 
 ## Six calculations for the review

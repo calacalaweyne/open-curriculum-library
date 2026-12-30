@@ -24,9 +24,9 @@ The skin is the largest organ that we can see and touch. It is also the first pa
 
 ## 1. The layers
 
-![Section through the skin. Epidermis, dermis with hair, glands, vessels and nerves, a fat layer and muscle below.](../../../img/an03-skin.svg)
+![The structure of the skin. Three layers: epidermis, dermis and hypodermis (subcutaneous layer). Find the hair, the sweat gland and the nerves. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-skin.jpg)
 
-![Real skin under the microscope. Top: thin layers of dead, flat cells. Purple band: living epidermis. Below it: the pink dermis, with collagen and small vessels. The small dark groups at the bottom belong to a harmless mole. Photograph: Kilbad, Public domain.](../../../img/ph-skin.jpg)
+![The layers of the epidermis. New cells begin at the bottom. They move up, become flat, die and fall off. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-epidermis.jpg)
 
 ### Epidermis
 
@@ -137,6 +137,8 @@ The deepest burn may hurt least, because the nerve endings are destroyed. **Do n
 A large burn removes the barrier. Fluid is lost, heat is lost and germs enter. This is why a patient with large burns can die from shock in the first days and from infection later.
 
 **First aid:** stop the burning, remove jewellery and loose clothing, and cool the burn with clean running water for 20 minutes. Keep the rest of the person warm. Cover loosely with something clean. **Do not use ice, toothpaste, oil, egg or soil.**
+
+![How deep is the burn?. First degree: only the epidermis. Second degree: also the dermis. Third degree: the full thickness of the skin. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-burns.jpg)
 
 ### Pressure injury
 

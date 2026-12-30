@@ -35,6 +35,8 @@ A student says, "The pressure is still over 100. We can wait."
 
 The smallest arteries are the **arterioles**. Their muscle can open and close them like taps. **They decide where the blood goes, and they set most of the resistance.** After a meal the taps to the gut open. In fear they close in the skin and open in the muscles.
 
+![An artery and a vein. The artery has a thick muscle wall. The vein is thin and wide. Below: a real slide. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-vesselwall.jpg)
+
 ### How blood climbs back
 
 Pressure in the leg veins is too low to lift blood up to the heart. Three helpers work:
@@ -46,6 +48,8 @@ Pressure in the leg veins is too low to lift blood up to the heart. Three helper
 A person who stands or lies still for a long time loses the first helper. Blood waits in the legs, the ankles swell, and a clot can form. If valves fail, veins become wide and twisted: **varicose veins**.
 
 **In practice:** raise the leg and press firmly if a varicose vein bleeds. It can bleed heavily, but pressure stops it.
+
+![The muscle pump. The muscle presses the vein. The upper valve opens, and the lower valve stops blood from falling back. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-veinpump.jpg)
 
 ### Pulses that you must be able to find
 
@@ -59,6 +63,8 @@ A person who stands or lies still for a long time loses the first helper. Blood 
 | Posterior tibial | Behind the inner ankle | Foot; diabetes |
 | Dorsalis pedis | Top of the foot | Foot; after a cast |
 
+![Where to feel the pulse. Press softly with two or three fingers. Never press both carotid arteries together. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pulses.jpg)
+
 ## 2. Exchange in the capillaries
 
 Oxygen and food diffuse through the thin wall. Water moves by two forces.
@@ -69,6 +75,8 @@ Oxygen and food diffuse through the thin wall. Water moves by two forces.
 | **Pull of proteins** | Albumin | Holds water **in**, along the whole vessel |
 
 At the start of the capillary the push is stronger, and water leaves. Toward the end the pull is stronger, and less leaves or some returns. What remains outside is carried away by **lymph vessels** (chapter 4).
+
+![A capillary bed. Between the arteriole and the venule lies a net of very thin vessels. Small muscle rings open and close it. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-capillary.jpg)
 
 ### Oedema: too much water between the cells
 
@@ -86,6 +94,8 @@ A thin child with swollen feet on both sides may be severely malnourished. **The
 ![Pitting oedema. A finger pressed on the swollen leg, and the pit stayed. The skin is also red and damaged. Photograph: James Heilman, MD, CC BY-SA 3.0.](../../../img/ph-oedema.jpg)
 
 ## 3. What makes blood pressure?
+
+![The large arteries of the body. All of them begin at the aorta. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-arteries.jpg)
 
 > **Blood pressure = cardiac output × resistance of the vessels**
 
