@@ -148,3 +148,22 @@ tb-stroke|PAT201-13|A clot blocks an artery of the brain|This is an ischaemic st
 tb-bleed|PAT201-13|Bleeding inside the brain|(a) a drawing, (b) a CT scan. Fresh blood is white on the scan|1602 The Hemorrhagic Stroke-02.jpg|OpenStax College|CC BY 3.0
 tb-haematoma|PAT201-13|Blood between the skull and the brain|Left: normal. Right: a haematoma presses on the brain|Hematoma Comparison.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-hipmuscles|ANA101-6|Muscles of the hip and the thigh|Below, right: the back of the hip without the gluteus maximus. The gluteus medius lies high and to the side, and there the injection is safer|1122 Gluteal Muscles that Move the Femur.jpg|OpenStax|CC BY 4.0
+tb-agonist|PHA201-1|How a medicine acts on a receptor|Left: the natural key. Middle: an agonist opens the lock strongly. Right: an antagonist blocks it|Agonist & Antagonist.jpg|Dolleyj|CC BY-SA 3.0
+tb-portal|PHA201-2|The portal vein|All blood from stomach and gut goes first to the liver|2138 Hepatic Portal Vein System.jpg|OpenStax College|CC BY 3.0
+tb-angles|PHA201-2|Two angles for a subcutaneous injection|Left: 90 degrees. Right: 45 degrees in a thin person|Injection Subcutaneous Correct Angles.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-scsites|PHA201-2|Places for a subcutaneous injection|Blue: outer upper arm, belly, thigh, and the back above the hip. Change the place each time|Injection Sites Subcutaneous.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-syringe|PHA201-3|Parts of a syringe|Read the volume at the ring near the needle|Injection Syringe.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+ph-discs|PHA201-7|Which antibiotic works?|Bacteria cover the plate. A clear ring around a paper disc means that this antibiotic works. No ring: the germ is resistant|Antibiotic sensitivity test.jpg|Dr Graham Beards|CC BY-SA 4.0
+tb-malarialife|PHA201-8|The life of the malaria parasite|From the mosquito to the liver, then to the red cells, and back to a mosquito|Life Cycle of the Malaria Parasite.jpg|National Institutes of Health (NIH)|Public domain
+tb-spacer|PHA201-9|Inhaler with a spacer|The lips close tightly around the mouthpiece|Metered-Dose Inhaler Spacer (Adult).png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-mask|PHA201-9|Spacer with a mask for a child|The mask lies tight over nose and mouth. Another person presses the inhaler|Metered-Dose Inhaler Mask (Child).png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-nebuliser|PHA201-9|A nebuliser with a mouthpiece|The machine makes a mist, and the patient breathes normally|Nebulizer Mouthpiece.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-anaphylaxis|PHA201-9|Signs of anaphylaxis|Look for airway, breathing and circulation first. The skin can look normal|Signs and symptoms of anaphylaxis.png|Mikael Häggström|CC0
+tb-thigh|PHA201-9|Where adrenaline goes in|The outer middle third of the thigh|Injection Sites Intramuscular Thigh Adult.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+ph-ampoule|PHA201-9|An ampoule of adrenaline|1 mg in 1 mL, also written 1 in 1,000. Read this line before you draw it up|Adrenaline ampoule.jpg|Whispyhistory|CC BY-SA 4.0
+tb-raas|PHA201-10|How the kidney raises the pressure|Renin, angiotensin and aldosterone. Enalapril blocks ACE, losartan blocks angiotensin II, and spironolactone blocks aldosterone|2626 Renin Aldosterone Angiotensin.jpg|OpenStax College|CC BY 3.0
+tb-angina|PHA201-10|Angina|A plaque makes the heart artery narrow, so the muscle receives too little oxygen under load|Blausen 0022 Angina.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+tb-platelets|PHA201-11|Platelets wake up|Smooth when at rest. When activated they grow arms and stick together|Blausen 0740 Platelets.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+tb-afib|PHA201-11|Atrial fibrillation|Above: a normal, regular beat. Below: an irregular beat, without clear P waves|Atrial Fibrillation.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-vaccine|PHA201-12|A vaccine|Weak, dead or partial germs teach the defence|Vaccine.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
+tb-thighchild|PHA201-12|Where a baby receives an injection|The outer middle thigh. The mother holds the child|Injection Sites Intramuscular Thigh Child.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0

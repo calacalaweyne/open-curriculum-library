@@ -1,6 +1,6 @@
 # Chapters that courses share
 
-Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has 97 chapters. "Ready" means that the chapter to copy is already written.
+Many courses teach the same topic. The library writes such a chapter once. The other course copies it, and adds only what is different. This list has 100 chapters. "Ready" means that the chapter to copy is already written.
 
 The list is made from `source/src/shared.txt`. The build checks every course code and every chapter title.
 
@@ -218,7 +218,10 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
 | 3. Calculations I | NUR102 Fundamentals of Nursing II, chapter 4: Dose calculation | Yes | Children and body weight; review of MAT103 Dose calculations |
+| 4. Calculations II | MAT103 Mathematics for Health Sciences, chapter 9: Concentration, dilution and infusion rates | Yes | Rates by weight, fluids for children and the independent double check |
 | 8. Tuberculosis, HIV and malaria medicines | MIC201 Microbiology and Parasitology, chapter 5: Antimicrobials and resistance | Not yet | The medicines and their side effects |
+| 9. Medicines for the lungs and allergy | PAT201 Pathophysiology, chapter 3: Disorders of immunity | Yes | Anaphylaxis: the signs and why adrenaline works |
+| 12. Vaccines and other biological products | ANA102 Anatomy and Physiology II, chapter 4: Lymph and immunity | Yes | How the body remembers a germ |
 
 ## PSY201 Health Psychology
 

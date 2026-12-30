@@ -97,3 +97,6 @@ NUR306|Dying, grief and supporting caregivers|NUR102|End-of-life care|Long illne
 PSY201|Loss, dying and grief|NUR102|End-of-life care|Grief of the family; when to refer
 NUR204|Immunisation|MIC201|Host defence and immunisation|National schedule; missed children
 NUR402|Long-term illness in the community|EPI304|One health centre for all|Home visits; registers
+PHA201|Medicines for the lungs and allergy|PAT201|Disorders of immunity|Anaphylaxis: the signs and why adrenaline works
+PHA201|Vaccines and other biological products|ANA102|Lymph and immunity|How the body remembers a germ
+PHA201|Calculations II|MAT103|Concentration, dilution and infusion rates|Rates by weight, fluids for children and the independent double check

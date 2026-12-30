@@ -57,7 +57,10 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
 | 3. Calculations I | [NUR102 Fundamentals of Nursing II](../../courses/NUR102/1-course-outline.md), chapter 4: Dose calculation (ready) | Children and body weight; review of MAT103 Dose calculations |
+| 4. Calculations II | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 9: Concentration, dilution and infusion rates (ready) | Rates by weight, fluids for children and the independent double check |
 | 8. Tuberculosis, HIV and malaria medicines | [MIC201 Microbiology and Parasitology](../../courses/MIC201/1-course-outline.md), chapter 5: Antimicrobials and resistance | The medicines and their side effects |
+| 9. Medicines for the lungs and allergy | [PAT201 Pathophysiology](../../courses/PAT201/1-course-outline.md), chapter 3: Disorders of immunity (ready) | Anaphylaxis: the signs and why adrenaline works |
+| 12. Vaccines and other biological products | [ANA102 Anatomy and Physiology II](../../courses/ANA102/1-course-outline.md), chapter 4: Lymph and immunity (ready) | How the body remembers a germ |
 
 ## Assessment
 

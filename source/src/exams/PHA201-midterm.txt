@@ -1,0 +1,16 @@
+A|R|A medicine name ends in "-olol". To which group does it belong?|Beta blockers|ACE inhibitors|Calcium channel blockers|Penicillins|Examples are atenolol and bisoprolol.
+A|R|What does an antagonist do at a receptor?|It blocks it, so the natural key cannot act|It opens it more strongly than the natural key|It destroys the receptor and the whole cell|It makes new receptors grow on the cell|Naloxone does this to morphine.
+A|A|A medicine has a half-life of 8 hours. 320 mg are in the body at 06:00. How much is left at 22:00?|80 mg|160 mg|40 mg|120 mg|16 hours are two half-lives: 160, then 80 mg.
+B|R|Which organ destroys a large part of some swallowed medicines before they can act?|Liver|Kidney|Lung|Spleen|This is the first-pass effect.
+B|R|Which organ is the main way out for digoxin and gentamicin?|Kidney|Stomach|Skin|Lung|So look at the creatinine first.
+B|A|A woman takes a contraceptive pill. She begins treatment with rifampicin. What do you teach her?|Use another method, because the pill can fail|Take two pills a day until the treatment ends|Take the pill at night and rifampicin in the morning|Nothing changes, because one is a hormone|Rifampicin speeds up the liver enzymes.
+C|R|How many milligrams are in 1 mL of a 1% solution?|10 mg|1 mg|100 mg|0.1 mg|1% is 1 g in 100 mL.
+C|A|The order is 60 mg. The ampoule has 80 mg in 2 mL. How many mL do you draw up?|1.5 mL|0.75 mL|2.7 mL|1.2 mL|60 ÷ 80 × 2.
+C|A|400 mL must run in 5 hours. The set gives 15 drops in 1 mL. How many drops each minute?|20|27|80|13|400 × 15 ÷ 300 = 20.
+D|R|At which temperature is unopened insulin stored?|2 to 8 °C|−5 to 0 °C|15 to 25 °C|Up to 30 °C|It must never freeze.
+D|N|A doctor on the telephone says, "Just give it," although the dose is ten times the highest dose in the formulary. What is the best decision?|Do not give it; call the nurse in charge|Give half of it now, and the rest after an hour|Give it, and write the name of the doctor|Give it slowly and watch the patient closely|You are responsible for what you give. Write down what you did.
+E|R|Which unwanted effect of morphine needs a medicine from the first day?|Constipation|Itching|Dry mouth|Sweating|The body does not get used to it.
+E|A|A man of 70 kg took paracetamol 1 g at 06:00, 10:00, 14:00 and 18:00. At 21:00 he asks for more. What do you do?|Give none now, and ask for another medicine|Give 1 g, because three hours have passed|Give 500 mg, because it is only half a dose|Give 1 g as a suppository instead|He has had 4 g, the highest dose in 24 hours.
+F|R|Which part of a bacterium does penicillin attack?|Cell wall|Cell nucleus|Protein factory|Flagellum|Our cells have no such wall.
+F|A|Twenty minutes after the start of vancomycin the face and neck are red and itch. The pressure is normal. What do you do first?|Stop the infusion and call|Run it faster, so that it ends sooner|Write "allergy" and throw the bag away|Give a cold cloth and look again in an hour|Mostly it ran too fast. By order it can start again more slowly.
+F|N|A woman with a urine infection improves on ceftriaxone. On day 3 the culture shows that amoxicillin works. She eats and drinks. What is the best suggestion to the doctor?|Change to amoxicillin tablets|Continue ceftriaxone for 14 days|Add amoxicillin to the ceftriaxone|Stop all treatment, because she is better|Narrower, by mouth, and the cannula can come out.
