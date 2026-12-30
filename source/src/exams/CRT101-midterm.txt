@@ -1,0 +1,17 @@
+# topic|level|question|correct|wrong|wrong|wrong|reason
+A|R|Which is typical of slow thinking?|It checks a first idea with care|It works fast and without effort|It gives the first answer that comes|It is the same as a gut feeling|Slow thinking is careful and finds the errors of fast thinking.
+A|A|A bat and a ball cost 1.10 together. The bat costs 1.00 more than the ball. What does the ball cost?|0.05|0.10|0.01|0.15|If the ball costs 0.05, the bat costs 1.05, and together they cost 1.10.
+A|R|Which question is open?|What happened after the tablet?|You took the tablet, didn't you?|Did the pain start today?|Is the pain bad or very bad?|An open question invites a full answer and does not suggest one.
+B|R|Which study method has high usefulness in the review by Dunlosky and colleagues (2013)?|Practice testing|Highlighting|Rereading|Summarising|Practice testing and spacing had the highest usefulness.
+B|A|A student has four hours for one topic and the test is in three weeks. Which plan works best?|Four sessions spread over three weeks|One session of four hours the night before|Two hours of rereading, two of highlighting|Copying the notes neatly twice in one day|Spacing and recall give the strongest memory for the same time.
+B|R|How many hours of sleep do young adults need each night (Hirshkowitz and colleagues, 2015)?|7 to 9|4 to 5|5 to 6|10 to 12|The brain stores what was learned during sleep.
+C|R|"The baby had a temperature of 38.2 °C the next day." What kind of statement is this?|A statement of fact|An opinion|An assumption|A recommendation|It can be checked by measuring.
+C|R|Which word usually shows that a conclusion follows?|Therefore|Because|Since|For example|"Because" and "since" come before a reason.
+C|N|"All antibiotics kill bacteria. Paracetamol kills bacteria. So paracetamol is an antibiotic." What is wrong with it?|The form is invalid and a reason is false|It is valid and sound|It is valid, but one reason is false|Only the conclusion is badly worded|The conclusion does not follow from the form, and paracetamol does not kill bacteria.
+D|R|What is confirmation bias?|Looking for what agrees with your first idea|Trusting the first number that you hear|Judging by the latest dramatic case|Trusting a person because of a title|We notice what fits and ignore what does not.
+D|A|"Nurse Amina is young, so her advice on newborn care cannot be trusted." Which faulty argument is this?|Attack on the person|False cause|Straw man|Slippery slope|It attacks the person, not the advice.
+D|A|"After the clinic painted its walls, malaria cases rose. The paint caused the malaria." Which faulty argument is this?|False cause|False choice|Appeal to popularity|Straw man|Coming after something does not mean caused by it.
+E|R|What does the S of SIFT stand for?|Stop|Search|Share|Source|Stop, investigate the source, find better coverage, trace claims.
+E|A|Which source gives the strongest evidence that a treatment works?|A review of several good trials|Many patient stories shared online|The opinion of a famous doctor|A single large case series|Reviews of good trials are at the top of the ladder of evidence.
+F|A|The pass rate rose from 60% to 75%. By how many percentage points did it rise?|15|25|75|1.25|75 − 60 = 15 points. In percent it is a rise of 25%.
+F|N|A drug lowers a risk from 4% to 2%. Which statement is right?|Absolute reduction 2 points; NNT 50|Absolute reduction 50%; NNT 2|Absolute reduction 2 points; NNT 25|Relative reduction 2 points; NNT 50|4 − 2 = 2 points; 1 ÷ 0.02 = 50. The relative reduction is 50%.

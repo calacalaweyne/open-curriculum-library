@@ -1,0 +1,103 @@
+#1|Cards with the bat-and-ball puzzle, a printed list of the nine standards, the course calendar
+10|Opening case: Mr Yonis at night|Read the case; ask for the first thought of the night nurse|Name the quick thought and one question Amal could ask
+20|Two kinds of thinking|Give the bat-and-ball puzzle; let students answer in 10 seconds, then check slowly together|Answer fast, then check slowly, and explain the difference
+15|What critical thinking is|Show the table of what it is and is not; ask for an example from home|Give one example of careful thinking from daily life
+10|Break||
+20|Standards of clear thinking|Show the nine standards with ward examples; rewrite one vague sentence together|Improve two vague sentences with three standards
+15|Intellectual humility|Read the humble sentence; ask why it is hard to speak up|Write one humble sentence to a senior
+15|Asking better questions|Show weak and better questions; model two Socratic questions|Rewrite three weak questions (participation check 1)
+10|Class activity: the night nurse|Collect the other explanations and the humble sentences|Do the three tasks in groups
+5|Check and close|Use self-test questions 1, 3 and 4; show the calendar and the marks|Answer alone, then compare with a partner
+#2|Blank paper for each student, the forgetting curve, a sample page of a study log
+10|Opening case: Hodan and Faisal|Read the case; ask who would do better and why|Say why Hodan felt ready
+10|Why we forget|Draw the forgetting curve; explain that familiar is not known|Write three things from chapter 1 from memory
+15|What works, and what does not|Show the table of methods; ask which ones students use|Rank your own study methods by the table
+10|Break||
+20|Recall practice|Show the five ways; do a blank-page exercise on chapter 1|Do the blank page, then check with the notes
+15|Spacing|Show the plan for one topic; explain interleaving|Make a spaced plan for one topic of another course
+10|Sleep and learning|Show the 7 to 9 hours; talk about night shifts|Say one change that would protect your sleep
+5|Studying with others|Compare good and poor groups|Name two rules for your own study group
+10|The study log|Show the sample log; give out the study log assignment|Start the log for this week
+15|Class activity: Hodan's three weeks|Collect the stop and start lists and one plan|Make Hodan's plan with a partner
+#3|A large sheet for an argument map, sticky notes, a printed copy of the vaccine message
+10|Opening case: the vaccine message|Read the message; ask what it wants people to believe|Name the claim of the message
+15|Facts, opinions, assumptions and conclusions|Sort six statements with the class|Sort six statements into the four kinds
+15|Parts of an argument|Show the five parts with the vaccine message|Find the claim, reasons and evidence in a short text
+10|Indicator words|Show the three columns of words|Underline the indicator words in a nurse's report
+10|Break||
+20|Drawing an argument|Draw the vaccine message as a map on the board|Draw a map of a second argument with a partner
+15|Valid and sound|Give two valid arguments, one with a false reason|Decide if three arguments are valid and sound
+15|Class activity: the vaccine map|Collect maps; ask which box is weakest|Draw the map, mark the boxes and find the weakest (participation check 2)
+10|Building your own argument|Read the reply to the mother; point to the five parts|Write the claim and one reason for an argument of your own
+#4|Cards with the names of seven biases, a printed list of eight fallacies, short case cards
+10|Opening case: three stories in one clinic|Read the three stories|Say where the thinking goes wrong in each
+20|Assumptions|Show the table; ask "What must be true for this to be right?"|Find the hidden assumption in four sentences
+10|Break||
+35|Biases in our thinking|Show the seven biases with care examples; return to the young man with chest pain; read the habits that protect|Match seven case cards with the seven biases
+30|Biases in our thinking|Discuss stereotypes in care with respect; ask how a nurse can be fair to every patient|Name one stereotype you have heard at work or at home, and a fair question to replace it|Biases in our thinking
+15|Check and close|Use self-test questions 1, 2 and 3. Say that Quiz 1 is in the next class|Write one bias that you noticed in yourself this week
+--
+15|Check: Quiz 1|Give out Quiz 1 (chapters 1 to 3). Students write for 12 minutes. Collect, then show the answers|Do Quiz 1 alone|Faulty arguments
+30|Faulty arguments|Show the eight fallacies with examples; explain false cause with the hand gel|Name the fallacy in eight sentences from social media
+15|Replying to a faulty argument|Model the three steps of a respectful reply|Write a respectful reply to two faulty arguments
+10|Break||
+10|Your own assumptions|Read the three questions; give two minutes of quiet reflection|Write privately: what did I assume about a person this week?
+15|Bias in what we see online|Explain how feeds choose what we see; read the four habits|Name one source you follow that sometimes disagrees with you
+20|Class activity: name and reply|Start the groups; collect the names and the replies|Name the fallacy or bias and reply politely (participation check 3)
+5|Check and close|Use self-test questions 4, 5 and 6|Answer alone, then compare with a partner
+#5|A printed voice message or post, phones or a computer for lateral reading if available, the ladder of evidence
+10|Opening case: the cholera message|Read the message; ask who the source is|Name what you would need to know before you believe it
+10|Wrong information|Explain the three kinds with examples|Decide the kind for three examples
+15|Stop before you believe: SIFT|Show the four moves; do lateral reading on one website together|Do the four moves on one post with a partner
+20|Three questions about any source|Show expertise, evidence and interests with four sources|Judge three sources with the three questions
+10|Break||
+15|The ladder of evidence|Draw the ladder; explain why stories are weak|Put six pieces of evidence on the ladder
+10|Health rumours|Explain why rumours spread; read the WHO idea of an infodemic|Name a health rumour you have heard and why people believe it
+10|Answering a rumour|Show the six steps and the truth sandwich; read the reply about cholera|Write a truth sandwich in three sentences
+15|Class activity: garlic and blood pressure|Collect the judgements and the replies; give out the claim analysis assignment|Judge the post and write a reply
+5|Judging an AI answer|Remind students to check every source an AI tool gives|Say one rule for using an AI tool in this course
+#6|A calculator for each pair, a printed misleading graph, cards with pairs of things that go together
+10|Opening case: the blood pressure advertisement|Read the advertisement; ask if it is lying|Guess whether the new tablet is worth twice the price
+10|Percentages and percentage points|Calculate one percentage and one change in points together|Calculate two changes in points and in percent
+20|Relative and absolute risk|Work through the stroke example; calculate the NNT|Calculate relative and absolute risk and NNT for a second drug
+10|Small samples|Compare the village clinic and the town hospital|Explain why "9 out of 10" may mean little
+10|Break||
+10|Averages: mean and median|Calculate mean and median of the incomes together|Calculate the mean and median of waiting times
+10|Graphs that mislead|Show the cut axis; ask what the graph wants us to think|Redraw a misleading graph with the axis from zero
+15|Linked is not the same as caused|Show three pairs of linked things; ask for the hidden factor|Find the confounder for three pairs
+10|Fair tests|Tell the story of Semmelweis; show the features of a fair test|Name four features of a fair test
+15|Class activity: three number problems|Check the answers on the board; say that the midterm covers chapters 1 to 6|Solve the three problems with a partner
+#7|A printed NEWS2 chart or the chart of your hospital, observation cards for two patients
+10|Opening case: Mrs Ayan after surgery|Read the observations aloud one by one|Say whether each number alone is dangerous, then all together
+5|What clinical reasoning is|Explain the "right care, right patient, right time, right reason"|Say why clinical reasoning matters for students
+20|The clinical reasoning cycle|Walk through the eight steps with Mrs Ayan|Put eight step cards in order
+15|Collecting cues|Show the five sources of cues; explain trends|Sort ten cues into relevant and not relevant
+10|Break||
+15|From cues to patterns|Show the patterns; ask what else could explain the cues|Name the pattern for three groups of cues
+20|The patient who is getting worse|Show the NEWS2 chart and the responses; score Mrs Ayan together|Score a second patient and name the response
+10|Telling someone: SBAR|Act an SBAR call for Mrs Ayan with a student as the doctor|Write an SBAR for the second patient
+15|Class activity: Mr Hirsi|Check the scores and the SBARs|Do the three tasks in groups
+#8|A large sheet for a fishbone, sticky notes, a printed decision table, a risk matrix
+10|Opening case: the lost results|Read the case; ask if a warning will solve the problem|Name two questions to ask before deciding
+15|What a good decision needs|Show the six steps; explain good decision and bad outcome|Put the six steps in order for a simple decision
+40|Comparing options|Work through the decision table for urgent results; then show the risk matrix with two examples|Build a decision table for choosing a study place; score two risks|Comparing options
+10|Break||
+25|Values and shared decisions|Act the three talks with a student as a patient choosing between two treatments|Practise the three talks in pairs
+20|Deciding with incomplete information|Show the five rules; give a case of a feverish child at night|Make a time-limited plan with a safety net for the child
+--
+10|Problem solving: finding the root cause|Explain why blaming one person does not fix the system|Say what a warning to one nurse would and would not change
+25|Problem solving: finding the root cause|Do the five whys for the lost results together; then build the fishbone with the class|Add causes to each bone of the fishbone on sticky notes|Problem solving: finding the root cause
+10|Break||
+25|Testing a change: plan, do, study, act|Show the PDSA cycle with the lost results; explain measuring before and after|Plan a two-week PDSA test for one cause on the fishbone
+30|Class activity: the missed vaccine dose|Start groups of four; collect the root causes and the tests|Do five whys, a fishbone and a PDSA plan (participation check 4)
+20|Check and close|Use self-test questions 2, 3, 6 and 7; give out the debate motions and form the groups|Answer alone; meet your debate group and choose roles
+#9|Sheets of paper for brainwriting, cards for a secret vote, the debate rules
+10|Opening case: the posters for men|Read the case; ask why nobody suggested another idea|Say what the director could have done
+5|Creative thinking|Show the four sources of good ideas|Name one problem on a ward that needed a creative answer
+20|Brainstorming|Run a 5-minute brainstorm with the four rules; then show brainwriting and the nominal group technique|Join the brainstorm, then compare it with brainwriting
+15|Disagreeing respectfully|Show the table; model disagreeing with a senior about a dose|Rewrite three blunt sentences in a respectful way
+10|Break||
+15|Groupthink|Show the eight signs; ask where students have seen them|Match five meeting sentences with signs of groupthink
+10|Psychological safety|Explain Edmondson's idea; ask what makes a team safe|Name one thing you can do to help a quiet member speak
+15|Class activity: hungry students|Run brainwriting for 6 minutes; collect the ideas and one decision table|Do brainwriting and choose one idea (participation check 5)
+20|The debate|Show the format and the marking guide; answer questions about the debates in weeks 13 and 14|Plan the three reasons of your side with your group
