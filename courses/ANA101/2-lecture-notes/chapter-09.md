@@ -43,6 +43,8 @@ Twelve pairs of nerves leave the brain directly. They are numbered from front to
 | XI | Accessory | Turns the head, lifts the shoulders | Shrug against your hands |
 | XII | Hypoglossal | Moves the tongue | Put the tongue out |
 
+![The twelve cranial nerves. The brain seen from below. The numbers go from front to back. Picture: OpenStax, CC BY 4.0.](../../../img/tb-cranial.jpg)
+
 ### Face weakness: brain or nerve?
 
 | | Stroke | Bell's palsy (facial nerve) |
@@ -61,6 +63,8 @@ Nerves V, VII, IX, X and XII work together when we swallow. After a stroke, food
 ## 2. Spinal nerves
 
 There are 31 pairs: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal. Each one is **mixed**, with sensory and motor fibres.
+
+![Inside a nerve. A nerve is a cable. It holds bundles of axons and small blood vessels. Below: a real slide. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-nerve.jpg)
 
 ### Dermatomes
 
@@ -90,7 +94,7 @@ In the neck, armpit and lower back, nerves join and divide again. Such a network
 
 During a difficult birth, strong pulling on the baby's head can stretch the brachial plexus. The arm then hangs without moving. Report it at the first examination.
 
-![Three large nerves of the arm. The armpit of a donated body. The median, ulnar and radial nerves run together to the hand. Pressure from a crutch can harm them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-arm.jpg)
+![Spinal nerves and their networks. Nerves of the neck, arm, lower back and leg join in plexuses before they reach the limbs. Picture: OpenStax, CC BY 4.0.](../../../img/tb-plexuses.jpg)
 
 ### Four nerves that nurses must protect
 

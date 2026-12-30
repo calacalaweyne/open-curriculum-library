@@ -33,7 +33,7 @@ An ulcer is a hole in the mucous membrane that reaches the muscle. It appears wh
 
 Ibuprofen blocks the prostaglandins, and so it takes away the protection, **also when it is given into a vein**. **Spicy food and anger are not the cause.**
 
-![Ulcer of the stomach. A stomach, opened and laid flat. The pale hole in the middle is the ulcer. The folds of the wall run towards it. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-ulcer.jpg)
+![An ulcer of the stomach. A hole in the inner wall. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-ulcer.jpg)
 
 | | Stomach | Duodenum |
 |---|---|---|
@@ -74,7 +74,7 @@ Ibuprofen blocks the prostaglandins, and so it takes away the protection, **also
 
 Opening blocked → pressure → no blood → bacteria → hole. Pain begins at the **navel** and moves to the **lower right side** after some hours, with no appetite, nausea and mild fever.
 
-![Acute appendicitis. An appendix, cut along its length. The wall is thick, and blood and pus fill the inside. Photograph: Ed Uthman, CC BY 2.0.](../../../img/ph-appendix.jpg)
+![Where the appendix is. At the start of the large intestine, low on the right side. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-appendix.jpg)
 
 > **Pain that suddenly disappears is no good news.** The appendix may have burst.
 
@@ -117,7 +117,7 @@ Inflammation of the liver, from viruses, alcohol, fat, medicines (**paracetamol*
 
 Years of inflammation → scar tissue divides the liver into nodules → blood cannot pass, and the cells do less work. Causes: **hepatitis B and C, alcohol, fatty liver**, copper, iron.
 
-![Cirrhosis of the liver. The back of a liver. Its surface should be smooth. Scars have divided it into hundreds of small nodules. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-cirrhosis.jpg)
+![A normal liver and cirrhosis. Scars and lumps replace the smooth, soft liver. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-cirrhosis.jpg)
 
 ![One scarred liver, many signs. Cirrhosis leads to high pressure in the portal vein with varices, large spleen and ascites, and to less liver work with bruises, swelling, confusion and yellow eyes.](../../../img/pt11-portal.svg)
 
@@ -155,7 +155,7 @@ Years of inflammation → scar tissue divides the liver into nodules → blood c
 | In the common duct | Jaundice; infected: **cholangitis** | **Fever + jaundice + pain: emergency** |
 | At the mouth of the pancreas | **Pancreatitis** | See below |
 
-![Gallstones. Stones from one gallbladder. They have flat sides, because they pressed on each other. Photograph: George Chernilevsky, CC BY-SA 4.0.](../../../img/ph-gallstones.jpg)
+![Gallstones. One stone lies in the gallbladder. Another blocks the common bile duct. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-gallstones.jpg)
 
 **Acute pancreatitis:** enzymes become active **inside** the organ, and it digests itself. Causes: **gallstones and alcohol**. Severe pain in the upper belly **through to the back**, better when bending forward, vomiting. Lipase more than 3 times the normal value. Dangers: litres of fluid leak → shock, low calcium, ARDS. **Care:** fluid (Ringer's lactate), strong pain relief, food again as soon as the patient can.
 

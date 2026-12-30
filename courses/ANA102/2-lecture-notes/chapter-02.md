@@ -32,7 +32,7 @@ The heart is about the size of your closed fist. It lies behind the sternum, a l
 
 The heart lies between the sternum and the spine. **Chest compressions press it between these bones** (NUR102, chapter 1).
 
-![A real heart in the chest. The pericardium was opened. The heart lies between the lungs, on the diaphragm. The yellow layer is fat. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-heart.jpg)
+![The heart in the chest. It lies between the lungs, on the diaphragm. The apex points to the left. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-heartplace.jpg)
 
 ## 2. Four rooms and four valves
 
@@ -46,7 +46,7 @@ The heart is two pumps side by side. A wall, the **septum**, separates them.
 | Sends blood to | The **lungs**, at low pressure | The **whole body**, at high pressure |
 | Muscle | Thinner | About three times thicker |
 
-![Four rooms and four valves. Heart seen from the front. Blood from the body enters the right atrium and right ventricle and goes to the lungs. It returns to the left atrium and left ventricle and goes to the aorta.](../../../img/ap02-heart.svg)
+![The heart, cut open. Four rooms and four valves. Blue arrows: blood with little oxygen. Red arrows: blood with much oxygen. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartrooms.jpg)
 
 ### The way of a drop of blood
 
@@ -65,6 +65,8 @@ The heart is two pumps side by side. A wall, the **septum**, separates them.
 
 **Artery** means away from the heart, and **vein** means to the heart. It says nothing about oxygen. The pulmonary arteries carry blood that is poor in oxygen, and the pulmonary veins carry blood that is rich in it.
 
+![The way of the blood through the heart. From the body to the right side, to the lungs, to the left side, and back to the body. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartflow.jpg)
+
 ### Valves
 
 Valves are doors that open one way. Thin cords hold the two valves between atria and ventricles, so that they do not turn inside out.
@@ -74,7 +76,7 @@ Valves are doors that open one way. Thin cords hold the two valves between atria
 
 **Rheumatic fever** can damage the valves. It follows a sore throat with certain streptococci that was not treated, mostly in children of 5 to 15 years. The knees hurt for some weeks, but the valves can be scarred for life. **Treating a bacterial sore throat with the full course of the right antibiotic protects the heart.** Children who have had rheumatic fever need regular penicillin for years.
 
-![A real aortic valve, seen from above. Three thin pockets close the way back to the heart. The two coronary arteries begin just above them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-aorticvalve.jpg)
+![The four valves from above. The atria are removed. The aortic and pulmonary valves have three small cusps. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-valves.jpg)
 
 ## 3. The heart feeds itself first
 
@@ -93,7 +95,7 @@ The blood inside the rooms does not feed the thick muscle. Two **coronary arteri
 
 *First steps:* let the person sit and rest, call emergency help, do not let him walk or drive, stay with him, and be ready to start resuscitation. Aspirin is often given early, if there is no allergy or bleeding and the local protocol allows it.
 
-![The coronary arteries. A metal rod lifts the heart. The right and left coronary arteries run on its surface and feed the muscle. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-coronary.jpg)
+![The coronary arteries. They are the first branches of the aorta, and they feed the heart itself. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-coronary.jpg)
 
 ## 4. The heart makes its own beat
 
@@ -106,7 +108,7 @@ A heart can beat without any nerve. Special muscle cells start and carry the sig
 | **Bundle of His** and its branches | In the septum | Carry the signal down |
 | **Purkinje fibres** | In the walls of the ventricles | Spread it, so that the ventricles squeeze **from the apex upward** |
 
-![The signal and the ECG. The signal starts in the SA node, waits in the AV node and runs through the bundle of His and the Purkinje fibres. Beside it an ECG with P, QRS and T.](../../../img/ap02-conduction.svg)
+![The conduction system of the heart. The signal begins in the SA node, waits in the AV node, and runs through the bundles to the Purkinje fibres. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-conduction.jpg)
 
 An **electrocardiogram (ECG)** writes the electrical signal on paper.
 

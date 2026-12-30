@@ -65,7 +65,7 @@ Place six examples at the correct level.
 
 #### Direction words start from one position
 
-![Words for direction. Person facing you, with arrows for superior and inferior, medial and lateral, proximal and distal. The right side of the patient is on your left.](../../../img/an01-directions.svg)
+![Words for direction. Left: the body from the side. Right: the body from the front. Notice that right and left belong to the patient. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-directions.jpg)
 
 - Palms face forward
 - Left and right belong to the patient
@@ -147,7 +147,7 @@ A plane is an imaginary flat cut through the body. Scan pictures are seen in pla
 
 #### Planes (2 of 2)
 
-![A real transverse section of the abdomen. A thin slice through a donated body, seen from above. The belly is at the top, and the backbone is at the bottom. Find the liver, the kidneys and the aorta. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-section.jpg)
+![Three planes through the body. Sagittal divides right and left, frontal divides front and back, transverse divides top and bottom. Picture: OpenStax, CC BY 3.0.](../../../img/tb-planes.jpg)
 
 ### Your turn: Region words and planes
 
@@ -175,7 +175,7 @@ Rewrite and compare.
 
 #### Organs lie in protected cavities
 
-![Body cavities. Front view of the head and trunk with the cranial, vertebral, thoracic, abdominal and pelvic cavities, and the diaphragm between chest and abdomen.](../../../img/an01-cavities.svg)
+![Body cavities from the side and from the front. The brain and spinal cord lie in the back cavity. The diaphragm separates the chest from the abdomen. Picture: OpenStax, CC BY 3.0.](../../../img/tb-cavities.jpg)
 
 - The diaphragm separates chest and abdomen
 - No wall separates abdomen and pelvis
@@ -183,7 +183,7 @@ Rewrite and compare.
 
 > **Key point:** The diaphragm is the muscle that separates the thoracic cavity from the abdominal cavity.
 
-#### Body cavities (1 of 2)
+#### Body cavities (1 of 3)
 
 Organs lie in closed spaces that protect them and let them move and change size.
 
@@ -195,11 +195,15 @@ Organs lie in closed spaces that protect them and let them move and change size.
 | Abdominal | Stomach, liver, spleen, intestines, kidneys | Muscles, lower ribs behind |
 | Pelvic | Bladder, uterus or prostate, rectum | Pelvic bones |
 
-#### Body cavities (2 of 2)
+#### Body cavities (2 of 3)
 
 The **diaphragm** is the muscle that separates the thoracic cavity from the abdominal cavity. The abdominal and pelvic cavities have no wall between them. This is why infection in the pelvis can spread upward into the abdomen.
 
 A cavity can also be a danger. The skull cannot stretch. If blood collects inside it after an injury, the pressure rises and the brain is squeezed.
+
+#### Body cavities (3 of 3)
+
+![The four quadrants of the abdomen. Two lines cross at the navel. The patient's right side is on the left side of the picture. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-regions.jpg)
 
 #### The four quadrants
 
@@ -280,14 +284,6 @@ The body controls temperature, blood glucose, water, salts, blood pressure, oxyg
 - A control centre decides
 - An effector reverses the change
 
-#### Negative feedback
-
-In **negative feedback** the response is **opposite** to the change. It brings the body back toward normal. Most control in the body is of this kind.
-
-**Example: too hot.** You walk in strong sun and your blood becomes warmer (stimulus). Receptors in the skin and brain notice (receptor). The hypothalamus in the brain compares this with its set point (control centre).
-
-**Example: too cold.** Vessels in the skin become narrow and muscles shiver. Heat is kept and made. Temperature rises again.
-
 #### Positive feedback finishes a job
 
 - **Birth:** Pressure brings oxytocin, which brings stronger contractions
@@ -302,12 +298,6 @@ In **positive feedback** the response **increases** the change, so the process b
 **Example: birth.** The baby's head presses on the cervix. Nerves carry this message to the brain, which releases the hormone oxytocin.
 
 **Example: blood clotting.** Platelets stick to a damaged vessel and release chemicals that call more platelets, until the hole is closed.
-
-#### When control fails
-
-Disease often means that homeostasis has been lost, or that the body is working too hard to keep it. In early bleeding the blood pressure may still be normal, because the heart beats faster and vessels become narrow.
-
-The **fast pulse** is the sign that the body is struggling. A normal blood pressure does not prove that the patient is safe.
 
 ### Your turn: Homeostasis and negative feedback
 
@@ -421,7 +411,7 @@ Two people fall from the same motorcycle. Tomas has a deep cut in the muscle of 
 
 #### Four families build the whole body
 
-![Four types of tissue. Epithelial cells packed closely, connective tissue with fibres, striped muscle cells, and a nerve cell with branches.](../../../img/an02-tissues.svg)
+![Four families of tissue in the body. Each small picture is real tissue under the microscope. The lines show where in the body you find it. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-tissues.jpg)
 
 - Epithelial tissue covers and lines
 - Connective tissue supports and joins
@@ -455,11 +445,11 @@ Name an example of each on your own body.
 - **Many layers:** Resist rubbing on skin and mouth
 - **Cilia:** Sweep mucus out of the airways
 
-#### Epithelial tissue (1 of 4)
+#### Epithelial tissue (1 of 5)
 
 Epithelium forms borders. Everything that enters or leaves the body must cross it. It has one free surface, and it rests on a thin layer called the **basement membrane**. It has **no blood vessels of its own**.
 
-#### Epithelial tissue (2 of 4)
+#### Epithelial tissue (2 of 5)
 
 | Name | Form | Where | Why the form fits the work |
 | --- | --- | --- | --- |
@@ -467,7 +457,7 @@ Epithelium forms borders. Everything that enters or leaves the body must cross i
 | Simple cuboidal | One layer of cubes | Kidney tubules, small glands | Room for the machinery that moves substances |
 | Simple columnar | One layer of tall cells | Stomach and intestine | Absorbs food and makes mucus |
 
-#### Epithelial tissue (3 of 4)
+#### Epithelial tissue (3 of 5)
 
 | Name | Form | Where | Why the form fits the work |
 | --- | --- | --- | --- |
@@ -475,9 +465,13 @@ Epithelium forms borders. Everything that enters or leaves the body must cross i
 | Stratified squamous | Many flat layers | Skin, mouth, vagina, oesophagus | Resists rubbing, because the top cells can be lost |
 | Transitional | Layers that stretch | Bladder | Changes shape as the bladder fills |
 
-#### Epithelial tissue (4 of 4)
+#### Epithelial tissue (4 of 5)
 
 **In practice:** tobacco smoke damages the cilia. Mucus stays in the airways, so the smoker coughs and has more infections. The bladder can stretch, yet it still needs emptying: urine that stays too long lets bacteria grow.
+
+#### Epithelial tissue (5 of 5)
+
+![Kinds of epithelium. Simple means one layer, stratified means many layers. The cells are flat, like cubes, or tall. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-epithelium.jpg)
 
 #### Glands
 
@@ -514,7 +508,7 @@ A **tendon** joins muscle to bone. A **ligament** joins bone to bone. Both are s
 
 #### Connective tissue (4 of 4)
 
-![Cartilage under the microscope. Each cell lives in a small hole (lacuna). Around it lies firm, smooth material. There are no blood vessels, so cartilage heals slowly. Photograph: Reytan, CC BY-SA 3.0.](../../../img/ph-cartilage.jpg)
+![Three kinds of cartilage. Left: a drawing. Right: the same tissue under the microscope. The cells lie in small holes. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-cartilage.jpg)
 
 ### Your turn: Connective tissue
 
@@ -550,7 +544,7 @@ Skeletal muscle can repair small injuries. Heart muscle repairs very poorly. Dea
 
 #### Muscle tissue (3 of 3)
 
-![Skeletal muscle under the microscope. Long fibres lie side by side. The fine stripes across them are the filaments that pull. Photograph: Alexander G. Cheroske, CC BY-SA 4.0.](../../../img/ph-musclemic.jpg)
+![Three kinds of muscle under the microscope. (a) skeletal muscle with stripes, (b) smooth muscle without stripes, (c) heart muscle with branches. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-muscletypes.jpg)
 
 ### Class 2: plan for 90 minutes
 
@@ -584,7 +578,7 @@ Complete a blank table.
 
 > **Key point:** Look at the inner lower eyelid for paleness, and at the tongue and gums for blueness.
 
-#### Membranes (1 of 2)
+#### Membranes (1 of 3)
 
 A membrane is a thin sheet of tissue that covers a surface or lines a space.
 
@@ -595,7 +589,7 @@ A membrane is a thin sheet of tissue that covers a surface or lines a space.
 | Synovial | Lines movable joints | Synovial fluid | Swollen joint after injury |
 | Cutaneous | The skin | Dry | Chapter 3 |
 
-#### Membranes (2 of 2)
+#### Membranes (2 of 3)
 
 Serous membranes have three names. The **pleura** surrounds the lungs, the **pericardium** surrounds the heart, and the **peritoneum** lines the abdomen. Each has two layers with a thin film of fluid between.
 
@@ -604,6 +598,10 @@ One layer touches the organ (**visceral**) and the other touches the wall (**par
 **In practice:** in pleurisy the layers are inflamed and rub together, so every breath hurts and the patient breathes in small breaths.
 
 If the peritoneum becomes infected, for example after a burst appendix, the abdomen becomes hard and very painful. **A hard, rigid abdomen is an emergency.**
+
+#### Membranes (3 of 3)
+
+![Four kinds of membrane. The circles show where each membrane is: mucous, serous, skin and synovial. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-membranes.jpg)
 
 ### Your turn: Membranes
 
@@ -772,7 +770,7 @@ The day-two nurse had looked for redness. In Grace's skin, early pressure damage
 
 #### Three layers do three kinds of work
 
-![Real skin under the microscope. Top: thin layers of dead, flat cells. Purple band: living epidermis. Below it: the pink dermis, with collagen and small vessels. The small dark groups at the bottom belong to a harmless mole. Photograph: Kilbad, Public domain.](../../../img/ph-skin.jpg)
+![The structure of the skin. Three layers: epidermis, dermis and hypodermis (subcutaneous layer). Find the hair, the sweat gland and the nerves. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-skin.jpg)
 
 - Epidermis: a waterproof shield without vessels
 - Dermis: vessels, nerves, glands and hair roots
@@ -780,7 +778,7 @@ The day-two nurse had looked for redness. In Grace's skin, early pressure damage
 
 #### The layers
 
-![Section through the skin. Epidermis, dermis with hair, glands, vessels and nerves, a fat layer and muscle below.](../../../img/an03-skin.svg)
+![The layers of the epidermis. New cells begin at the bottom. They move up, become flat, die and fall off. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-epidermis.jpg)
 
 #### Epidermis (1 of 2)
 
@@ -978,7 +976,7 @@ Decide what you would look at and feel.
 - Use clean running water, never ice
 - Keep the person warm and cover the burn loosely
 
-#### Burns (1 of 2)
+#### Burns (1 of 3)
 
 | Depth | Layers | Look and feel |
 | --- | --- | --- |
@@ -986,7 +984,7 @@ Decide what you would look at and feel.
 | Partial thickness | Epidermis and part of the dermis | Blisters, wet, very painful |
 | Full thickness | Whole dermis, and sometimes deeper | White, brown or black, leathery, little or no pain in the centre |
 
-#### Burns (2 of 2)
+#### Burns (2 of 3)
 
 The deepest burn may hurt least, because the nerve endings are destroyed. **Do not think that a burn without pain is a small burn.**
 
@@ -995,6 +993,10 @@ A large burn removes the barrier. Fluid is lost, heat is lost and germs enter. T
 **First aid:** stop the burning, remove jewellery and loose clothing, and cool the burn with clean running water for 20 minutes. Keep the rest of the person warm. Cover loosely with something clean.
 
 **Do not use ice, toothpaste, oil, egg or soil.**
+
+#### Burns (3 of 3)
+
+![How deep is the burn?. First degree: only the epidermis. Second degree: also the dermis. Third degree: the full thickness of the skin. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-burns.jpg)
 
 #### Pressure injury
 
@@ -1151,7 +1153,7 @@ Name the task that each bone shows.
 
 #### A long bone is a strong, light tube
 
-![A long bone. Long bone cut open, with ends, shaft, growth plates, compact and spongy bone, marrow cavity and periosteum.](../../../img/an04-longbone.svg)
+![A long bone (femur). The two ends hold spongy bone and red marrow. The shaft is compact bone around a cavity with yellow marrow. Picture: OpenStax, CC BY 4.0.](../../../img/tb-femur.jpg)
 
 - Compact shaft, spongy ends
 - Growth plate in children
@@ -1159,11 +1161,7 @@ Name the task that each bone shows.
 
 > **Key point:** Spongy bone has thin bars with spaces between.
 
-#### A long bone (1 of 3)
-
-![A real thigh bone (femur). Above: from the front. Below: from the back. The round head on the right fits into the hip. The left end belongs to the knee. Photograph: MAKY.OREL, CC0.](../../../img/ph-femurs.jpg)
-
-#### A long bone (2 of 3)
+#### A long bone (1 of 2)
 
 - **Diaphysis:** the shaft. It is a tube of hard, compact bone.
 - **Epiphysis:** each end. It has a thin shell of compact bone around spongy bone.
@@ -1172,7 +1170,7 @@ Name the task that each bone shows.
 - **Medullary cavity:** the space in the shaft, with yellow marrow in adults.
 - **Periosteum:** the tough outer membrane, with vessels and nerves. This is why a blow to the shin hurts so much.
 
-#### A long bone (3 of 3)
+#### A long bone (2 of 2)
 
 **Compact bone** is dense. It is built of tiny tubes called **osteons**, each around a blood vessel. **Spongy bone** has thin bars with spaces between. It is light and strong, and red marrow fills many of the spaces.
 
@@ -1184,7 +1182,7 @@ A child's bone has relatively more collagen, so it may bend and crack on one sid
 
 #### What bone is made of (2 of 2)
 
-![Compact bone under the microscope. A thin slice of bone. Each large hole is a canal for blood vessels. Bone cells lie in rings around it. Photograph: Athikhun.suw, CC BY-SA 4.0.](../../../img/ph-bone.jpg)
+![Inside compact bone. Bone is built of round columns called osteons. A canal with vessels runs through the centre of each one. Picture: OpenStax, CC BY 4.0.](../../../img/tb-compact.jpg)
 
 #### The cells (1 of 2)
 
@@ -1282,18 +1280,9 @@ Practise on a partner's hand.
 
 > **Key point:** Blood calcium must stay within narrow limits, because nerves, muscles, heart and clotting need it.
 
-#### Calcium balance (1 of 2)
+#### Calcium balance
 
 Blood calcium must stay within narrow limits, because nerves, muscles, heart and clotting need it. The body protects **blood** calcium first, even if the bones must pay.
-
-#### Calcium balance (2 of 2)
-
-| When blood calcium falls | When blood calcium rises |
-| --- | --- |
-| Parathyroid hormone (PTH) is released | Calcitonin is released, with a small effect in adults |
-| Osteoclasts free calcium from bone | Less calcium leaves the bone |
-| Kidneys keep calcium and activate vitamin D | Kidneys release more calcium |
-| The intestine absorbs more calcium, with the help of vitamin D |  |
 
 #### When bone becomes weak (1 of 2)
 
@@ -1352,11 +1341,11 @@ The skull has 22 bones: 8 around the brain and 14 in the face. Only the lower ja
 
 #### The skull (3 of 4)
 
-![A human skull. Find the forehead bone, the two eye sockets, the cheekbone, the upper jaw and the lower jaw. The thin line at the side is a suture. The jaw was cut to show the roots of the teeth. Photograph: Grey Geezer and MagentaGreen, CC BY-SA 4.0.](../../../img/ph-skull.jpg)
+![The skull from the front. Each colour is another bone. The lower jaw (mandible) is the only bone that moves freely. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-skullfront.jpg)
 
 #### The skull (4 of 4)
 
-![The floor of the skull, seen from above. The brain lies here. The large hole at the bottom is the foramen magnum, where the spinal cord passes. The thin plate at the top lets the smell nerves through. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-skullbase.jpg)
+![The skull from the side. Find the frontal, parietal, temporal and occipital bones. The bones meet at sutures. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-skullside.jpg)
 
 ### Your turn: Skull and fontanelles
 
@@ -1368,7 +1357,7 @@ Match three pictures with meanings.
 
 #### The spine has five regions
 
-![Regions of the spine. Side view with the front of the body on the left. The spine has 7 cervical, 12 thoracic and 5 lumbar vertebrae, the sacrum and the coccyx.](../../../img/an04-spine.svg)
+![The regions of the spine. 7 neck, 12 chest and 5 lower back vertebrae, then the sacrum and the coccyx. From the side you see the curves. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-spine.jpg)
 
 - 7 cervical, 12 thoracic, 5 lumbar
 - Sacrum and coccyx are joined bones
@@ -1396,15 +1385,19 @@ In the adult the spinal cord ends at about the level of the **first or second lu
 
 #### The spine (3 of 3)
 
-![A lumbar vertebra from above. The thick body (top) carries the weight. Behind it is the hole for nerves. Three processes point to the sides and to the back. Photograph: MAKY.OREL, CC0.](../../../img/ph-vertebra.jpg)
-
-### Section 7. The chest
+![Vertebrae from above and from the side. The spinal cord runs through the hole. Nerves leave between two vertebrae. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-vertebra.jpg)
 
 ### Your turn: Spine and chest
 
 Find the ridge of the sternum on yourself.
 
 *8 minutes*
+
+### Section 7. The chest
+
+#### The chest
+
+![The chest. Left: the sternum. Right: 12 pairs of ribs. The sternal angle helps you to find the second rib. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-ribs.jpg)
 
 #### Common errors
 
@@ -1497,7 +1490,11 @@ Mr. Yusuf, 66, had a stroke that weakened his left arm. Two helpers pull him up 
 - Weak muscles leave it without support
 - Never pull a patient up by the arms
 
-#### The upper limb (1 of 3)
+#### The upper limb (1 of 4)
+
+![The skeleton from the front and from behind. Green: the bones of the limbs. Cream: the skull, spine and chest. Picture: OpenStax, CC BY 4.0.](../../../img/tb-skeleton.jpg)
+
+#### The upper limb (2 of 4)
 
 | Bone | Number in both limbs | Place and landmark |
 | --- | --- | --- |
@@ -1506,7 +1503,7 @@ Mr. Yusuf, 66, had a stroke that weakened his left arm. Two helpers pull him up 
 | Humerus | 2 | Upper arm |
 | Ulna | 2 | Forearm, little finger side; forms the point of the elbow |
 
-#### The upper limb (2 of 3)
+#### The upper limb (3 of 4)
 
 | Bone | Number in both limbs | Place and landmark |
 | --- | --- | --- |
@@ -1515,7 +1512,7 @@ Mr. Yusuf, 66, had a stroke that weakened his left arm. Two helpers pull him up 
 | Metacarpals | 10 | Palm |
 | Phalanges | 28 | Fingers; the thumb has two and each finger has three |
 
-#### The upper limb (3 of 3)
+#### The upper limb (4 of 4)
 
 The **acromion** is the landmark for an injection in the deltoid muscle (chapter 6).
 
@@ -1523,7 +1520,7 @@ The **acromion** is the landmark for an injection in the deltoid muscle (chapter
 
 Find each landmark on your own arm.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Section 2. The lower limb
 
@@ -1556,7 +1553,7 @@ Find each landmark on your own arm.
 
 Draw a simple leg and label it.
 
-*9.5 minutes*
+*8 minutes*
 
 ### Section 3. Joints by structure
 
@@ -1596,13 +1593,13 @@ After weeks the soft tissue shortens, and the joint can stay bent. This is calle
 
 #### A synovial joint (2 of 2)
 
-![A real elbow joint, opened from the front. White, smooth cartilage covers the ends of the bones. Strong ligaments hold the joint at both sides. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-elbow.jpg)
+![A synovial joint. Smooth cartilage covers both bones. The capsule holds a thin fluid that lets them slide. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-synovial.jpg)
 
 ### Your turn: Structure of joints
 
 Label and give the work of each part.
 
-*8 minutes*
+*7 minutes*
 
 ### Your turn: Quick check
 
@@ -1624,7 +1621,7 @@ Name them and the side.
 
 #### Six kinds of synovial joint
 
-![Six types of synovial joint. Simple drawings of ball and socket, hinge, pivot, condyloid, saddle and gliding joints with an example and the movement of each.](../../../img/an05-joints.svg)
+![Six types of synovial joint. Each small model shows how the joint moves. The arrows show where it is in the body. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-jointtypes.jpg)
 
 - The shape of the bone ends decides the movement
 - Find each kind on your own body
@@ -1651,7 +1648,7 @@ Name them and the side.
 
 #### Six types of synovial joint (2 of 2)
 
-![The socket of the hip joint. The deep cup is the acetabulum. Three bones meet here: ilium, ischium and pubis. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hip.jpg)
+![The hip joint. The round head of the femur sits deep in the socket. Strong ligaments hold it. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-hipjoint.jpg)
 
 ### Your turn: Six types of joint
 
@@ -1734,13 +1731,7 @@ Discuss how a girl's growth affects birth.
 
 #### When joints are ill (1 of 2)
 
-| Problem | What happens | Usual picture |
-| --- | --- | --- |
-| Sprain | Ligament stretched or torn | Swelling and pain after twisting |
-| Dislocation | Bone out of its socket | Changed shape, severe pain, no movement |
-| Osteoarthritis | Cartilage wears down over years | Pain after use, short stiffness in the morning |
-| Rheumatoid arthritis | The immune system attacks the synovial membrane | Several joints on both sides, long stiffness in the morning |
-| Septic arthritis | Germs inside a joint | One hot, swollen, very painful joint, with fever |
+![The knee joint. (a) from the side, cut open, (b) the menisci from above, (c) from the front. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-knee.jpg)
 
 #### When joints are ill (2 of 2)
 
@@ -1800,6 +1791,7 @@ Answers: **1.** Skull and first vertebra; condyloid; flexion and extension. **2.
 - **Section 4:** Six types of synovial joint
 - **Section 5:** Words for movement
 - **Section 6:** The pelvis and birth
+- **Section 7:** When joints are ill
 
 #### Check yourself
 
@@ -1858,7 +1850,7 @@ His mother asks, "It was only an injection. How can an injection make a child la
 - Each fibre holds threads with thin and thick filaments
 - Muscles pull and never push, so they work in pairs
 
-#### How muscle is built (1 of 2)
+#### How muscle is built (1 of 3)
 
 There are more than 600 skeletal muscles. They make up roughly 30 to 40% of body weight, more in young men and less in older people.
 
@@ -1873,17 +1865,21 @@ There are more than 600 skeletal muscles. They make up roughly 30 to 40% of body
 | Sarcomere | The small unit that shortens |
 | Filaments | Thin actin and thick myosin |
 
-#### How muscle is built (2 of 2)
+#### How muscle is built (2 of 3)
 
 The muscle has a rich supply of blood and nerves. Each muscle has an **origin**, the end that usually stays still, and an **insertion**, the end that moves.
 
 **Muscles only pull. They never push.** For this reason they work in pairs. When you bend the elbow the biceps contracts and the triceps relaxes. When you straighten it, they change places.
 
+#### How muscle is built (3 of 3)
+
+![How a muscle is built. A muscle holds bundles, a bundle holds fibres, and each fibre is one long cell. Picture: OpenStax, CC BY 4.0.](../../../img/tb-musclelevels.jpg)
+
 ### Your turn: Structure of muscle
 
 Name each level from large to small.
 
-*11 minutes*
+*9.5 minutes*
 
 ### Section 2. Contraction step by step
 
@@ -1928,13 +1924,13 @@ A person poisoned by insecticide may stop breathing because the breathing muscle
 
 Take the roles of actin, myosin, calcium and ATP.
 
-*12 minutes*
+*10.5 minutes*
 
 ### Your turn: When it goes wrong
 
 Say which step is disturbed.
 
-*8.5 minutes*
+*7.5 minutes*
 
 ### Your turn: Quick check
 
@@ -2001,21 +1997,15 @@ Place six activities under a source.
 
 #### Main muscle groups (2 of 4)
 
-| Region | Muscle | Main action | For the nurse |
-| --- | --- | --- | --- |
-| Hip | Gluteus medius and minimus | Lift the leg to the side, steady the pelvis | Injection site |
-| Thigh, front | Quadriceps, with vastus lateralis on the outer side | Straightens the knee | Injection site; needed to stand up |
-| Thigh, back | Hamstrings | Bend the knee |  |
-| Lower leg | Gastrocnemius | Points the foot down | Pumps blood back to the heart |
-| Pelvic floor | Levator ani | Holds up bladder, uterus and rectum | Weak after many births; can be trained |
+The calf muscle is called the second heart. Each step squeezes the veins and sends blood upward. In a patient who lies still, blood moves slowly and a clot can form.
 
 #### Main muscle groups (3 of 4)
 
-The calf muscle is called the second heart. Each step squeezes the veins and sends blood upward. In a patient who lies still, blood moves slowly and a clot can form.
+![The main muscles from the front. One side shows muscles under the skin, the other side shows deeper muscles. Picture: OpenStax, CC BY 4.0.](../../../img/tb-musclesfront.jpg)
 
 #### Main muscle groups (4 of 4)
 
-![Muscles of a real hand. The palm of a donated hand. The skin was taken away. Many small muscles move the thumb and the fingers. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hand.jpg)
+![The main muscles from behind. Find the trapezius, deltoid, latissimus dorsi and the gluteal muscles. Picture: OpenStax, CC BY 4.0.](../../../img/tb-musclesback.jpg)
 
 ### Your turn: Main muscle groups
 
@@ -2037,7 +2027,7 @@ Perform the action and name it.
 
 #### Injection sites (1 of 3)
 
-![The sciatic nerve in the thigh. The back of a real thigh. The nerve is as thick as a finger. A needle in the wrong part of the buttock can hit it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-sciatic.jpg)
+![Muscles of the hip and the thigh. Below, right: the back of the hip without the gluteus maximus. The gluteus medius lies high and to the side, and there the injection is safer. Picture: OpenStax, CC BY 4.0.](../../../img/tb-hipmuscles.jpg)
 
 #### Injection sites (2 of 3)
 
@@ -2187,7 +2177,7 @@ Her brother says, "The doctor told her to drink. She drank! Why is her brain ill
 - **Sensory:** Afferent fibres arrive at the brain and cord
 - **Motor:** Efferent fibres exit to muscles and glands
 
-#### The plan of the nervous system (1 of 2)
+#### The plan of the nervous system (1 of 3)
 
 | Division | Parts | Work |
 | --- | --- | --- |
@@ -2199,21 +2189,25 @@ Her brother says, "The doctor told her to drink. She drank! Why is her brain ill
 - **Sensory** (afferent) fibres carry messages **to** the CNS.
 - **Motor** (efferent) fibres carry orders **from** the CNS. The **somatic** part goes to skeletal muscles, which you control. The **autonomic** part goes to the heart, glands and smooth muscle, which work without your will (chapter 9).
 
-#### The plan of the nervous system (2 of 2)
+#### The plan of the nervous system (2 of 3)
 
 To remember: **a**fferent **a**rrives, **e**fferent **e**xits.
+
+#### The plan of the nervous system (3 of 3)
+
+![The nervous system. Central: brain and spinal cord. Peripheral: all nerves and ganglia outside them. Picture: OpenStax, CC BY 4.0.](../../../img/tb-nervoussystem.jpg)
 
 ### Your turn: Plan of the nervous system
 
 Sort eight actions as sensory or motor.
 
-*6 minutes*
+*5 minutes*
 
 ### Section 2. The neuron
 
 #### One neuron, three jobs
 
-![A neuron. Nerve cell with dendrites, cell body, axon with myelin and nodes, and terminals. The signal travels from the cell body to the terminals.](../../../img/an07-neuron.svg)
+![A neuron. Dendrites receive the signal, the axon carries it, and the synapse passes it on. Myelin makes it fast. Picture: OpenStax, CC BY 4.0.](../../../img/tb-neuron.jpg)
 
 - Dendrites receive
 - The axon carries
@@ -2221,7 +2215,7 @@ Sort eight actions as sensory or motor.
 
 #### The neuron (1 of 3)
 
-![Real motor neurons. Nerve cells of the spinal cord, spread on glass. The dark points with long arms are the neurons. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-neuron.jpg)
+![The helper cells. Four kinds in the brain and spinal cord, and two kinds in the nerves outside. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-glia.jpg)
 
 #### The neuron (2 of 3)
 
@@ -2260,7 +2254,7 @@ The **blood–brain barrier** is a tight wall of the brain's small vessels. It l
 
 Label a blank neuron, then compare.
 
-*9 minutes*
+*8 minutes*
 
 ### Section 3. The resting neuron
 
@@ -2280,7 +2274,7 @@ The brain is only about 2% of body weight, but it uses about 20% of the body's o
 
 Place sodium and potassium on a drawing.
 
-*9 minutes*
+*8 minutes*
 
 ### Your turn: Quick check
 
@@ -2356,7 +2350,11 @@ Take part in the line and state each step.
 
 > **Key point:** Many medicines, poisons and drugs of abuse act at the synapse.
 
-#### The synapse (1 of 3)
+#### The synapse (1 of 4)
+
+![A chemical synapse. Small bags release the neurotransmitter. It crosses the gap and opens channels on the next cell. Picture: OpenStax, CC BY 4.0.](../../../img/tb-synapse.jpg)
+
+#### The synapse (2 of 4)
 
 Neurons do not touch. The place where one passes its message to the next is a synapse.
 
@@ -2367,7 +2365,7 @@ Neurons do not touch. The place where one passes its message to the next is a sy
 5. The next cell becomes more likely to fire (excitatory) or less likely to fire (inhibitory).
 6. The neurotransmitter is broken down or taken back.
 
-#### The synapse (2 of 3)
+#### The synapse (3 of 4)
 
 | Neurotransmitter | Main work | When it is disturbed |
 | --- | --- | --- |
@@ -2379,7 +2377,7 @@ Neurons do not touch. The place where one passes its message to the next is a sy
 | Glutamate | Excites the brain | Too much harms neurons after a stroke |
 | Endorphins | Reduce pain | Morphine acts on the same receptors |
 
-#### The synapse (3 of 3)
+#### The synapse (4 of 4)
 
 **Alcohol, benzodiazepines and opioids all slow the brain. Taken together they can stop breathing.** Always ask what a sleepy patient has taken.
 
@@ -2536,7 +2534,7 @@ Mr. Chen, 63, is eating breakfast. His cup falls. The right side of his face han
 
 #### Each lobe has its own work
 
-![The brain from the left side. Four lobes, the cerebellum and the brainstem, with the work of each and two speech areas. The front of the head is on the left.](../../../img/an08-brain.svg)
+![The lobes of the brain. Frontal: red. Parietal: blue. Temporal: yellow. Occipital: green. The cerebellum lies below. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-brainlobes.jpg)
 
 - Frontal: movement, planning and speech
 - Parietal: touch. Occipital: sight
@@ -2549,7 +2547,7 @@ The adult brain weighs about 1.3 to 1.4 kg and is as soft as firm yoghurt.
 
 #### The brain (2 of 2)
 
-![A real brain, cut in the middle. 1 cerebrum, 2 thalamus, 3 hypothalamus, 4 midbrain, 5 pons, 6 cerebellum, 7 medulla, 8 spinal cord. Photograph: John A. Beal, Louisiana State University, CC BY 2.5.](../../../img/ph-brain.jpg)
+![The brain in the head. Seen from the side. The brainstem joins the brain with the spinal cord. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-brainmiddle.jpg)
 
 #### The sides are crossed
 
@@ -2615,7 +2613,7 @@ A network in the brainstem keeps us awake. Damage to the brainstem can cause com
 
 #### Brainstem (3 of 3)
 
-![Cerebellum and brainstem from below. The cranial nerves leave the brainstem like white threads. Find the vagus nerve. Photograph: Adrian Halga, CC BY-SA 3.0.](../../../img/ph-cerebellum.jpg)
+![The brainstem. Three parts: midbrain, pons and medulla. The medulla controls breathing and the heart beat. Picture: OpenStax, CC BY 4.0.](../../../img/tb-brainstem.jpg)
 
 ### Your turn: Parts of the brain
 
@@ -2641,7 +2639,7 @@ From outside to inside: hair, skin, skull, three membranes, fluid.
 - **Arachnoid:** Web-like middle layer
 - **Pia:** Thin inner layer on the brain
 
-#### Meninges (1 of 2)
+#### Meninges (1 of 3)
 
 | Layer | Form | Bleeding near it |
 | --- | --- | --- |
@@ -2649,7 +2647,7 @@ From outside to inside: hair, skin, skull, three membranes, fluid.
 | Arachnoid mater | Thin, like a web | Between dura and arachnoid: subdural, usually from veins, often slow |
 | Pia mater | Very thin, on the brain | Between arachnoid and pia: subarachnoid, sudden terrible headache |
 
-#### Meninges (2 of 2)
+#### Meninges (2 of 3)
 
 To remember: the meninges **PAD** the brain: Pia, Arachnoid, Dura, from inside to outside.
 
@@ -2661,17 +2659,25 @@ A rash that does not fade when pressed with a glass is a danger sign, and in dar
 
 **It can kill within hours.**
 
-#### Cerebrospinal fluid (CSF) (1 of 2)
+#### Meninges (3 of 3)
+
+![The three meninges. From outside to inside: dura mater, arachnoid mater, pia mater. In meningitis they are inflamed. Picture: OpenStax, CC BY 4.0.](../../../img/tb-meninges.jpg)
+
+#### Cerebrospinal fluid (CSF) (1 of 3)
 
 CSF is a clear fluid made in spaces inside the brain called **ventricles**. It flows around the brain and cord and returns to the blood.
 
 An adult has about 125 to 150 mL and makes about 500 mL a day, so it is renewed three or four times daily. It cushions the brain, carries substances and removes waste.
 
-#### Cerebrospinal fluid (CSF) (2 of 2)
+#### Cerebrospinal fluid (CSF) (2 of 3)
 
 If the flow is blocked, fluid collects. This is **hydrocephalus**. In a baby the head grows too fast, because the sutures are open. Measure the head and compare it with the growth chart.
 
 Clear fluid that runs from the nose or ear after a head injury may be CSF. **Do not pack the nose or ear, and do not put a tube through the nose.** Cover loosely and report.
+
+#### Cerebrospinal fluid (CSF) (3 of 3)
+
+![The way of the CSF. It is made in the ventricles, flows around the brain and cord, and returns to the blood at the top. Picture: OpenStax, CC BY 4.0.](../../../img/tb-csf.jpg)
 
 #### Blood supply
 
@@ -2718,7 +2724,7 @@ There are **31 pairs** of spinal nerves.
 
 #### The spinal cord (3 of 3)
 
-![The spinal cord in the spine. The back of the spine was opened. The dura (a strong skin) was cut and pulled to the sides. The cord lies inside, and nerves leave it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-cord.jpg)
+![The spinal cord, cut across. Above: a drawing. Below: a real slide. The grey matter in the middle looks like a butterfly. Picture: OpenStax, CC BY 4.0.](../../../img/tb-cord.jpg)
 
 ### Your turn: Spinal cord
 
@@ -2931,7 +2937,7 @@ Mr. Osman, 70, stands up quickly from bed to go to the toilet. He takes tablets 
 - Swallowing and voice: IX and X
 - Shoulders XI, tongue XII
 
-#### Cranial nerves (1 of 3)
+#### Cranial nerves (1 of 4)
 
 Twelve pairs of nerves leave the brain directly. They are numbered from front to back.
 
@@ -2942,7 +2948,7 @@ Twelve pairs of nerves leave the brain directly. They are numbered from front to
 | III | Oculomotor | Eye movement, opens the lid, narrows the pupil | Light on the pupil; follow a finger |
 | IV | Trochlear | Moves the eye down when it looks toward the nose | Follow a finger |
 
-#### Cranial nerves (2 of 3)
+#### Cranial nerves (2 of 4)
 
 Twelve pairs of nerves leave the brain directly. They are numbered from front to back.
 
@@ -2953,7 +2959,7 @@ Twelve pairs of nerves leave the brain directly. They are numbered from front to
 | VII | Facial | Face movement, taste at the front of the tongue | Smile, close the eyes tightly, raise the brows |
 | VIII | Vestibulocochlear | Hearing and balance | Whisper behind the person |
 
-#### Cranial nerves (3 of 3)
+#### Cranial nerves (3 of 4)
 
 Twelve pairs of nerves leave the brain directly. They are numbered from front to back.
 
@@ -2963,6 +2969,10 @@ Twelve pairs of nerves leave the brain directly. They are numbered from front to
 | X | Vagus | Voice, swallowing, heart, lungs and gut | Say "ah"; listen to the voice |
 | XI | Accessory | Turns the head, lifts the shoulders | Shrug against your hands |
 | XII | Hypoglossal | Moves the tongue | Put the tongue out |
+
+#### Cranial nerves (4 of 4)
+
+![The twelve cranial nerves. The brain seen from below. The numbers go from front to back. Picture: OpenStax, CC BY 4.0.](../../../img/tb-cranial.jpg)
 
 #### Look at the forehead
 
@@ -2990,7 +3000,7 @@ Nerves V, VII, IX, X and XII work together when we swallow. After a stroke, food
 
 Perform each test on yourself.
 
-*15 minutes*
+*13.5 minutes*
 
 ### Your turn: Stroke or facial nerve
 
@@ -3002,7 +3012,7 @@ Decide and give the reason.
 
 Mark thumb, nipple line and navel.
 
-*14 minutes*
+*12 minutes*
 
 ### Your turn: Quick check
 
@@ -3021,6 +3031,10 @@ Answer in pairs.
 | 80–90 | Check and close | Exit note: one position I will correct |
 
 ### Section 2. Spinal nerves
+
+#### Spinal nerves
+
+![Inside a nerve. A nerve is a cable. It holds bundles of axons and small blood vessels. Below: a real slide. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-nerve.jpg)
 
 #### Dermatomes (1 of 2)
 
@@ -3045,7 +3059,7 @@ During a difficult birth, strong pulling on the baby's head can stretch the brac
 
 #### Plexuses (2 of 2)
 
-![Three large nerves of the arm. The armpit of a donated body. The median, ulnar and radial nerves run together to the hand. Pressure from a crutch can harm them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-arm.jpg)
+![Spinal nerves and their networks. Nerves of the neck, arm, lower back and leg join in plexuses before they reach the limbs. Picture: OpenStax, CC BY 4.0.](../../../img/tb-plexuses.jpg)
 
 #### Protect four nerves in every still patient
 
@@ -3295,7 +3309,7 @@ Place one example on the path.
 
 #### The eye focuses light on the retina
 
-![The eye. Section of the eye: cornea, iris, pupil, lens, vitreous body, retina, macula, optic nerve and sclera. Light is focused on the retina.](../../../img/an10-eye.svg)
+![The eye. Light passes the cornea, the pupil and the lens, and falls on the retina. The fovea sees best. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-eye.jpg)
 
 - Cornea and lens focus
 - Rods see in dim light, cones see colour
@@ -3384,7 +3398,7 @@ Answer on small boards.
 
 #### The ear hears and keeps us steady
 
-![The ear. Outer ear with canal, middle ear with three small bones and a tube to the throat, inner ear with semicircular canals, cochlea and nerve.](../../../img/an10-ear.svg)
+![The ear. Sound moves the eardrum, then three small bones, then the fluid in the cochlea. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-ear.jpg)
 
 - Outer and middle ear carry sound
 - The cochlea makes nerve signals
@@ -3447,9 +3461,7 @@ Label the ear; plan fall prevention.
 
 #### Smell, taste and touch (2 of 2)
 
-**Touch.** The skin has receptors for light touch, pressure, vibration, heat and cold. They are close together on the fingertips and lips, and far apart on the back.
-
-**Position sense.** Receptors in muscles and joints tell you where your arm is when your eyes are closed. This sense is called **proprioception**.
+![The tongue and the taste buds. Taste buds sit in small bumps called papillae. Picture: OpenStax, CC BY 4.0.](../../../img/tb-tongue.jpg)
 
 ### Your turn: Smell, taste and touch
 
@@ -3472,14 +3484,14 @@ Pain is always personal, and a person's report of pain should be respected.
 - **Cord:** Rubbing, warmth and opioids
 - **Brain:** Trust, company and explanation
 
-#### The pathway (1 of 3)
+#### The pathway (1 of 2)
 
 1. **Start:** damaged tissue releases chemicals such as prostaglandins. They wake pain receptors.
 2. **Travel:** fast fibres bring sharp pain, and slow fibres bring dull, burning pain. They enter the back of the cord, cross to the other side and go up to the brain.
 3. **Feel:** the thalamus and cortex tell where and how strong. The limbic system adds fear and sadness.
 4. **Control:** the brain sends signals down the cord that make the pain weaker or stronger. Endorphins act here.
 
-#### The pathway (2 of 3)
+#### The pathway (2 of 2)
 
 Where help acts
 
@@ -3489,10 +3501,6 @@ Where help acts
 | Travel | Local anaesthetic |
 | Control in the cord | Rubbing, massage, warmth, opioids |
 | Feel | Explanation, trust, music, prayer, company, opioids |
-
-#### The pathway (3 of 3)
-
-When you rub a painful elbow, touch signals partly close the "gate" for pain in the cord. This idea is called the **gate control theory**. It explains why **your presence and your hands are part of pain treatment.**
 
 #### Pain may be felt far from its cause
 
@@ -3586,7 +3594,7 @@ Work in pairs. One closes the eyes. The other gives a cup of water, first withou
 - **Section 1:** How sensation works
 - **Section 2:** The eye: how we see
 - **Section 4:** Smell, taste and touch
-- **Section 5:** Pain: kinds of pain
+- **Section 5:** Pain: the pathway, kinds of pain
 
 #### Check yourself
 
@@ -3686,11 +3694,15 @@ Most hormones are controlled by **negative feedback**.
 
 Sort eight messages.
 
-*13.5 minutes*
+*10.5 minutes*
 
 ### Section 2. Where the glands are
 
-#### Where the glands are (1 of 3)
+#### Where the glands are (1 of 5)
+
+![The endocrine glands. Each gland sends its hormones into the blood. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-endocrine.jpg)
+
+#### Where the glands are (2 of 5)
 
 | Gland | Place | Main hormones |
 | --- | --- | --- |
@@ -3700,7 +3712,7 @@ Sort eight messages.
 | Thyroid | Front of the neck, below the voice box | T3, T4, calcitonin |
 | Parathyroids (usually 4) | Behind the thyroid | PTH |
 
-#### Where the glands are (2 of 3)
+#### Where the glands are (3 of 5)
 
 | Gland | Place | Main hormones |
 | --- | --- | --- |
@@ -3709,21 +3721,25 @@ Sort eight messages.
 | Pancreas | Behind the stomach | Insulin, glucagon |
 | Ovaries or testes | Pelvis or scrotum | Oestrogen, progesterone, testosterone |
 
-#### Where the glands are (3 of 3)
+#### Where the glands are (4 of 5)
 
 The heart, kidneys, fat, gut and placenta also make hormones. For example, the kidneys make **erythropoietin**, which tells the bone marrow to make red cells. This is why people with kidney failure become anaemic.
+
+#### Where the glands are (5 of 5)
+
+![The hypothalamus and the pituitary. The pituitary hangs under the brain like a small berry. It has a front part and a back part. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pituitary.jpg)
 
 ### Your turn: Glands on the body
 
 Place it on the outline; name a hormone.
 
-*13 minutes*
+*10.5 minutes*
 
 ### Your turn: Pituitary
 
 Match six hormones and targets.
 
-*12 minutes*
+*9 minutes*
 
 ### Your turn: Quick check
 
@@ -3806,7 +3822,7 @@ The thyroid has two lobes joined by a bridge, like a butterfly at the front of t
 
 #### The thyroid (2 of 2)
 
-![Thyroid tissue under the microscope. The gland is made of small round bags. They store the hormone in a pink jelly until the body needs it. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-thyroid.jpg)
+![The thyroid gland from the front. It lies on the trachea, below the larynx. When it grows, the neck becomes thick (goitre). Picture: OpenStax College, CC BY 3.0.](../../../img/tb-thyroid.jpg)
 
 #### The control loop
 
@@ -4008,9 +4024,13 @@ His father thinks that he has malaria. A neighbour says, "Give him a sweet drink
 
 ### Section 1. The adrenal glands
 
-#### The adrenal glands
+#### The adrenal glands (1 of 2)
 
 Two small glands sit on top of the kidneys like caps. Each is really two glands in one.
+
+#### The adrenal glands (2 of 2)
+
+![The adrenal gland. It sits on the kidney. The outer cortex and the inner medulla make different hormones. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-adrenal.jpg)
 
 #### Thirst, urine and weight loss: test today
 
@@ -4066,13 +4086,13 @@ It works as part of the sympathetic system (chapter 9). In seconds the heart is 
 
 Match hormone, work and disease.
 
-*11.5 minutes*
+*10 minutes*
 
 ### Your turn: Steroid safety
 
 Write a warning card in plain words.
 
-*8.5 minutes*
+*7 minutes*
 
 ### Section 2. The stress response
 
@@ -4104,7 +4124,7 @@ A short stress protects life. A long stress harms sleep, blood pressure, glucose
 
 Place events on a timeline.
 
-*11 minutes*
+*9.5 minutes*
 
 ### Your turn: Quick check
 
@@ -4145,7 +4165,7 @@ The pancreas lies behind the stomach. Most of it makes digestive juice. Scattere
 
 #### The pancreas and blood glucose (2 of 3)
 
-![An islet in the pancreas. One group of hormone cells between the cells that make digestive juice. The blue cells make insulin. Photograph: Afferent, CC BY-SA 3.0.](../../../img/ph-islet.jpg)
+![The pancreas and its islets. Alpha cells make glucagon and beta cells make insulin. Small picture: a real islet. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pancreas.jpg)
 
 #### The pancreas and blood glucose (3 of 3)
 

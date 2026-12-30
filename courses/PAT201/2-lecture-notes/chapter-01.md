@@ -53,7 +53,7 @@ A cell that receives a new load changes, so that it can live with it. **Adaptati
 
 Muscle cells of the heart hardly divide. So the heart can grow only by hypertrophy.
 
-![Hypertrophy of the left ventricle. A heart that was opened, from a person with high blood pressure. The cut wall of the left ventricle (left side of the picture) is very thick, and the room inside is narrow. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-hypertrophy.jpg)
+![Four hearts, cut open. Normal, dilated (wide and weak), hypertrophic (thick wall, small room) and restrictive (stiff). Picture: Npatchett, CC BY-SA 4.0.](../../../img/tb-cardiomyopathy.jpg)
 
 **Dysplasia is a warning.** It can go back, or become cancer after years. **This is the reason for cervical screening: we find it while it can still be cured.**
 
@@ -124,9 +124,9 @@ Too little apoptosis lets cancer cells live. Too much is a part of some brain di
 | **Gangrene, dry** | Black, dry, clear border | Toes with closed arteries |
 | **Gangrene, wet** | Swollen, wet, bad smell, no clear border | Infected foot, bowel. **Emergency** |
 
-![A dead area in the heart wall. A slice of a human heart. The thick ring is the left ventricle. A blocked artery killed a part of this muscle. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-infarct.jpg)
+![A heart attack. A blocked coronary artery. The dark area is heart muscle without blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartattack.jpg)
 
-![Dry gangrene of the foot. A preserved foot. The arteries were too narrow. The toes and the front of the foot are dark, dry and shrunken, and the border is clear. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-gangrene.jpg)
+![Where pressure ulcers begin. Bone lies close under the skin at these points. Look at each one every day. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-pressuresites.jpg)
 
 A **gas gangrene** with bubbles under the skin that crackle, and very strong pain, kills within a day. **Call at once.**
 

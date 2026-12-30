@@ -154,11 +154,11 @@ Eight quizzes of **10 marks** and 15 minutes. They are written in the first minu
 
 | Quiz | Chapters | Form |
 |---|---|---|
-| 1 | 1–2 | Five photographs: which change? Five short questions |
+| 1 | 1–2 | Five pictures: which change? Five short questions |
 | 2 | 3–4 | Ten short questions |
 | 3 | 5 | Four calculations, two decisions |
 | 4 | 6–7 | One patient: type, stage, first action |
-| 5 | 8 | Five photographs or X-rays, five questions |
+| 5 | 8 | Five pictures or X-rays, five questions |
 | 6 | 9–10 | Ten short questions |
 | 7 | 11–12 | One patient, five questions |
 | 8 | 13 | Glasgow scores and first actions |

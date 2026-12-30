@@ -22,7 +22,7 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 
 ## 1. The female organs
 
-![Female organs inside the body. Front view of the uterus with two uterine tubes and two ovaries, the cervix and the vagina.](../../../img/ap12-female.svg)
+![The female organs from the side. The uterus lies between the bladder and the rectum. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-female.jpg)
 
 ### Inside
 
@@ -34,7 +34,7 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 | **Cervix** | Narrow lower end of the uterus | Cancer here comes from a virus, **HPV**. A vaccine and screening prevent it |
 | **Vagina** | Elastic tube of about 7 to 10 cm; way for blood, sex and birth | Acid from good bacteria protects it. **It cleans itself. Do not wash inside** |
 
-![The organs in a real female pelvis. A view from above. The uterus lies between the bladder (front, bottom) and the rectum (back, top). An ovary lies on each side. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pelvis.jpg)
+![Ovary, tube and uterus. The egg leaves the ovary. Sperm and egg usually meet in the tube. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-uterus.jpg)
 
 ### Outside: the vulva
 
@@ -91,7 +91,7 @@ Menstrual blood is not dirty, and a girl with a period is not ill. Schools and w
 
 ## 3. The male organs
 
-![Male organs, side view. Bladder, prostate, seminal vesicle, urethra, testis with epididymis, and the vas deferens. The rectum lies behind.](../../../img/ap12-male.svg)
+![The male organs from the side. Sperm is made in the testis and stored in the epididymis. The duct passes behind the bladder. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-male.jpg)
 
 | Organ | What it does | In practice |
 |---|---|---|

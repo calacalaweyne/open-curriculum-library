@@ -48,7 +48,7 @@ Every description in anatomy starts from one agreed position:
 
 We describe the body **as if** it were in this position, even when the patient is lying on one side. Left and right always mean the **patient's** left and right. When you face a patient, the patient's right hand is on your left. Mistakes about sides have led to operations on the wrong limb.
 
-![Words for direction. Person facing you, with arrows for superior and inferior, medial and lateral, proximal and distal. The right side of the patient is on your left.](../../../img/an01-directions.svg)
+![Words for direction. Left: the body from the side. Right: the body from the front. Notice that right and left belong to the patient. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-directions.jpg)
 
 ## 3. Words for direction
 
@@ -92,13 +92,13 @@ A plane is an imaginary flat cut through the body. Scan pictures are seen in pla
 - A **frontal** (coronal) plane divides front from back.
 - A **transverse** plane divides upper from lower. A computed tomography scan is usually shown as transverse pictures, seen from the feet, so the patient's right side is on the **left** of the picture.
 
-![A real transverse section of the abdomen. A thin slice through a donated body, seen from above. The belly is at the top, and the backbone is at the bottom. Find the liver, the kidneys and the aorta. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-section.jpg)
+![Three planes through the body. Sagittal divides right and left, frontal divides front and back, transverse divides top and bottom. Picture: OpenStax, CC BY 3.0.](../../../img/tb-planes.jpg)
 
 ## 5. Body cavities
 
 Organs lie in closed spaces that protect them and let them move and change size.
 
-![Body cavities. Front view of the head and trunk with the cranial, vertebral, thoracic, abdominal and pelvic cavities, and the diaphragm between chest and abdomen.](../../../img/an01-cavities.svg)
+![Body cavities from the side and from the front. The brain and spinal cord lie in the back cavity. The diaphragm separates the chest from the abdomen. Picture: OpenStax, CC BY 3.0.](../../../img/tb-cavities.jpg)
 
 | Cavity | Main contents | Protected by |
 |---|---|---|
@@ -111,6 +111,8 @@ Organs lie in closed spaces that protect them and let them move and change size.
 The **diaphragm** is the muscle that separates the thoracic cavity from the abdominal cavity. The abdominal and pelvic cavities have no wall between them. This is why infection in the pelvis can spread upward into the abdomen.
 
 A cavity can also be a danger. The skull cannot stretch. If blood collects inside it after an injury, the pressure rises and the brain is squeezed.
+
+![The four quadrants of the abdomen. Two lines cross at the navel. The patient's right side is on the left side of the picture. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-regions.jpg)
 
 ### The four quadrants
 

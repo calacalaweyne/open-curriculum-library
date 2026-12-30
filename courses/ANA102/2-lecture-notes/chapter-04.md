@@ -42,9 +42,11 @@ Each day some water stays behind when blood passes the capillaries (chapter 3). 
 
 **The spleen** can become very large in malaria and other illnesses. A blow to the left side can then tear it. **Pain in the upper left abdomen after a fall, with a fast pulse, may be bleeding inside.** People without a spleen catch some infections very fast. They need extra vaccines, and help at once for any fever.
 
-![A living spleen. A view through a camera in the abdomen. A healthy spleen is purple, smooth and soft, and bleeds easily. Photograph: Hic et nunc, CC BY-SA 3.0.](../../../img/ph-spleen.jpg)
+![The spleen. It lies on the left, under the diaphragm. It filters the blood. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-spleen.jpg)
 
 ## 2. The first defence: fast, and the same for all
+
+![The lymph system. Vessels, nodes, tonsils, thymus, spleen and bone marrow work together. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-lymph.jpg)
 
 This is **innate** immunity. You are born with it. It starts within minutes and does not remember.
 
@@ -60,6 +62,8 @@ This is **innate** immunity. You are born with it. It starts within minutes and 
 **In practice:** a tube, a needle or a catheter opens a door in the wall. **Remove every tube as soon as it is not needed.** Antibiotics that are not needed kill the good bacteria too.
 
 ### Inflammation
+
+![Where lymph begins. Fluid between the cells enters small lymph vessels. Flaps let it in and do not let it out. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-lymphcap.jpg)
 
 Injured cells release **histamine** and other messengers. Vessels open and become leaky. This gives five signs.
 

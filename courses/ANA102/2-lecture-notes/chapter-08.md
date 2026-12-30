@@ -30,7 +30,7 @@ Most digestion and nearly all absorption happen here. In a living adult it is ab
 
 The wall has folds. On the folds stand fingers, the **villi**. On each cell of a villus stand even smaller fingers, the **microvilli**. Together they give a surface of about 30 square metres or more.
 
-![A piece of small intestine. The bowel hangs on the mesentery. Its arteries make arches and send small branches to the wall. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-bowel.jpg)
+![The small intestine. Duodenum, jejunum and ileum. Together they are the longest part of the tube. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-smallbowel.jpg)
 
 ![One villus of the small intestine. A finger of the gut wall with capillaries that take sugars and amino acids, and a lymph vessel that takes fats.](../../../img/ap08-villus.svg)
 
@@ -46,6 +46,8 @@ The lining is new every three to five days. It needs food in the gut to stay hea
 In diarrhoea and in severe malnutrition the villi become flat. The child eats, but takes up less. **Zinc** for 10 to 14 days helps the lining to repair itself.
 
 ## 2. The pancreas and bile
+
+![Liver, gallbladder and pancreas. Ducts bring bile and pancreatic juice into the duodenum. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-accessory.jpg)
 
 ### The pancreas
 
@@ -67,6 +69,8 @@ The liver makes about 600 to 1,000 mL of **bile** a day. The **gallbladder** sto
 Bile contains **bile salts**, cholesterol, water and **bilirubin**. Bile salts work like dish soap. They break large drops of fat into tiny ones, so that lipase can reach them. **They are not enzymes.** In the ileum about 95% of them are taken back and used again.
 
 ### Back to Mrs. Adeyemi
+
+![The gallbladder. It lies under the liver and stores bile. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-gallbladder.jpg)
 
 1. A **stone** left the gallbladder and blocks the bile duct.
 2. After fat the gallbladder squeezes against the stone: **pain in waves**. The diaphragm shares its nerve with the shoulder: referred pain.
@@ -132,7 +136,7 @@ It takes up water and salts, and it stores stool. Trillions of **bacteria** live
 
 About 9 litres of liquid enter the gut each day: 2 from drinks and food, and 7 from our own juices. The small intestine takes back about 8, and the colon about 1. Only about 0.1 to 0.2 litres leave with the stool. **When this fails, a person can lose litres within hours.**
 
-![The start of the large intestine, opened. The ileum enters through a valve. The thin tube at the bottom is the appendix. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-caecum.jpg)
+![The large intestine. It begins at the caecum with the appendix, and ends at the anal canal. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-largebowel.jpg)
 
 ### Going to the toilet
 

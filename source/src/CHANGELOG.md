@@ -23,10 +23,10 @@ The first public release of the Open Curriculum Library.
 - PSY201 Health Psychology has a course outline, lecture notes, slides, lesson plans and assignments, with a four-week behaviour change project, six invented cases and eight role play cards.
 - The other 35 nursing courses have a course outline.
 
-**Real photographs**
+**Textbook pictures**
 
-- ANA101, ANA102 and PAT201 show real human organs, X-rays, scans and microscope pictures. Diagrams stay only where a process must be explained.
-- *Picture credits* in the lecturer handbook names the author, licence and source of each photograph.
+- ANA101, ANA102 and PAT201 use coloured and labelled textbook pictures of the organs, from OpenStax and Blausen Medical. X-rays, scans, microscope pictures and signs on the skin are photographs. Our own diagrams stay where a process must be explained.
+- *Picture credits* in the lecturer handbook names the author, licence and source of each picture.
 
 **Course names and divisions**
 

@@ -55,6 +55,8 @@ Most hormones are controlled by **negative feedback**.
 
 ## 2. Where the glands are
 
+![The endocrine glands. Each gland sends its hormones into the blood. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-endocrine.jpg)
+
 | Gland | Place | Main hormones |
 |---|---|---|
 | Hypothalamus | Deep in the brain | Releasing hormones, ADH, oxytocin |
@@ -68,6 +70,8 @@ Most hormones are controlled by **negative feedback**.
 | Ovaries or testes | Pelvis or scrotum | Oestrogen, progesterone, testosterone |
 
 The heart, kidneys, fat, gut and placenta also make hormones. For example, the kidneys make **erythropoietin**, which tells the bone marrow to make red cells. This is why people with kidney failure become anaemic.
+
+![The hypothalamus and the pituitary. The pituitary hangs under the brain like a small berry. It has a front part and a back part. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pituitary.jpg)
 
 ## 3. The control centre
 
@@ -114,7 +118,7 @@ The thyroid has two lobes joined by a bridge, like a butterfly at the front of t
 - make the heart faster and stronger;
 - help growth and, above all, the **growth of the brain** before birth and in the first years.
 
-![Thyroid tissue under the microscope. The gland is made of small round bags. They store the hormone in a pink jelly until the body needs it. Photograph: Berkshire Community College Bioscience Image Library, CC0.](../../../img/ph-thyroid.jpg)
+![The thyroid gland from the front. It lies on the trachea, below the larynx. When it grows, the neck becomes thick (goitre). Picture: OpenStax College, CC BY 3.0.](../../../img/tb-thyroid.jpg)
 
 ![Control of the thyroid. Hypothalamus, pituitary and thyroid release hormones in a chain. Enough thyroid hormone stops the first two steps.](../../../img/an11-axis.svg)
 

@@ -24,7 +24,7 @@ The next evening he has a fever of 38.6 °C and breathes 28 times a minute.
 
 The digestive tract is a tube of about 5 to 7 metres in a living adult, from mouth to anus. **What is inside the tube is still outside the body**, until it passes the wall.
 
-![The digestive tract and its helpers. Mouth, oesophagus, stomach, small and large intestine, with liver, gallbladder and pancreas beside them.](../../../img/ap07-tract.svg)
+![The digestive system. One tube from the mouth to the anus. The salivary glands, liver, gallbladder and pancreas help. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-digestive.jpg)
 
 | Task | Where |
 |---|---|
@@ -36,8 +36,6 @@ The digestive tract is a tube of about 5 to 7 metres in a living adult, from mou
 | **Remove** | Rectum and anus |
 
 The helpers are the salivary glands, liver, gallbladder and pancreas. Food does not pass through them. They send their liquids into the tube.
-
-![The organs of the upper abdomen. A real abdomen. The stomach was lifted. Behind it lie the pancreas, the duodenum and the start of the small intestine. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pancreas.jpg)
 
 ### Four layers of the wall
 
@@ -54,6 +52,8 @@ The peritoneum covers most organs of the abdomen. If the tube gets a hole, its c
 
 ## 2. The mouth
 
+![The four layers of the wall. From inside to outside: mucosa, submucosa, muscle layer and serosa. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-gutwall.jpg)
+
 A child has **20** milk teeth, and an adult has **32**, with the four wisdom teeth. Hard **enamel** covers the crown. It cannot repair itself.
 
 Bacteria on the teeth change sugar into acid, and the acid makes holes. **How often you eat sugar matters more than how much.** Clean the teeth twice a day with fluoride toothpaste. A brush or a clean chewing stick can work, if it reaches every side. A baby should not sleep with a bottle of milk or juice.
@@ -61,6 +61,8 @@ Bacteria on the teeth change sugar into acid, and the acid makes holes. **How of
 **Saliva**, about 1 to 1.5 litres a day, does four things: it wets, it cleans, it carries taste, and its enzyme **amylase** starts to break starch. A dry mouth becomes sore and infected. Many medicines, oxygen by mask and fasting dry the mouth. **Mouth care for a patient who does not eat is as important as for one who eats.** It also helps to prevent pneumonia.
 
 ## 3. Swallowing
+
+![The three salivary glands. Ducts bring the saliva into the mouth. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-salivary.jpg)
 
 About 25 muscles and several cranial nerves work together in one or two seconds.
 
@@ -116,7 +118,7 @@ Carbohydrates leave the stomach first, then protein, and fat last. The stomach i
 
 A person whose stomach was removed, or who has no intrinsic factor, needs B12 by injection or in high doses for life. Without it come anaemia, tingling feet and memory problems.
 
-![Inside a living stomach. A view through an endoscope. The lining is pink, wet and smooth. The dark hole is the pylorus, the way to the duodenum. Photograph: Ignis, CC BY-SA 3.0.](../../../img/ph-stomach.jpg)
+![The stomach. Three muscle layers mix the food. The pylorus lets small portions into the duodenum. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-stomach.jpg)
 
 ### When protection fails
 

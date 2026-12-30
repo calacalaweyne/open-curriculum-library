@@ -24,7 +24,7 @@ Pressure 178/104, pulse 108, breathing 28, saturation 90%, crackles in both lung
 
 It is an **inflammation in the wall of arteries**, and not only "fat in a pipe". It begins in young people and needs decades.
 
-![Atherosclerosis of the aorta. The aorta was opened to show its inner side. It should be smooth and pale. Here it is rough, with yellow plaques and open sores. Photograph: CDC / Dr. Edwin P. Ewing, Jr., Public domain.](../../../img/ph-athero.jpg)
+![A normal and a diseased artery. Fat and cells form a plaque. When it breaks, a clot closes the vessel. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-diseasedartery.jpg)
 
 1. Tobacco, pressure, sugar and high LDL cholesterol injure the **inner lining**.
 2. LDL goes into the wall and changes.
@@ -58,7 +58,7 @@ The most dangerous plaque is often **soft**, with a thin cap, and not the larges
 
 **Typical:** pressure or weight behind the breastbone, to the arm, neck, jaw or back; sweating, nausea, fear. **In women, old people and people with diabetes** it is often only breathlessness, weakness, nausea or pain in the upper belly.
 
-![The coronary arteries. A metal rod lifts the heart. The right and left coronary arteries run on its surface and feed the muscle. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-coronary.jpg)
+![A heart attack. A blocked coronary artery. The dark area is heart muscle without blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartattack.jpg)
 
 | ECG | Meaning |
 |---|---|
@@ -91,7 +91,7 @@ It is usually called hypertension at **140/90 mmHg or more**, measured on at lea
 | **Eye** | Bleeding, loss of sight |
 | **Aorta** | Widens, or its wall tears: sudden "tearing" pain in chest and back |
 
-![A heart after years of high pressure. This heart is much larger and heavier than a normal heart of the size of a fist. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-lvh.jpg)
+![High pressure harms heart and vessels. The heart works too hard and grows. The artery wall becomes thick and fatty. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-highbp.jpg)
 
 **Emergency:** 180/120 or more **with** signs of damage: confusion, chest pain, breathlessness, loss of sight, seizure. The pressure is lowered **in a controlled way**, usually by not more than about a quarter in the first hour. A fast fall can cause a stroke. **Never put a capsule of nifedipine under the tongue.**
 
@@ -123,6 +123,8 @@ The heart cannot pump enough blood for the need of the body, or can do so only w
 
 **Why pillows?** When he lies flat, blood from the legs returns to the heart, the weak left side cannot move it on, and the lungs fill.
 
+![Signs of heart failure. Swollen legs and abdomen, water around the lungs, full neck veins, a large liver, tiredness and short breath. Picture: myUpchar, CC BY-SA 4.0.](../../../img/tb-failuresigns.jpg)
+
 ### Defence that harms
 
 Less flow → the kidney thinks that the body is dry → renin, aldosterone, sympathetic nerves → more salt and water, narrow vessels, fast heart → **the weak heart must work harder**. Modern medicines block this circle.
@@ -148,7 +150,7 @@ Less flow → the kidney thinks that the body is dry → renin, aldosterone, sym
 | **Mitral** | Breathless, atrial fibrillation, clots; often seen first in **pregnancy** | Tired, breathless |
 | **Aortic** | **Fainting, angina, breathless** on effort | Large pulse, palpitations |
 
-![Narrow mitral valve. The valve seen from the left atrium. Rheumatic fever made its flaps thick and joined them. Only a narrow slit is left. Photograph: CDC / Dr. Edwin P. Ewing, Jr., Public domain.](../../../img/ph-valve.jpg)
+![A narrow mitral valve. Blood cannot pass easily from the left atrium, and waits in the lungs. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-mitral.jpg)
 
 **Rheumatic fever:** sore throat from group A streptococcus → 2 to 4 weeks later antibodies attack the **heart**, joints, brain and skin. Mostly from 5 to 15 years.
 

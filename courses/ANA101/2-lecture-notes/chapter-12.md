@@ -24,6 +24,8 @@ His father thinks that he has malaria. A neighbour says, "Give him a sweet drink
 
 Two small glands sit on top of the kidneys like caps. Each is really two glands in one.
 
+![The adrenal gland. It sits on the kidney. The outer cortex and the inner medulla make different hormones. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-adrenal.jpg)
+
 ### The cortex (outer part) makes steroids
 
 | Hormone | Main work | To remember |
@@ -74,7 +76,7 @@ The pancreas lies behind the stomach. Most of it makes digestive juice. Scattere
 | Alpha | **Glucagon** | **Raises** glucose |
 | Beta | **Insulin** | **Lowers** glucose |
 
-![An islet in the pancreas. One group of hormone cells between the cells that make digestive juice. The blue cells make insulin. Photograph: Afferent, CC BY-SA 3.0.](../../../img/ph-islet.jpg)
+![The pancreas and its islets. Alpha cells make glucagon and beta cells make insulin. Small picture: a real islet. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pancreas.jpg)
 
 ![Control of blood glucose. After a meal insulin lowers glucose. Between meals glucagon makes the liver release glucose, so it rises again.](../../../img/an12-glucose.svg)
 

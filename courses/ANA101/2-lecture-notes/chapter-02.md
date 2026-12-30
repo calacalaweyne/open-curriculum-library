@@ -26,7 +26,7 @@ The answer lies in the structure of the tissue, and above all in its **blood sup
 
 Almost every part of the body is made from four kinds of tissue.
 
-![Four types of tissue. Epithelial cells packed closely, connective tissue with fibres, striped muscle cells, and a nerve cell with branches.](../../../img/an02-tissues.svg)
+![Four families of tissue in the body. Each small picture is real tissue under the microscope. The lines show where in the body you find it. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-tissues.jpg)
 
 | Tissue | Main work | Where | How it looks |
 |---|---|---|---|
@@ -52,6 +52,8 @@ Epithelium is named by two questions: how many layers, and what shape?
 
 **In practice:** tobacco smoke damages the cilia. Mucus stays in the airways, so the smoker coughs and has more infections. The bladder can stretch, yet it still needs emptying: urine that stays too long lets bacteria grow.
 
+![Kinds of epithelium. Simple means one layer, stratified means many layers. The cells are flat, like cubes, or tall. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-epithelium.jpg)
+
 ### Glands
 
 Glands are made of epithelium. **Exocrine** glands send their product through a duct to a surface, as sweat and saliva are sent. **Endocrine** glands have no duct. They release hormones into the blood (chapters 11 and 12).
@@ -73,7 +75,7 @@ A **tendon** joins muscle to bone. A **ligament** joins bone to bone. Both are s
 
 **In practice:** vitamin C is needed to make strong collagen. In scurvy, which is severe lack of vitamin C, gums bleed and wounds reopen.
 
-![Cartilage under the microscope. Each cell lives in a small hole (lacuna). Around it lies firm, smooth material. There are no blood vessels, so cartilage heals slowly. Photograph: Reytan, CC BY-SA 3.0.](../../../img/ph-cartilage.jpg)
+![Three kinds of cartilage. Left: a drawing. Right: the same tissue under the microscope. The cells lie in small holes. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-cartilage.jpg)
 
 ## 4. Muscle tissue
 
@@ -85,7 +87,7 @@ A **tendon** joins muscle to bone. A **ligament** joins bone to bone. Both are s
 
 Skeletal muscle can repair small injuries. Heart muscle repairs very poorly. Dead heart muscle is replaced by a scar that cannot contract. This is why fast treatment of a heart attack matters: **lost heart muscle does not return.**
 
-![Skeletal muscle under the microscope. Long fibres lie side by side. The fine stripes across them are the filaments that pull. Photograph: Alexander G. Cheroske, CC BY-SA 4.0.](../../../img/ph-musclemic.jpg)
+![Three kinds of muscle under the microscope. (a) skeletal muscle with stripes, (b) smooth muscle without stripes, (c) heart muscle with branches. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-muscletypes.jpg)
 
 ## 5. Nervous tissue
 
@@ -107,6 +109,8 @@ Serous membranes have three names. The **pleura** surrounds the lungs, the **per
 **In practice:** in pleurisy the layers are inflamed and rub together, so every breath hurts and the patient breathes in small breaths. If the peritoneum becomes infected, for example after a burst appendix, the abdomen becomes hard and very painful. **A hard, rigid abdomen is an emergency.**
 
 Mucous membranes help you judge blood and oxygen in every skin colour. Look at the inner lower eyelid for paleness, and at the tongue and gums for blueness.
+
+![Four kinds of membrane. The circles show where each membrane is: mucous, serous, skin and synovial. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-membranes.jpg)
 
 ## 7. How tissue repairs itself
 

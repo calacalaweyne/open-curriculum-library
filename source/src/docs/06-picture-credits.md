@@ -1,29 +1,30 @@
 # Picture credits
 
-The library shows two kinds of picture.
+The library shows three kinds of picture.
 
-- **Diagrams** explain a process, such as a chain of events or a curve. They were drawn for this library, and they have the same licence as the text: CC BY 4.0.
-- **Photographs** show real human organs, tissue, scans and signs of illness. Other people and museums made them, and shared them in Wikimedia Commons. **Each photograph keeps its own licence.** The list below names the author, the licence and the source.
+- **Our own diagrams** explain a process, such as a chain of events or a curve. They have the same licence as the text: CC BY 4.0.
+- **Textbook pictures** show organs and diseases in colour, with labels. Most come from the free textbook *Anatomy and Physiology* of OpenStax, and from Blausen Medical Communications.
+- **Photographs** show X-rays, scans, cells under the microscope and signs on the body.
 
-## If you use a photograph
+Other people made the textbook pictures and the photographs, and shared them in Wikimedia Commons. **Each picture keeps its own licence.** The list below names the author, the licence and the source.
+
+## If you use a picture
 
 1. Name the author and the licence, as in the list.
 2. If the licence is **CC BY-SA**, share your changed picture under the same licence.
 3. If the licence is **Public domain** or **CC0**, you may use the picture freely. It is still good to name the source.
 4. Say what you changed. In this library the pictures were made smaller, and some were cut at the edge. Nothing else was changed.
 
-## Respect for people
+## American spelling
 
-Many of these organs belonged to people who died. They were kept so that students can learn. Look at them with respect. Do not joke, and do not post them for fun.
+Many labels use American spelling: *esophagus, edema, anemia, hematoma, cecum, gray*. In our text you find *oesophagus, oedema, anaemia, haematoma, caecum, grey*. Both are correct. Students will meet both.
+
+## Respect and limits
 
 No photograph shows a face or a name that could identify a patient. Tell your class before you show a difficult picture, and let a student look away.
 
-## Limits
+A textbook picture shows the usual form in clear colours. In a real body the colours are softer, and each person is a little different. **Pictures help you to learn. They are not enough for a diagnosis.**
 
-The organs, scans and signs of illness come from people. For four microscope slides of basic tissue (cartilage, compact bone, skeletal muscle and motor neurons) the source does not name the species. This tissue looks the same in people and in other mammals.
-
-A preserved organ has lost its natural colour. It is often yellow, brown or grey. A living organ is red or pink, wet and soft. A photograph shows one patient, and the next patient can look different. **Pictures help you to learn. They are not enough for a diagnosis.**
-
-## List of photographs
+## List of pictures
 
 {{PHOTOS}}

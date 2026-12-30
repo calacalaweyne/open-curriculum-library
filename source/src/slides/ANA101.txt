@@ -9,12 +9,12 @@ N: Act the two telephone calls with a student before you show this slide.
 - Tissues make organs, and organs make systems
 - Disease can begin at any level
 N: Use sickle cell disease: one molecule changes, and the whole person has pain.
-= Direction words start from one position @an01-directions
+= Direction words start from one position @tb-directions
 - Palms face forward
 - Left and right belong to the patient
 - Proximal and distal are for the limbs
 N: Ask all students to stand in the anatomical position.
-= Organs lie in protected cavities @an01-cavities
+= Organs lie in protected cavities @tb-cavities
 - The diaphragm separates chest and abdomen
 - No wall separates abdomen and pelvis
 - The skull cannot stretch
@@ -40,7 +40,7 @@ N: Positive does not mean good. Something must end the cycle.
 - A small tendon tear may take months
 - Cartilage has no vessels and heals very poorly
 N: Return to Tomas and Luis. Ask for guesses before you explain.
-= Four families build the whole body @an02-tissues
+= Four families build the whole body @tb-tissues
 - Epithelial tissue covers and lines
 - Connective tissue supports and joins
 - Muscle contracts, and nerve carries signals
@@ -77,7 +77,7 @@ N: Ask which of these happened, or did not happen, on a ward students know.
 - Nobody touched it, and a wound opened
 - Ask: "Is this area different from the skin around it?"
 N: Let students improve the question before you show the last line.
-= Three layers do three kinds of work @ph-skin
+= Three layers do three kinds of work @tb-skin
 - Epidermis: a waterproof shield without vessels
 - Dermis: vessels, nerves, glands and hair roots
 - Fat layer: warmth, cushion and energy
@@ -119,7 +119,7 @@ N: Compare Amina and her grandson. Ask why one bone broke and one bent.
 - Stores :: About 99% of body calcium
 - Makes blood :: Red marrow
 N: Ask which blood cells are made in red marrow.
-= A long bone is a strong, light tube @an04-longbone
+= A long bone is a strong, light tube @tb-femur
 - Compact shaft, spongy ends
 - Growth plate in children
 - Periosteum has nerves, so a blow hurts
@@ -140,7 +140,7 @@ N: Ask for local foods that give calcium.
 - Sunken :: Dehydration
 - Bulging :: Raised pressure, refer urgently
 N: Examine when the baby is calm and held upright.
-= The spine has five regions @an04-spine
+= The spine has five regions @tb-spine
 - 7 cervical, 12 thoracic, 5 lumbar
 - Sacrum and coccyx are joined bones
 - After a high fall, protect the neck
@@ -161,7 +161,7 @@ N: Let students count on the skeleton.
 - Movement presses fluid in and out
 - Without movement the joint stiffens and may stay bent
 N: This is the reason for range of movement exercises.
-= Six kinds of synovial joint @an05-joints
+= Six kinds of synovial joint @tb-jointtypes
 - The shape of the bone ends decides the movement
 - Find each kind on your own body
 N: Ask for an object in the room that moves like each joint.
@@ -227,7 +227,7 @@ N: Ask what is in oral rehydration solution and why.
 - Sensory :: Afferent fibres arrive at the brain and cord
 - Motor :: Efferent fibres exit to muscles and glands
 N: Use the words arrive and exit to remember.
-= One neuron, three jobs @an07-neuron
+= One neuron, three jobs @tb-neuron
 - Dendrites receive
 - The axon carries
 - The terminals release a chemical message
@@ -259,7 +259,7 @@ N: Practise the words you will say to relatives.
 - Face, Arms, Speech, Time
 - Write down when the person was last seen well
 N: Act the breakfast scene. Ask who would call for help, and whom they would call.
-= Each lobe has its own work @an08-brain
+= Each lobe has its own work @tb-brainlobes
 - Frontal: movement, planning and speech
 - Parietal: touch. Occipital: sight
 - Temporal: hearing and memory
@@ -336,12 +336,12 @@ N: Ask students to remember a patient who was called difficult.
 - If one step fails, the sense fails
 - Pain receptors hardly adapt, because pain is a warning
 N: Ask why staff may stop noticing a smell on the ward.
-= The eye focuses light on the retina @an10-eye
+= The eye focuses light on the retina @tb-eye
 - Cornea and lens focus
 - Rods see in dim light, cones see colour
 - The occipital lobe makes the picture
 N: Night blindness in a child may mean lack of vitamin A.
-= The ear hears and keeps us steady @an10-ear
+= The ear hears and keeps us steady @tb-ear
 - Outer and middle ear carry sound
 - The cochlea makes nerve signals
 - The canals sense turning of the head

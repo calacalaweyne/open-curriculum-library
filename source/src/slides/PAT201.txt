@@ -1,9 +1,9 @@
 #1
-= Dead heart muscle does not come back @ph-infarct
+= Dead heart muscle does not come back @tb-heartattack
 - Pain began at 5, help came at 11
 - Each hour costs more muscle
 - Time is muscle
-N: Tell the class that a real heart is coming. Ask what the pale area is.
+N: Ask what the dark area is, and why it lies below the blocked place.
 = Cells change before they die @pt01-adapt
 - Smaller, larger or more
 - Another kind of cell
@@ -67,10 +67,10 @@ N: Use words without blame. Explain the curves step by step.
 - Amal waited for seven months
 - Never send a lump home without a plan
 N: Read the case quietly. Someone in the room may know this from home.
-= Benign stays, malignant travels @ph-metastases
+= Benign stays, malignant travels @tb-metastasis
 - Benign :: Smooth, can be moved
 - Malignant :: Fixed, uneven, spreads
-N: These are metastases in a real liver. Ask how they came there.
+N: Follow one cell with your finger from the first tumour to the second. Ask where it can stop.
 = Pedal stuck, brake broken @pt04-steps
 - Several mistakes are needed
 - Usually it takes many years
@@ -135,17 +135,17 @@ N: Ask where each action cuts the circle.
 - Tight shoes: water in the tissue
 - Five kilograms in weeks: mostly water
 N: Read the case of Mr. Osman and ask for the mechanism.
-= This is inside an artery @ph-athero
+= This is inside an artery @tb-diseasedartery
 - Fat, cells and scar in the wall
 - The cap breaks
 - A clot closes the artery in minutes
-N: Real aorta. Ask students to compare it with a healthy smooth wall.
+N: Ask students to compare the two walls: smooth, and thick with a clot.
 = Ten minutes after chest pain
 - ECG within 10 minutes
 - Aspirin by protocol
 - Never leave, never let the patient walk
 N: Add: women and people with diabetes may have no pain.
-= High pressure makes a thick wall @ph-lvh
+= High pressure makes a thick wall @tb-highbp
 - The heart pushes against pressure
 - The wall becomes thick, later weak
 - The patient feels nothing
@@ -161,12 +161,12 @@ N: Sort signs. Then teach weighing to a partner.
 - Sleepy means tired muscles
 - Minutes to arrest
 N: Return to Mona. Ask who is in the room now.
-= Holes where alveoli were @ph-emphysema
+= Holes where alveoli were @tb-emphysema
 - Walls are destroyed
 - Air stays inside
 - Stopping tobacco slows it
-N: Real lung. The black colour is dust and smoke.
-= A lung as firm as liver @ph-pneumonia
+N: Compare the small round alveoli above with the large empty spaces below.
+= A lung as firm as liver @tb-pneumonia
 - Alveoli are full of pus
 - Blood passes without taking oxygen
 - Count the breaths
@@ -187,11 +187,11 @@ N: No laughing. Wishing for ice or clay is a sign.
 - Lost?
 - Destroyed?
 N: Sort malaria, hookworm, kidney disease and an ulcer.
-= Cells that bend and block @ph-sickle
+= Cells that bend and block @tb-sicklevessel
 - Low oxygen makes them bend
 - They close small vessels
 - Believe the pain
-N: Real cells under a microscope. Ask for five triggers.
+N: Ask why the stiff cells cannot pass. Then ask for five triggers.
 = Few platelets: small spots
 - Spots :: Platelets
 - Deep joints :: Factors
@@ -208,32 +208,32 @@ N: Count the injuries. Which two can stop today?
 - In: tissue is injured
 - After: urine cannot leave
 N: No urine at all? Feel the bladder and look at the catheter.
-= A small, scarred kidney feels no pain @ph-ckd
+= A failing kidney feels no pain @tb-polycystic
 - It is ill for years in silence
 - Blood, bone and heart suffer
 - Test everyone with diabetes or pressure
-N: Compare with the healthy kidney of the anatomy course.
-= Blocked and infected is an emergency @ph-hydro
+N: The picture shows an inherited cause: cysts. In most patients the kidney becomes small and scarred. Ask why both feel no pain at first.
+= Blocked and infected is an emergency @tb-hydronephrosis
 - Urine stretches the kidney
 - Fever and flank pain
 - The pus must come out within hours
 N: Antibiotics alone are not enough.
 #11
-= An ulcer is a hole in the wall @ph-ulcer
+= An ulcer is a hole in the wall @tb-ulcer
 - *H. pylori* or pain tablets
 - Black stool: bleeding
 - Hard belly: a hole
-N: Real stomach. Ask what the patient feels in each case.
+N: Point to the hole. Ask what the patient feels in each case.
 = Who lies still, and who cannot?
 - Peritonitis :: Lies still, bent knees
 - Colic :: Cannot lie still
 - Blocked :: Waves of pain, no gas
 N: Act the three patients.
-= Years of scars @ph-cirrhosis
+= Years of scars @tb-cirrhosis
 - Nodules in the whole liver
 - Blood cannot pass
 - Cells do less work
-N: Real liver. Then follow the signs of Mr. Tesfa.
+N: Compare the two livers. Then follow the signs of Mr. Tesfa.
 = One liver, many signs @pt11-portal
 - Pressure: varices, spleen, ascites
 - Less work: bruises, confusion, yellow eyes
@@ -254,11 +254,11 @@ N: Return to Sami. One drop of blood was missing.
 - Ketones: deep, fruity breath
 - Very high: very dry
 N: No meter? Treat as low.
-= A foot that does not feel @ph-foot
+= A foot that does not feel @tb-footulcer
 - No pain, no warning
 - Look every day
 - Come the same day with a wound
-N: Real wound. Let students write three sentences for the patient.
+N: Look at the two places. Let students write three sentences for the patient.
 = TSH shouts when the thyroid sleeps
 - Too little :: Cold, slow, TSH high
 - Too much :: Hot, fast, TSH low
@@ -279,17 +279,17 @@ N: Practise F-A-S-T in pairs.
 - Or an artery bursts
 - No aspirin before the scan
 N: Show the two real brains in the notes after this drawing.
-= Blood in a closed box @ph-haemorrhage
+= Blood in a closed box @tb-bleed
 - The skull cannot grow
 - The mind changes first
 - Slow pulse with high pressure: minutes left
-N: Real brain. Explain why the pressure rises so steeply.
+N: Compare the drawing with the scan. Explain why the pressure rises so steeply.
 = Look at the clock in a seizure
 - On the side
 - Nothing between the teeth
 - Longer than 5 minutes: medicine now
 N: Act it with a timer. Speak against beating and hiding.
-= Meningitis: antibiotic first @ph-meningitis
+= Meningitis: antibiotic first @tb-meninges
 - Pus lies on the brain
 - A baby may have no stiff neck
 - Do not wait for the scan

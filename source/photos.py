@@ -10,7 +10,7 @@ for l in (S/'photos.txt').read_text().splitlines():
     assert x[6] in URL or x[6] == 'Public domain', l
     w, h = Image.open(S/'photos'/f'{x[0]}.jpg').size
     PHOTO[x[0]] = dict(ch=x[1], title=x[2], see=x[3], file=x[4], by=x[5], lic=x[6], w=w, h=h, src='https://commons.wikimedia.org/wiki/File:' + urllib.parse.quote(x[4].replace(' ', '_'), safe="(),'!-_."))
-def credit(k): return f'Photograph: {PHOTO[k]["by"]}, {PHOTO[k]["lic"]}.'
+def credit(k): return f'{"Photograph" if k[:3] == "ph-" else "Picture"}: {PHOTO[k]["by"]}, {PHOTO[k]["lic"]}.'
 def credits_page(where):
     L = ['| Picture | Used in | Author | Licence | Source |', '|---|---|---|---|---|']
     for k, p in sorted(PHOTO.items(), key=lambda z: where(z[0]) + z[1]['title']):

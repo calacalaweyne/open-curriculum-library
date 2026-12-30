@@ -41,6 +41,8 @@ The muscle has a rich supply of blood and nerves. Each muscle has an **origin**,
 
 **Muscles only pull. They never push.** For this reason they work in pairs. When you bend the elbow the biceps contracts and the triceps relaxes. When you straighten it, they change places.
 
+![How a muscle is built. A muscle holds bundles, a bundle holds fibres, and each fibre is one long cell. Picture: OpenStax, CC BY 4.0.](../../../img/tb-musclelevels.jpg)
+
 ## 2. Contraction step by step
 
 ![How a muscle shortens. A relaxed and a contracted sarcomere. Thin filaments slide between thick filaments, and the end lines move closer.](../../../img/an06-contraction.svg)
@@ -108,7 +110,9 @@ Muscle that works becomes thicker. This is **hypertrophy**. Muscle that rests be
 
 The calf muscle is called the second heart. Each step squeezes the veins and sends blood upward. In a patient who lies still, blood moves slowly and a clot can form. Teach patients to move their ankles every hour while awake, if this is allowed.
 
-![Muscles of a real hand. The palm of a donated hand. The skin was taken away. Many small muscles move the thumb and the fingers. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-hand.jpg)
+![The main muscles from the front. One side shows muscles under the skin, the other side shows deeper muscles. Picture: OpenStax, CC BY 4.0.](../../../img/tb-musclesfront.jpg)
+
+![The main muscles from behind. Find the trapezius, deltoid, latissimus dorsi and the gluteal muscles. Picture: OpenStax, CC BY 4.0.](../../../img/tb-musclesback.jpg)
 
 ## 5. Injection sites
 
@@ -116,7 +120,7 @@ A good site has a thick muscle, few large nerves and vessels, and landmarks that
 
 ![Landmarks of three injection sites. Deltoid below the acromion and above the armpit line, middle third of the outer front thigh, and the ventrogluteal site in the V between two fingers.](../../../img/an06-injection.svg)
 
-![The sciatic nerve in the thigh. The back of a real thigh. The nerve is as thick as a finger. A needle in the wrong part of the buttock can hit it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-sciatic.jpg)
+![Muscles of the hip and the thigh. Below, right: the back of the hip without the gluteus maximus. The gluteus medius lies high and to the side, and there the injection is safer. Picture: OpenStax, CC BY 4.0.](../../../img/tb-hipmuscles.jpg)
 
 | Site | Find it by | Danger if you miss | Often used for |
 |---|---|---|---|

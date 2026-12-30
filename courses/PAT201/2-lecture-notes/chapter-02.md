@@ -37,6 +37,8 @@ It begins within seconds and usually ends within days.
 
 ![Acute inflammation under the microscope. Heart muscle after an infarct. The pink bands are muscle cells. The small dark dots between them are neutrophils that have left the blood. Photograph: Monika Kujdowicz, CC BY-SA 4.0.](../../../img/ph-acute.jpg)
 
+![Acute inflammation step by step. Germs enter through the broken skin, messengers open the vessel, and white cells come out and attack. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-inflammation.jpg)
+
 ### The messengers
 
 | Messenger | From | Work | What blocks it |
@@ -59,6 +61,8 @@ It begins within seconds and usually ends within days.
 | **Bloody** | Red | Broken vessels |
 
 An **abscess** is pus with a wall. Antibiotics reach it badly. **It needs an opening.** Never squeeze it, above all not in the face.
+
+![An abscess. Pus collects under the skin inside a wall. It needs an opening. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-abscess.jpg)
 
 ## 2. Chronic inflammation
 
@@ -134,6 +138,8 @@ In adults with an infection, look at **breathing rate**, **mind** and **systolic
 **Who is at higher risk?** Newborns, old people, women after birth or miscarriage, people without a spleen, with cancer treatment, HIV, diabetes, tubes and wounds.
 
 ## 5. Healing
+
+![How a wound heals. A clot closes the wound, new tissue with vessels fills it, and a scar remains. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-repair.jpg)
 
 | Tissue | Can it make new cells? | Heals with |
 |---|---|---|

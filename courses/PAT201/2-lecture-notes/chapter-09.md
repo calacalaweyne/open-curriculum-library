@@ -64,7 +64,7 @@ Anaemia means too little haemoglobin to carry oxygen. **It is a sign and not a d
 
 One changed letter in the gene of haemoglobin (**HbS**). When oxygen is low, HbS forms long threads, and the cell bends like a sickle.
 
-![Sickle cells. Red cells under an electron microscope. Some are still round. Others are long and pointed, and block small vessels. Photograph: NIDDK, Public domain.](../../../img/ph-sickle.jpg)
+![Sickle cells block a small vessel. Normal cells pass one by one. Sickle cells are stiff, stick together and stop the blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-sicklevessel.jpg)
 
 | What sickle cells do | Result |
 |---|---|
@@ -143,7 +143,7 @@ A person with one gene (**trait**, AS) is usually healthy, and is protected part
 | Examples | Heart attack, stroke | Leg vein (DVT), lung |
 | Main medicine | **Against platelets**: aspirin | **Anticoagulant**: heparin, warfarin, *-xaban* |
 
-![Clot in a deep vein of the right leg. The right leg (arrow) is swollen and red. Compare it with the other leg. Photograph: James Heilman, MD, CC BY-SA 3.0.](../../../img/ph-dvt.jpg)
+![A clot in a deep vein of the leg. The clot sits near a valve. If it breaks loose, it can travel to the lung. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-dvt.jpg)
 
 **DVT:** one leg swollen, warm, painful, darker. A difference of more than 3 cm at the calf is suspicious. **Do not massage.** The "Homans sign" is not reliable. Ultrasound decides.
 

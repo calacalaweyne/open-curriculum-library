@@ -1,6 +1,6 @@
 # PAT201 lesson plans
 
-One plan for each chapter. Each covers two classes of 90 minutes in one week. If you teach all three hours on one day, take a break of 15 minutes between the classes. Week 12 has two chapters, 11 and 12. In that week teach the opening case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes. The photographs show real organs and real illness. Tell the class before you show them, and let a student look away or leave without giving a reason.
+One plan for each chapter. Each covers two classes of 90 minutes in one week. If you teach all three hours on one day, take a break of 15 minutes between the classes. Week 12 has two chapters, 11 and 12. In that week teach the opening case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes. The pictures are textbook drawings, with some photographs of real illness. Tell the class before you show them, and let a student look away or leave without giving a reason.
 
 ## Chapter 1. Cell injury and adaptation
 
@@ -12,7 +12,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - compare injury that can heal with cell death, and necrosis with apoptosis;
 - use this knowledge to protect tissue in time.
 
-**Bring:** slides for chapter 1, printed chapter, board and markers. Photographs of chapter 1, cards with adaptations, clock.
+**Bring:** slides for chapter 1, printed chapter, board and markers. Pictures of chapter 1, cards with adaptations, clock.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -22,14 +22,14 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 |---|---|---|---|
 | 0–10 | Opening case: pain at five in the morning | Read the case; draw a clock | Guess what is lost in each hour |
 | 10–30 | The words of disease | Use one patient for all eight words | Find the words in a second patient |
-| 30–65 | Cells adapt | Show the diagram, then the real heart | Sort eight examples into five changes |
+| 30–65 | Cells adapt | Show the diagram, then the four hearts | Sort eight examples into five changes |
 | 65–90 | The chain without oxygen | Build the chain with cards | Close the book and rebuild it with a partner |
 
 ### Class 2 (90 minutes)
 
 | Minutes | Part | Lecturer | Students |
 |---|---|---|---|
-| 0–25 | How cells die | Compare accident and planned death | Name the kind of necrosis in four photographs |
+| 0–25 | How cells die | Compare accident and planned death | Name the kind of necrosis in four pictures |
 | 25–45 | What a blood test shows | Link each value with a tissue | Read three results |
 | 45–70 | Protect the cell | Give six bedside situations | Choose the action and say the mechanism |
 | 70–90 | Check and close | Ask self-test questions 1, 3 and 5 | Exit note: one sentence for Mr. Haddad's family |
@@ -46,7 +46,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - recognise sepsis early, and explain why organs fail;
 - explain normal healing, slow healing and scars that grow too much.
 
-**Bring:** slides for chapter 2, printed chapter, board and markers. Paper chain of messengers, photographs, early warning chart.
+**Bring:** slides for chapter 2, printed chapter, board and markers. Paper chain of messengers, pictures, early warning chart.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -80,7 +80,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - explain how HIV destroys immunity, and how treatment gives it back;
 - protect a patient whose defence is weak.
 
-**Bring:** slides for chapter 3, printed chapter, board and markers. Four coloured cards, training adrenaline pen if there is one, photographs.
+**Bring:** slides for chapter 3, printed chapter, board and markers. Four coloured cards, training adrenaline pen if there is one, pictures.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -114,7 +114,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - describe five common cancers with their early signs and prevention;
 - explain why late diagnosis happens, and speak about cancer with hope and truth.
 
-**Bring:** slides for chapter 4, printed chapter, board and markers. Photographs of tumours, cards for gas pedal, brake and mechanic.
+**Bring:** slides for chapter 4, printed chapter, board and markers. Pictures of tumours, cards for gas pedal, brake and mechanic.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -148,7 +148,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - explain four acid-base disorders with their common causes;
 - calculate the anion gap, and use it to think about the cause.
 
-**Bring:** slides for chapter 5, printed chapter, board and markers. Calculator, ECG drawings, photograph of oedema, blood gas cards.
+**Bring:** slides for chapter 5, printed chapter, board and markers. Calculator, ECG drawings, picture of oedema, blood gas cards.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -216,7 +216,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - explain left and right heart failure from the mechanism, and teach daily weighing;
 - describe valve disease and rheumatic fever, and how to prevent it.
 
-**Bring:** slides for chapter 7, printed chapter, board and markers. Photographs of artery, heart and valve, pillow, scale.
+**Bring:** slides for chapter 7, printed chapter, board and markers. Pictures of artery, heart and valve, pillow, scale.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -250,7 +250,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - explain fluid and air in the wrong place, and a clot in the lung;
 - recognise respiratory failure, and give oxygen safely.
 
-**Bring:** slides for chapter 8, printed chapter, board and markers. Straws of two sizes, photographs of lungs, X-ray, oxygen masks.
+**Bring:** slides for chapter 8, printed chapter, board and markers. Straws of two sizes, pictures of lungs, X-ray, oxygen masks.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -284,7 +284,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - compare problems of platelets with problems of clotting factors;
 - explain when a clot is a danger, and what to watch with anticoagulants.
 
-**Bring:** slides for chapter 9, printed chapter, board and markers. Photographs of blood films, coloured cards, calculator.
+**Bring:** slides for chapter 9, printed chapter, board and markers. Pictures of blood films, coloured cards, calculator.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -318,7 +318,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - explain stones and urinary infection, and recognise a blocked and infected kidney;
 - protect the kidneys of each patient on your ward.
 
-**Bring:** slides for chapter 10, printed chapter, board and markers. Photographs of kidneys, catheter, calculator, cup.
+**Bring:** slides for chapter 10, printed chapter, board and markers. Pictures of kidneys, catheter, calculator, cup.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -352,7 +352,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - explain cirrhosis and portal hypertension from the mechanism;
 - recognise gallstone disease and pancreatitis.
 
-**Bring:** slides for chapter 11, printed chapter, board and markers. Photographs of ulcer, bowel and liver, gloves, picture of the abdomen.
+**Bring:** slides for chapter 11, printed chapter, board and markers. Pictures of ulcer, bowel and liver, gloves, picture of the abdomen.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -386,7 +386,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - compare an overactive and an underactive thyroid, and recognise their emergencies;
 - explain too much and too little cortisol, and the rule about steroids.
 
-**Bring:** slides for chapter 12, printed chapter, board and markers. Glucose meter, sugar, photographs of retina and foot, shoes.
+**Bring:** slides for chapter 12, printed chapter, board and markers. Glucose meter, sugar, pictures of retina and foot, shoes.
 
 **Students prepare:** read the opening case and the first two sections.
 
@@ -420,7 +420,7 @@ One plan for each chapter. Each covers two classes of 90 minutes in one week. If
 - recognise meningitis, and explain why minutes count;
 - use the Glasgow Coma Scale and report a change.
 
-**Bring:** slides for chapter 13, printed chapter, board and markers. Photographs of brains, clock, torch, pillow.
+**Bring:** slides for chapter 13, printed chapter, board and markers. Pictures of brains, clock, torch, pillow.
 
 **Students prepare:** read the opening case and the first two sections.
 

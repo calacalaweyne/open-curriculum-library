@@ -23,13 +23,13 @@ Her oxygen saturation is 98%. A student writes, "Oxygen is normal, so she is fin
 
 ### Section 1. What blood is made of
 
-#### What blood is made of (1 of 3)
+#### What blood is made of (1 of 4)
 
 An adult has about 70 mL of blood for each kilogram of body weight. A person of 60 kg has about 4.2 litres. A newborn has about 80 mL for each kilogram, so a baby of 3 kg has only about 240 mL.
 
 **For a baby, a loss of two tablespoons is serious.**
 
-#### What blood is made of (2 of 3)
+#### What blood is made of (2 of 4)
 
 | Layer | Share | What it holds |
 | --- | --- | --- |
@@ -37,9 +37,13 @@ An adult has about 70 mL of blood for each kilogram of body weight. A person of 
 | Thin white layer | Less than 1% | White cells and platelets |
 | Red cells | About 45% | Haemoglobin inside cells |
 
-#### What blood is made of (3 of 3)
+#### What blood is made of (3 of 4)
 
 The share of red cells is called the **haematocrit**. It is lower in anaemia. It is higher when a person has lost plasma water, as in burns and dehydration.
+
+#### What blood is made of (4 of 4)
+
+![Blood in a tube. The red cells sink. The red part is the haematocrit: normal, too low in anaemia, too high in polycythaemia. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-bloodtube.jpg)
 
 #### Plasma proteins (1 of 2)
 
@@ -59,13 +63,15 @@ The **liver** makes almost all of them, except antibodies. This is why a patient
 
 Match five proteins and salts with their work.
 
-*11 minutes*
+*8 minutes*
 
 ### Section 2. Red cells
 
-#### Red cells
+#### Red cells (1 of 2)
 
-A red cell is a soft disc without a nucleus. The middle is thin, so oxygen passes quickly, and the cell can fold to pass a narrow capillary.
+![The cells of the blood. Red cells carry oxygen, white cells defend, and platelets help to stop bleeding. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-formed.jpg)
+
+#### Red cells (2 of 2)
 
 It is filled with **haemoglobin**: four protein chains, each with one **iron** atom that holds one oxygen molecule.
 
@@ -135,7 +141,7 @@ Many laboratories write g/dL. Divide g/L by 10: 72 g/L is 7.2 g/dL. At high alti
 
 Explain three causes of anaemia with one picture.
 
-*11 minutes*
+*8 minutes*
 
 ### Your turn: Quick check
 
@@ -398,7 +404,7 @@ The heart lies between the sternum and the spine. **Chest compressions press it 
 
 #### Place and wall (4 of 4)
 
-![A real heart in the chest. The pericardium was opened. The heart lies between the lungs, on the diaphragm. The yellow layer is fat. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-heart.jpg)
+![The heart in the chest. It lies between the lungs, on the diaphragm. The apex points to the left. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-heartplace.jpg)
 
 ### Your turn: Place and wall
 
@@ -410,7 +416,7 @@ Draw the heart in the chest.
 
 #### Follow the blood through four rooms
 
-![Four rooms and four valves. Heart seen from the front. Blood from the body enters the right atrium and right ventricle and goes to the lungs. It returns to the left atrium and left ventricle and goes to the aorta.](../../../img/ap02-heart.svg)
+![The heart, cut open. Four rooms and four valves. Blue arrows: blood with little oxygen. Red arrows: blood with much oxygen. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartrooms.jpg)
 
 - Right side: to the lungs
 - Left side: to the whole body
@@ -428,7 +434,7 @@ The heart is two pumps side by side. A wall, the septum, separates them.
 | Sends blood to | The lungs, at low pressure | The whole body, at high pressure |
 | Muscle | Thinner | About three times thicker |
 
-#### The way of a drop of blood (1 of 3)
+#### The way of a drop of blood (1 of 4)
 
 1. Superior and inferior **vena cava**
 2. **Right atrium**
@@ -439,16 +445,20 @@ The heart is two pumps side by side. A wall, the septum, separates them.
 7. Pulmonary veins
 8. **Left atrium**
 
-#### The way of a drop of blood (2 of 3)
+#### The way of a drop of blood (2 of 4)
 
 9. **Mitral** valve
 10. **Left ventricle**
 11. **Aortic** valve and **aorta**
 12. The body, and back to the vena cava
 
-#### The way of a drop of blood (3 of 3)
+#### The way of a drop of blood (3 of 4)
 
 **Artery** means away from the heart, and **vein** means to the heart. It says nothing about oxygen. The pulmonary arteries carry blood that is poor in oxygen, and the pulmonary veins carry blood that is rich in it.
+
+#### The way of a drop of blood (4 of 4)
+
+![The way of the blood through the heart. From the body to the right side, to the lungs, to the left side, and back to the body. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-heartflow.jpg)
 
 #### Valves (1 of 3)
 
@@ -466,7 +476,7 @@ Valves are doors that open one way. Thin cords hold the two valves between atria
 
 #### Valves (3 of 3)
 
-![A real aortic valve, seen from above. Three thin pockets close the way back to the heart. The two coronary arteries begin just above them. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-aorticvalve.jpg)
+![The four valves from above. The atria are removed. The aortic and pulmonary valves have three small cusps. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-valves.jpg)
 
 ### Your turn: Four rooms and four valves
 
@@ -501,7 +511,7 @@ First steps: let the person sit and rest, call emergency help, do not let him wa
 
 #### The heart feeds itself first (4 of 4)
 
-![The coronary arteries. A metal rod lifts the heart. The right and left coronary arteries run on its surface and feed the muscle. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-coronary.jpg)
+![The coronary arteries. They are the first branches of the aorta, and they feed the heart itself. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-coronary.jpg)
 
 ### Your turn: The heart feeds itself first
 
@@ -528,7 +538,7 @@ Answer in chorus.
 
 #### The heart gives its own orders
 
-![The signal and the ECG. The signal starts in the SA node, waits in the AV node and runs through the bundle of His and the Purkinje fibres. Beside it an ECG with P, QRS and T.](../../../img/ap02-conduction.svg)
+![The conduction system of the heart. The signal begins in the SA node, waits in the AV node, and runs through the bundles to the Purkinje fibres. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-conduction.jpg)
 
 - The SA node starts each beat
 - The AV node waits a moment
@@ -740,7 +750,7 @@ A student says, "The pressure is still over 100. We can wait."
 - Small arteries control the flow
 - Veins need valves and moving muscles
 
-#### Three kinds of vessel (1 of 2)
+#### Three kinds of vessel (1 of 3)
 
 |  | Artery | Capillary | Vein |
 | --- | --- | --- | --- |
@@ -751,11 +761,15 @@ A student says, "The pressure is still over 100. We can wait."
 | Work | Carry quickly | Exchange | Carry back; store about two thirds of the blood |
 | When cut | Bright red, in spurts | Slow oozing | Dark red, steady flow |
 
-#### Three kinds of vessel (2 of 2)
+#### Three kinds of vessel (2 of 3)
 
 The smallest arteries are the **arterioles**. Their muscle can open and close them like taps. **They decide where the blood goes, and they set most of the resistance.** After a meal the taps to the gut open.
 
-#### How blood climbs back (1 of 2)
+#### Three kinds of vessel (3 of 3)
+
+![An artery and a vein. The artery has a thick muscle wall. The vein is thin and wide. Below: a real slide. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-vesselwall.jpg)
+
+#### How blood climbs back (1 of 3)
 
 Pressure in the leg veins is too low to lift blood up to the heart. Three helpers work:
 
@@ -763,13 +777,17 @@ Pressure in the leg veins is too low to lift blood up to the heart. Three helper
 2. **Valves** stop blood from falling back.
 3. **Breathing in** pulls blood toward the chest.
 
-#### How blood climbs back (2 of 2)
+#### How blood climbs back (2 of 3)
 
 A person who stands or lies still for a long time loses the first helper. Blood waits in the legs, the ankles swell, and a clot can form. If valves fail, veins become wide and twisted: **varicose veins**.
 
 **In practice:** raise the leg and press firmly if a varicose vein bleeds. It can bleed heavily, but pressure stops it.
 
-#### Pulses that you must be able to find
+#### How blood climbs back (3 of 3)
+
+![The muscle pump. The muscle presses the vein. The upper valve opens, and the lower valve stops blood from falling back. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-veinpump.jpg)
+
+#### Pulses that you must be able to find (1 of 2)
 
 | Pulse | Place | When you need it |
 | --- | --- | --- |
@@ -781,15 +799,19 @@ A person who stands or lies still for a long time loses the first helper. Blood 
 | Posterior tibial | Behind the inner ankle | Foot; diabetes |
 | Dorsalis pedis | Top of the foot | Foot; after a cast |
 
+#### Pulses that you must be able to find (2 of 2)
+
+![Where to feel the pulse. Press softly with two or three fingers. Never press both carotid arteries together. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pulses.jpg)
+
 ### Your turn: Three kinds of vessel
 
 Compare artery, capillary and vein in a table.
 
-*9 minutes*
+*8 minutes*
 
 ### Section 2. Exchange in the capillaries
 
-#### Exchange in the capillaries (1 of 2)
+#### Exchange in the capillaries (1 of 3)
 
 Oxygen and food diffuse through the thin wall. Water moves by two forces.
 
@@ -798,9 +820,13 @@ Oxygen and food diffuse through the thin wall. Water moves by two forces.
 | Blood pressure in the capillary | The heart | Pushes water out, strongest at the start |
 | Pull of proteins | Albumin | Holds water in, along the whole vessel |
 
-#### Exchange in the capillaries (2 of 2)
+#### Exchange in the capillaries (2 of 3)
 
 At the start of the capillary the push is stronger, and water leaves. Toward the end the pull is stronger, and less leaves or some returns. What remains outside is carried away by **lymph vessels** (chapter 4).
+
+#### Exchange in the capillaries (3 of 3)
+
+![A capillary bed. Between the arteriole and the venule lies a net of very thin vessels. Small muscle rings open and close it. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-capillary.jpg)
 
 #### Oedema: too much water between the cells (1 of 3)
 
@@ -825,7 +851,7 @@ A thin child with swollen feet on both sides may be severely malnourished. **The
 
 Explain why a child without protein swells.
 
-*9 minutes*
+*8 minutes*
 
 ### Section 3. What makes blood pressure?
 
@@ -838,7 +864,11 @@ Explain why a child without protein swells.
 
 > **Key point:** A useful number between systolic and diastolic is the mean arterial pressure.
 
-#### What makes blood pressure?
+#### What makes blood pressure? (1 of 2)
+
+![The large arteries of the body. All of them begin at the aorta. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-arteries.jpg)
+
+#### What makes blood pressure? (2 of 2)
 
 **Blood pressure = cardiac output × resistance of the vessels**
 
@@ -878,7 +908,7 @@ You met most of them in ANA101, chapters 11 to 13. **In the long run the kidneys
 
 Predict: up or down?
 
-*8.5 minutes*
+*8 minutes*
 
 ### Class 2: plan for 90 minutes
 
@@ -1119,17 +1149,21 @@ Each day some water stays behind when blood passes the capillaries (chapter 3). 
 
 #### The lymph system (6 of 6)
 
-![A living spleen. A view through a camera in the abdomen. A healthy spleen is purple, smooth and soft, and bleeds easily. Photograph: Hic et nunc, CC BY-SA 3.0.](../../../img/ph-spleen.jpg)
+![The spleen. It lies on the left, under the diaphragm. It filters the blood. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-spleen.jpg)
 
 ### Your turn: The lymph system
 
 Point to the node for five wounds.
 
-*12 minutes*
+*9 minutes*
 
 ### Section 2. The first defence: fast, and the same for all
 
-#### The first defence: fast, and the same for all (1 of 2)
+#### The first defence: fast, and the same for all (1 of 3)
+
+![The lymph system. Vessels, nodes, tonsils, thymus, spleen and bone marrow work together. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-lymph.jpg)
+
+#### The first defence: fast, and the same for all (2 of 3)
 
 This is innate immunity. You are born with it. It starts within minutes and does not remember.
 
@@ -1142,11 +1176,15 @@ This is innate immunity. You are born with it. It starts within minutes and does
 | Proteins | Complement makes holes in bacteria; interferon warns the cells next door about a virus |
 | Fever | Many germs grow less well in heat, and white cells work faster |
 
-#### The first defence: fast, and the same for all (2 of 2)
+#### The first defence: fast, and the same for all (3 of 3)
 
 **In practice:** a tube, a needle or a catheter opens a door in the wall. **Remove every tube as soon as it is not needed.** Antibiotics that are not needed kill the good bacteria too.
 
-#### Inflammation (1 of 2)
+#### Inflammation (1 of 3)
+
+![Where lymph begins. Fluid between the cells enters small lymph vessels. Flaps let it in and do not let it out. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-lymphcap.jpg)
+
+#### Inflammation (2 of 3)
 
 Injured cells release histamine and other messengers. Vessels open and become leaky. This gives five signs.
 
@@ -1158,7 +1196,7 @@ Injured cells release histamine and other messengers. Vessels open and become le
 | Painful | Messengers and pressure on nerves |
 | Does not work well | Pain and swelling |
 
-#### Inflammation (2 of 2)
+#### Inflammation (3 of 3)
 
 Inflammation is help, and it is not always infection. When it runs through the **whole body** and harms the organs, we call it **sepsis**.
 
@@ -1168,13 +1206,13 @@ Warning signs are confusion, fast breathing, low pressure, little urine, cold or
 
 Find one example of each on your own body.
 
-*12 minutes*
+*9 minutes*
 
 ### Your turn: Inflammation
 
 Describe the signs in light and dark skin.
 
-*10.5 minutes*
+*8 minutes*
 
 ### Your turn: Quick check
 
@@ -1426,7 +1464,7 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 
 #### Follow the peanut to the right
 
-![The way of the air. Nose, throat, larynx, trachea, bronchi and lungs above the diaphragm. The right main bronchus is wider and steeper than the left.](../../../img/ap05-airways.svg)
+![The organs of breathing. Air passes nose, pharynx, larynx, trachea and bronchi. The right main bronchus is wider and steeper. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-airways.jpg)
 
 - The right main bronchus is wider and steeper
 - A sudden cough while eating is a warning
@@ -1434,7 +1472,7 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 
 > **Key point:** A peanut, a tooth or a tube that goes too deep usually lands on the right.
 
-#### The way of the air (1 of 4)
+#### The way of the air (1 of 5)
 
 | Part | What it does | In practice |
 | --- | --- | --- |
@@ -1443,7 +1481,7 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 | Epiglottis | A lid that covers the airway when we swallow | It does not work well in a drowsy patient |
 | Larynx (voice box) | Voice, cough; holds the airway open | A hoarse voice for more than three weeks needs examination |
 
-#### The way of the air (2 of 4)
+#### The way of the air (2 of 5)
 
 | Part | What it does | In practice |
 | --- | --- | --- |
@@ -1451,15 +1489,19 @@ An hour later the wheeze is gone. She is quiet and sleepy. Her father says, "Goo
 | Bronchi and bronchioles | Branch about 23 times | Small ones have muscle and no cartilage, so they can close: asthma |
 | Alveoli (air sacs) | Exchange of gases | About 300 to 500 million, together about as large as a badminton court |
 
-#### The way of the air (3 of 4)
+#### The way of the air (3 of 5)
 
 Tiny hairs, the **cilia**, move a carpet of mucus upward to the throat. Tobacco smoke stops them. This is why smokers cough in the morning, and why infection comes easily.
 
 **The right main bronchus is wider, shorter and steeper.** A peanut, a tooth or a tube that goes too deep usually lands on the **right**.
 
-#### The way of the air (4 of 4)
+#### The way of the air (4 of 5)
 
-![The larynx from behind. The throat was opened from the back. The epiglottis stands behind the root of the tongue. The entrance to the airway is below it. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-larynx.jpg)
+![The larynx. Above: from the front. Below: from the right side. The vocal folds are inside. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-larynx.jpg)
+
+#### The way of the air (5 of 5)
+
+![Nose, mouth and throat from the side. The epiglottis protects the airway. The trachea lies in front of the oesophagus. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-throat.jpg)
 
 #### Children are different (1 of 2)
 
@@ -1477,13 +1519,13 @@ A cough that starts suddenly in a healthy child who was eating or playing **may 
 
 Label the drawing from memory.
 
-*10.5 minutes*
+*8 minutes*
 
 ### Your turn: Children are different
 
 List four differences and their use.
 
-*9.5 minutes*
+*7 minutes*
 
 ### Section 2. The lungs
 
@@ -1501,23 +1543,27 @@ Signs are severe breathlessness, one side that does not move, and falling pressu
 
 #### The lungs (3 of 3)
 
-![A real right lung. The right lung has three lobes: upper, middle and lower. The coloured lines show the ten segments. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-rightlung.jpg)
+![The lungs and their lobes. The right lung has three lobes. The left lung has two, because the heart needs room. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-lungs.jpg)
 
-#### Surfactant (1 of 2)
+#### Surfactant (1 of 3)
 
 Water wants to pull each air sac shut. Special cells make **surfactant**, a kind of soap that lowers this pull. A baby makes enough only near the end of pregnancy, from about 34 to 36 weeks.
 
 **A baby born early may have to open the lungs again with every breath**, and becomes tired. Steroid injections for the mother before an early birth help the baby's lungs to ripen, when the conditions for safe care are met.
 
-#### Surfactant (2 of 2)
+#### Surfactant (2 of 3)
 
 ![Chest X-ray of a healthy person. Air is dark, and bone is white. The white shape in the middle is the heart. The domes at the bottom are the diaphragm. Photograph: Mikael Häggström, CC0.](../../../img/ph-xray.jpg)
+
+#### Surfactant (3 of 3)
+
+![The pleura. Two thin layers with a little fluid between them. They let the lung slide on the chest wall. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-pleura.jpg)
 
 ### Your turn: The lungs and their cover
 
 Explain a pneumothorax in one sentence.
 
-*9 minutes*
+*7 minutes*
 
 ### Your turn: Quick check
 
@@ -1572,7 +1618,11 @@ Treat pain, because a patient with broken ribs or an abdominal wound breathes sh
 
 > **Key point:** Call for emergency help, keep her upright, give oxygen and her blue reliever inhaler through a spacer as the protocol says, and stay.
 
-#### Signs of hard work (1 of 3)
+#### Signs of hard work (1 of 4)
+
+![Breathing in and breathing out. In: the diaphragm goes down and the ribs go up. Out: they return. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-breathing.jpg)
+
+#### Signs of hard work (2 of 4)
 
 | In adults and children | Also in babies |
 | --- | --- |
@@ -1582,7 +1632,7 @@ Treat pain, because a patient with broken ribs or an abdominal wound breathes sh
 | Leaning forward on the hands | Stops feeding |
 | Speaks in single words |  |
 
-#### Signs of hard work (2 of 3)
+#### Signs of hard work (3 of 4)
 
 | Sound | When | Where is the problem? |
 | --- | --- | --- |
@@ -1592,7 +1642,7 @@ Treat pain, because a patient with broken ribs or an abdominal wound breathes sh
 | Snoring | Both | Tongue or throat |
 | Nothing | – | No air moves: the greatest danger |
 
-#### Signs of hard work (3 of 3)
+#### Signs of hard work (4 of 4)
 
 **Dalia** is not better. She is exhausted. A quiet chest, sleepiness and slow breathing in a child with asthma mean that breathing is about to stop.
 
@@ -1777,7 +1827,7 @@ A family of four closes the windows on a cold night and carries a pot of glowing
 
 #### Gases follow the pressure
 
-![Real alveoli under the microscope. The white rooms were full of air. Their walls are very thin and carry capillaries. Oxygen crosses here. Photograph: Yale Rosen, CC BY-SA 2.0.](../../../img/ph-alveoli.jpg)
+![Air sacs with their capillaries. Alveoli look like grapes. A net of thin vessels lies around them. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-alveoli.jpg)
 
 - Oxygen goes into the blood
 - Carbon dioxide goes out
@@ -2118,7 +2168,7 @@ The next evening he has a fever of 38.6 °C and breathes 28 times a minute.
 
 #### One tube, many helpers
 
-![The digestive tract and its helpers. Mouth, oesophagus, stomach, small and large intestine, with liver, gallbladder and pancreas beside them.](../../../img/ap07-tract.svg)
+![The digestive system. One tube from the mouth to the anus. The salivary glands, liver, gallbladder and pancreas help. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-digestive.jpg)
 
 - Food passes through the tube
 - Liver and pancreas only send their liquids
@@ -2126,11 +2176,11 @@ The next evening he has a fever of 38.6 °C and breathes 28 times a minute.
 
 > **Key point:** What is inside the tube is still outside the body, until it passes the wall.
 
-#### A long tube with helpers (1 of 3)
+#### A long tube with helpers (1 of 2)
 
 The digestive tract is a tube of about 5 to 7 metres in a living adult, from mouth to anus. **What is inside the tube is still outside the body**, until it passes the wall.
 
-#### A long tube with helpers (2 of 3)
+#### A long tube with helpers (2 of 2)
 
 | Task | Where |
 | --- | --- |
@@ -2140,10 +2190,6 @@ The digestive tract is a tube of about 5 to 7 metres in a living adult, from mou
 | Break into small molecules (chemical, with enzymes) | Mouth, stomach, small intestine |
 | Take up (absorption) | Small intestine; water also in the large intestine |
 | Remove | Rectum and anus |
-
-#### A long tube with helpers (3 of 3)
-
-![The organs of the upper abdomen. A real abdomen. The stomach was lifted. Behind it lie the pancreas, the duodenum and the start of the small intestine. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pancreas.jpg)
 
 #### Four layers of the wall (1 of 2)
 
@@ -2164,17 +2210,21 @@ The peritoneum covers most organs of the abdomen. If the tube gets a hole, its c
 
 Hold cards of the organs in the right order.
 
-*8.5 minutes*
+*8 minutes*
 
 ### Section 2. The mouth
 
-#### The mouth (1 of 2)
+#### The mouth (1 of 3)
+
+![The four layers of the wall. From inside to outside: mucosa, submucosa, muscle layer and serosa. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-gutwall.jpg)
+
+#### The mouth (2 of 3)
 
 A child has **20** milk teeth, and an adult has **32**, with the four wisdom teeth. Hard **enamel** covers the crown. It cannot repair itself.
 
 Bacteria on the teeth change sugar into acid, and the acid makes holes. **How often you eat sugar matters more than how much.** Clean the teeth twice a day with fluoride toothpaste.
 
-#### The mouth (2 of 2)
+#### The mouth (3 of 3)
 
 **Saliva**, about 1 to 1.5 litres a day, does four things: it wets, it cleans, it carries taste, and its enzyme **amylase** starts to break starch. A dry mouth becomes sore and infected.
 
@@ -2184,7 +2234,7 @@ Many medicines, oxygen by mask and fasting dry the mouth. **Mouth care for a pat
 
 Explain what happened.
 
-*5.5 minutes*
+*5 minutes*
 
 ### Section 3. Swallowing
 
@@ -2202,7 +2252,11 @@ Explain what happened.
 - No water and no tablets
 - Silent aspiration gives no cough
 
-#### Swallowing (1 of 3)
+#### Swallowing (1 of 4)
+
+![The three salivary glands. Ducts bring the saliva into the mouth. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-salivary.jpg)
+
+#### Swallowing (2 of 4)
 
 About 25 muscles and several cranial nerves work together in one or two seconds.
 
@@ -2212,7 +2266,7 @@ About 25 muscles and several cranial nerves work together in one or two seconds.
 | 2. Throat | The soft palate closes the nose, the larynx moves up, the epiglottis covers it, breathing stops for a moment | No |
 | 3. Oesophagus | A wave carries the food down in about 4 to 10 seconds, even if you stand on your head | No |
 
-#### Swallowing (2 of 3)
+#### Swallowing (3 of 4)
 
 If a stage fails, food or saliva enters the lungs. This is aspiration. It can block the airway at once, or cause pneumonia a day later.
 
@@ -2220,7 +2274,7 @@ If a stage fails, food or saliva enters the lungs. This is aspiration. It can bl
 | --- | --- |
 | After a stroke; drowsy; very old and weak; Parkinson disease, dementia; after a tube in the airway; newborns born early | Cough or choking with food; wet voice; food stays in the cheek; long time for each bite; tears; breathing faster; again and again chest infections |
 
-#### Swallowing (3 of 3)
+#### Swallowing (4 of 4)
 
 **Some people do not cough at all.** This is silent aspiration, and it is common after a stroke.
 
@@ -2291,7 +2345,7 @@ A person whose stomach was removed, or who has no intrinsic factor, needs B12 by
 
 #### The stomach (5 of 5)
 
-![Inside a living stomach. A view through an endoscope. The lining is pink, wet and smooth. The dark hole is the pylorus, the way to the duodenum. Photograph: Ignis, CC BY-SA 3.0.](../../../img/ph-stomach.jpg)
+![The stomach. Three muscle layers mix the food. The pylorus lets small portions into the duodenum. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-stomach.jpg)
 
 #### Ask about pills from the shop
 
@@ -2483,7 +2537,7 @@ The wall has folds. On the folds stand fingers, the **villi**. On each cell of a
 
 #### The small intestine (3 of 5)
 
-![A piece of small intestine. The bowel hangs on the mesentery. Its arteries make arches and send small branches to the wall. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-bowel.jpg)
+![The small intestine. Duodenum, jejunum and ileum. Together they are the longest part of the tube. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-smallbowel.jpg)
 
 #### The small intestine (4 of 5)
 
@@ -2507,6 +2561,10 @@ Trace glucose and fat on two roads.
 *8 minutes*
 
 ### Section 2. The pancreas and bile
+
+#### The pancreas and bile
+
+![Liver, gallbladder and pancreas. Ducts bring bile and pancreatic juice into the duodenum. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-accessory.jpg)
 
 #### The pancreas (1 of 2)
 
@@ -2541,7 +2599,11 @@ Bile contains **bile salts**, cholesterol, water and **bilirubin**. Bile salts w
 
 > **Key point:** A newborn with yellow skin on the first day, or with pale stool at any time, must be seen by a clinician today.
 
-#### Back to Mrs. Adeyemi (1 of 3)
+#### Back to Mrs. Adeyemi (1 of 4)
+
+![The gallbladder. It lies under the liver and stores bile. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-gallbladder.jpg)
+
+#### Back to Mrs. Adeyemi (2 of 4)
 
 1. A **stone** left the gallbladder and blocks the bile duct.
 2. After fat the gallbladder squeezes against the stone: **pain in waves**. The diaphragm shares its nerve with the shoulder: referred pain.
@@ -2549,7 +2611,7 @@ Bile contains **bile salts**, cholesterol, water and **bilirubin**. Bile salts w
 4. Bilirubin goes back into the blood. Eyes become **yellow**, and the kidneys remove some of it. The urine is **dark**.
 5. Without bile, vitamin **K** is not taken up. She may bleed easily.
 
-#### Back to Mrs. Adeyemi (2 of 3)
+#### Back to Mrs. Adeyemi (3 of 4)
 
 If she also has fever and shivering, the blocked duct is infected. This is an emergency.
 
@@ -2559,7 +2621,7 @@ If she also has fever and shivering, the blocked duct is infected. This is an em
 | Sick liver | Dark | Normal or pale |
 | Blocked duct | Dark | Pale |
 
-#### Back to Mrs. Adeyemi (3 of 3)
+#### Back to Mrs. Adeyemi (4 of 4)
 
 **A newborn with yellow skin on the first day, or with pale stool at any time, must be seen by a clinician today.** Mild jaundice from day 2 or 3 is common and usually harmless, but it must be watched, because a very high level can damage the brain.
 
@@ -2668,7 +2730,7 @@ It takes up water and salts, and it stores stool. Trillions of **bacteria** live
 
 #### The large intestine (2 of 2)
 
-![The start of the large intestine, opened. The ileum enters through a valve. The thin tube at the bottom is the appendix. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-caecum.jpg)
+![The large intestine. It begins at the caecum with the appendix, and ends at the anal canal. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-largebowel.jpg)
 
 #### Going to the toilet (1 of 2)
 
@@ -3198,19 +3260,27 @@ A kidney **stone** in the ureter causes one of the strongest pains there is. It 
 
 #### Two organs behind the abdomen (4 of 4)
 
-![A real kidney, cut open. Outside: the cortex. Inside: the medulla with its pyramids. Urine flows through the calyces to the renal pelvis and the ureter. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-kidney.jpg)
+![A kidney, cut open. Cortex outside, medulla with pyramids inside. The renal pelvis collects the urine. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-kidney.jpg)
 
-#### Emptying the bladder
+#### Emptying the bladder (1 of 3)
+
+![The urinary system. Two kidneys, two ureters, one bladder and one urethra. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-urinary.jpg)
+
+#### Emptying the bladder (2 of 3)
 
 The first wish comes at about 150 to 200 mL. At 400 to 500 mL it is strong. Parasympathetic nerves squeeze the bladder. **The outer ring muscle obeys our will**, usually from the age of two to four years.
 
 **Retention:** the bladder is full, but urine does not come. The person is restless and has pain above the pubic bone, or a confused person only shouts. **Think of a full bladder in every restless patient who cannot tell you.**
 
+#### Emptying the bladder (3 of 3)
+
+![The bladder. A muscle bag with two openings for the ureters. Two sphincters keep it closed. Right: the wall under the microscope. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-bladder.jpg)
+
 ### Your turn: Two organs behind the abdomen
 
 Follow urine from the kidney to the outside.
 
-*14 minutes*
+*9.5 minutes*
 
 ### Section 2. The nephron
 
@@ -3230,7 +3300,7 @@ Each kidney has about one million **nephrons**. New ones are not made after birt
 
 #### The nephron (2 of 6)
 
-![A real glomerulus under the microscope. The round ball of capillaries lies in its capsule. The white space around it receives the filtrate. Tubules lie outside. Photograph: Ed Uthman, CC BY-SA 2.0.](../../../img/ph-corpuscle.jpg)
+![A nephron and its blood vessels. The filter is at the top. The tubule goes down, turns, and ends in the collecting duct. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-nephron.jpg)
 
 #### The nephron (3 of 6)
 
@@ -3272,7 +3342,7 @@ Example for one substance: filtered 800 mmol, taken back 750 mmol, added 60 mmol
 
 Move beads through three steps.
 
-*13.5 minutes*
+*9.5 minutes*
 
 ### Your turn: Quick check
 
@@ -3537,7 +3607,7 @@ Her grandmother has given only rice water. "Milk makes it worse," she says.
 - Sodium outside
 - Water follows salt
 
-#### Where the water is (1 of 4)
+#### Where the water is (1 of 5)
 
 |  | Share of body weight that is water |
 | --- | --- |
@@ -3546,11 +3616,11 @@ Her grandmother has given only rice water. "Milk makes it worse," she says.
 | Adult woman | About 50–55% |
 | Older adult | About 45–50% |
 
-#### Where the water is (2 of 4)
+#### Where the water is (2 of 5)
 
 A man of 70 kg has about 42 litres.
 
-#### Where the water is (3 of 4)
+#### Where the water is (3 of 5)
 
 | Space | Share | Litres | Main ions |
 | --- | --- | --- | --- |
@@ -3558,13 +3628,17 @@ A man of 70 kg has about 42 litres.
 | Between the cells | A quarter | 11 | Sodium, chloride |
 | Plasma | A twelfth | 3 | Sodium, chloride, protein |
 
-#### Where the water is (4 of 4)
+#### Where the water is (4 of 5)
 
 **Water follows salt.** It passes most cell walls freely, and goes where more particles are. Sodium is the main particle outside the cells. So sodium decides how large the cells are.
 
 A baby is in more danger than an adult. It has more water **outside** the cells, which is lost first. It loses more through its large surface and fast breathing. Its kidneys cannot save water well. And it cannot say "I am thirsty".
 
 **An older person** has less water to start with, feels less thirst, and often takes water tablets.
+
+#### Where the water is (5 of 5)
+
+![Water in the organs. The numbers show how much of each part is water. Muscle holds much water, and bone holds little. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-water.jpg)
 
 #### In and out in a day, adult at rest
 
@@ -3897,10 +3971,6 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 
 ### Section 1. The female organs
 
-#### The female organs
-
-![Female organs inside the body. Front view of the uterus with two uterine tubes and two ovaries, the cervix and the vagina.](../../../img/ap12-female.svg)
-
 #### We speak calmly and with respect
 
 - Use the correct words
@@ -3910,13 +3980,13 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 
 #### The organs lie deep and protected
 
-![The organs in a real female pelvis. A view from above. The uterus lies between the bladder (front, bottom) and the rectum (back, top). An ovary lies on each side. Photograph: Anatomist90, CC BY-SA 3.0.](../../../img/ph-pelvis.jpg)
+![The female organs from the side. The uterus lies between the bladder and the rectum. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-female.jpg)
 
 - **Ovaries:** Eggs and hormones
 - **Uterine tube:** Fertilisation
 - **Uterus:** Food and force
 
-#### Inside
+#### Inside (1 of 2)
 
 | Organ | What it does | In practice |
 | --- | --- | --- |
@@ -3925,6 +3995,10 @@ Samira, 22, comes to the clinic with her sister. She waits until the room is emp
 | Uterus | Muscle like an upside-down pear; feeds the baby and pushes it out | Its lining, the endometrium, grows and is shed |
 | Cervix | Narrow lower end of the uterus | Cancer here comes from a virus, HPV. A vaccine and screening prevent it |
 | Vagina | Elastic tube of about 7 to 10 cm; way for blood, sex and birth | Acid from good bacteria protects it. It cleans itself. Do not wash inside |
+
+#### Inside (2 of 2)
+
+![Ovary, tube and uterus. The egg leaves the ovary. Sperm and egg usually meet in the tube. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-uterus.jpg)
 
 #### Outside: the vulva (1 of 2)
 
@@ -4024,7 +4098,7 @@ Sort six situations.
 
 #### One way for urine and semen
 
-![Male organs, side view. Bladder, prostate, seminal vesicle, urethra, testis with epididymis, and the vas deferens. The rectum lies behind.](../../../img/ap12-male.svg)
+![The male organs from the side. Sperm is made in the testis and stored in the epididymis. The duct passes behind the bladder. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-male.jpg)
 
 - The prostate lies around the urethra
 - Testes need a cooler place
@@ -4294,7 +4368,7 @@ The **cord** has **two arteries and one vein**. The vein carries oxygen **to** t
 
 #### The placenta (6 of 6)
 
-![A real placenta after birth. The side of the baby. The vessels meet at the cord. The midwife checks that no part is missing. Photograph: Habj, Public domain.](../../../img/ph-placenta.jpg)
+![The placenta. The mother's blood flows around the villi. The two bloods come very near, but they do not mix. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-placenta.jpg)
 
 ### Your turn: The placenta
 
@@ -4365,13 +4439,13 @@ Decide: usual or danger?
 
 ### Section 3. Birth
 
-#### Birth (1 of 3)
+#### Birth (1 of 4)
 
 Nobody knows the exact start signal. Oestrogen makes the uterus sensitive. The baby's head presses on the cervix, nerves tell the brain, and the pituitary releases **oxytocin**. The uterus squeezes harder, the head presses more.
 
 This is **positive feedback** (ANA101, chapter 1), and it ends with the birth.
 
-#### Birth (2 of 3)
+#### Birth (2 of 4)
 
 | Stage | What happens | First child, about |
 | --- | --- | --- |
@@ -4380,9 +4454,13 @@ This is **positive feedback** (ANA101, chapter 1), and it ends with the birth.
 | Third | The placenta comes | Up to 30 minutes |
 | First hours after | The uterus becomes hard and closes its vessels | Watch closely |
 
-#### Birth (3 of 3)
+#### Birth (3 of 4)
 
 Fear raises adrenaline, and adrenaline holds oxytocin back. **A calm room, a person she trusts, walking, drinking and free choice of position help the birth.** Respect is part of the treatment.
+
+#### Birth (4 of 4)
+
+![The three stages of birth. 1: the cervix opens. 2: the baby is born. 3: the placenta comes out. Picture: OpenStax College, CC BY 4.0.](../../../img/tb-birthstages.jpg)
 
 #### A soft uterus bleeds
 
@@ -4441,7 +4519,7 @@ Guess the volume, then measure.
 
 > **Key point:** Three short ways guide the blood past the liver and lungs.
 
-#### The first breath changes the heart (1 of 2)
+#### The first breath changes the heart (1 of 3)
 
 Before birth the lungs are full of fluid and hardly need blood. Oxygen comes from the placenta. Three short ways guide the blood past the liver and lungs.
 
@@ -4458,11 +4536,15 @@ Before birth the lungs are full of fluid and hardly need blood. Oxygen comes fro
 3. Much blood comes from the lungs to the left atrium. The pressure on the **left** rises and pushes the flap of the foramen ovale shut.
 4. The cord stops. More oxygen and less prostaglandin tell the ductus arteriosus to close.
 
-#### The first breath changes the heart (2 of 2)
+#### The first breath changes the heart (2 of 3)
 
 A healthy baby is often blue for the first minutes. The saturation may be only about 60–65% after one minute and reaches 90% after about ten. Blue hands and feet are usual in the first day.
 
 **A murmur with these signs, or a tongue that becomes blue, needs a heart examination.** A simple oxygen test on the right hand and a foot after 24 hours finds many of these babies.
+
+#### The first breath changes the heart (3 of 3)
+
+![The circulation before birth. Oxygen comes from the placenta. Three short ways lead most of the blood past the liver and the lungs. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-fetal.jpg)
 
 #### Why the midwife waited
 
@@ -4484,14 +4566,14 @@ Walk the way before and after birth.
 - More sucking makes more milk
 - Breast milk only for six months
 
-#### Milk (1 of 3)
+#### Milk (1 of 4)
 
 | Hormone | From | Work | What starts it |
 | --- | --- | --- | --- |
 | Prolactin | Front pituitary | Makes milk | Sucking, above all at night |
 | Oxytocin | Back pituitary | Lets it out | Sucking, seeing or hearing the baby. Pain and fear hold it back |
 
-#### Milk (2 of 3)
+#### Milk (2 of 4)
 
 During pregnancy progesterone stops the milk. When the placenta is out, progesterone falls, and milk comes in after **two to four days**.
 
@@ -4499,11 +4581,15 @@ What does Ana have today? Colostrum: thick, yellow, a few teaspoons, full of IgA
 
 Never throw it away. The baby needs no sugar water, honey, butter or tea before it. Honey can poison a baby under one year.
 
-#### Milk (3 of 3)
+#### Milk (3 of 4)
 
 **More sucking makes more milk.** If other milk is given without need, the breast makes less.
 
 WHO advises: begin in the **first hour**; only breast milk for **six months**, not even water; then other food as well, and breast milk up to two years or longer.
+
+#### Milk (4 of 4)
+
+![The breast during breastfeeding. Milk is made in the alveoli and flows through ducts to the nipple. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-breast.jpg)
 
 #### A good position (1 of 3)
 

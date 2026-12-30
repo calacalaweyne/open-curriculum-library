@@ -20,12 +20,12 @@ N: Ask who can receive from whom before you show the arrows.
 - Call for help and stay with the patient
 N: The first minutes matter most. Stay beside the patient.
 #2
-= Follow the blood through four rooms @ap02-heart
+= Follow the blood through four rooms @tb-heartrooms
 - Right side: to the lungs
 - Left side: to the whole body
 - Valves let it pass one way only
 N: Walk the route on the floor. Students speak each name aloud.
-= The heart gives its own orders @ap02-conduction
+= The heart gives its own orders @tb-conduction
 - The SA node starts each beat
 - The AV node waits a moment
 - The ventricles squeeze together
@@ -87,7 +87,7 @@ N: Play the talk once badly and once well.
 - Cold or spotted skin
 N: Practise saying the sentence aloud to a senior colleague.
 #5
-= Follow the peanut to the right @ap05-airways
+= Follow the peanut to the right @tb-airways
 - The right main bronchus is wider and steeper
 - A sudden cough while eating is a warning
 - A calm child may still have it inside
@@ -108,7 +108,7 @@ N: Ask students to breathe normally and then deeply.
 - The total volume is the same
 N: Subtract 150 mL from each breath on the board.
 #6
-= Gases follow the pressure @ph-alveoli
+= Gases follow the pressure @tb-alveoli
 - Oxygen goes into the blood
 - Carbon dioxide goes out
 - Water or pus in the air sac slows both
@@ -130,7 +130,7 @@ N: Return to the family with the charcoal.
 - 8 breaths or fewer is an emergency
 N: Ask what a nurse must check after every dose of morphine.
 #7
-= One tube, many helpers @ap07-tract
+= One tube, many helpers @tb-digestive
 - Food passes through the tube
 - Liver and pancreas only send their liquids
 - What is in the tube is still outside the body
@@ -249,7 +249,7 @@ N: Return to the grandmother. What did she do well?
 - Ask any question; use the box
 - Take a break if you need one
 N: Read the rules first. Do not hurry.
-= The organs lie deep and protected @ph-pelvis
+= The organs lie deep and protected @tb-female
 - Ovaries :: Eggs and hormones
 - Uterine tube :: Fertilisation
 - Uterus :: Food and force
@@ -259,7 +259,7 @@ N: Place labels together. Repeat each name.
 - LH frees the egg
 - Progesterone keeps the lining ready
 N: Lay coloured strings on a calendar.
-= One way for urine and semen @ap12-male
+= One way for urine and semen @tb-male
 - The prostate lies around the urethra
 - Testes need a cooler place
 - Sudden pain in a testis: surgery now

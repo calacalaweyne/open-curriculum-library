@@ -15,7 +15,7 @@ shutil.rmtree(SITE/'img', ignore_errors=True); (SITE/'img').mkdir(); PNG = R/'pn
 for f in (S/'figures').glob('*.svg'):
     shutil.copy(f, SITE/'img'/f.name)
     subprocess.run(['rsvg-convert', '-w', '1600', f, '-o', PNG/f'{f.stem}.png'], check=True)
-from photos import PHOTO, credit, credits_page      # real photographs: src/photos.txt and src/photos/*.jpg
+from photos import PHOTO, credit, credits_page      # textbook pictures and photographs: src/photos.txt and src/photos/*.jpg
 from PIL import Image
 for k, p in PHOTO.items():
     FIG[k] = (p['ch'], p['title'], p['see'])
@@ -344,7 +344,7 @@ for f in WORD.glob('*.docx'):
 for f in (R/'slides').glob('*.pptx'): q = REPO/'courses'/f.stem[:6]/'3-slides'; q.mkdir(exist_ok=True); shutil.copy(f, q/f.name)
 (REPO/'README.md').write_text(programs.readme(PROG, by, TEACH, BOOKS)); (REPO/'STATUS.md').write_text(programs.status(PROG)); (REPO/'TITLES.md').write_text(programs.titles(PROG)); (REPO/'SHARED.md').write_text(programs.shared(PROG, SHARED))
 shutil.copy(S/'CHANGELOG.md', REPO/'CHANGELOG.md')
-(REPO/'LICENSE-CONTENT.md').write_text('# Content licence\n\nThe teaching content is licensed under the Creative Commons Attribution 4.0 International licence.\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nCredit: Open Curriculum Library, first edition, 2026. State any changes you make.\n\nPhotographs are the work of other people and keep their own licence. See programs/nursing/3-lecturer-handbook/06-picture-credits.md.\n')
+(REPO/'LICENSE-CONTENT.md').write_text('# Content licence\n\nThe teaching content is licensed under the Creative Commons Attribution 4.0 International licence.\n\nFull text: https://creativecommons.org/licenses/by/4.0/legalcode\n\nCredit: Open Curriculum Library, first edition, 2026. State any changes you make.\n\nPhotographs and textbook pictures are the work of other people and keep their own licence. See programs/nursing/3-lecturer-handbook/06-picture-credits.md.\n')
 (REPO/'LICENSE-CODE.txt').write_text('''MIT License
 
 Copyright (c) 2026 Open Curriculum Library contributors

@@ -72,7 +72,7 @@ Damage or a low filter rate for **more than 3 months**. The most common causes a
 
 **Mechanism:** when nephrons die, the others work harder. The pressure in their glomeruli rises and destroys them too. So CKD goes on although the first cause is gone. *-pril*, *-sartan* and *-gliflozin* medicines lower this pressure and slow the loss.
 
-![Kidneys in chronic kidney disease. Two small kidneys. The surface is rough, because scars pull it in between the last working nephrons. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-ckd.jpg)
+![A normal and a polycystic kidney. Many cysts take the place of healthy tissue. It is an inherited cause of chronic kidney disease. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-polycystic.jpg)
 
 | Lost work | What follows |
 |---|---|
@@ -108,7 +108,7 @@ Damage or a low filter rate for **more than 3 months**. The most common causes a
 
 ## 4. Stones and blocked urine
 
-![Kidney stones. One whole stone, and small pieces of a stone that sound waves broke. The whole stone is only about 4 mm wide, and a stone of this size already gives terrible pain. Photograph: Arconsoli, CC BY-SA 4.0.](../../../img/ph-stones.jpg)
+![Stones in the kidney. A stone at the exit blocks the urine and causes very strong pain. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-kidneystones.jpg)
 
 Stones form when urine is too **concentrated**. Most contain **calcium oxalate**. Risk: heat, too little to drink, much salt and meat, gout, infection.
 
@@ -118,11 +118,15 @@ Stones form when urine is too **concentrated**. Most contain **calcium oxalate**
 
 **Hydronephrosis:** urine is dammed up and stretches the kidney. If both sides, or a single kidney, are blocked: AKI.
 
-![Hydronephrosis. Left side of the picture: urine could not leave, and the kidney became a thin bag with large rooms. Right side: a small, shrunken kidney. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-hydro.jpg)
+![A blocked ureter. One side is normal. On the other side the urine cannot leave, and the ureter and the kidney become wide. Picture: NIDDK, National Institutes of Health, Public domain.](../../../img/tb-hydronephrosis.jpg)
 
 > **Blocked + infected = emergency.** Flank pain with fever and shivering: the pus must be let out within hours. Antibiotics alone are not enough.
 
+![A large prostate blocks the urethra. This growth is not cancer. The bladder cannot empty, and urine can press back on the kidneys. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-bph.jpg)
+
 ## 5. Infection of the urinary tract
+
+![Infection of the bladder. Germs climb through the urethra. The wall is red and painful. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-cystitis.jpg)
 
 | | **Bladder** (cystitis) | **Kidney** (pyelonephritis) |
 |---|---|---|

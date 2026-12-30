@@ -34,9 +34,9 @@ A granddaughter of 12 has learned something in school. She looks at the clock, a
 
 **Nobody can tell them apart from outside. A CT scan decides.** So: **no aspirin before the scan.**
 
-![Brain after a blocked artery. A slice of a brain, seen from the front. One middle artery was blocked. Compare the two sides: one side is swollen, soft and pale, and its borders are lost. Photograph: Marvin 101, CC BY-SA 3.0.](../../../img/ph-infarctbrain.jpg)
+![A clot blocks an artery of the brain. This is an ischaemic stroke. The cells behind the clot receive no blood. Picture: Blausen Medical Communications (BruceBlaus), CC BY 3.0.](../../../img/tb-stroke.jpg)
 
-![Bleeding inside the brain. A slice of a preserved brain. The black area is blood. It broke through the brain and into the ventricle. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-haemorrhage.jpg)
+![Bleeding inside the brain. (a) a drawing, (b) a CT scan. Fresh blood is white on the scan. Picture: OpenStax College, CC BY 3.0.](../../../img/tb-bleed.jpg)
 
 > **F-A-S-T: F**ace, **A**rm, **S**peech, **T**ime. Add: sudden loss of sight, balance, or feeling on one side.
 
@@ -66,6 +66,8 @@ A granddaughter of 12 has learned something in school. She looks at the clock, a
 **Afterwards:** early movement, position every 2 hours, do not pull on the weak shoulder, pictures and short sentences with aphasia, and **ask about depression**. Prevent the next one: pressure, tablets, tobacco.
 
 ## 2. Raised pressure in the skull
+
+![Blood between the skull and the brain. Left: normal. Right: a haematoma presses on the brain. Picture: Blausen Medical Communications (BruceBlaus), CC BY-SA 4.0.](../../../img/tb-haematoma.jpg)
 
 The skull is a closed box: **brain 80%, blood 10%, CSF 10%**. If one becomes larger, another must become smaller. When this is no longer possible, the pressure rises steeply.
 
@@ -139,7 +141,7 @@ A **seizure** is a sudden storm of electrical signals. **Epilepsy** means that s
 
 Bacteria from the nose, ear or blood reach the CSF, where there is almost no defence. Inflammation → swelling → pressure.
 
-![Brain in bacterial meningitis. The brain from above. Pus covers it and hides the grooves. The vessels are swollen and full of blood. Photograph: Denis Desaulniers collection, Université Laval, CC BY-SA 4.0.](../../../img/ph-meningitis.jpg)
+![The three meninges. From outside to inside: dura mater, arachnoid mater, pia mater. In meningitis they are inflamed. Picture: OpenStax, CC BY 4.0.](../../../img/tb-meninges.jpg)
 
 | Age | Signs |
 |---|---|
