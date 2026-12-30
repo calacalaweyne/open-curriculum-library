@@ -1,6 +1,12 @@
 # Glossary
 
-1913 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+1987 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+
+## *
+
+| Term | Meaning | Your language |
+|---|---|---|
+| *Helicobacter pylori* | Bacterium in the stomach that can cause ulcers | |
 
 ## A
 
@@ -35,6 +41,9 @@
 | Active site | Pocket where the substrate fits | |
 | Active transport | Movement against the gradient, using ATP | |
 | Acute | Beginning quickly and usually lasting a short time | |
+| Acute chest syndrome | Lung complication of sickle cell disease | |
+| Acute coronary syndrome | Unstable angina or heart attack | |
+| Acute illness | Illness that starts suddenly and changes quickly | |
 | Acute kidney injury | Kidneys fail within hours or days | |
 | Acute pain | Short pain with a warning task | |
 | ACVPU | Alert, Confusion, Voice, Pain, Unresponsive: a short scale of consciousness | |
@@ -200,6 +209,7 @@
 | Basic reproduction number | Cases from one case when nobody is immune | |
 | Batch number | Number of one production | |
 | Bath | Washing the whole body | |
+| Bedside check | Matching patient, wristband, bag and prescription at the bed | |
 | Behaviour | Something that a person does and that others can see or count | |
 | Belief | Something that a person holds to be true | |
 | Belonging | Being part of a group | |
@@ -224,6 +234,7 @@
 | Biopsy | Small sample of tissue for examination | |
 | Biopsychosocial model | The idea that body, mind and life with others act together | |
 | Blanch test | Pressing red skin to see if it becomes pale | |
+| Blood gas | Test of pH, oxygen and carbon dioxide in blood | |
 | Blood glucose | Amount of sugar in the blood | |
 | Blood pressure | Force of blood on artery walls | |
 | Blood-borne | Carried and passed in blood | |
@@ -244,6 +255,7 @@
 | Bradycardia | A slower heartbeat than expected, below 60 a minute in most adults | |
 | Brainstem | Part that controls breathing and heart beat | |
 | Brand name | Name that a company gives | |
+| Breakthrough pain | Sudden pain between regular doses | |
 | Breast awareness | Knowing how one's own breasts look and feel, and reporting change | |
 | Breathing | Movement of air in and out | |
 | Bridge sentence | A sentence that looks back and goes on to the next part | |
@@ -272,6 +284,7 @@
 | Cannula | A thin tube placed in a vein or other passage | |
 | Canteen | A place to eat in a school or at work | |
 | Capillary | Smallest blood vessel | |
+| Capillary glucose | Glucose from a finger-prick | |
 | Capillary refill | Time until colour returns after pressing | |
 | Capsid | Protein coat of a virus | |
 | Capsule | Slimy coat that hides bacteria from white cells | |
@@ -281,6 +294,7 @@
 | Carcinoma | Cancer that begins in epithelium | |
 | Cardiac arrest | Sudden stop of effective heartbeat | |
 | Cardiac output | Blood pumped in one minute | |
+| Cardiac rehabilitation | Guided exercise and teaching after a heart attack | |
 | Cardiogenic | Caused by the heart | |
 | Careful language | Words that make a claim as strong as its evidence | |
 | Carer | A person who gives regular unpaid help, often a relative | |
@@ -307,6 +321,7 @@
 | Chancre | Painless sore of early syphilis | |
 | Change your mind | To have a new opinion | |
 | Chaperone | Second person who protects patient and staff | |
+| Charcot foot | Broken, changing bones in a foot without feeling | |
 | Chart | Picture of numbers | |
 | Checklist | A list of points to check | |
 | Chemotherapy | Medicines that kill cancer cells | |
@@ -317,6 +332,7 @@
 | Cholestatic pattern | Liver tests showing blocked bile flow | |
 | Chromosome | Packed thread of DNA | |
 | Chronic | Lasting for a long time | |
+| Chronic illness | Illness that lasts a long time, often for life | |
 | Chronic infection | Infection that lasts months or years | |
 | Chronic kidney disease | Damage for more than 3 months | |
 | Chronic pain | Pain longer than three months | |
@@ -366,6 +382,7 @@
 | Community diagnosis | A statement of the main health problems and strengths of a community | |
 | Community health worker | A trained person who serves the community where he or she lives | |
 | Community study | A close look at how people live and what they think about it | |
+| Community-acquired pneumonia | Lung infection that starts outside hospital | |
 | Comparative | (grammar) The form for two things: *longer, more difficult* | |
 | Compare | To look for what is the same and what is different | |
 | Compared with | When you look at it beside another thing | |
@@ -447,13 +464,16 @@
 | Crepitus | Crackling felt or heard when a joint or broken bone moves | |
 | Critical result | Result that needs action at once | |
 | Cross-allergy | Allergy also to a similar medicine | |
+| Cross-match | Test that the donor blood suits the patient | |
 | Cross-multiply | Multiply over the corners: a × d = b × c | |
 | Cross-reference | Link in the text that follows a number | |
 | CRP | Blood protein that rises in inflammation | |
 | Cue | A question or word that helps you to remember | |
 | Cue to action | Something that reminds us to act now | |
+| Cuff bladder | Inflatable bag inside the cuff | |
 | Cultural humility | Learning from the patient, and looking at myself, for a whole life | |
 | Culture | Shared ways of living, believing and communicating; also growth of organisms in a laboratory | |
+| CURB-65 | Score of five signs that shows how severe pneumonia is | |
 | Curriculum vitae | A list of your education, work and skills; CV | |
 | Curve | A line that bends | |
 | Cushing syndrome | Too much cortisol | |
@@ -575,6 +595,7 @@
 | DVT | Clot in a deep vein | |
 | Dysarthria | Slurred speech from weak muscles of speech | |
 | Dysentery | Diarrhoea with blood | |
+| Dyspepsia | Pain, burning or fullness in the upper belly | |
 | Dysphagia | Difficulty in swallowing | |
 | Dysplasia | Disordered cells, possible step to cancer | |
 | Dyspnoea | Difficult or uncomfortable breathing | |
@@ -613,6 +634,7 @@
 | Emotion-focused | Aims to bear the feeling | |
 | Emphysema | Destroyed walls between alveoli | |
 | Employer | A person or company that gives work | |
+| Empyema | Pus in the pleural space | |
 | Encephalopathy | Brain disturbed by waste | |
 | Encrypted | Written in a secret form for the journey | |
 | Endocarditis | Infection of the inner lining or valves | |
@@ -649,6 +671,7 @@
 | Event | Something that happens | |
 | Evidence | Facts that show that something is true | |
 | Evidence-based practice | Using best research, clinical skill and patient preference together | |
+| Exacerbation | A flare-up: symptoms worse over days | |
 | Exact | Completely correct, with nothing missing | |
 | Example | One case that shows what you mean | |
 | Exception | A person or thing that does not follow the rule | |
@@ -684,7 +707,9 @@
 | Fair | The same and right for everybody | |
 | Fall | Coming down to the floor without intending to | |
 | Falsified | Made to deceive | |
+| Fast sugar | Sugar that enters the blood in minutes | |
 | Fasting | Time without food or drink | |
+| Fasting plasma glucose | Glucose in the blood after at least 8 hours without food | |
 | Fat-soluble vitamin | A vitamin absorbed with fat and stored in the body: A, D, E, K | |
 | Fear circle | Fear, less movement, weakness, more pain | |
 | Fed state | The hours after a meal, when insulin is high and fuel is stored | |
@@ -696,6 +721,7 @@
 | Fever | Raised temperature from a reset thermostat | |
 | Fibre | Plant parts that we cannot digest | |
 | Fibrin | Threads that hold a clot together | |
+| Fibrinolysis | Medicine that dissolves the clot | |
 | Fibrosis | Repair by scar tissue | |
 | Fight or flight | The fast answer of the body to danger | |
 | Figure | Here: a chart, picture or map in a text | |
@@ -717,6 +743,7 @@
 | Flexion | Bending | |
 | Flexion and extension | Bending and straightening | |
 | Fluid balance | In minus out | |
+| Fluid overload | Too much fluid in the body | |
 | Flush | Rinse the line | |
 | Focused assessment | History and examination of one problem or one system | |
 | Folder | A place that holds files | |
@@ -773,12 +800,14 @@
 | Gestation | Time in the womb | |
 | Gestational diabetes | Diabetes that starts in pregnancy | |
 | GFR | Volume filtered in one minute | |
+| Girth | Measurement around the belly | |
 | Give up | To stop trying to do something | |
 | Gland | Organ that makes and releases a substance | |
 | Glasgow Coma Scale | Scale of consciousness from 3 to 15 | |
 | Glaucoma | Pressure damages the nerve of the eye | |
 | Glomerulus | Knot of capillaries that filters | |
 | Glucagon | Hormone that raises blood glucose | |
+| Glucocorticoid | Steroid medicine like cortisol | |
 | Gluconeogenesis | Making new glucose from lactate, glycerol and amino acids | |
 | Glucose | Main sugar in the blood | |
 | GLUT4 | The glucose door of muscle and fat that needs insulin or exercise | |
@@ -810,10 +839,12 @@
 |---|---|---|
 | Habit | An action that starts almost by itself | |
 | Haem | The ring with iron in the centre of each globin chain | |
+| Haematemesis | Vomiting of blood | |
 | Haematocrit | Share of the blood that is red cells | |
 | Haematoma | A collection of blood in the tissue | |
 | Haemoglobin | Protein in red cells that carries oxygen | |
 | Haemolysis | Bursting of red blood cells | |
+| Haemolytic reaction | Destruction of transfused red cells in the body | |
 | Haemophilia | A clotting factor is missing | |
 | Haemoptysis | Coughing up blood | |
 | Haemorrhage | Heavy bleeding | |
@@ -859,12 +890,14 @@
 | Hidden curriculum | What we learn from what people do, and not from the timetable | |
 | Hierarchy | An order of ranks from top to bottom | |
 | High blood pressure | Persistently raised pressure | |
+| High-alert medicine | A medicine that causes great harm if given wrongly | |
 | High-risk medicine | Medicine that causes severe harm after a small error | |
 | Highest single dose | More than this is never given at once | |
 | Holistic care | Care for body, mind, social life and spirit | |
 | Homeostasis | Keeping the internal environment within healthy limits | |
 | Hook | Here: something at the beginning that makes people listen | |
 | Hormone | A chemical message carried in the blood | |
+| Hospital-acquired pneumonia | Lung infection that starts 48 hours or more after admission | |
 | Host community | The people who live where the displaced arrive | |
 | Hotspot | A phone that shares its connection | |
 | Household | People who live and eat together | |
@@ -883,6 +916,7 @@
 | Hyperplasia | More cells | |
 | Hypersensitivity | Immune answer that harms | |
 | Hypertension | Blood pressure that stays too high | |
+| Hypertensive emergency | Very high pressure with acute organ damage | |
 | Hyperthyroidism | Too much thyroid hormone | |
 | Hypertonic | Stronger than the cell | |
 | Hypertrophy | Growth in size from use | |
@@ -908,6 +942,7 @@
 | Identifier | Information that proves who the patient is | |
 | Identity | The picture that I have of myself | |
 | If-then plan | A plan that links a moment to an action | |
+| Iftar | Meal at sunset that breaks the fast | |
 | Illness | How a person lives and feels the disease | |
 | Illness picture | What a person thinks about an illness: name, cause, time, result, help | |
 | Imagine | To make a picture in your head of something that is not real | |
@@ -923,6 +958,7 @@
 | In other words | A phrase before you say it in another way | |
 | Inbox | Place where new email arrives | |
 | Incidence | Number of new cases in a population during a period | |
+| Incident report | Written report of an error or harm, so the system learns | |
 | Include | To make somebody part of the group | |
 | Incontinence | Loss of control of urine or stool | |
 | Increase | To become or make larger; a larger amount | |
@@ -935,6 +971,7 @@
 | Infibulation | FGM type 3, with a narrowed opening | |
 | Infiltration | Fluid runs into the tissue | |
 | Inflammation | Body response to injury, with redness, heat, swelling and pain | |
+| Inflammatory bowel disease | Long-term inflammation of the bowel: Crohn's disease or ulcerative colitis | |
 | Informal settlement | A part of a town without a plan or secure rights | |
 | Informed consent | Permission given freely by a person who understands | |
 | Infusion | Fluid given slowly, usually into a vein | |
@@ -970,6 +1007,7 @@
 | Iodine | Mineral needed for thyroid hormones | |
 | Ion | Atom or molecule with a charge | |
 | Ionic bond | Attraction between opposite charges | |
+| Iron deficiency | Too little iron for making red cells | |
 | Irregular verb | (grammar) A verb that does not take *-ed* in the past | |
 | Ischaemia | Too little blood for the tissue | |
 | Isolation | Separating a person or organism to prevent spread | |
@@ -1017,6 +1055,7 @@
 | Label | The words on a box, bottle or packet | |
 | Lactate | Product of glycolysis when oxygen use is too slow | |
 | Lactic acidosis | Dangerous acid in the blood | |
+| Lactulose | Sugar syrup that softens stool and removes ammonia | |
 | Lancet | Small sharp point for a finger prick | |
 | Laparotomy | An operation that opens the belly | |
 | Larva | Young worm that hatches from the egg | |
@@ -1143,6 +1182,7 @@
 | Mistreatment | Care that hurts body, dignity or rights | |
 | Mitochondrion | Makes most of the cell's ATP | |
 | Mitosis | Division that makes two equal nuclei | |
+| Mitral stenosis | Narrow mitral valve | |
 | Mixed number | A whole number with a fraction | |
 | Mixture | Substances together but not joined | |
 | Mobile team | Health workers who travel to people | |
@@ -1166,11 +1206,13 @@
 | Move | Here: a part of a text with one job | |
 | Mucous membrane | Moist lining of passages open to the outside | |
 | Multi-factor authentication | Sign in with two different kinds of proof | |
+| Multimorbidity | Two or more long-term illnesses in one person | |
 | Murmur | Extra blowing sound | |
 | Muscle relaxant | Medicine that stops all muscles | |
 | Mutation | Change in the DNA sequence | |
 | Myelin | Fatty cover that makes signals fast | |
 | Myocardial infarction | Heart muscle dies: heart attack | |
+| Myxoedema coma | Life-threatening extreme underactivity | |
 
 ## N
 
@@ -1196,6 +1238,7 @@
 | Nephron | Small working unit of the kidney | |
 | Nephrotic syndrome | Much protein is lost, severe swelling | |
 | Nephrotoxic | Harms the kidney | |
+| Nerve (neuropathic) pain | Burning or electric pain from a damaged nerve | |
 | Nervous | A little afraid before something important | |
 | Neural tube defect | A birth defect of the spine or brain, linked to lack of folate | |
 | Neuron | Nerve cell | |
@@ -1216,6 +1259,7 @@
 | None | Not one of three or more | |
 | Norm | A rule for behaviour, often not written | |
 | Normal microbiota | Microbes that live on and in a healthy body | |
+| Notifiable disease | Disease that must be reported to the health authority | |
 | Noun | (grammar) A word that names a person, place, thing or idea | |
 | NSAID | Medicine against inflammation, not a steroid | |
 | Nuclear family | Parents and children | |
@@ -1260,11 +1304,13 @@
 | Opposite step | The step that goes back: − for +, ÷ for × | |
 | Option | One of the things that you can choose | |
 | Oral | By mouth | |
+| Oral glucose tolerance test | Glucose measured 2 hours after drinking 75 g of glucose | |
 | Oral rehydration solution | Exact mixture of glucose, salts and water to drink | |
 | Oral syringe | A syringe for medicine by mouth, without a needle | |
 | Order | What comes first, second and last | |
 | Order (prescription) | What the prescriber has written | |
 | Organ | Tissues joined for one task | |
+| Organ damage | Harm to brain, heart, kidneys or eyes from high pressure | |
 | Organelle | Small part of a cell with its own work | |
 | Organic | Built on carbon | |
 | Organophosphate | Kind of insecticide that blocks a nerve enzyme | |
@@ -1306,12 +1352,14 @@
 | Pacemaker | Place that starts each beat | |
 | Page break | Command that starts a new page | |
 | Pain | Unpleasant physical and emotional experience | |
+| Pain scale | A tool to measure how strong pain is | |
 | Palliative care | Care that relieves suffering in serious illness, at any stage | |
 | Pallor | Pale colour, seen in the eyelids, tongue or palms | |
 | Palpation | Feeling with the hands | |
 | Pancreatitis | Inflammation of the pancreas | |
 | Papule | Small, raised, solid lesion | |
 | Para | Number of births after the age limit of viability | |
+| Paracentesis | Removing fluid from the belly with a needle | |
 | Paragraph | A group of sentences about one idea | |
 | Paralysis | Not able to move a part of the body | |
 | Paraphrase | An idea of another person in your words and your structure | |
@@ -1385,6 +1433,7 @@
 | Plain English | Easy words that most people understand | |
 | Plain language | Language that the reader or listener understands the first time | |
 | Plan | Organised set of actions | |
+| Plan C | Fast intravenous rehydration for severe dehydration | |
 | Plan of a text | The order of the parts in a text | |
 | Plaque | Raised area in the wall of an artery | |
 | Plasma | The liquid part of blood | |
@@ -1427,6 +1476,7 @@
 | Preceptor | A qualified worker who guides students in practice | |
 | Precipitate | Solid that appears in a solution | |
 | Precise | Repeated results close to each other | |
+| Prediabetes | Glucose higher than normal, but below diabetes | |
 | Predict | To say what you think will come | |
 | Predictable | So regular that you know what will come | |
 | Prediction | What you think will happen | |
@@ -1486,6 +1536,7 @@
 | Protection of all | Few can be infected, because most are immune | |
 | Protocol | An agreed set of steps for a clinical situation | |
 | Proton | Positive particle in the nucleus | |
+| Proton pump inhibitor | Strong acid-lowering medicine, name ends in *-prazole* | |
 | Protozoon | Single-celled organism with a nucleus | |
 | Prove | To show that something is certainly true | |
 | Proximal | Nearer to where a limb joins the trunk | |
@@ -1496,6 +1547,7 @@
 | Public promise | Many families say together that they stop a practice | |
 | Publisher | The company or office that prints or posts a text | |
 | Pulmonary embolism | Clot in an artery of the lung | |
+| Pulmonary oedema | Fluid in the air sacs of the lungs | |
 | Pulse | Wave felt in an artery with each heartbeat | |
 | Pulse deficit | Difference between the heartbeat at the apex and the pulse at the wrist | |
 | Pulse pressure | Systolic minus diastolic pressure | |
@@ -1503,6 +1555,7 @@
 | Punctuation | (language) Marks such as the full stop and the comma | |
 | Pupil | Black hole of the eye | |
 | Purpose | The reason why you read | |
+| Pursed-lip breathing | Breathing out slowly through nearly closed lips | |
 | Pus | Thick fluid from an infection | |
 | Pyelonephritis | Infection of the kidney | |
 | Pylorus | Gate at the end of the stomach | |
@@ -1531,6 +1584,7 @@
 | Range of movement | How far a joint can move | |
 | Ransomware | Malware that locks files and asks for money | |
 | Rapid diagnostic test (RDT) | Strip that finds parasite proteins in blood | |
+| Rapid molecular test | Quick test that finds the DNA of TB and rifampicin resistance | |
 | Rate | How much in a certain time | |
 | Rate of change | How fast something becomes more or less | |
 | Ratio | Compares two amounts, such as 1 : 6 | |
@@ -1600,6 +1654,7 @@
 | Respectively | In the same order | |
 | Respiration | Breathing; also the release of energy inside cells | |
 | Respirator | Mask that filters tiny particles (N95 or FFP2) | |
+| Respirator (N95, FFP2) | Close-fitting mask that filters very small particles | |
 | Respiratory depression | Breathing is too slow or shallow | |
 | Respiratory failure | Lungs cannot keep O₂ or CO₂ right | |
 | Result | Another word for effect | |
@@ -1616,10 +1671,12 @@
 | Revise | To look again and change ideas and order | |
 | Reward | Something good that follows an action | |
 | Rheumatic fever | Immune disease after a streptococcal sore throat | |
+| Rheumatic heart disease | Valve damage after rheumatic fever | |
 | Rheumatoid arthritis | Autoimmune disease of the joints | |
 | Ribosome | Builds proteins | |
 | Rickets | Soft bones in a growing child | |
 | Rigidity | A board-hard abdomen | |
+| Ringer's lactate | Drip fluid with salt, potassium and lactate | |
 | Ringworm | Fungus in the skin | |
 | Rise | To go up; an upward change | |
 | Risk | The chance that something bad happens | |
@@ -1660,8 +1717,10 @@
 | Scoliosis | Sideways curve of the spine | |
 | Screening question | A short question that shows who needs a fuller check | |
 | Seal | Thin lock that breaks | |
+| Seal check | Breathing test that shows a respirator fits without leaks | |
 | Search engine | Service that finds web pages | |
 | Second victim | A health worker who is hurt by being part of a bad event | |
+| Secondary prophylaxis | Regular penicillin to prevent new rheumatic fever | |
 | Secretion | Adding from the blood to the urine | |
 | Secretions | Fluid from the mouth and airways | |
 | Sedation | Sleepiness caused by a medicine | |
@@ -1696,6 +1755,7 @@
 | Shunt | Blood passes the lung without oxygen | |
 | Sick day rule | Plan for a day of illness | |
 | Sick role | What society expects from an ill person, and allows | |
+| Sick-day rules | Plan for extra steroid during illness | |
 | Sickle cell crisis | Severe pain from blocked vessels | |
 | Sickle cell disease | Inherited disease where HbS makes red cells bend and block vessels | |
 | Sickness | What society makes of it | |
@@ -1706,10 +1766,12 @@
 | Significant | In statistics: probably not only chance | |
 | Signpost | A phrase that tells listeners where you are in the talk | |
 | Silent | Here: written but not spoken, as the *e* in *use* | |
+| Silent chest | Very little air movement heard in a severe asthma attack | |
 | Similarly | In nearly the same way | |
 | Simple sentence | (grammar) A sentence with one main part | |
 | Simplify | Write a fraction with smaller numbers | |
 | Since | From a point in the past until now | |
+| Single-pill combination | Two or more medicines in one tablet | |
 | Singular | (grammar) One person or thing | |
 | Situation | How things are at a certain time | |
 | Skeleton | All the bones of the body | |
@@ -1770,12 +1832,14 @@
 | Steady level | The level stays about the same between doses | |
 | Steatorrhoea | Pale, oily stool from fat that is not absorbed | |
 | Stem cell | Cell that can make other kinds of cell | |
+| STEMI | Heart attack with a raised ST segment on the ECG | |
 | Stenosis | Narrow opening | |
 | Step | One part of a process | |
 | Stereotype | A fixed picture of a whole group | |
 | Sterilisation | Destroying all organisms, including spores | |
 | Sternal angle | Ridge on the breastbone where the 2nd rib joins | |
 | Sternum | Breastbone | |
+| Steroid card | Card that tells staff the patient needs steroids | |
 | Stewardship | Using antibiotics wisely | |
 | Stigma | Shame or rejection attached to a person because of a condition | |
 | Stigma by association | The mark also touches family and friends | |
@@ -1803,6 +1867,7 @@
 | Suction | Taking fluid away with a pump | |
 | Suffix | (language) A word part at the end of a word | |
 | Suggest | To give an idea for somebody to think about | |
+| Suhoor | Meal before dawn on a fasting day | |
 | Suhoor and iftar | The pre-dawn meal and the sunset meal in Ramadan | |
 | Suicide | Ending one's own life | |
 | Sum | The result of adding; also: any calculation | |
@@ -1849,14 +1914,17 @@
 | Taboo | Something that must not be done or said | |
 | Tachycardia | A faster heartbeat than expected, above 100 a minute in most adults | |
 | Tachypnoea | Fast breathing | |
+| TACO | Breathlessness from too much fluid during a transfusion | |
 | Tactile fremitus | Vibration felt on the chest when the patient speaks | |
 | Taken together | When we look at all of them at the same time | |
 | Taper | Lower the dose step by step | |
 | Tardive dyskinesia | Late movements of face and tongue | |
 | Target | The number that we want to reach | |
 | Target cell | Cell that has the receptor for a hormone | |
+| Target range | The SpO₂ range written on the oxygen prescription | |
 | Task word | The word that says what to do, such as *explain* | |
 | TB infection | Infected but well and not infectious | |
+| TB preventive treatment | Medicine that stops TB infection from becoming disease | |
 | Teach-back | Asking a person to explain in their own words | |
 | Temperature | Degree of heat of the body | |
 | Tend to | To do something usually, but not always | |
@@ -1883,6 +1951,8 @@
 | Thrombosis | Formation of a clot inside a vessel | |
 | Thrush | *Candida* infection of the mouth or vagina | |
 | Thyroid | Gland at the front of the neck | |
+| Thyroid storm | Life-threatening extreme overactivity | |
+| Thyroidectomy | Operation to remove the thyroid | |
 | TIA | Signs of a stroke that disappear | |
 | Tidal volume | Air of one quiet breath | |
 | Timetable | A list of times for buses, classes or work | |
@@ -1922,12 +1992,16 @@
 | Triglyceride | Fat: glycerol with three fatty acids | |
 | Trimester | One of three parts of pregnancy | |
 | Trophozoite | Active feeding form of a protozoon | |
+| Troponin | Protein in the blood that shows damaged heart muscle | |
 | Trust | Something placed in your care | |
 | TSH | Hormone that calls the thyroid | |
 | Tumour | Lump made by too many cells | |
 | Tumour suppressor gene | Gene that stops division | |
 | Turgor | Ability of skin to return after it is lifted | |
 | Tympanic | Drum-like percussion note over gas | |
+| Type 1 diabetes | The body destroys its own insulin cells | |
+| Type 2 diabetes | The body responds badly to insulin | |
+| Typhoid | Fever caused by *Salmonella* Typhi from soiled food or water | |
 
 ## U
 
@@ -1936,6 +2010,7 @@
 | Ulcer | An open sore on skin or inside the body | |
 | Umbilical cord | Cord with two arteries and one vein | |
 | Unconjugated bilirubin | Bilirubin not yet joined in the liver; does not dissolve in water | |
+| Underwater seal | Bottle with water that lets air and fluid out of the chest but not in | |
 | Undetectable | So little virus that the test finds none | |
 | Unfriendly | Not kind | |
 | Unilateral | On one side | |
@@ -1951,6 +2026,7 @@
 | Upstream | Near the cause of a problem | |
 | Uraemia | Illness from waste in the blood | |
 | Urea | The harmless form in which nitrogen leaves the body | |
+| Urea breath test | Test that finds *H. pylori* from a breath sample | |
 | Urea cycle | Reactions in the liver that turn ammonia into urea | |
 | Ureter | Tube from kidney to bladder | |
 | Urethra | Tube from the bladder to the outside | |
@@ -1976,6 +2052,7 @@
 | Vein | A vessel that carries blood toward the heart | |
 | Ventilation | Movement of air into and out of the lungs or a room | |
 | Ventricle | Lower room of the heart that pumps | |
+| Venturi mask | Mask that gives a fixed percentage of oxygen | |
 | Verb | (grammar) A word that says what someone does or is | |
 | Version history | List of older forms of a document | |
 | Vertebra | One bone of the spine | |
@@ -2006,12 +2083,14 @@
 | Water | Essential fluid for all body functions | |
 | Weak | Not strong | |
 | Weakness | Loss of strength | |
+| Weaning | Reducing oxygen step by step until it is stopped | |
 | Wernicke encephalopathy | Confusion and unsteadiness from lack of thiamine | |
 | Wheal | Small pale bubble in the skin | |
 | Wheeze | Whistling sound, mainly when breathing out | |
 | Whereas | But; used to show a contrast | |
 | Whether | If; used when there are two possibilities | |
 | Whispered voice test | Simple screening test for hearing | |
+| White coat hypertension | High pressure in the clinic, normal at home | |
 | Whole | The amount that is 100% | |
 | Whole number | A number without a fraction: 0, 1, 2, 3 ... | |
 | Whose | Of which person | |

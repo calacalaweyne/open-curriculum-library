@@ -17,9 +17,9 @@ Universities use different names for the same course. This list has 1767 titles 
 | Administrative Attachment | SSC480 Public Service Placement | To be written |
 | Administrative Ethics | PAD305 Ethics, Accountability and Anti-Corruption | To be written |
 | Administrative Law | LAW307 Administrative Law | To be written |
-| Adult Health Nursing I | NUR202 Adult Health Nursing I | Outline ready |
+| Adult Health Nursing I | NUR202 Adult Health Nursing I | Complete |
 | Adult Health Nursing II | NUR203 Adult Health Nursing II | Outline ready |
-| Adult Nursing I | NUR202 Adult Health Nursing I | Outline ready |
+| Adult Nursing I | NUR202 Adult Health Nursing I | Complete |
 | Adult Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Advanced Academic English | ENG202 English Language IV | Complete |
 | Advanced Accounting | ACC402 Advanced Financial Reporting | To be written |
@@ -1147,10 +1147,10 @@ Universities use different names for the same course. This list has 1767 titles 
 | Mechanisms | MEC301 Theory of Machines | To be written |
 | Mechatronics | MEC406 Mechatronics and Control | To be written |
 | Mechatronics and Control | MEC406 Mechatronics and Control | To be written |
-| Med-Surg Nursing I | NUR202 Adult Health Nursing I | Outline ready |
+| Med-Surg Nursing I | NUR202 Adult Health Nursing I | Complete |
 | Med-Surg Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Mediation and Arbitration | LAW207 Customary Law and Dispute Resolution | To be written |
-| Medical and Surgical Nursing I | NUR202 Adult Health Nursing I | Outline ready |
+| Medical and Surgical Nursing I | NUR202 Adult Health Nursing I | Complete |
 | Medical and Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Medical Anthropology | SOC101 Medical Sociology | Complete |
 | Medical Arabic | ARB101 Arabic Language | Outline ready |
@@ -1161,7 +1161,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Law | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Medical Mathematics | MAT103 Mathematics for Health Sciences | Complete |
 | Medical Microbiology | MIC201 Microbiology and Parasitology | Complete |
-| Medical Nursing | NUR202 Adult Health Nursing I | Outline ready |
+| Medical Nursing | NUR202 Adult Health Nursing I | Complete |
 | Medical Parasitology | MIC201 Microbiology and Parasitology | Complete |
 | Medical Psychology | PSY201 Health Psychology | Complete |
 | Medical Sociology | SOC101 Medical Sociology | Complete |
@@ -1171,7 +1171,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Terminology | ENG111 Medical Terminology | Complete |
 | Medical Terms | ENG111 Medical Terminology | Complete |
 | Medical Vocabulary | ENG111 Medical Terminology | Complete |
-| Medical-Surgical Nursing I | NUR202 Adult Health Nursing I | Outline ready |
+| Medical-Surgical Nursing I | NUR202 Adult Health Nursing I | Complete |
 | Medical-Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Mental Health | NUR305 Mental Health Nursing | Outline ready |
 | Mental Health and Psychosocial Support | SWK304 Mental Health and Psychosocial Support | To be written |

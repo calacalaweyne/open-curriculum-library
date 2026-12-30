@@ -1,0 +1,141 @@
+#1|NEWS2 charts, calculators, four patient cards, a telephone for role play, blank care plan forms
+10|Opening case: four patients at 14:00|Read the four patients; ask for a first ranking|Rank the patients alone, then compare with a partner
+25|The adult medical patient: acute, chronic and the older adult|Compare acute and chronic illness; show how delirium looks|Name three causes of new confusion in Mr. Wei
+25|Clinical reasoning and priorities|Walk through the cycle with Mr. Tomás; show the shift priority table|Rank four new patient cards and give the reason
+30|The early warning score NEWS2|Score Mr. Tomás on the board; explain scale 2 and the response steps|Score three sets of vital signs in pairs
+--
+25|Reporting with SBAR|Model Lindiwe's call; show the read-back and the record|Pairs act the call on the telephone, then swap
+30|Nursing care plans for adult patients|Build Mr. Wei's plan with the class; show teach-back|Groups write one diagnosis, goal and action for Mr. Tomás
+25|Class activity: score, scale and SBAR|Give the three tasks; walk around|Solve the tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 3, 4 and 6|Write one sentence: what you will do differently on your next shift
+#2|ORS sachets and a 1-litre jug, an empty IV potassium ampoule and a ready-mixed bag, fluid balance charts, calculators
+10|Opening case: two fluid problems|Read Mr. Banda and Mrs. Méndez|Sort their signs into dry and overloaded
+25|Is the patient dry, normal or overloaded?|Show the three columns and the NICE warning signs|Examine a partner's capillary refill and neck veins
+40|Dehydration and cholera in adults|Teach the classification, plan C and plan B; mix ORS from a sachet|Classify three cases; calculate plan C for two weights
+15|Check|Give three short patients|Say plan A, B or C and the first action
+--
+20|Fluid overload|Act Mrs. Méndez step by step|Put the six first actions in order
+35|Sodium and potassium; acid-base in practice|Explain correction speed, the hyperkalaemia steps and potassium safety; show the blood gas table|Pairs decide what the nurse does for four laboratory results
+25|Class activity: plan C, balance and potassium|Give the three tasks|Solve in groups, then compare answers|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Write the three safety rules for intravenous potassium
+#3|Printed pain scales and PAINAD cards, a cold pack and cloth, a pen for marking redness, a sedation scale card
+10|Opening case: two patients in pain|Read Mrs. Yusuf and Mr. Obi|List what stopped their pain from being treated
+20|What pain is|Explain the IASP definition, acute and chronic pain, and the harm of untreated pain|Sort six pains into acute or chronic and by kind
+30|Assessing pain|Demonstrate the numeric, word and faces scales; show PAINAD|Pairs score each other's pretend pain; score Mr. Obi with PAINAD
+30|Inflammation and its care|Show the five signs; mark the edge of redness; compare local and spreading inflammation|Decide care for three cases: sprain, injection site, spreading redness with fever
+--
+30|Medicines for pain: the nurse's work|Explain principles and the sedation scale; act an oversedated patient|Name the sedation level and the action for four short cases
+20|Methods without medicines|Demonstrate splinting a cough, positioning and slow breathing|Practise two methods on a partner
+20|Class activity: PAINAD, sedation and the family|Give the three tasks|Solve in groups, then role-play the answer to the daughter|Class activity
+10|The ethics of untreated pain|Present the right to pain relief and the access gap; discuss the myths|Each student names one myth and the fact
+10|Check and close|Ask self-test questions 1, 4 and 6|Write the first thing you will check before the next opioid dose
+#4|Placebo inhalers and spacers, a plastic bottle, a Venturi mask, pulse oximeter, NEWS2 charts
+10|Opening case: three patients at 2 a.m.|Read the case, write the observations on the board|Decide in pairs who is seen first and why
+15|The first look at a breathless patient|Show the order and the limits of the oximeter|Count a partner's breathing for a full minute
+35|Pneumonia: severity and the first hours|Explain CURB-65 and the 4-hour antibiotic|Score three patients and list the first actions
+20|Asthma: control and the attack|Show the severity ladder|Grade two attacks and say the first actions
+10|Check|Give three short situations|Students say mild, severe or life-threatening
+--
+25|COPD and the flare-up|Explain the 88 to 92% target and the Venturi mask|Correct the oxygen of Mr. Chen and write an SBAR
+25|Teaching the inhaler|Show teach-back with a placebo inhaler|Teach a partner, then show it back
+15|Nursing care and discharge|Build a care plan on the board|Add actions with reasons
+15|Class activity: score and act|Give the four patients|Solve the tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 5|Write one change they will make on the ward
+#5|Sputum cups, an N95 or FFP2 respirator, a medical mask, a chest drain set or drawing, pulse oximeter, oxygen prescription charts
+10|Opening case: the tuberculosis result|Read the case|List what must happen in the next hour, for whom
+30|Tuberculosis: finding it and the sputum specimen|Show the cup and the place to collect|Practise explaining sputum collection in pairs
+25|Stopping airborne infection|Show respirator and mask side by side|Do a seal check; plan the seating of a waiting area
+25|Treatment and support with respect|Explain the regimens and harm signs|Role-play a respectful talk with Mr. Rivera and his wife
+--
+30|Pleural disease, aspiration and the chest drain|Position a student for aspiration; show the drain|Find four errors in a drawn drain picture
+25|Oxygen therapy on the medical ward|Show the target bands and weaning steps|Decide on three oxygen charts: more, less or the same
+25|Class activity: first actions|Give the four situations|Solve them in pairs and explain|Class activity
+10|Check and close|Ask self-test questions 3, 4 and 6|Write one infection control change for their ward
+#6|Blood pressure machines, standard and large cuffs, tape measure, chairs and a table, pictures of a stroke and a damaged kidney
+10|Opening case: two pressures in one morning|Read both stories|Decide who needs help in minutes and why
+25|Measuring blood pressure correctly|Measure one student wrongly, then correctly|Measure a partner with the seven checks and compare cuffs
+15|How high is too high: categories and targets|Show the levels diagram|Classify five readings in pairs
+15|Lifestyle and medicines|Explain the three groups and the nursing checks|Role-play teaching Mr. Karimi
+15|Class activity: classify and act|Give the four cases|Solve them in pairs, including the emergency of Mrs. Mwangi|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 6|Write the four teaching sentences from memory
+#7|ECG machine or ECG pictures, nitrate spray or empty tablet bottle, early warning charts, a chest pain protocol
+6|Opening case: the heavy stomach|Read the case, then ask what else it could be|List the warning signs in Mr. Mendes
+15|Who is at risk, angina and heart attack|Compare stable angina and acute coronary syndrome in a table on the board|Sort risk factors into "can change" and "cannot change"
+25|Chest pain is an emergency: the first ten minutes|Show the diagram, then act the first ten minutes with two students|Do the steps in order and give a reason for each
+15|Nursing care of the patient with acute coronary syndrome and care after discharge|Explain the danger signs and the nitrate plan|Practise the nitrate plan in pairs with teach-back
+15|Class activity: order, oxygen and sildenafil|Give the four tasks|Solve them in groups of three, then compare|Class activity
+14|Check and close|Ask self-test questions 2, 3 and 5|Write the SBAR call for the opening case in four sentences, and read two aloud
+#8|Scale, fluid balance charts, pictures of heart failure signs, an empty benzathine penicillin vial, a pillow and chair for role play
+10|Opening case: breathless after birth|Read the case and ask why now|List her signs and decide what is wrong with laying her flat
+25|Heart failure: the pump cannot meet the need|Draw left and right failure on the board, show the picture|Sort signs into left and right
+30|Acute heart failure: water in the lungs|Act the first steps with two students|Practise sitting up, oxygen and the SBAR call in pairs
+15|Fluid balance and daily weight|Show the weight chart|Mark the day to call on a printed chart
+10|Check|Give three short situations: a flat patient, a weight gain, a fast loss|Decide what the nurse does first
+--
+25|Medicines for heart failure|Name each group with its check|Make a table of checks before and side effects
+20|Rheumatic heart disease and secondary prophylaxis|Show the vial and a register page|Plan how to bring a young patient back for the next injection
+20|Heart disease and pregnancy, and nursing care of the patient with heart failure|Show the pregnancy diagram, then the care plan table|Write three nursing actions for a pregnant woman with mitral stenosis
+15|Class activity: weights, digoxin, injections and pregnancy|Give the four tasks|Solve them in groups, then compare|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 6|Write one teaching sentence for a patient going home
+#9|Haemoglobin results on cards, iron tablet box, empty blood bag with label, wristbands, transfusion observation chart, giving set with filter
+10|Opening case: two patients with one name|Read the case and stop before the end|List every check that was missed
+25|Anaemia: what the nurse sees|Show the WHO limits table|Grade six results on cards and name a possible cause
+25|Iron deficiency anaemia|Show the blood picture and the iron box|Teach iron to a partner in one minute with teach-back
+20|Sickle cell disease in adults|Explain the first care and the danger signs|Put the steps of a pain crisis in order
+10|Check|Give three short situations: iron with tea, a man with low iron, a crisis waiting 40 minutes|Decide what the nurse does first
+--
+30|Blood transfusion: when and how|Show the bag, wristbands and the bedside diagram|Do the bedside check in pairs with prepared labels, one with a hidden error
+20|Transfusion reactions|Show the reaction diagram and table|Match each sign to a type of reaction
+15|Nursing care of the patient with anaemia or a blood condition|Show the care table and the SBAR call|Write the SBAR call for Mr. Yusuf in bed 9
+15|Class activity: grades, crisis, hives and a wrong date|Give the four tasks|Solve them in groups of three, then compare|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 6|Write the six first steps of a transfusion reaction from memory
+#10|Bowl with coffee-ground model, picture of a reflux stomach, sample breath test kit or picture, NEWS2 charts, stool chart
+10|Opening case: coffee grounds at three in the morning|Read the case and show the bowl|List Mr. Haile's signs and guess the cause
+25|Reflux and dyspepsia: heart first, lifestyle, medicines, alarm signs|Explain the ring of muscle and the alarm signs|Give lifestyle advice to a partner acting as patient
+30|Peptic ulcer and Helicobacter pylori: test, treat, test again|Draw the five steps on the board|Check three medicine lists for the 2-week and 4-week rules
+15|Teaching the H. pylori course|Model the teaching of black bismuth stool|Teach a partner the 14-day course in plain words
+10|Check|Give three short situations|Students decide: harmless, report today, or call now
+--
+30|Bleeding from the upper digestive tract: signs and the first minutes|Show the first-minutes diagram and the transfusion limits|Score NEWS2 for Mr. Haile and put the seven actions in order
+25|Nursing care of a patient with an upper digestive condition|Explain priorities, care after endoscopy and SBAR|Write an SBAR call for a rebleed
+25|Class activity: four patients|Give the tasks and walk among pairs|Solve the four tasks in pairs|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one sentence a patient must remember after an ulcer bleed
+#11|Tape measure, bathroom scale, salt and food labels, stool chart, picture of jaundice, hepatitis B vaccine vial or picture
+10|Opening case: the sleepy man with the empty stool chart|Read the case slowly|List what changed and three possible causes
+25|Viral hepatitis on the ward: precautions and living with hepatitis B or C|Compare the four viruses on the board|Sort ward situations into standard or contact precautions
+30|Cirrhosis and ascites: weigh, measure, count the salt|Show jaundice and the three daily checks|Weigh and measure a partner; find salt in food labels
+15|Paracentesis and infected ascites|Explain the nurse's role step by step|Put the steps of paracentesis in order
+10|Check|Give three weight changes|Decide safe, report, or call now
+--
+25|Hepatic encephalopathy: grades, triggers, lactulose, food|Show the trigger diagram|Grade four short patient stories
+20|Typhoid fever and bowel conditions|Explain perforation and the warning signs of bowel cancer|Name the danger sign in five stories
+20|Nursing care of a patient with liver disease|Explain priorities, SBAR and discharge teaching|Write an SBAR for Mr. Tanaka
+15|Class activity: four patients|Give the tasks and walk among groups|Solve the four tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one thing to teach the family of a patient with cirrhosis
+#12|Glucose meter, strips, lancets, sharps box, insulin vials or pictures, insulin pen trainer, thermometer, clay pot, conversion cards
+10|Opening case: two patients, one morning|Present Mr. Patel and Ms. Warsame|Compare their signs and guess the type
+25|Diabetes and its types|Explain the table of types and type 5|Sort six short patient stories by type
+30|Diagnosis: WHO and ADA values, units and HbA1c|Draw the three scales|Convert values and decide normal, prediabetes or diabetes
+15|Measuring capillary glucose|Demonstrate the finger-prick with reasons|Practise on the meter in pairs and act on the result
+10|Check|Give three glucose results|Decide: treat now, report, or record
+--
+30|Diabetes medicines and insulin on the ward|Show the steps and the checks before each dose|Prepare an insulin dose with a partner doing the double check
+20|Insulin in heat, without a refrigerator|Show the heat diagram and a clay pot|Plan storage for Ms. Warsame's home
+15|Nursing care of an adult with new diabetes|Explain priorities, SBAR and teaching|Teach a partner one point and ask them to show it back
+15|Class activity: conversions and storage|Give the tasks and walk among pairs|Solve the four tasks in pairs|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 5|Write one storage rule for a patient without a refrigerator
+#13|Glucose meter, juice, sugar and spoon, ketone strips, monofilament, two hourly DKA charts
+10|Opening case: Mrs. Khadija and Ms. Rossi|Read the case, ask who is in more danger|Name the first action for each patient
+20|Low blood sugar: recognise it and the 15 to 20 g rule|Show juice and sugar, measure the grams|Practise the steps in pairs, and give an SBAR
+15|Ketoacidosis: the nurse's first hour and hourly checks|Draw the first hour, show two charts|Decide which chart needs a call now
+15|Diabetic foot: examination and daily care|Show the monofilament and the touch test|Test each other, and list five teaching points
+10|Planning for religious fasts|Explain the risk score and when to break the fast|Role play: plan a fast with Mrs. Khadija
+15|Class activity: two ward patients|Walk round the groups|Solve the tasks in groups of three|Class activity
+5|Check and close|Ask self-test questions 1, 4 and 5|Write one thing you will teach a patient tomorrow
+#14|Picture of the thyroid, steroid emergency card, hydrocortisone box (empty), thermometer, role-play cards
+6|Opening case: Mrs. Elena and Mr. Viktor|Read the case, ask which words worry most|Name the danger for each patient
+30|Goitre, overactive and underactive thyroid: nursing care and the two emergencies|Show the thyroid picture, then compare storm and coma in two columns|Feel their own thyroid move when they swallow; sort signs and first actions into the columns
+30|Thyroid surgery and steroids: care after the operation, safety and adrenal crisis|Show the neck figure and the sick-day steps, and read Mrs. Elena again|Give an SBAR for Mrs. Elena; teach the five rules to a family member in a role play
+9|Nursing care and discharge planning|Show the discharge plan|Write two discharge points for Mr. Viktor
+10|Class activity: two ward patients|Walk round the groups|Solve the tasks in groups of three|Class activity
+5|Check and close|Ask self-test questions 2, 5 and 6|Write one rule for a patient on steroids

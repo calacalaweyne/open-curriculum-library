@@ -1,0 +1,412 @@
+#1
+= Find the patient who is getting worse @ah01-cycle
+- Look at the trend, not one value
+- Ask: what is the most dangerous cause?
+- Your worry counts
+N: Read the four patients of the opening case. Ask students to rank them before showing the cycle.
+= Two urgent patients: call for help, do not choose
+- Now :: unstable, high score, new confusion
+- Soon :: time-critical medicines, new admissions
+- Later :: stable, teaching, discharge
+N: Ask why Mr. Wei comes before Mrs. Fatuma's insulin, and who should give the insulin.
+= Count all seven signs, every time @ah01-news2
+- Breathing for a full minute
+- Oxygen scores 2
+- New confusion scores 3
+- 5 or more: urgent review
+N: Score Mr. Tomás together on the board: 2 + 2 + 0 + 0 + 1 + 0 + 1 = 6.
+= Have the chart in your hand before you call
+- S :: who you are, who, what now
+- B :: why admitted, medicines, allergies
+- A :: signs, score, what you think
+- R :: what you need, and by when
+N: Two students act Lindiwe's call. The class listens for the read-back.
+= A care plan any nurse can follow
+- Problem, cause, evidence
+- A goal you can measure
+- What, how often, who, why
+- Discharge teaching from day one
+N: Show Mr. Wei's plan. Ask students to improve one weak goal.
+#2
+= No single sign shows the fluid state @ah02-drywet
+- Pulse, pressure, refill, neck veins
+- Lungs, swelling, urine
+- Daily weight: 1 kg is 1 litre
+N: Ask which column fits Mr. Banda and which fits Mrs. Méndez.
+= One danger sign means plan C
+- Sleepy, weak radial pulse, gasping
+- Or two other severe signs
+- Can he drink?
+N: Show the classification table. Students classify three short cases.
+= 100 mL/kg in 3 hours, the first 30 fast @ah02-planc
+- Ringer's lactate, never glucose alone
+- Reassess every 30 minutes
+- ORS as soon as he can drink
+N: Calculate Mr. Banda's volumes together, then a 50 kg woman.
+= Too much fluid: stop the drip, sit up, call
+- Breathless lying flat, crackles
+- Full neck veins, swelling
+- Diuretic by order, then urine hourly
+N: Act Mrs. Méndez. Ask what caused her overload.
+= Potassium: never as a push
+- High: ECG, calcium, insulin with glucose
+- Glucose checks for 6 hours
+- Low: pump, ready-mixed bag
+N: Show an empty potassium ampoule and a ready-mixed bag. Ask where each is kept.
+= The chart is true only if every millilitre is written @ah02-balance
+- In minus out
+- Urine at least 0.5 mL/kg an hour
+- Compare with weight
+N: Students calculate the balance of the class activity.
+#3
+= Pain is what the patient says it is
+- Respect the patient's report
+- Silence does not mean no pain
+- Acute: a warning; chronic: over 3 months
+N: Read Mrs. Yusuf and Mr. Obi. Ask what stopped their pain from being treated.
+= Measure pain with one scale, every time @ah03-scales
+- Numbers for most adults
+- Words or faces with language barriers
+- PAINAD when the patient cannot report
+- Look again after each medicine
+N: Score Mr. Obi with PAINAD together: 1 + 2 + 2 + 1 + 0 = 6.
+= Mark the edge of the redness
+- Rest, raise, cold after injury
+- Growing redness and fever: think of sepsis
+- NSAIDs: ask first in old and kidney patients
+N: Draw a red area on a student's arm with a pen and write the time.
+= Check sleepiness before every opioid dose @ah03-sedation
+- Level 3: hold, check, call
+- Level 4: airway, help, naloxone
+- Laxative from the first day
+N: Act a patient who falls asleep mid-sentence. Students say the level and the action.
+= Untreated pain is an ethical failure
+- Pain relief is a human right
+- Low-income countries get about 0.03% of opioids
+- Correct the myths, speak up
+N: Pairs answer Abdi in two sentences, then share.
+#4
+= A breathless patient sits up and gets counted for a full minute
+- Airway, breathing, circulation, alertness
+- Score NEWS2 every time
+- Restless :: may lack oxygen
+- Sleepy :: may keep carbon dioxide
+N: Act the three patients of the opening case. Ask who is seen first.
+= Five signs tell how ill pneumonia is @ah04-curb
+- Confusion, urea, rate, pressure, age 65
+- Score 3 or more :: high risk
+- First antibiotic within 4 hours
+N: Give two patients and let the class score them aloud.
+= A silent chest is the most dangerous chest @ah04-asthma
+- Talks in words, rate above 30 :: severe
+- Drowsy, silent chest :: life-threatening
+- Oxygen 93 to 95%, reliever, steroid early
+N: Play a recording of wheeze, then silence. Ask which patient is worse.
+= In COPD aim for 88 to 92%
+- Venturi 24 or 28% as ordered
+- Blood gas after a change
+- Never take all oxygen away
+- Sleepy and warm hands :: high carbon dioxide
+N: Return to Mr. Chen. Ask what the student does in the first five minutes.
+= The patient shows the inhaler back @tb-spacer
+- Watch first, then correct one step
+- Slow deep breath with a spacer
+- Rinse and spit after a steroid
+- Check again at every visit
+N: Give each pair a placebo inhaler and a spacer. One teaches, one shows back.
+#5
+= A cough for two weeks needs a sputum test
+- Night sweats, weight loss, blood :: think TB
+- Rapid molecular test first
+- Sputum outdoors, never in a toilet
+- HIV test for every person with TB
+N: Ask where on your ward a patient could cough out a sputum specimen safely.
+= Three layers stop tuberculosis in the air @ah05-airborne
+- Triage, separation, quick treatment
+- Open windows on opposite sides
+- Respirator with a seal check
+N: Let each student do a seal check with a respirator. Ask why a medical mask is not enough.
+= TB is cured by every dose, with respect
+- Yellow eyes :: stop, see the doctor today
+- Orange urine :: warn, it is harmless
+- Video, home or community support
+- Confidential: consent before telling family
+N: Role-play Mr. Rivera telling the nurse he fears his wife will leave.
+= The drain bottle stays low and upright @ah05-drain
+- Swinging :: the tube is open
+- Bubbling :: air still leaks
+- Never clamp a bubbling drain
+- Aspiration: usually 1.5 L at most
+N: Show a real or drawn drain set. Ask what happens if the bottle is lifted onto the bed.
+= Give oxygen to a target, not to 100% @ah05-oxygen
+- Most adults :: 94 to 98%
+- Risk of high carbon dioxide :: 88 to 92%
+- Wean step by step
+- After stopping :: check at 5 minutes and 1 hour
+N: Give three oxygen charts. Ask which patient needs more, less or the same.
+#6
+= High pressure is silent but harms every day @tb-highbp
+- 1.4 billion adults, 44% unaware
+- Stroke, heart attack, kidney failure
+- Control prevents them
+N: Ask how many people in the room have had their pressure measured this year.
+= Seven checks make a true reading @ah06-measure
+- Rest 3 to 5 minutes, no talking
+- Back supported, feet flat
+- Bare arm at heart level
+- Right cuff :: covers 75 to 100% of the arm
+- Three readings, average the last two
+N: Measure one student wrongly (legs crossed, small cuff, talking), then correctly, and compare.
+= One reading is not a diagnosis @ah06-levels
+- 140/90 on two days :: hypertension
+- Target :: below 140/90 for most
+- Below 130 systolic with heart disease
+N: Give five readings and let pairs classify them.
+= Three groups of medicines, taken every day
+- Thiazide-like diuretic
+- ACE inhibitor or angiotensin receptor blocker
+- Long-acting calcium channel blocker
+- Ask about pregnancy first
+N: Role-play Mr. Karimi and his swollen ankles. Ask what the nurse says.
+= Very high pressure: look for organ damage first
+- Confusion, chest pain, breathlessness :: emergency
+- Lower in controlled steps
+- A fast fall can cause a stroke
+N: Return to Mrs. Mwangi. Ask the class to give the SBAR.
+#7
+= A "heavy stomach" with sweating may be the heart
+- Typical: pressure behind the breastbone
+- Spreads to arm, jaw, neck or back
+- Women, diabetes, old age :: often no chest pain
+- More than 15 minutes :: emergency
+N: Read the opening case. Ask: what else could the heavy stomach be? Collect answers before you show the next slide.
+= The first ten minutes decide @ah07-tenminutes
+- Stop, sit up, call, stay
+- Vital signs and warning score
+- ECG within 10 minutes
+- Medicines by protocol, oxygen only if low
+N: Walk through the five boxes. Ask a student to act as the patient, and two students to do the steps in order.
+= The ECG decides how the artery is opened
+- ST raised :: artery closed, open it fast
+- Catheter within 120 minutes, or clot-dissolving medicine
+- ST not raised :: troponin and repeated ECGs
+N: Explain why minutes matter: heart muscle dies while the artery is closed. Ask what the nurse prepares when there is no catheter laboratory.
+= After a heart attack, watch the rhythm and the pump
+- Pain that returns
+- Irregular, fast or slow pulse
+- Cold, wet, confused, little urine
+- New crackles or breathlessness
+N: Give one sign at a time and ask: what do you do, and whom do you call? Practise one SBAR call.
+= Two doses, five minutes apart, then call @ah07-nitrateplan
+- Sit, one dose under the tongue
+- Still pain after 5 minutes: second dose
+- Still pain 5 minutes later: emergency
+- Never with sildenafil
+N: Students teach the plan to each other with the teach-back method.
+#8
+= Blood waits behind the weak side @tb-failuresigns
+- Left side weak :: water in the lungs
+- Right side weak :: swollen legs, full neck veins
+- Most patients have both
+N: Point to each sign on the picture. Ask students which signs a nurse can check every day without a machine.
+= In pulmonary oedema, sit up with the legs down
+- Never lay the patient flat
+- Call for help, oxygen to target
+- Diuretic into the vein, as ordered
+- Urine every hour
+N: Act the opening case. One student is Mrs. Kamara, one is Lucía. Ask the class to stop Lucía before she lays her flat.
+= Weigh every morning the same way @ah08-weight
+- After urine, before breakfast, same clothes
+- 1 kg gained is about 1 litre of water
+- More than 2 kg in 3 days :: call
+N: Give the weights of the class activity. Students mark the day when they would call.
+= Check before every heart failure medicine
+- Diuretic :: weight, pressure, potassium
+- ACE inhibitor :: potassium, creatinine, pregnancy
+- Beta-blocker, digoxin :: pulse for a full minute
+- Spironolactone :: potassium
+N: Name a medicine group. Students say the check before and the side effect to watch.
+= A missed penicillin injection can cost a valve
+- Every 3 to 4 weeks, for years
+- Keep a register of due dates
+- Reduce the pain of the injection
+N: Ask why a girl who feels well stops coming. Discuss what the clinic can change.
+= The heart works hardest in labour and after birth @ah08-pregnancy
+- Blood volume rises from early pregnancy
+- Labour pushes blood into the heart
+- First days after birth: most heart failure
+- Use the obstetric warning chart
+N: Return to Mrs. Kamara. Ask what could have been done before and during her pregnancy.
+#9
+= The number grades anaemia, the cause needs finding
+- Women below 120, men below 130 g/L
+- Pregnant below 110 g/L (105 mid-pregnancy)
+- Severe below 80 g/L, 70 in pregnancy
+- Look at eyelids and palms
+N: Give three haemoglobin results and ask students to grade them. Then ask: what could cause each one?
+= Iron works only when it is taken well @ph-irondef
+- Not with tea, coffee or milk
+- Black stool is expected
+- Black, sticky, smelly :: report bleeding
+- Lock it away from children
+N: Ask a student to teach iron to a "patient" in one minute. The class checks the four points.
+= In a sickle cell crisis, relieve pain within 30 minutes @tb-sicklevessel
+- Believe the pain
+- Reassess every 30 minutes
+- Fluids, warmth, look for infection
+- Saturation 95% or below :: think chest syndrome
+N: Ask how long patients in your hospital wait for pain relief. Discuss what can change.
+= Four things match before blood is given @ah09-bedside
+- The patient says name and birth date
+- Wristband, bag label, prescription
+- Stay for the first 15 minutes
+- Finish within 4 hours
+N: Act the opening case. Then act it again with the correct bedside check.
+= Stop first, then keep the vein open @ah09-reaction
+- Stop the transfusion
+- Saline through a new set
+- Call, check identity, vital signs
+- Keep the bag, tell the blood bank
+N: Give a sign (hives, back pain, breathlessness). Students say the type of reaction and the first steps.
+#10
+= Chest burning is the heart until proven otherwise @tb-gerd
+- Heart first, then acid
+- Smaller meals, bed head raised
+- Alarm :: difficulty swallowing, 55+ with weight loss
+N: Ask the class what they check before they say "it is only acid".
+= Two causes make most ulcers @tb-ulcer
+- *H. pylori* :: bacterium of the stomach
+- NSAIDs and aspirin, also by injection
+- Older patients may have no pain
+N: Ask each student to name one NSAID that patients buy without a prescription.
+= Stop the medicines before the test @ah10-hpylori
+- No -prazole for 2 weeks
+- No antibiotic for 4 weeks
+- 14 days of treatment, every dose
+- Test of cure after 4 weeks or more
+N: Walk the five steps with Mr. Okoro's medicine list from the class activity.
+= The pulse rises before the pressure falls @ah10-bleed
+- Coffee grounds, red blood, tar stool
+- Stay, call, score, two cannulas
+- Haemoglobin can be normal at first
+N: Read the opening case again and let pairs put Mei Lin's actions in order.
+= After endoscopy, watch for a new bleed
+- Rising pulse or fresh melaena :: call now
+- No drink while the throat is numb
+- Teach the black stool of bismuth
+N: Act an SBAR call for Mr. Haile two hours after endoscopy.
+#11
+= Hepatitis B and C need only standard precautions
+- A and E :: soiled food and water
+- B and C :: blood, sex, birth
+- No single room for B or C
+- Vaccine for every nurse, and a test after
+N: Ask who in the class has had three doses and an antibody test.
+= Weigh, measure, count the salt @ah11-ascites
+- Same scale, same time, every morning
+- Girth at a marked line
+- Weight loss at most about 0.5 kg a day
+N: Let a student weigh and measure a partner, then compare with a second student.
+= A confused liver patient has a trigger @ah11-encephalopathy
+- Infection, bleeding, constipation
+- Water tablets, low sodium or potassium
+- Never a sleeping tablet
+- Lactulose :: 2 to 3 soft stools a day
+N: Return to Mr. Tanaka and let pairs find his three triggers.
+= Typhoid can perforate in week three
+- Blood culture, not Widal
+- Watch the belly every shift
+- Sudden pain, hard belly :: call the surgeon
+N: Ask what Ms. Mwangi's pulse of 124 tells the nurse.
+= Blood in the stool is never only piles
+- Lasting change in bowel habit
+- Weight loss, iron-deficiency anaemia
+- Severe colitis :: six or more bloody stools
+N: Ask students how they would ask about stool politely in their own language.
+#12
+= A thin young person with ketones needs insulin today @tb-type2
+- Type 1 :: no insulin, insulin for life
+- Type 2 :: over 90% of diabetes
+- Type 5 :: linked to childhood undernutrition
+N: Compare Mr. Patel and Ms. Warsame. Ask which one cannot wait.
+= One value without signs is not a diagnosis @ah12-diagnosis
+- Fasting 7.0 mmol/L or more
+- 2 hours 11.1 mmol/L or more
+- HbA1c 6.5% or more
+- mmol/L × 18 = mg/dL
+N: Let pairs convert three values and place them on the scales.
+= Wash and dry the hands before the prick
+- Sugar on the skin :: false high
+- Below 3.9 mmol/L :: treat now
+- Write the time, the meal and the unit
+N: Demonstrate a finger-prick, then ask a student to find your mistake.
+= Check glucose and food before insulin
+- Insulin syringe or pen only
+- Write "units" in full
+- Never stop all insulin in type 1
+N: Show a vial of clear and of cloudy insulin and ask which may go into a vein.
+= No refrigerator never means no insulin @ah12-insulinheat
+- Coolest shaded place, closed bag
+- Never sun, car or freezer
+- In use about 4 weeks, date on it
+N: Ask students where the coolest place is in a house with a tin roof.
+#13
+= Treat low sugar first, then call @ah13-hypo
+- Below 4.0 mmol/L, or signs and no meter
+- Awake :: 15 to 20 g of fast sugar
+- Measure again after 10 to 15 minutes
+- Cannot swallow :: nothing by mouth, call
+N: Act out Mrs. Khadija. Ask: what is in our hypo box, and where is it?
+= In ketoacidosis, fluid comes before insulin
+- Deep breathing, fruity breath, vomiting
+- Ketones 3.0 mmol/L or more
+- Know the potassium before the insulin pump
+- Keep the long-acting insulin going
+N: Draw the first hour on the board. Students say who does what.
+= Check every hour, and call early
+- Ketones fall at least 0.5 an hour
+- Glucose falls at least 3 an hour
+- Potassium between 4.0 and 5.5
+- Urine at least 0.5 mL/kg an hour
+N: Show two hourly charts. Ask which one needs a call now.
+= Feet without feeling need eyes every day @ah13-foot
+- Look between the toes
+- Ipswich touch :: toes 1, 3 and 5
+- Never barefoot, also in the house
+- Any wound :: come the same day
+N: Students test each other with the touch test, eyes closed.
+= Plan the fast with the patient
+- Visit 6 to 8 weeks before
+- A finger-prick does not break the fast
+- Break it below 3.9 or above 16.7 mmol/L
+- The doctor changes the doses
+N: Role play: Mrs. Khadija wants to fast. The student listens first.
+#14
+= A goitre can close the airway
+- Stridor, breathless lying flat
+- Hard to swallow, hoarse voice
+- A lump that grows fast
+- Iodised salt protects populations
+N: Ask students to swallow and feel their own thyroid move.
+= Storm is hot and fast; coma is cold and slow
+- Storm :: cool, no aspirin, call
+- Coma :: warm slowly, no sedatives
+- Both :: ABCDE, NEWS2, glucose
+N: Put two columns on the board. Students sort the signs.
+= After thyroid surgery, watch the neck, not the dressing @ah14-neckcheck
+- Breathing and stridor
+- Neck swelling: call the surgeon now
+- Voice, and tingling on day 1 to 3
+N: Read Mrs. Elena's words again. Ask for an SBAR.
+= Steroids may never stop suddenly @ah14-sickday
+- Steroid card always
+- Ill with fever :: extra dose by plan
+- Vomited again :: injection and hospital
+- Tell staff before any operation
+N: Pairs teach the five rules to a family member in role play.
+= In adrenal crisis, give hydrocortisone first
+- Low pressure, vomiting, confusion
+- Hydrocortisone 100 mg IV or IM by protocol
+- Do not wait for the laboratory
+- Fluid, then check glucose
+N: Ask where the emergency hydrocortisone is kept on your ward.

@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2241,
+"top":[["A","Clinical reasoning, fluids and pain","1–3",5,6,2],["B","Breathing","4–5",5,6,0],["C","Blood pressure and the heart","6–8",6,6,0],["D","Blood","9",5,5,4],["E","Digestion and liver","10–11",6,5,6],["F","Diabetes","12–13",7,6,8],["G","Thyroid and adrenal glands","14",6,6,0]],
+"wr":{"41":["A",{"R":3,"A":3}],"42":["B",{"R":2,"A":2,"N":2}],"43":["C",{"R":3,"A":3}],"44":["D",{"R":2,"A":3}],"45":["E",{"R":3,"A":2}],"46":["F",{"R":2,"A":2,"N":2}],"47":["G",{"R":2,"A":3,"N":1}]},"cases":{"48":{"A":3,"N":7},"49":{"A":3,"N":7}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}
