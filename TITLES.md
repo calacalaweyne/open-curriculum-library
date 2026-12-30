@@ -87,7 +87,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Animal Welfare and Handling | ANS403 Animal Welfare and Handling | To be written |
 | Anti-Corruption | PAD305 Ethics, Accountability and Anti-Corruption | To be written |
 | App Development | CSC307 Mobile Application Development | To be written |
-| Applied Biostatistics | STA201 Probability and Biostatistics | Outline ready |
+| Applied Biostatistics | STA201 Probability and Biostatistics | Complete |
 | Applied Differential Equations | MAT202 Differential Equations | To be written |
 | Applied Econometrics | ECO402 Applied Econometrics | To be written |
 | Applied Economic Analysis | ECO402 Applied Econometrics | To be written |
@@ -149,9 +149,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | Biological Chemistry | BCH201 Biochemistry | Complete |
 | Biology for Nurses | BIO101 General Biology for Health Sciences | Complete |
 | Biology I | BIO110 General Biology | To be written |
-| Biostatistics | STA201 Probability and Biostatistics | Outline ready |
+| Biostatistics | STA201 Probability and Biostatistics | Complete |
 | Biostatistics | STA301 Mathematics and Biostatistics | Outline ready |
-| Biostatistics for Nurses | STA201 Probability and Biostatistics | Outline ready |
+| Biostatistics for Nurses | STA201 Probability and Biostatistics | Complete |
 | Building Construction | CIV306 Building Construction | To be written |
 | Building Materials | CIV203 Construction Materials | To be written |
 | Building Technology | CIV306 Building Construction | To be written |
@@ -922,7 +922,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Introduction to Artificial Intelligence | CSC306 Artificial Intelligence | To be written |
 | Introduction to Biology | BIO101 General Biology for Health Sciences | Complete |
 | Introduction to Biology | BIO110 General Biology | To be written |
-| Introduction to Biostatistics | STA201 Probability and Biostatistics | Outline ready |
+| Introduction to Biostatistics | STA201 Probability and Biostatistics | Complete |
 | Introduction to Business | BUS101 Introduction to Business | To be written |
 | Introduction to Business Administration | BUS101 Introduction to Business | To be written |
 | Introduction to Chemistry | CHM101 Chemistry for Health Sciences | Complete |
@@ -1165,7 +1165,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Medical Psychology | PSY201 Health Psychology | Complete |
 | Medical Sociology | SOC101 Medical Sociology | Complete |
 | Medical Sociology and Anthropology | SOC101 Medical Sociology | Complete |
-| Medical Statistics | STA201 Probability and Biostatistics | Outline ready |
+| Medical Statistics | STA201 Probability and Biostatistics | Complete |
 | Medical Statistics | STA301 Mathematics and Biostatistics | Outline ready |
 | Medical Terminology | ENG111 Medical Terminology | Complete |
 | Medical Terms | ENG111 Medical Terminology | Complete |
@@ -1409,11 +1409,11 @@ Universities use different names for the same course. This list has 1766 titles 
 | Principles of Soil Science | AGR201 Soil Science | To be written |
 | Principles of Taxation | ACC301 Taxation | To be written |
 | Principles of Teaching | EDU202 General Teaching Methods | To be written |
-| Probability | STA201 Probability and Biostatistics | Outline ready |
-| Probability and Biostatistics | STA201 Probability and Biostatistics | Outline ready |
+| Probability | STA201 Probability and Biostatistics | Complete |
+| Probability and Biostatistics | STA201 Probability and Biostatistics | Complete |
 | Probability and Statistics | STA101 Introduction to Statistics | To be written |
-| Probability and Statistics | STA201 Probability and Biostatistics | Outline ready |
-| Probability and Statistics for Health Sciences | STA201 Probability and Biostatistics | Outline ready |
+| Probability and Statistics | STA201 Probability and Biostatistics | Complete |
+| Probability and Statistics for Health Sciences | STA201 Probability and Biostatistics | Complete |
 | Procurement | PAD402 Public Procurement | To be written |
 | Procurement and Contract Management | PAD402 Public Procurement | To be written |
 | Production Engineering | MEC202 Manufacturing Processes | To be written |

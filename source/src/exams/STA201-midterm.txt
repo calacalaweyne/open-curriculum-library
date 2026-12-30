@@ -1,0 +1,17 @@
+# topic|level|question|correct|wrong|wrong|wrong|reason
+A|R|Which of these is a continuous numerical variable?|Haemoglobin|Blood group|Number of children|Stage of a pressure ulcer|Haemoglobin can take any value in a range.
+A|A|Town X has 20 cases of measles among 5,000 children. Town Y has 30 among 10,000. Which is right?|X has the higher rate|Y has the higher rate|The two rates are equal|Rates cannot be compared here|X: 4 for each 1,000; Y: 3 for each 1,000.
+B|R|Which measure of the centre suits data with a few very large values?|The median|The mean|The range|The standard deviation|The median is not pulled by extreme values.
+B|A|What is the mean of 3, 5, 6, 8 and 13?|7|6|8|5|35 ÷ 5 = 7. The median is 6.
+B|N|Two wards have the same mean waiting time, but ward B has a much larger SD. What does this show?|Waiting times in B vary much more|Patients in B wait longer on average|Ward B sees fewer patients each day|The data from ward B must be wrong|The SD measures spread, not the average.
+C|R|P(A) = 0.3. What is P(not A)?|0.7|0.3|1.3|0.03|P(not A) = 1 − P(A).
+C|A|P(diabetes) = 0.10, P(high blood pressure) = 0.25 and P(both) = 0.05. What is P(diabetes or high blood pressure)?|0.30|0.35|0.025|0.40|0.10 + 0.25 − 0.05 = 0.30.
+C|A|Two test kits from different boxes are each faulty with probability 0.1, independently. What is P(both faulty)?|0.01|0.2|0.1|0.19|0.1 × 0.1 = 0.01. P(at least one) would be 0.19.
+D|R|What does P(A given B) mean?|The probability of A among those with B|The probability of B among those with A|The probability of A and B together|The probability of A or B|Knowing B, we look only at the people with B.
+D|N|2% of people have a disease. A test is positive in 90% of those with it and in 5% of those without. What is P(disease given positive)?|About 0.27|0.90|0.95|0.02|Of 1,000: 18 true and 49 false positives; 18 ÷ 67 = 0.27.
+E|R|What is the sensitivity of a test?|The share of people with the condition who test positive|The share of all people tested who test positive|The share of positive results that are true|The share of people without it who test negative|Sensitivity looks at the people who have the condition.
+E|A|A test has a sensitivity of 90%. Of 200 people with the disease, how many get a false negative result?|20|180|10|90|200 × (1 − 0.90) = 20.
+F|R|Which is one condition of the binomial distribution?|The trials are independent|The events happen in a fixed time|The values follow a bell curve|The probability changes with each trial|Fixed n, two outcomes, the same p and independent trials.
+F|A|A treatment cures 80% of patients. Five patients are treated. What is the expected number cured?|4|5|0.8|3.2|n × p = 5 × 0.8 = 4.
+G|R|In a Poisson distribution, the variance is...|equal to the mean|the square of the mean|twice the mean|always equal to 1|Mean = variance = λ.
+G|N|A ward has on average 1 needle-stick injury a month. What is P(no injury in 3 months)?|0.050|0.368|0.135|0.500|λ = 3 for 3 months, and e^(−3) = 0.050.

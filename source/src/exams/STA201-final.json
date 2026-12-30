@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2012,
+"top":[["A","Data and describing data","1–2",5,5,0],["B","Probability and Bayes' theorem","3–4",6,5,0],["C","Tests, binomial and Poisson","5–7",6,6,0],["D","The normal distribution","8",5,6,0],["E","Sampling and confidence intervals","9–10",6,6,0],["F","Testing and comparing groups","11–12",7,6,10],["G","Relationships","13",5,6,10]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":2,"A":2,"N":1}],"43":["C",{"R":2,"A":3,"N":1}],"44":["D",{"R":3,"A":2,"N":1}],"45":["E",{"R":3,"A":2,"N":1}],"46":["F",{"R":2,"A":2,"N":2}],"47":["G",{"R":2,"A":2,"N":2}]},"cases":{"48":{"A":5,"N":5},"49":{"A":4,"N":6}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}

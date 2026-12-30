@@ -1,0 +1,330 @@
+#1
+= More deaths do not mean a higher rate
+- District A :: 30 deaths among 1,200 children
+- District B :: 45 deaths among 3,000 children
+- And B sent no report for three months
+N: Read the case. Ask which district is worse before anyone calculates. Keep the answers on the board.
+= A sample tells us about a population only if it is like it @st01-sample
+- Parameter :: the true value, usually unknown
+- Statistic :: the value from the sample
+- Selection bias :: who is missing from the sample?
+N: Ask who would be missing from a sample taken only at the district hospital.
+= The type of variable decides the table, the graph and the test @st01-types
+- Categorical :: nominal or ordinal
+- Numerical :: discrete or continuous
+- A district code has no average
+N: Sort ten variables with the class.
+= Check the data before you trust them
+- Impossible values
+- Missing values written as 0
+- Duplicates, round numbers, wrong units
+N: Show the list of ages with 230 in it. Ask what it could have been.
+= Divide by the people at risk @st01-rates
+- A :: 30 ÷ 1,200 × 1,000 = 25
+- B :: 45 ÷ 3,000 × 1,000 = 15
+- A has the higher rate
+N: Return to the votes from the opening case.
+= Every number is a person
+- Consent and confidentiality
+- Combine very small groups
+- Ask who is missing from the data
+N: Give the example of one woman aged 40 in a small village.
+#2
+= "Between 98 and 140" says almost nothing
+- Where is the middle?
+- How spread are the values?
+- Are there extreme values?
+N: Read the midwife's summary. Ask for one better sentence.
+= Choose the graph for the data @st02-graphs
+- Categories :: bar chart, with gaps
+- Numbers :: histogram, bars that touch
+- Groups side by side :: box plot
+N: Show one bad graph with a cut axis and ask what is wrong.
+= Mean 116, median 115.5 g/L
+- Mean :: sum ÷ number = 1,392 ÷ 12
+- Median :: halfway between the 6th and 7th value
+- Use the median for skewed data
+N: Put the 12 values in order with the cards.
+= A long tail pulls the mean up @st02-skew
+- Hospital stays, incomes, visits
+- Mean clearly above median :: skewed to the right
+N: Ask why the mean stay is often longer than the median.
+= The box holds the middle half @st02-box
+- Q1 108.5, Q3 122.5, IQR 14
+- Outlier rule :: 1.5 × IQR beyond the box
+- Check an outlier before you delete it
+N: Check whether 140 is an outlier: limits 87.5 and 143.5.
+= The SD is the usual distance from the mean
+- Distances add up to 0
+- Square, add, divide by n − 1, take the root
+- √(1,392 ÷ 11) = 11.2 g/L
+N: Fill the table of distances step by step.
+#3
+= After two girls, the chance of a boy is still about 0.51
+- About 105 boys are born for each 100 girls
+- Earlier births do not change the next
+- The gambler's fallacy
+N: Take a vote first. Then explain.
+= Probability is between 0 and 1
+- Equally likely outcomes
+- Relative frequency from many trials
+- P(not A) = 1 − P(A)
+N: Toss coins with the class and add the results on the board.
+= Subtract the overlap for "or" @st03-venn
+- Cannot happen together :: P(A) + P(B)
+- Can happen together :: P(A) + P(B) − P(A and B)
+N: Check P(smoker or cough) = 0.40 by counting in the table.
+= Multiply for "and" only if events are independent
+- Generator and battery :: 0.05 × 0.10 = 0.005
+- Smoker and cough :: 0.15, not 0.075
+- People in one house or ward are rarely independent
+N: Test independence with the clinic table.
+= Multiply along a path, add the paths @st03-tree
+- Two births :: four paths of 0.25
+- P(at least one boy) = 1 − 0.25 = 0.75
+N: Ask students to draw the tree for three births.
+#4
+= "70% of the dead smoked" is not "70% of smokers die"
+- P(smoker given lung cancer death)
+- P(lung cancer death given smoker)
+- Different groups, different numbers
+N: Read the two claims. Ask which group each looks at.
+= "Given that" makes the world smaller
+- P(cough given smoker) = 30 ÷ 50 = 0.60
+- P(cough given non-smoker) = 30 ÷ 150 = 0.20
+- P(A given B) = P(A and B) ÷ P(B)
+N: Cover the rows that are not smokers.
+= Reversing the condition changes the group @st04-reverse
+- P(cough given smoker) = 0.60
+- P(smoker given cough) = 0.50
+- A mistake like this once sent a mother to prison
+N: Tell the court story briefly and with respect.
+= Total probability adds the paths @st04-tree
+- Ward A :: 0.60 × 0.05 = 0.03
+- Ward B :: 0.40 × 0.10 = 0.04
+- Total :: 0.07
+N: Draw the tree on the board.
+= Bayes reverses the question
+- P(B given contaminated) = 0.04 ÷ 0.07 = 0.57
+- With 1,000 samples :: 40 of 70
+- Prior, evidence, posterior
+N: Do it first with natural frequencies, then with the formula.
+#5
+= The same positive test means different things in different places
+- Village :: 1 in 5 children with fever has malaria
+- City :: 1 in 100
+- Sensitivity and specificity 95%
+N: Ask whether the nurse in the city is right. Keep the answers for later.
+= Four cells, two kinds of error @st05-table
+- False positive :: a healthy person told they are ill
+- False negative :: an ill person told they are well
+N: Ask which error is worse for malaria, and why.
+= Sensitivity rules out; specificity rules in
+- Sensitivity = a ÷ (a + c)
+- Specificity = d ÷ (b + d)
+- They describe the test
+N: Use the two sentences to remember.
+= Predictive values answer the patient's question
+- PPV = a ÷ (a + b)
+- NPV = d ÷ (c + d)
+- PPV reverses the condition of sensitivity
+N: Link to chapter 4.
+= When few are ill, most positives are false @st05-prevalence
+- Village :: PPV 190 ÷ 230 = 0.83
+- City :: PPV 95 ÷ 590 = 0.16
+- NPV is high in both
+N: Fill the city table with discs.
+= No cut-off is free @st05-cutoff
+- Lower cut-off :: more found, more false alarms
+- Two tests in a row :: specificity up, sensitivity down
+- WHO uses more than one HIV test in a row
+N: Show what serial testing does to the city PPV: about 0.78.
+#6
+= 5 of 10 cured, when 8 are expected
+- Bad treatment, or bad luck?
+- How surprising is it?
+N: Ask each student to write a guess from 0 to 1.
+= Count ways with factorials and combinations @st06-pascal
+- 5! = 120
+- C(5, 2) = 10
+- Pascal's triangle
+N: Build the triangle to row 5 with the class.
+= The binomial needs four conditions
+- Fixed number of trials
+- Two outcomes
+- The same probability
+- Independent trials
+N: Check them with the opening case.
+= P(X = k) = C(n, k) × pᵏ × (1 − p)ⁿ⁻ᵏ @st06-binomial
+- 5 patients, p = 0.8 :: P(4) = 0.41
+- P(at least 4) = 0.74
+- The probabilities add up to 1
+N: Calculate P(4) on the board.
+= 5 or fewer of 10 happens about 3 times in 100
+- Expected :: 10 × 0.8 = 8
+- BINOM.DIST(5;10;0.8;1) = 0.033
+- Check the patients, the storage and resistance
+N: List the manager's questions together.
+#7
+= With a mean of 3 an hour, 6 can still come
+- One nurse manages 5 an hour
+- How often do more arrive?
+N: Give the probability test first. Then read the case.
+= Poisson counts rare, independent events
+- One at a time
+- Independently
+- At a constant rate λ
+N: Sort the examples into "fits" and "does not fit".
+= P(X = k) = e^(−λ) λᵏ ÷ k! @st07-poisson
+- P(0) = 0.050, P(2) = 0.224
+- P(more than 5) = 0.084
+- Mean = variance = λ
+N: Answer the matron: almost once a night of 10 hours.
+= Scale λ to the time of the question
+- Half an hour :: 1.5
+- Night of 10 hours :: 30
+N: Ask for P(no patient in half an hour): 0.223.
+= Plan stock and spot surprises
+- Antivenom :: 3 courses run out in 1 month in 7
+- Tetanus :: 5 cases when 2 are usual, P = 0.053
+N: Ask what the district should check.
+= Clusters break the Poisson @st07-cluster
+- Variance much larger than the mean
+- Outbreak, dangerous place, changing rate
+N: Show the horse-kick data: a near-perfect fit.
+#8
+= A healthy man outside the range is not ill
+- Range :: 130 to 170 g/L
+- His result :: 128 g/L
+N: Ask how the range was made.
+= The bell is set by its mean and SD @st08-normal
+- 68% within 1 SD
+- 95% within 2 SD
+- 99.7% within 3 SD
+N: Give the ranges for N(150, 10).
+= z = (value − mean) ÷ SD
+- 135 g/L :: z = −1.5
+- Share below 130 :: 0.023
+- Share between 140 and 165 :: 0.774
+N: Draw a small bell and shade it every time.
+= 5% of healthy people fall outside a reference range @st08-reference
+- Mean ± 1.96 SD
+- 20 tests :: only 36% of healthy people have all inside
+- Use your own laboratory's range
+N: Explain the young man's result.
+= Growth z-scores find wasting and stunting
+- Below −2 :: wasting or stunting
+- Below −3 :: severe
+- Use WHO tables or software
+N: Name the problem for −2.4.
+#9
+= 30 people at the door is not a random sample
+- Monday morning may differ
+- Random choice leaves only chance error
+N: Read the case. Ask which student to believe.
+= Four ways to sample at random @st09-methods
+- Simple random, systematic
+- Stratified, cluster
+- Convenience samples are usually biased
+N: Take a random sample of 10 from the list.
+= SE = SD ÷ √n
+- SD 15 :: n 25 gives 3.0; n 100 gives 1.5
+- Four times the sample halves the SE
+- SD describes people; SE describes an estimate
+N: Calculate the SE for 64 adults.
+= Sample means are close to normal @st09-clt
+- Even when people are skewed
+- Spread of means = SD ÷ √n
+N: Show the three histograms of the simulation.
+#10
+= 75% with 400 children: is the target of 80% still possible?
+- Point estimate :: 75%
+- How sure are we?
+N: Read the three opinions.
+= About 19 in 20 intervals contain the true value @st10-intervals
+- The 95% describes the method
+- It is not where 95% of people are
+N: Count the slips that cross 0.75.
+= CI = estimate ± 1.96 × SE
+- Haemoglobin :: 112 ± 2.9 = 109.1 to 114.9
+- Coverage :: 0.75 ± 0.042 = 0.71 to 0.79
+- Small samples :: use t
+N: The whole interval is below 80%.
+= Plan the sample size before you start
+- p 0.5, margin 5 points :: 385
+- Margin 3 points :: 1,068
+- Always round up
+N: Find n for a margin of 4 points.
+#11
+= 62 of 100 healed: real, or luck?
+- Old way :: 50%
+- New way :: 62%
+N: Ask what would convince them.
+= A test assumes "no change" until the evidence is strong
+- H₀ :: the dressing heals 50%
+- H₁ :: it heals a different share
+- p-value :: how surprising the data are if H₀ is true
+N: Compare with a trial in a court.
+= z = 2.4 gives p = 0.016 @st11-pvalue
+- SE under H₀ :: √(0.25 ÷ 100) = 0.05
+- 56 of 100 :: z = 1.2, p = 0.23
+N: A large p is not proof of no effect.
+= Two kinds of error
+- Type I :: a false alarm
+- Type II :: a missed effect
+- Power grows with the sample size
+N: Show the table of power: 0.39 to almost 1.00.
+= Significant is not the same as important @st11-importance
+- Report the size and its interval
+- Ask whether the size matters to patients
+N: Compare the four intervals.
+#12
+= 9.75 against 7.0: a real difference?
+- 8 students in each group
+- Were the groups chosen at random?
+N: Ask what else they want to know.
+= Choose the test from the data and the design @st12-choose
+- Numerical :: t-tests, ANOVA
+- Counts :: chi-square, Fisher
+- Skewed or ordinal :: rank tests
+N: Choose a test for three studies.
+= Two groups: t = 2.75 ÷ 0.648 = 4.24
+- p = 0.0008
+- Difference 2.75, 95% CI 1.4 to 4.1
+- T.TEST(range;range;2;2)
+N: Remind that a test cannot fix groups that were not random.
+= Paired data: analyse the differences
+- Mean fall 7.2 mmHg, SE 0.975
+- t = 7.38, 95% CI 5.0 to 9.4
+- No comparison group: beware regression to the mean
+N: Ask what else could explain the fall.
+= Chi-square compares observed and expected counts
+- Expected = row total × column total ÷ total
+- χ² = 5.36, p = 0.021
+- Small expected counts :: Fisher's exact test
+N: Calculate one expected count with the class.
+#13
+= 4.8% against 12.2%: which hospital is safer?
+- B receives the most severe patients
+- Ask for the table by severity
+N: Read the case. Ask which hospital they would choose.
+= Describe a scatter plot with three words @st13-scatter
+- Direction, form, strength
+- r = 0.95
+- BP = 97.9 + 0.622 × age
+N: Plot the ten adults on the board.
+= Correlation is not causation
+- r only measures straight lines
+- One outlier can change r
+- A third variable can cause both
+N: Give the example of doctors and cancer deaths.
+= Risk ratio 3.0; odds ratio 3.86
+- RR = 0.30 ÷ 0.10
+- OR = (30 × 90) ÷ (70 × 10)
+- When the disease is common, the OR exaggerates
+N: Say why RR is easier to explain.
+= Compare like with like @st13-confounding
+- Severe :: B better, 15% against 20%
+- All :: B worse, because most of its patients are severe
+- Simpson's paradox
+N: Explain the paradox in two sentences.

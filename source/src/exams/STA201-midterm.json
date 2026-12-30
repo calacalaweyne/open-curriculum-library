@@ -1,0 +1,4 @@
+{"mc":16,"short":16,"case":8,"levels":{"R":14,"A":16,"N":10},"seed":2011,
+"top":[["A","Data in health","1",2,0,0],["B","Describing data","2",3,4,0],["C","Rules of probability","3",3,0,0],["D","Conditional probability and Bayes' theorem","4",2,4,0],["E","Diagnostic and screening tests","5",2,4,0],["F","The binomial distribution","6",2,0,0],["G","The Poisson distribution","7",2,4,0],["H","A screening day","1–7",0,0,8]],
+"wr":{"17":["B",{"R":2,"A":2}],"18":["D",{"R":2,"A":1,"N":1}],"19":["E",{"R":2,"A":2}],"20":["G",{"R":1,"A":2,"N":1}]},"cases":{"21":{"A":3,"N":5}},
+"note":"The paper follows the balance for Year 2: remember and explain 14 marks, apply 16 marks, analyse and decide 10 marks."}

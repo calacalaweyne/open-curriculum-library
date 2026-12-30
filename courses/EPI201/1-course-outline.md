@@ -77,8 +77,8 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 4. Measuring death and disability | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 1: Data in health | Rates, standardisation and healthy life years |
-| 12. Screening | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 5: Diagnostic and screening tests | When a screening program is justified; harms |
+| 4. Measuring death and disability | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 1: Data in health (ready) | Rates, standardisation and healthy life years |
+| 12. Screening | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 5: Diagnostic and screening tests (ready) | When a screening program is justified; harms |
 
 ## Assessment
 

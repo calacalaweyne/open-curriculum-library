@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-24 courses are complete, 42 have an outline, and 338 are still to be written.
+25 courses are complete, 41 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -39,7 +39,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 4 | NUR203 | Adult Health Nursing II | 6 (3-0-3) | Complete |
 | 4 | NUR204 | Community Health Nursing I | 4 (2-0-2) | Outline ready |
 | 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete |
-| 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Outline ready |
+| 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Complete |
 | 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Outline ready |
 | 5 | EPI201 | Epidemiology | 2 (2-0-0) | Outline ready |
 | 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Outline ready |
