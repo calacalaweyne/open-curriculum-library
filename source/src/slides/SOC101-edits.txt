@@ -1,0 +1,100 @@
+1|-|Answers
+1|-|Possible answers
+1|-|Possible answer
+1|-|Example
+1|-|Other reasons
+1|-|Some ideas
+1|-|For example
+1|-|The second class of this chapter
+1|+|✗
+1|+|✓
+2|-|Answers
+2|-|Possible answers
+2|-|Possible answer
+2|-|Example
+2|-|Other reasons
+2|-|Some ideas
+2|-|For example
+2|-|The second class of this chapter
+2|+|✗
+2|+|✓
+3|-|Answers
+3|-|Possible answers
+3|-|Possible answer
+3|-|Example
+3|-|Other reasons
+3|-|Some ideas
+3|-|For example
+3|-|The second class of this chapter
+3|+|✗
+3|+|✓
+4|-|Answers
+4|-|Possible answers
+4|-|Possible answer
+4|-|Example
+4|-|Other reasons
+4|-|Some ideas
+4|-|For example
+4|-|The second class of this chapter
+4|+|✗
+4|+|✓
+5|-|Answers
+5|-|Possible answers
+5|-|Possible answer
+5|-|Example
+5|-|Other reasons
+5|-|Some ideas
+5|-|For example
+5|-|The second class of this chapter
+5|+|✗
+5|+|✓
+6|-|Answers
+6|-|Possible answers
+6|-|Possible answer
+6|-|Example
+6|-|Other reasons
+6|-|Some ideas
+6|-|For example
+6|-|The second class of this chapter
+6|+|✗
+6|+|✓
+7|-|Answers
+7|-|Possible answers
+7|-|Possible answer
+7|-|Example
+7|-|Other reasons
+7|-|Some ideas
+7|-|For example
+7|-|The second class of this chapter
+7|+|✗
+7|+|✓
+8|-|Answers
+8|-|Possible answers
+8|-|Possible answer
+8|-|Example
+8|-|Other reasons
+8|-|Some ideas
+8|-|For example
+8|-|The second class of this chapter
+8|+|✗
+8|+|✓
+9|-|Answers
+9|-|Possible answers
+9|-|Possible answer
+9|-|Example
+9|-|Other reasons
+9|-|Some ideas
+9|-|For example
+9|-|The second class of this chapter
+9|+|✗
+9|+|✓
+7|+|"I can see that you want the best
+5|H|Word
+6|H|Word
+6|H|Illness
+7|H|Group
+7|H|At once
+8|H|Form
+7|-|Harmful: the prayer
+7|+|The same idea works for births
+7|+|In Senegal the organisation

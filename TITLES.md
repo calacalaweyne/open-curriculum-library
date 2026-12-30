@@ -1152,7 +1152,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Mediation and Arbitration | LAW207 Customary Law and Dispute Resolution | To be written |
 | Medical and Surgical Nursing I | NUR202 Adult Health Nursing I | Outline ready |
 | Medical and Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
-| Medical Anthropology | SOC101 Medical Sociology | Outline ready |
+| Medical Anthropology | SOC101 Medical Sociology | Complete |
 | Medical Arabic | ARB101 Arabic Language | Outline ready |
 | Medical Biochemistry | BCH201 Biochemistry | Outline ready |
 | Medical Chemistry | CHM101 Chemistry for Health Sciences | Complete |
@@ -1164,8 +1164,8 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical Nursing | NUR202 Adult Health Nursing I | Outline ready |
 | Medical Parasitology | MIC201 Microbiology and Parasitology | Outline ready |
 | Medical Psychology | PSY201 Health Psychology | Complete |
-| Medical Sociology | SOC101 Medical Sociology | Outline ready |
-| Medical Sociology and Anthropology | SOC101 Medical Sociology | Outline ready |
+| Medical Sociology | SOC101 Medical Sociology | Complete |
+| Medical Sociology and Anthropology | SOC101 Medical Sociology | Complete |
 | Medical Statistics | STA201 Probability and Biostatistics | Outline ready |
 | Medical Statistics | STA301 Mathematics and Biostatistics | Outline ready |
 | Medical Terminology | ENG111 Medical Terminology | Complete |
@@ -1592,11 +1592,11 @@ Universities use different names for the same course. This list has 1767 titles 
 | Social Work with Groups | SWK203 Social Work with Groups | To be written |
 | Social Work with Individuals and Families | SWK202 Social Work with Individuals and Families | To be written |
 | Social Work with Older People | SWK405 Social Work with Older People | To be written |
-| Sociology | SOC101 Medical Sociology | Outline ready |
+| Sociology | SOC101 Medical Sociology | Complete |
 | Sociology | SOC110 Introduction to Sociology | To be written |
-| Sociology and Anthropology of Health | SOC101 Medical Sociology | Outline ready |
-| Sociology for Nurses | SOC101 Medical Sociology | Outline ready |
-| Sociology of Health and Illness | SOC101 Medical Sociology | Outline ready |
+| Sociology and Anthropology of Health | SOC101 Medical Sociology | Complete |
+| Sociology for Nurses | SOC101 Medical Sociology | Complete |
+| Sociology of Health and Illness | SOC101 Medical Sociology | Complete |
 | Software Architecture | SWE301 Software Architecture | To be written |
 | Software Architecture and Design | SWE301 Software Architecture | To be written |
 | Software Construction | SWE303 Software Construction | To be written |

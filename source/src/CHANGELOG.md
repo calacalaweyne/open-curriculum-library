@@ -22,7 +22,8 @@ The first public release of the Open Curriculum Library.
 - ENG111 Medical Terminology has a course outline, lecture notes, slides, lesson plans and assignments, with a word list of 193 word parts, eight invented reports for the translation and nine report cards for the presentation.
 - PSY201 Health Psychology has a course outline, lecture notes, slides, lesson plans and assignments, with a four-week behaviour change project, six invented cases and eight role play cards.
 - MAT103 Mathematics for Health Sciences has a course outline, lecture notes, slides, lesson plans and assignments, with ten problem sheets, two calculation tests, eight sets of workshop problems and 33 drawings.
-- The other 34 nursing courses have a course outline.
+- SOC101 Medical Sociology has a course outline, lecture notes, slides, lesson plans and assignments, with a community study in groups, a reading response and 20 drawings.
+- The other 33 nursing courses have a course outline.
 
 **Textbook pictures**
 
