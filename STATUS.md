@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-25 courses are complete, 41 have an outline, and 338 are still to be written.
+26 courses are complete, 40 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
