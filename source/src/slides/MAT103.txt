@@ -1,0 +1,342 @@
+#1
+= The calculator does what you type
+- Mina: 650 mL
+- Joel: 30,450 mL :: more than 30 litres
+- Same keys, two calculators
+N: Ask first: can a person drink 30 litres? Then write the mistake of Joel in an error notebook, in three lines: what he wrote, what is right, and why it happened. Students make the same small notebook for this course.
+= Lose one zero, and it is ten times less @ma01-place
+- Each place is worth ten times the next one
+- Write large numbers in groups of three
+N: Cover the last zero with your hand and ask how large the number is now.
+= Right is more, left is less @ma01-line
+- −20 is less than −15
+- In minus out :: always with the sign
+N: Ask where −8 lies, and how many degrees too warm the freezer is: 12.
+= Multiply in pieces, check by multiplying back
+- 24 × 15 :: 24 × 10 + 24 × 5 = 240 + 120 = 360
+- 1,000 ÷ 8 :: halve three times: 500, 250, 125
+- Check a division :: 125 × 6 = 750
+N: Most dose calculations use small numbers. Let two students show another way at the board.
+= Four steps, always in this order @ma01-order
+- Brackets, powers
+- × and ÷ from left to right
+- + and − from left to right
+N: Everybody types 2 + 3 × 4 now. 14 or 20? Then each student knows the own calculator.
+= Estimate, calculate, compare
+- 48 × 21 :: about 50 × 20 = 1,000
+- Is it near my estimate?
+- Is it possible in real life?
+- Is the unit right?
+N: Say these four words together aloud. The class will hear them each week.
+#2
+= One small point, ten times the dose
+- Written: .5 mg
+- Read: 5 mg
+- A student asked: "Is this usual?"
+N: Write .5 mg on paper, fold it through the point, and pass it round.
+= The larger the bottom, the smaller the part @ma02-bars
+- 3/4 :: three of four equal parts
+- 3/4 = 6/8
+N: Ask who wants 1/8 of the cake and who wants 1/4.
+= Same bottom first, then compare
+- 2/3 = 10/15
+- 3/5 = 9/15
+- 2/3 is more
+N: Show the other way too: divide with a calculator, 0.67 and 0.6.
+= Never add the bottoms
+- 1/2 + 1/3 :: 3/6 + 2/6 = 5/6
+- 1/2 + 1/2 is a whole :: not 2/4
+N: Draw two half circles. Put them together. Nobody forgets it.
+= "How many small pieces are in it?"
+- × :: top × top, bottom × bottom
+- ÷ :: turn the second one round
+- 3 ÷ 1/5 = 15
+N: Three litres, one fifth for each patient. Let the class see why the answer is larger than 3.
+= Each place after the point is ten times smaller @ma02-places
+- 0.3 is more than 0.25 :: write 0.30
+- Say "zero point two five"
+N: Let one student read 12.375 aloud, digit by digit.
+= The point moves, one place for each zero @ma02-point
+- × 1,000 :: larger, 3 places right
+- ÷ 1,000 :: smaller, 3 places left
+N: The class says "larger" or "smaller" before you move the point.
+= Lead with a zero, never trail with a zero
+- 0.5 mg :: not .5 mg
+- 5 mg :: not 5.0 mg
+- micrograms, units :: write the word
+N: Say the sentence together. Ask what each wrong form could be read as.
+= Round once, at the end
+- Next digit 0 to 4 :: leave it
+- Next digit 5 to 9 :: one more
+- 10 ÷ 3 × 6 = 20 :: with early rounding 18
+N: Ask how large the error is when we round too early: 10%.
+#3
+= Percent of what?
+- From 4 to 2 patients :: "minus 50%"
+- 1% of 1,000,000 germs :: 10,000 are left
+N: Let the students be impressed first. Then show the numbers.
+= Four ways to say the same @ma03-hundred
+- 7% is 0.07
+- 0.7 is 70%
+N: Colour the squares. Ask for 7% and 70% on the same picture.
+= A percentage of an amount: begin with 10%
+- 10% of 240 :: 24
+- 5% :: half of that: 12
+- 15% :: 24 + 12 = 36
+N: Then take the patient with a limit of 1,500 mL a day, who has had 60% by noon. Half, then the rest, in your head.
+= The whole is the number after "of"
+- 6 of 30 women :: 20%
+- 6 of 10 with glasses :: 60%
+- Same six women, two wholes
+N: Let six students stand up. Then change the group round them.
+= The old value is always the whole @ma03-change
+- New minus old
+- Divide by the old
+- × 100
+N: Do the steps with 60 and 54. Then ask for the way from 54 back to 60: it is not 10%.
+= Points or percent? Write both numbers
+- 60% to 75% :: 15 percentage points
+- 60% to 75% :: 25% more than before
+N: Ask which one a newspaper would print, and why.
+= 1% is 1 g in 100 mL @ma03-bag
+- Strength stays
+- Amount grows with the volume
+N: Ask for 250 mL of glucose 5%: 12.5 g. Then taste of the sea in a cup.
+#4
+= "To" and "in" are not the same
+- 1 to 9 :: 10 parts in all
+- 1 in 10 :: 10 parts in all
+- Ines divided by 9
+N: Vote first: Ines or Paul? Then put ten cups on the table, one with colour.
+= Add the parts to find the whole @ma04-parts
+- 1 : 9 :: one tenth is product
+- 3 : 2 :: five parts
+N: Ask for 1 part to 4 parts. The whole has five parts.
+= Find one, then as many as you want @ma04-lines
+- 5 mL have 120 mg
+- 1 mL has 24 mg
+- 8 mL have 192 mg
+N: Move your finger along the lines. Write the unit in every line.
+= Equal units under each other
+- 120 mg, 5 mL
+- 60 mg, x mL
+- 120 × x = 60 × 5 :: x = 2.5 mL
+N: Show what happens when mg stands under mL. Then check: half of 120, half of 5.
+= Add the parts, find one part, multiply
+- 1 + 9 = 10 parts
+- 5,000 ÷ 10 = 500 mL :: product
+- 500 × 9 = 4,500 mL :: water
+N: End with the check: 500 and 4,500 make 5,000.
+= Together or opposite? @ma04-two
+- More patients, more meals
+- Faster drip, fewer hours
+- Ask first: larger or smaller?
+N: Students show thumbs up for "larger" and thumbs down for "smaller".
+= Never make up the dose of a child
+- A child is not a small adult
+- Use the order and the formulary
+N: Say this slowly. A proportion from the adult dose can be dangerous.
+#5
+= Is the new tablet stronger or weaker?
+- Old box: 0.1 mg
+- New box: 50 micrograms
+- 0.1 mg = 100 micrograms :: two new tablets
+N: Let students explain it to the daughter in one sentence.
+= No unit, no result
+- "Give 5." Five what?
+- Mass, volume, length, time
+N: Answer every number without a unit in this class with the question "five what?"
+= Down × 1,000, up ÷ 1,000 @ma05-stairs
+- Smaller unit, larger number
+- Convert before you calculate
+N: Mark four steps on the floor with paper, and let a student walk.
+= Count the spaces, not the lines @ma05-syringe
+- 1 ÷ 5 = 0.2 mL
+- Third line after 1 :: 1.6 mL
+N: Pass round a real syringe. Ask what one small line means on it.
+= Half an hour is not 50 minutes
+- 0.5 h = 30 min
+- 2.4 h = 2 h 24 min
+- 21:40 + 6 h 30 min = 04:10
+N: Go over midnight with the fingers on a clock.
+= First × 1.8, then + 32 @ma05-thermo
+- 37 °C = 98.6 °F
+- Refrigerator 2 to 8 °C = 36 to 46 °F
+N: Ask what "40" on a device could mean. It is right in °F and far too hot in °C.
+= One spoon is half a dose, another is too much @ma05-spoons
+- Give a syringe or a cup with lines
+- Write mL
+- Mark the line
+- Let the person show you
+N: Show the spoons from different homes. The class will measure them soon.
+#6
+= After six hours: 26 million
+- 100 bacteria at noon
+- Double every 20 minutes
+- 18 doublings
+N: Write the guesses on the board before you show the number.
+= The small number counts, it does not multiply
+- 2⁵ = 2 × 2 × 2 × 2 × 2 = 32
+- 10⁴ = 10,000
+- 10⁻³ = 0.001 :: small, not negative
+N: Let the class count the factors aloud.
+= One step is ten times @ma06-sizes
+- 250,000 = 2.5 × 10⁵
+- 0.00004 = 4 × 10⁻⁵
+N: Ask how many times wider the pinhead is than a bacterium: 1,000 times.
+= Calculating with powers of ten: add the exponents
+- 10³ × 10² = 10⁵
+- 10⁶ ÷ 10² = 10⁴
+- Only for × and ÷
+N: Prove it with zeros: 1,000 × 100.
+= A blood count needs its power
+- Red :: 5 × 10¹²
+- White :: 7 × 10⁹
+- "7" alone is not a result
+N: Ask for the reference range of a laboratory that the students know.
+= It looks harmless for a long time @ma06-double
+- 1 hour: 800
+- 4 hours: 409,600
+- So: wash early, cool fast
+N: Cover the right half of the curve first. Ask what comes next.
+= A small step in pH is a large step in the body @ma06-ph
+- One step down: ten times more H⁺
+- 7.4 to 7.1: H⁺ has doubled
+N: The students do not calculate pH. They must know that 7.1 is an emergency.
+#7
+= Look at the person, not only at the form
+- 70 ÷ 1.75 = 40 :: forgot the ²
+- 70 ÷ 175 ÷ 175 :: used cm
+- 70 ÷ (1.75 × 1.75) ≈ 22.9
+N: Ask how Mr Petrov feels when he reads the word "obesity".
+= A letter waits for a number
+- cost = 200 + 3 × n
+- 50 calls :: 350 coins
+- Write what each letter means, with its unit
+N: Let the class make a formula for the bus or for a market.
+= Do the same to both sides @ma07-balance
+- + and − are opposites
+- × and ÷ are opposites
+- Put the answer back and check
+N: Use your two arms as a balance. Take 200 from one hand only, and lean over.
+= Learn one formula, make the others
+- rate = volume ÷ time
+- volume = rate × time
+- time = volume ÷ rate
+N: Do not write the three lines at once. Let the students find lines 2 and 3.
+= One number says little about a person @ma07-bmi
+- Muscle, fat or water?
+- Only for adults
+- Close the door, ask first
+N: Nobody in this class says or calculates the own weight aloud.
+= Height in cm here, in m there
+- BMI :: m
+- BSA :: cm
+- √(180 × 80 ÷ 3,600) = 2 m²
+N: Ask for the unit before each example. An adult with 17 m² is an error of the point.
+= Four questions before you trust a formula
+- For whom was it made?
+- Which units does it want?
+- How exact are my numbers?
+- Does it fit what I see?
+N: Go back to Mr Petrov and answer the four questions for him.
+#8
+= More or less than 5 mL?
+- Want 180 mg
+- Have 120 mg in 5 mL
+- Sofia 7.5 mL, Ben 3.3 mL
+N: Vote with hands before anybody calculates. The estimate decides.
+= Find four facts first @ma08-label
+- Want, have, volume, unit
+- The bottle size is not needed
+N: Bring empty packets. Each pair finds the strength on one packet.
+= Tablets: want ÷ have
+- 50 ÷ 25 = 2
+- 0.25 g ÷ 125 mg :: convert first: 250 ÷ 125 = 2
+- Half only with a line
+N: Ask which tablets must never be crushed: slow-release and coated ones.
+= The same six steps, every time @ma08-path
+- Calculate alone
+- The second person does not see your answer
+N: Ask the class to name the six steps with closed books after two minutes.
+= Liquids: want ÷ have × volume
+- 250 ÷ 100 × 5 = 12.5 mL
+- 60 ÷ 80 × 2 = 1.5 mL
+N: First line: more than 10 mL. Second line: less than 2 mL. Always estimate aloud.
+= For one dose, or for one day?
+- 20 kg × 30 mg = 600 mg for the day
+- 600 ÷ 3 = 200 mg for one dose
+N: This is the most important question of the section. Let the class repeat it.
+= In the range, or on the telephone @ma08-range
+- Lowest: kg × lowest number
+- Highest: kg × highest number
+N: Practise the sentence for the telephone: order, facts, question.
+= Stop and ask @ma08-stop
+- A stop costs two minutes
+- Nobody laughs
+N: Let each student tell a partner which sign is the hardest to act on, and why.
+#9
+= It goes quickly. Is this good?
+- 1,000 mL over 10 hours
+- After 2 hours: 200 mL should be gone
+- 500 mL are gone
+N: Ask what Tomas does first. He looks at the patient and calls the nurse.
+= 1% is 10 mg in 1 mL
+- 2% :: 20 mg in 1 mL
+- 1 in 1,000 :: 1 mg in 1 mL
+- 1 in 10,000 :: ten times weaker
+N: Ask which is stronger, 1 in 1,000 or 1 in 10,000. Most people are wrong the first time.
+= The amount stays, the volume grows @ma09-dilute
+- strong × its volume = weak × final volume
+- 0.5 × 2,000 ÷ 5 = 200 mL
+N: Count the eight points on both sides. Then ask how much water: 1,800 mL.
+= mL each hour: volume ÷ hours
+- 1,000 ÷ 8 = 125
+- 30 minutes = 0.5 h :: 100 ÷ 0.5 = 200
+N: Write 100 ÷ 30 on the board and ask what the answer means: mL each minute.
+= Read the packet: how many drops in 1 mL? @ma09-drip
+- mL × drop factor ÷ minutes
+- 500 × 20 ÷ 240 ≈ 42
+N: Tap 42 drops a minute on the table for ten seconds: seven drops.
+= A strip of tape shows it at once @ma09-tape
+- What is left ÷ rate = hours
+- Mark every hour
+N: Let one student explain how the tape would have helped Tomas.
+= Behind? Do not catch up
+- Fast fluid harms heart and lungs
+- Look at the patient
+- Report, and ask for a new rate
+N: Name the people most at risk: small children, old people, heart and kidney disease.
+#10
+= The numbers rise, and the line is flat
+- 3 months: 6.4 kg
+- 5 months: 7.0 kg
+- 7 months: 7.1 kg
+N: Show only the numbers first. Ask if all is well. Then show the chart.
+= Title, axes, unit, one square @ma10-temp
+- Across: when
+- Up: how much
+- Between points nobody measured
+N: Let a student go with a finger from 14:00 up to the line and left to 39.2.
+= Equal steps, names and units
+- Same time, same distance
+- Line graph :: over time
+- Bar chart :: groups
+N: Draw a bad graph without units and let the class repair it.
+= Slope: change of y ÷ change of x @ma10-slope
+- 300 mL ÷ 3 hours
+- 100 mL each hour
+N: Ask how the line looks when the clamp is opened more, and when it is closed.
+= A flat line is a warning @ma10-growth
+- One point is a photograph
+- A line is a film
+N: Compare Emil with a small child whose line runs beside the printed lines.
+= Half, and half again @ma10-half
+- After 5 half-lives about 3% are left
+- Never two doses at once to make up
+N: Fold a sheet of paper five times. What you still hold is 1/32.
+= Where does the axis begin? @ma10-cut
+- Left: from 0
+- Right: from 49
+- 50 to 52 :: 4%
+N: Show the right picture first. Ask how much the visits rose. Then show the left one.

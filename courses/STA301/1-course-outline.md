@@ -74,7 +74,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 1. Mathematics review | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages | Fractions, ratios and equations from MAT103, in one week |
+| 1. Mathematics review | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages (ready) | Fractions, ratios and equations from MAT103, in one week |
 | 2. Data and variables | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 1: Data in health | Coding and cleaning |
 | 4. Averages and spread | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 2: Describing data | Growth z-scores |
 | 6. Probability | [STA201 Probability and Biostatistics](../../courses/STA201/1-course-outline.md), chapter 3: Rules of probability | Screening tests from STA201 Diagnostic and screening tests |

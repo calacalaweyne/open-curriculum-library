@@ -1,6 +1,6 @@
 # Glossary
 
-1385 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+1444 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## A
 
@@ -131,6 +131,7 @@
 | Avoid | To stop something from happening | |
 | Avoiding | Not looking at the problem | |
 | Axis | Line with the scale of a chart | |
+| Axis (two axes) | The line with numbers at the bottom or at the side | |
 | Axon | Long branch that carries the signal away | |
 
 ## B
@@ -171,10 +172,13 @@
 | Blood pressure | Force of blood on artery walls | |
 | Body | The middle part, with the reasons and examples | |
 | Body mass index | Weight in kilograms divided by height in metres squared | |
+| Body mass index (BMI) | Weight in kg divided by height in m, two times | |
+| Body surface area (BSA) | The size of the skin in m² | |
 | Bond | Force that holds atoms together | |
 | Bone marrow | Soft tissue inside bone that makes blood cells or stores fat | |
 | Border | Here: the point where the data stop | |
 | Boyle's law | Smaller volume, higher pressure | |
+| Bracket | The sign ( ) that says: do this first | |
 | Bradycardia | A slower heartbeat than expected, below 60 a minute in most adults | |
 | Brainstem | Part that controls breathing and heart beat | |
 | Breathing | Movement of air in and out | |
@@ -261,6 +265,7 @@
 | Collocation | (language) Words that often stand together | |
 | Colon | The mark **:** before a list or an explanation | |
 | Colonisation | Presence of organisms without illness | |
+| Colony | A visible spot of bacteria from one start | |
 | Colostomy | An opening from the large intestine to the skin | |
 | Colostrum | First milk | |
 | Column | A line of a table from top to bottom | |
@@ -315,6 +320,7 @@
 | Control | Part of a test used for comparison | |
 | Control group | The group without the new thing, used to compare | |
 | Convenience | How easy something is to reach and do | |
+| Convert | Write the same amount in another unit | |
 | Convince | To make somebody believe something with good reasons | |
 | Convulsion | A fit; the body shakes and the person does not answer | |
 | Cookie | Small note that a site leaves in the browser | |
@@ -334,12 +340,14 @@
 | Creatinine | Waste from muscle, measured in blood | |
 | Creative Commons | Set of open licences | |
 | Critical result | Result that needs action at once | |
+| Cross-multiply | Multiply over the corners: a × d = b × c | |
 | Cross-reference | Link in the text that follows a number | |
 | CRP | Blood protein that rises in inflammation | |
 | Cue | A question or word that helps you to remember | |
 | Cue to action | Something that reminds us to act now | |
 | Culture | Shared ways of living, believing and communicating; also growth of organisms in a laboratory | |
 | Curriculum vitae | A list of your education, work and skills; CV | |
+| Curve | A line that bends | |
 | Cushing syndrome | Too much cortisol | |
 | Customer | A person who buys something | |
 | Cut | Here: to take out words | |
@@ -362,12 +370,15 @@
 | Debate | A formal game with two teams, for and against | |
 | Debridement | Removing dead tissue | |
 | Debt | Money that you must pay back | |
+| Decimal | A number with a point, such as 0.75 | |
+| Decimal point | The point between the ones and the tenths | |
 | Decision | What you choose after thinking | |
 | Decomposer | Living thing that breaks down dead material | |
 | Decrease | To become or make smaller; a smaller amount | |
 | Defend | To speak for something that others question | |
 | Defibrillator | A machine that can give a shock to the heart | |
 | Definition | A sentence that says exactly what a word means | |
+| Degree Celsius (°C) | A unit of temperature: water freezes at 0 | |
 | Dehiscence | A closed wound opens | |
 | Dehydration | Lack of body water | |
 | Deinfibulation | Operation that opens the narrowed area | |
@@ -378,6 +389,7 @@
 | Dementia | Slow loss of memory and thinking | |
 | Denaturation | Loss of protein shape | |
 | Denial | Not being able to believe something yet | |
+| Denominator | The lower number of a fraction | |
 | Dentures | Removable false teeth | |
 | Dependence | The body and the mind need a substance | |
 | Dependent part | (grammar) A part of a sentence that cannot stand alone | |
@@ -401,9 +413,11 @@
 | Differentiation | How a cell becomes specialised | |
 | Diffusion | Spreading from high to low concentration | |
 | Digestive tract | Tube from mouth to anus | |
+| Digit | One of the signs 0 to 9 | |
 | Dignity | Worth of every person | |
 | Dilute | To make weaker with solvent | |
 | Diploid | With pairs of chromosomes | |
+| Direct proportion | Both rise together | |
 | Disagree | To have a different opinion | |
 | Disappointed | Sad because something was not as good as you hoped | |
 | Discharge | Leaving a facility; also fluid coming from a wound or body opening | |
@@ -428,6 +442,7 @@
 | Drain | Tube that lets fluid out of a wound | |
 | Dressing | Material that covers a wound | |
 | Drip chamber | Clear part where the drops are counted | |
+| Drip set | The tube with the small chamber for drops | |
 | Drop factor | Number of drops in 1 mL | |
 | Drought | Long time without enough rain | |
 | Duplicate | The same record a second time | |
@@ -474,6 +489,7 @@
 | Epilepsy | Seizures that come again | |
 | Epithelium | Tissue that covers and lines | |
 | Eponym | A word made from the name of a person | |
+| Equation | A sentence with = : both sides are equal | |
 | Equity | Fair opportunity for health according to need | |
 | Errand | A small task for which you have to go somewhere | |
 | Error log | A list of your own errors and repairs | |
@@ -498,6 +514,7 @@
 | Experience | What you learned by doing something | |
 | Experiment | A test that changes one thing and compares | |
 | Explain | To make something clear to another person | |
+| Exponent | The small raised number: how often | |
 | Extension | Straightening | |
 | Extra | More than you need | |
 | Extract | Take files out of a .zip | |
@@ -529,6 +546,7 @@
 | Filter | Show only some records | |
 | Filtration | Water and small things leave the blood | |
 | Final copy | The last version, which you hand in | |
+| Final volume | The volume of the finished mixture | |
 | Finding | What a study found | |
 | Findings | The facts that you found | |
 | Fire | Emergency that needs RACE | |
@@ -587,12 +605,15 @@
 | Goitre | Enlarged thyroid | |
 | Grade | How abnormal the cells look | |
 | Gradient | Difference between two places | |
+| Gram, milligram, microgram | Units of mass; each is 1,000 times smaller than the one before | |
 | Granulation | New red tissue that fills a wound | |
 | Granuloma | Wall of cells around something that stays | |
+| Graph | A picture of numbers | |
 | Grateful | Thankful | |
 | Gravity feed | Feed that runs by its own weight | |
 | Greeting | Words at the start, such as *Dear* or *Hello* | |
 | Grief | Feelings after a loss | |
+| Growth chart | A card with lines that show how children grow | |
 | Growth plate | Cartilage where a child's bone grows | |
 | Guess | To choose a probable meaning from clues | |
 
@@ -721,6 +742,7 @@
 | Intravenous | Into a vein | |
 | Intrinsic factor | Protein needed to take up vitamin B12 | |
 | Introduction | The first part, which leads to the main point | |
+| Inverse proportion | One rises, the other falls | |
 | Iodine | Mineral needed for thyroid hormones | |
 | Ion | Atom or molecule with a charge | |
 | Ionic bond | Attraction between opposite charges | |
@@ -770,6 +792,7 @@
 | Layout | Ready places for title, text and picture | |
 | Lead to | To cause | |
 | Leader | The person who guides a group | |
+| Leading zero | The zero before the point: 0.5 | |
 | Legend | Explains colours or lines | |
 | Lens | Part that focuses light | |
 | Lesion | A changed or damaged place in tissue | |
@@ -784,6 +807,8 @@
 | Lipid | Fat, oil or related substance | |
 | Listening | Giving attention to words and feelings | |
 | Literal | Exactly as the word says | |
+| Litre, millilitre | Units of volume; 1 L = 1,000 mL | |
+| Logarithm (log) | The exponent that ten needs | |
 | Long-term | For weeks, months or years | |
 | Long-term illness | An illness that goes on for months, years or for life | |
 | Longing | A very strong wish for somebody who is not there | |
@@ -853,6 +878,7 @@
 | Misinformation | Wrong information, shared without bad intention | |
 | Mitochondrion | Makes most of the cell's ATP | |
 | Mitosis | Division that makes two equal nuclei | |
+| Mixed number | A whole number with a fraction | |
 | Mixture | Substances together but not joined | |
 | Mobility | Ability to move | |
 | Modal verb | (grammar) A verb such as *must, can* or *should* that changes the meaning of the main verb | |
@@ -887,6 +913,7 @@
 | Necessary | That must be done or must be there | |
 | Necrosis | Death of tissue | |
 | Negative feedback | A response that reverses a change | |
+| Negative number | A number below zero | |
 | Neglect | One side is not noticed | |
 | Neither | Not one of two | |
 | Neonatal | During the first 28 days of life | |
@@ -909,6 +936,7 @@
 | Noun | (grammar) A word that names a person, place, thing or idea | |
 | Nucleus | Part that holds the DNA | |
 | Numbness | Loss of feeling | |
+| Numerator | The upper number of a fraction | |
 | Nurse | Qualified and registered person who provides nursing care | |
 | Nursing diagnosis | A person's response to a health problem that nurses can treat | |
 | Nutrient | A substance in food that the body uses | |
@@ -938,10 +966,13 @@
 | Opportunistic infection | Infection that uses weak defence | |
 | Opportunity | Time, things and people that make an action possible | |
 | Opposite | A word with a completely different meaning, such as *hot* and *cold* | |
+| Opposite step | The step that goes back: − for +, ÷ for × | |
 | Option | One of the things that you can choose | |
 | Oral | By mouth | |
 | Oral rehydration solution | Exact mixture of glucose, salts and water to drink | |
+| Oral syringe | A syringe for medicine by mouth, without a needle | |
 | Order | What comes first, second and last | |
+| Order (prescription) | What the prescriber has written | |
 | Organ | Tissues joined for one task | |
 | Organelle | Small part of a cell with its own work | |
 | Organic | Built on carbon | |
@@ -983,6 +1014,7 @@
 | Parasympathetic | Rests, digests and saves | |
 | Parasympathetic nerves | Nerves that bring the body to rest | |
 | Parathyroid | Small glands that control calcium | |
+| Part | The piece of the whole that we look at | |
 | Partial pressure | Part of the pressure that one gas gives | |
 | Participant | A person in a study | |
 | Passive | (grammar) A form in which the subject receives the action | |
@@ -1006,6 +1038,8 @@
 | Peptic ulcer | Hole in the lining of stomach or duodenum | |
 | Peptide bond | Bond between two amino acids | |
 | Per cent | In every hundred | |
+| Percent (%) | Out of one hundred | |
+| Percentage point | The difference between two percentages | |
 | Perforation | Hole through the whole wall | |
 | Perfusion | Blood flow through tissue | |
 | Peristalsis | Wave that moves food | |
@@ -1024,6 +1058,7 @@
 | Pictogram | Picture that warns of a danger | |
 | Pitting | A dent stays after pressure | |
 | Pituitary | Small gland under the brain that controls others | |
+| Place value | What a digit is worth in its place | |
 | Placebo | An inactive treatment used for comparison | |
 | Placenta | Organ that joins mother and baby during pregnancy | |
 | Plagiarism | Using the work of others as your own | |
@@ -1056,6 +1091,7 @@
 | Postpartum | After birth | |
 | Postural hypotension | Fall of blood pressure on standing | |
 | Potassium | Main salt inside the cells | |
+| Power | A number multiplied by itself, such as 10³ | |
 | Pre-eclampsia | High pressure in pregnancy with harm to organs | |
 | Preceptor | A qualified worker who guides students in practice | |
 | Precipitate | Solid that appears in a solution | |
@@ -1089,6 +1125,7 @@
 | Processor | The part that follows the instructions | |
 | Producer | Living thing that makes its own food | |
 | Product | Substance at the end of a reaction | |
+| Product, concentrate | The strong liquid that you start with | |
 | Prognosis | Expected course and result of a disease | |
 | Prokaryotic | Without a nucleus | |
 | Prolactin | Hormone that makes milk | |
@@ -1099,6 +1136,7 @@
 | Pronunciation | How a word is said | |
 | Proof | Evidence that is so strong that nobody can doubt it | |
 | Proofread | To look for small errors in the last copy | |
+| Proportion | Two ratios that are equal | |
 | Proposal | A text that asks people to do something new | |
 | Propose | To offer a plan or an idea | |
 | Prostate | Gland around the male urethra | |
@@ -1113,6 +1151,7 @@
 | Pulmonary embolism | Clot in an artery of the lung | |
 | Pulse | Wave felt in an artery with each heartbeat | |
 | Pulse pressure | Systolic minus diastolic pressure | |
+| Pump | A machine that gives the infusion | |
 | Punctuation | (language) Marks such as the full stop and the comma | |
 | Purpose | The reason why you read | |
 | Pus | Thick fluid from an infection | |
@@ -1130,6 +1169,7 @@
 | Questionnaire | A list of questions that is always asked in the same way | |
 | Queue | A line of people who wait | |
 | Quotation | The exact words of a person | |
+| Quotient | The result of dividing | |
 
 ## R
 
@@ -1139,6 +1179,9 @@
 | Radioactivity | Energy from an unstable nucleus | |
 | Range | A block of cells | |
 | Ransomware | Malware that locks files and asks for money | |
+| Rate | How much in a certain time | |
+| Rate of change | How fast something becomes more or less | |
+| Ratio | Compares two amounts, such as 1 : 6 | |
 | Reabsorption | Taking back into the blood | |
 | Reactant | Substance at the start of a reaction | |
 | Read-back | The listener repeats a message, so that a mistake can be found | |
@@ -1211,6 +1254,7 @@
 | Risk factor | Makes a disease more likely | |
 | Role | The work that one person has in a group | |
 | Root | The main part of a word | |
+| Round | Give a number with fewer digits | |
 | Route | The way a medicine enters the body | |
 | Router | Device that sends data the right way | |
 | Routine | Things that you do again and again in the same order | |
@@ -1232,6 +1276,7 @@
 | Scale | Here: numbers for measuring, such as 0 to 10 | |
 | Scan | To look fast for one fact | |
 | Sciatic nerve | Large nerve through the buttock to the leg | |
+| Scientific notation | A number from 1 to below 10, × a power of ten | |
 | Screening question | A short question that shows who needs a fuller check | |
 | Search engine | Service that finds web pages | |
 | Second victim | A health worker who is hurt by being part of a bad event | |
@@ -1267,6 +1312,7 @@
 | Silent | Here: written but not spoken, as the *e* in *use* | |
 | Similarly | In nearly the same way | |
 | Simple sentence | (grammar) A sentence with one main part | |
+| Simplify | Write a fraction with smaller numbers | |
 | Since | From a point in the past until now | |
 | Singular | (grammar) One person or thing | |
 | Situation | How things are at a certain time | |
@@ -1278,6 +1324,7 @@
 | Sleep | Natural rest needed for healing | |
 | Slide | One page of a presentation | |
 | Slip | One step back | |
+| Slope | How steep: change of y ÷ change of x | |
 | Slough | Soft yellow dead tissue | |
 | Slow-release | Gives the medicine off slowly | |
 | So that | With the purpose that | |
@@ -1304,6 +1351,7 @@
 | Spore | Resting form that survives hard conditions | |
 | Spreadsheet | Program for tables that can calculate | |
 | Sputum | Thick fluid from the lungs | |
+| Square root (√) | The number that gives this when multiplied by itself | |
 | Staff | The people who work in a place | |
 | Stage | How far the cancer has gone | |
 | Starvation | Long time without enough food | |
@@ -1339,6 +1387,7 @@
 | Suffix | (language) A word part at the end of a word | |
 | Suggest | To give an idea for somebody to think about | |
 | Suicide | Ending one's own life | |
+| Sum | The result of adding; also: any calculation | |
 | Sum up | To say the main points again in a few words | |
 | Summary | The main points in a few sentences | |
 | Superlative | (grammar) The form for three or more: *the longest* | |
@@ -1385,7 +1434,9 @@
 | Temperature | Degree of heat of the body | |
 | Tend to | To do something usually, but not always | |
 | Tendon | Joins muscle to bone | |
+| Tenfold error | Ten times too much or too little | |
 | Tension pneumothorax | Air in the chest that presses on heart and lung | |
+| Tenth, hundredth, thousandth | One of 10, 100, 1,000 equal parts | |
 | Teratogen | Something that can harm development | |
 | Term | A word with an exact meaning in one field | |
 | Testis | Organ that makes sperm and testosterone | |
@@ -1401,6 +1452,9 @@
 | Timetable | A list of times for buses, classes or work | |
 | Tissue | Similar cells that work together | |
 | Title | The name of a text | |
+| To dilute | To make weaker by adding liquid | |
+| To double | To become two times as many | |
+| To solve | To find the number for the letter | |
 | Tone | The feeling that your words give to the reader | |
 | Tonicity | What a fluid does to the volume of a cell | |
 | Topic sentence | The sentence that says the idea of a paragraph | |
@@ -1411,6 +1465,7 @@
 | Tracked changes | Changes that stay visible until they are accepted | |
 | Trader | A person who buys and sells things | |
 | Traditional medicine | Practices for health that grew in a culture | |
+| Trailing zero | A zero at the end after the point: 5.0 | |
 | Transcription | Making RNA from DNA | |
 | Transfer | Moving to another ward or hospital | |
 | Transfusion | Giving blood or a part of blood into a vein | |
@@ -1436,7 +1491,9 @@
 | Unfriendly | Not kind | |
 | Unilateral | On one side | |
 | Unit | What is counted or measured, such as litres or people | |
+| Unitary method | Find the value of one first | |
 | Unity | All sentences are about the same point | |
+| Unknown | The number that we look for, often x | |
 | Unless | If not; except if | |
 | Unlike | Not like | |
 | Unsaturated | With at least one double bond between carbon atoms | |
@@ -1491,6 +1548,8 @@
 | Wheeze | Whistling sound, mainly when breathing out | |
 | Whereas | But; used to show a contrast | |
 | Whether | If; used when there are two possibilities | |
+| Whole | The amount that is 100% | |
+| Whole number | A number without a fraction: 0, 1, 2, 3 ... | |
 | Whose | Of which person | |
 | Withdrawal | What the body feels when a substance is missing | |
 | Word class | (language) The kind of word: noun, verb, adjective, adverb and others | |

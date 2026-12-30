@@ -93,7 +93,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Applied Economic Analysis | ECO402 Applied Econometrics | To be written |
 | Applied Economic Policy | ECO401 Economic Policy and Planning | To be written |
 | Applied Linguistics | EGL305 Second Language Learning | To be written |
-| Applied Mathematics for Health | MAT103 Mathematics for Health Sciences | Outline ready |
+| Applied Mathematics for Health | MAT103 Mathematics for Health Sciences | Complete |
 | Applied Mechanics | ENR201 Statics | To be written |
 | Applied Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Applied Thermal Engineering | MEC304 Applied Thermodynamics | To be written |
@@ -455,7 +455,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Dissertation | SSC490 Graduation Project | To be written |
 | Distributed Systems | CSC403 Cloud and Distributed Systems | To be written |
 | District Nursing | NUR402 Community Health Nursing II | Outline ready |
-| Dosage Calculations | MAT103 Mathematics for Health Sciences | Outline ready |
+| Dosage Calculations | MAT103 Mathematics for Health Sciences | Complete |
 | Drafting | LAW404 Legal Drafting | To be written |
 | Drafting of Legal Documents | LAW404 Legal Drafting | To be written |
 | Drama | EGL401 Drama and Oral Skills | To be written |
@@ -800,7 +800,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Health Entrepreneurship | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
 | Health Innovation | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
 | Health Law | ETH301 Nursing Ethics and Health Law | Outline ready |
-| Health Mathematics | MAT103 Mathematics for Health Sciences | Outline ready |
+| Health Mathematics | MAT103 Mathematics for Health Sciences | Complete |
 | Health Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Psychology | PSY201 Health Psychology | Complete |
 | Health Research Methods | RES301 Research Methods in Nursing | Outline ready |
@@ -1123,8 +1123,8 @@ Universities use different names for the same course. This list has 1767 titles 
 | Mathematics for Business | MAT110 Business Mathematics | To be written |
 | Mathematics for Computer Science | CSC110 Discrete Mathematics | To be written |
 | Mathematics for Economists | MAT110 Business Mathematics | To be written |
-| Mathematics for Health Sciences | MAT103 Mathematics for Health Sciences | Outline ready |
-| Mathematics for Nurses | MAT103 Mathematics for Health Sciences | Outline ready |
+| Mathematics for Health Sciences | MAT103 Mathematics for Health Sciences | Complete |
+| Mathematics for Nurses | MAT103 Mathematics for Health Sciences | Complete |
 | Mathematics for Primary Teachers | PRI102 Mathematics for Primary Teachers | To be written |
 | Mathematics I | MAT100 Algebra and Trigonometry | To be written |
 | Mathematics Pedagogy | SCE301 Teaching Mathematics | To be written |
@@ -1159,7 +1159,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical English | ENG110 English for Health Professions | Outline ready |
 | Medical Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
 | Medical Law | ETH301 Nursing Ethics and Health Law | Outline ready |
-| Medical Mathematics | MAT103 Mathematics for Health Sciences | Outline ready |
+| Medical Mathematics | MAT103 Mathematics for Health Sciences | Complete |
 | Medical Microbiology | MIC201 Microbiology and Parasitology | Outline ready |
 | Medical Nursing | NUR202 Adult Health Nursing I | Outline ready |
 | Medical Parasitology | MIC201 Microbiology and Parasitology | Outline ready |

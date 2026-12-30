@@ -178,14 +178,14 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 1. Numbers and order of operations | MAT103 Mathematics for Health Sciences, chapter 1: Numbers and order of operations | Not yet | Examples from business, land and building |
-| 2. Fractions and decimals | MAT103 Mathematics for Health Sciences, chapter 2: Fractions and decimals | Not yet | Examples from business, land and building |
-| 3. Ratio and proportion | MAT103 Mathematics for Health Sciences, chapter 4: Ratio and proportion | Not yet | Inverse proportion; scale |
-| 4. Percentage | MAT103 Mathematics for Health Sciences, chapter 3: Percentages | Not yet | Reverse percentage; simple and compound interest |
-| 5. Powers, roots and scientific notation | MAT103 Mathematics for Health Sciences, chapter 6: Powers and scientific notation | Not yet | Roots; rules of powers |
-| 6. Measurement and units | MAT103 Mathematics for Health Sciences, chapter 5: Units and conversion | Not yet | Speed, flow and other compound units |
-| 8. Linear equations and formulas | MAT103 Mathematics for Health Sciences, chapter 7: Equations and formulas | Not yet | Inequalities; equations from words |
-| 9. Graphs of straight lines | MAT103 Mathematics for Health Sciences, chapter 10: Graphs and rates of change | Not yet | Slope and intercept in detail |
+| 1. Numbers and order of operations | MAT103 Mathematics for Health Sciences, chapter 1: Numbers and order of operations | Yes | Examples from business, land and building |
+| 2. Fractions and decimals | MAT103 Mathematics for Health Sciences, chapter 2: Fractions and decimals | Yes | Examples from business, land and building |
+| 3. Ratio and proportion | MAT103 Mathematics for Health Sciences, chapter 4: Ratio and proportion | Yes | Inverse proportion; scale |
+| 4. Percentage | MAT103 Mathematics for Health Sciences, chapter 3: Percentages | Yes | Reverse percentage; simple and compound interest |
+| 5. Powers, roots and scientific notation | MAT103 Mathematics for Health Sciences, chapter 6: Powers and scientific notation | Yes | Roots; rules of powers |
+| 6. Measurement and units | MAT103 Mathematics for Health Sciences, chapter 5: Units and conversion | Yes | Speed, flow and other compound units |
+| 8. Linear equations and formulas | MAT103 Mathematics for Health Sciences, chapter 7: Equations and formulas | Yes | Inequalities; equations from words |
+| 9. Graphs of straight lines | MAT103 Mathematics for Health Sciences, chapter 10: Graphs and rates of change | Yes | Slope and intercept in detail |
 
 ## NUR204 Community Health Nursing I
 
@@ -236,7 +236,7 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 1. Mathematics review | MAT103 Mathematics for Health Sciences, chapter 3: Percentages | Not yet | Fractions, ratios and equations from MAT103, in one week |
+| 1. Mathematics review | MAT103 Mathematics for Health Sciences, chapter 3: Percentages | Yes | Fractions, ratios and equations from MAT103, in one week |
 | 2. Data and variables | STA201 Probability and Biostatistics, chapter 1: Data in health | Not yet | Coding and cleaning |
 | 4. Averages and spread | STA201 Probability and Biostatistics, chapter 2: Describing data | Not yet | Growth z-scores |
 | 6. Probability | STA201 Probability and Biostatistics, chapter 3: Rules of probability | Not yet | Screening tests from STA201 Diagnostic and screening tests |

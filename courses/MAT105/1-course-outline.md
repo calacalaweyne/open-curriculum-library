@@ -77,14 +77,14 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 1. Numbers and order of operations | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 1: Numbers and order of operations | Examples from business, land and building |
-| 2. Fractions and decimals | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 2: Fractions and decimals | Examples from business, land and building |
-| 3. Ratio and proportion | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 4: Ratio and proportion | Inverse proportion; scale |
-| 4. Percentage | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages | Reverse percentage; simple and compound interest |
-| 5. Powers, roots and scientific notation | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 6: Powers and scientific notation | Roots; rules of powers |
-| 6. Measurement and units | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 5: Units and conversion | Speed, flow and other compound units |
-| 8. Linear equations and formulas | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 7: Equations and formulas | Inequalities; equations from words |
-| 9. Graphs of straight lines | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 10: Graphs and rates of change | Slope and intercept in detail |
+| 1. Numbers and order of operations | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 1: Numbers and order of operations (ready) | Examples from business, land and building |
+| 2. Fractions and decimals | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 2: Fractions and decimals (ready) | Examples from business, land and building |
+| 3. Ratio and proportion | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 4: Ratio and proportion (ready) | Inverse proportion; scale |
+| 4. Percentage | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 3: Percentages (ready) | Reverse percentage; simple and compound interest |
+| 5. Powers, roots and scientific notation | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 6: Powers and scientific notation (ready) | Roots; rules of powers |
+| 6. Measurement and units | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 5: Units and conversion (ready) | Speed, flow and other compound units |
+| 8. Linear equations and formulas | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 7: Equations and formulas (ready) | Inequalities; equations from words |
+| 9. Graphs of straight lines | [MAT103 Mathematics for Health Sciences](../../courses/MAT103/1-course-outline.md), chapter 10: Graphs and rates of change (ready) | Slope and intercept in detail |
 
 ## Assessment
 

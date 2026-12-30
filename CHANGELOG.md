@@ -21,7 +21,8 @@ The first public release of the Open Curriculum Library.
 - NUR101 Fundamentals of Nursing I, ANA101 Human Anatomy and Physiology I, ANA102 Human Anatomy and Physiology II, PAT201 Pathophysiology, BIO101 General Biology for Health Sciences, CHM101 Chemistry for Health Sciences, NUR102 Fundamentals of Nursing II, ICT100 Computer Skills, ENG101 English Language I, ENG102 English Language II, ENG201 English Language III and ENG202 English Language IV. Each has a course outline, lecture notes, slides, lesson plans and assignments. All except PAT201 and the four English courses also have a laboratory or skills manual. ENG101 has talk scripts, a sample entry test and sample quizzes. ENG102 has talk scripts, a sample listening test and sample quizzes. ENG201 has a sample essay in two versions, a set of invented sources for practice and sample quizzes. ENG202 has a short invented research article, a model report with its abstract, a sample application and interview, and sample quizzes.
 - ENG111 Medical Terminology has a course outline, lecture notes, slides, lesson plans and assignments, with a word list of 193 word parts, eight invented reports for the translation and nine report cards for the presentation.
 - PSY201 Health Psychology has a course outline, lecture notes, slides, lesson plans and assignments, with a four-week behaviour change project, six invented cases and eight role play cards.
-- The other 35 nursing courses have a course outline.
+- MAT103 Mathematics for Health Sciences has a course outline, lecture notes, slides, lesson plans and assignments, with ten problem sheets, two calculation tests, eight sets of workshop problems and 33 drawings.
+- The other 34 nursing courses have a course outline.
 
 **Real photographs**
 

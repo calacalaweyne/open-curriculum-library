@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-14 courses are complete, 52 have an outline, and 338 are still to be written.
+15 courses are complete, 51 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -21,7 +21,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 1 | NUR101 | Fundamentals of Nursing I | 4 (2-2-0) | Complete |
 | 2 | ENG102 | English Language II | 3 (3-0-0) | Complete |
 | 2 | ICT100 | Computer Skills | 3 (2-1-0) | Complete |
-| 2 | MAT103 | Mathematics for Health Sciences | 2 (2-0-0) | Outline ready |
+| 2 | MAT103 | Mathematics for Health Sciences | 2 (2-0-0) | Complete |
 | 2 | ANA102 | Anatomy and Physiology II | 4 (3-1-0) | Complete |
 | 2 | PSY201 | Health Psychology | 2 (2-0-0) | Complete |
 | 2 | NUR102 | Fundamentals of Nursing II | 5 (2-1-2) | Complete |

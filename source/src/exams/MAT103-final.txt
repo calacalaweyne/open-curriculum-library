@@ -1,0 +1,40 @@
+A|R|What is the digit 7 worth in 507,040?|7,000|700|70,000|7|It stands in the place of thousands.
+A|R|−3 + 8 = ?|5|−11|11|−5|Start at −3 and go 8 steps to the right.
+A|R|30 ÷ 6 + 4 × 2 = ?|13|18|6|10|30 ÷ 6 = 5, 4 × 2 = 8, and 5 + 8 = 13.
+A|R|Which fraction is equal to 2/5?|4/10|2/10|4/5|3/6|Top and bottom were both multiplied by 2.
+A|R|0.7 + 0.25 = ?|0.95|0.32|3.2|0.725|Put the points under each other: 0.70 + 0.25 = 0.95.
+A|R|Which is the safe way to write one half of a milligram?|0.5 mg|.5 mg|0.50 mg|05 mg|A zero before the point, and no zero at the end.
+A|A|A patient takes in 1,200 mL and loses 1,650 mL. What is the balance?|−450 mL|+450 mL|2,850 mL|−550 mL|1,200 − 1,650 = −450
+A|A|A bottle holds 60 mL. One dose is 0.5 mL. How many doses are in it?|120|30|12|300|60 ÷ 0.5 = 120. Dividing by less than one gives more.
+B|R|Which fraction is 25%?|1/4|1/25|2/5|1/2|25 ÷ 100 = 0.25, and this is 1/4.
+B|R|What is 15% of 200?|30|15|3|185|10% is 20, 5% is 10, and 20 + 10 = 30.
+B|R|A number grows from 50 to 60. By what do you divide the difference to find the change in percent?|By 50, the old value|By 60, the new value|By 10, the difference|By 110, the sum|The old value is the whole, 100%.
+B|R|How much salt is in 100 mL of a 2% solution?|2 g|2 mg|20 g|0.2 g|Percentage strength is grams in 100 mL.
+B|R|What is the ratio 6 : 9 in the simplest form?|2 : 3|3 : 2|1 : 3|6 : 3|Divide both sides by 3.
+B|R|Four boxes cost 36. What does one box cost?|9|144|32|40|Find one first: 36 ÷ 4 = 9.
+B|A|A weight falls from 80 kg to 72 kg. How many percent is the loss?|10%|8%|11%|90%|8 ÷ 80 × 100 = 10. The old weight is the whole.
+B|A|Share 600 mL in the ratio 1 : 2. How much is the larger part?|400 mL|300 mL|200 mL|1,200 mL|600 ÷ 3 = 200, and 200 × 2 = 400.
+C|R|How many micrograms are 1 mg?|1,000|100|10|1,000,000|One step down the stairs is × 1,000.
+C|R|How many mL are 0.3 L?|300|30|3|3,000|0.3 × 1,000 = 300
+C|R|How many kg are 1,500 g?|1.5|15|0.15|150|1,500 ÷ 1,000 = 1.5
+C|R|What is 37 °C in °F?|98.6|69|66.6|124.2|37 × 1.8 + 32 = 98.6
+C|R|Why do we not measure medicine with a kitchen spoon?|Spoons hold different amounts|Spoons are always made of metal|Spoons cannot be washed well|Spoons hold exactly one dose|A dose of 5 mL can become 2.5 mL or 7.3 mL.
+C|A|Between 2 mL and 3 mL a syringe has 10 spaces. The liquid reaches the fourth line after 2. How much is it?|2.4 mL|2.04 mL|2.8 mL|6 mL|One space is 1 ÷ 10 = 0.1 mL, and 2 + 4 × 0.1 = 2.4.
+D|R|What is 10⁰?|1|0|10|100|Each step down divides by 10, and 10 ÷ 10 = 1.
+D|R|How do you write 6,200,000 in scientific notation?|6.2 × 10⁶|6.2 × 10⁵|62 × 10⁶|6.2 × 10⁻⁶|The point moves six places to the left.
+D|R|The pH falls from 6 to 5. What happens to the hydrogen ions?|10 times more|10 times fewer|2 times more|No change|One step down on the pH scale means ten times more.
+D|R|Solve: x + 7 = 20|13|27|7|140|Take 7 from both sides: 20 − 7 = 13.
+D|R|Solve: 4x = 48|12|44|52|192|Divide both sides by 4: 48 ÷ 4 = 12.
+D|A|100 bacteria double every 20 minutes. How many are there after one hour?|800|300|600|400|Three doublings: 100 × 2 × 2 × 2 = 800.
+E|R|How do you find the volume of a liquid medicine?|want ÷ have × volume|have ÷ want × volume|want × have ÷ volume|volume ÷ want × have|How many times the labelled amount do I want, and how many mL is that?
+E|R|The order is 500 mg. One tablet has 250 mg. How many tablets?|2|1|4|½|500 ÷ 250 = 2
+E|R|How many mg are in 1 mL of a 1% solution?|10|1|100|0.1|1 g in 100 mL is 1,000 ÷ 100 = 10 mg in 1 mL.
+E|R|You add water to a solution. What stays the same?|The amount of the medicine|The volume of the solution|The number of mg in 1 mL|The percentage strength|The same amount has more space.
+E|R|1,000 mL must run in 8 hours. What is the rate?|125 mL each hour|80 mL each hour|8,000 mL each hour|12.5 mL each hour|1,000 ÷ 8 = 125
+E|A|Your calculation gives 12 tablets for one dose. What do you do?|Stop, read again and ask|Give them, because the sum is right|Give six now and six later|Give two, the usual number|More than two or three tablets is a stop sign.
+E|A|480 mL run in 4 hours. The set gives 20 drops in 1 mL. How many drops each minute?|40|120|2|400|480 ÷ 4 = 120 mL each hour, and 120 × 20 ÷ 60 = 40.
+E|A|A child weighs 18 kg. The order is 10 mg for each kg. How much is one dose?|180 mg|28 mg|1.8 mg|18 mg|18 × 10 = 180
+F|R|What is the slope of a flat line?|0|1|10|100|Nothing changes, so the change of y is 0.
+F|R|What does the median line on a growth chart show?|Half of healthy children are above it|Every healthy child is above it|It shows the largest healthy weight|It shows the lowest healthy weight|The median is the middle value: half above, half below.
+F|R|How much of a medicine is left after one half-life?|50%|0%|25%|75%|The level falls to one half.
+F|A|After 2 hours 100 mL are gone, and after 5 hours 400 mL. What is the slope?|100 mL each hour|80 mL each hour|300 mL each hour|75 mL each hour|(400 − 100) ÷ (5 − 2) = 100

@@ -53,8 +53,8 @@ The course has 10 chapters. The schedule fits a 15-week semester, with a midterm
 
 | Week | Chapter | Topic | Content |
 |---|---|---|---|
-| 1 | 1 | Numbers and order of operations | Diagnostic test; whole numbers, negative numbers and place value; estimating |
-| 2–3 | 2 | Fractions and decimals | Comparing, adding, multiplying and dividing; rounding; zeros and decimal points in doses |
+| 1–2 | 1 | Numbers and order of operations | Diagnostic test; whole numbers, negative numbers and place value; estimating |
+| 3 | 2 | Fractions and decimals | Comparing, adding, multiplying and dividing; rounding; zeros and decimal points in doses |
 | 4 | 3 | Percentages | Percentage of an amount; increase and decrease; percentage strength of a solution |
 | 5 | 4 | Ratio and proportion | Equal ratios; the unitary method; mixing and sharing |
 | 6 | 5 | Units and conversion | Metric units; grams to micrograms; litres to millilitres; temperature; household measures |
