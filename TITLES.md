@@ -141,12 +141,12 @@ Universities use different names for the same course. This list has 1767 titles 
 | Behavioural Science | PSY201 Health Psychology | Complete |
 | Big Data Analytics | INT404 Data Analytics | To be written |
 | Bills of Quantities | CIV405 Quantity Surveying | To be written |
-| Biochemistry | BCH201 Biochemistry | Outline ready |
-| Biochemistry for Nurses | BCH201 Biochemistry | Outline ready |
+| Biochemistry | BCH201 Biochemistry | Complete |
+| Biochemistry for Nurses | BCH201 Biochemistry | Complete |
 | Biodiversity | ENV304 Biodiversity and Conservation | To be written |
 | Biodiversity and Conservation | ENV304 Biodiversity and Conservation | To be written |
 | Bioethics | ETH301 Nursing Ethics and Health Law | Outline ready |
-| Biological Chemistry | BCH201 Biochemistry | Outline ready |
+| Biological Chemistry | BCH201 Biochemistry | Complete |
 | Biology for Nurses | BIO101 General Biology for Health Sciences | Complete |
 | Biology I | BIO110 General Biology | To be written |
 | Biostatistics | STA201 Probability and Biostatistics | Outline ready |
@@ -241,7 +241,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Climatology and Meteorology | ENV203 Weather and Climate | To be written |
 | Clinical Assessment | NUR201 Health Assessment | Complete |
 | Clinical Attachment | HSC480 Clinical Internship for Health Professions | Outline ready |
-| Clinical Biochemistry for Nurses | BCH201 Biochemistry | Outline ready |
+| Clinical Biochemistry for Nurses | BCH201 Biochemistry | Complete |
 | Clinical Epidemiology | EPI201 Epidemiology | Outline ready |
 | Clinical Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Internship | NUR407 Nursing Internship | Outline ready |
@@ -1154,7 +1154,7 @@ Universities use different names for the same course. This list has 1767 titles 
 | Medical and Surgical Nursing II | NUR203 Adult Health Nursing II | Outline ready |
 | Medical Anthropology | SOC101 Medical Sociology | Complete |
 | Medical Arabic | ARB101 Arabic Language | Outline ready |
-| Medical Biochemistry | BCH201 Biochemistry | Outline ready |
+| Medical Biochemistry | BCH201 Biochemistry | Complete |
 | Medical Chemistry | CHM101 Chemistry for Health Sciences | Complete |
 | Medical English | ENG110 English for Health Professions | Outline ready |
 | Medical Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |

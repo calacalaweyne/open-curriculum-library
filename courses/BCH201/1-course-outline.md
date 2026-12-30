@@ -34,8 +34,8 @@ The course has 9 chapters. The schedule fits a 15-week semester, with a midterm 
 | Week | Chapter | Topic | Content |
 |---|---|---|---|
 | 1 | 1 | Chemistry of the cell and enzymes | Water, pH and buffers; biological molecules revisited; kinetics in outline; inhibitors; enzymes in diagnosis |
-| 2 | 2 | Carbohydrates and energy production | Digestion, glycolysis and glycogen; citric acid cycle; electron transport; energy yield |
-| 3–4 | 3 | Glucose control and diabetes | Insulin, glucagon, adrenaline and cortisol; hypoglycaemia; types; ketone formation; glycated haemoglobin |
+| 2–3 | 2 | Carbohydrates and energy production | Digestion, glycolysis and glycogen; citric acid cycle; electron transport; energy yield |
+| 4 | 3 | Glucose control and diabetes | Insulin, glucagon, adrenaline and cortisol; hypoglycaemia; types; ketone formation; glycated haemoglobin |
 | 5 | 4 | Lipids | Fatty acids, cholesterol and lipoproteins; heart disease |
 | 6 | 5 | Proteins | Amino acids; urea; protein deficiency; albumin |
 | 7 | 6 | Vitamins and minerals | Iron, iodine, zinc, vitamin A and vitamin D; deficiency |

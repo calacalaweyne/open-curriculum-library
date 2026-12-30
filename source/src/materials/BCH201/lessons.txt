@@ -1,0 +1,111 @@
+#1|A cup of water, lemon juice and soap with pH paper if you have it, a printed blood result with ALT, AST, ALP and CK
+10|Opening case: Mr Tesfaye|Read the case; write ALT 180 and AST 310 beside the upper limit on the board|Say what "four times the limit" means and where the enzymes came from
+15|Water, pH and buffers|Show the pH line; recall the bicarbonate buffer from CHM101 in two sentences|Put five fluids of the body on the pH line
+15|Biological molecules revisited|Show the four families with one food each|Name the family and the building block of four foods
+20|Enzymes and how they work|Use the lock and key drawing; draw the curve of rate against substrate|Explain Vmax and Km to a partner with the queue at a pharmacy window
+10|Break||
+15|Stopping an enzyme|Compare the two kinds of inhibitor with two medicines|Decide whether more substrate helps in two cases
+15|Enzymes in diagnosis|Show the map of organs and their enzymes|Match six enzymes to their organs
+15|Class activity: three results|Start the groups; collect the organ and the question for each result|Name the organ and one question for each of three results
+5|Check and close|Use self-test questions 2, 4 and 6; show the calendar and the marks|Answer alone, then compare with a partner
+#2|Sugar, bread and a cup of milk to show three carbohydrates, a large sheet for the pathway map, a printed lactate result
+10|Opening case: Mr Kamal|Read the case; write lactate 5.8 on the board and ask where it comes from|Guess why a man in shock makes acid
+20|Carbohydrates and their digestion|Show the three sizes of sugar; explain lactose intolerance|Say which enzyme breaks each of three foods
+15|Getting glucose into cells|Compare the glucose doors in muscle, brain and liver|Explain why insulin matters for muscle and not for the brain
+10|Break||
+25|Glycolysis|Draw the pathway in ten steps as two halves; mark the ATP spent and made|Count the ATP of glycolysis with a partner
+25|With and without oxygen|Show the fork at pyruvate; return to Mr Kamal and the sepsis lactate|Explain the lactate of Mr Kamal in three sentences
+15|Check and close|Use self-test questions 1, 2 and 3; give out the pathway map for the poster|Draw glycolysis from memory in five boxes
+--
+10|Recall the fork at pyruvate|Ask two students to draw the fork on the board|Correct the drawing together|With and without oxygen
+20|Glycogen: the short-term store|Compare liver and muscle glycogen; ask who runs out first|Say how long the liver store lasts and why children run out sooner
+20|The citric acid cycle|Draw the cycle as a wheel that turns once for each acetyl group|Name what the wheel gives: CO₂, NADH, FADH₂ and one GTP
+10|Break||
+20|The electron transport chain|Show the chain as water falling down steps; explain cyanide and carbon monoxide|Explain why oxygen is needed at the end of the chain
+15|Energy yield|Show the table of the yield; compare 2 with 30 to 32 ATP|Calculate how much more ATP oxygen gives
+15|Class activity: three people|Start the pairs; collect the path and the measurement for each person|Name the energy path and one measurement for each of three people
+10|Check and close|Use self-test questions 5, 6 and 8|Answer alone, then compare with a partner
+#3|A glucose meter with strips and a lancet if allowed, a sugar sachet or a juice box, a conversion table mmol/L to mg/dL
+10|Opening case: Samira|Read the case; write glucose and ketones on the board|Name three signs that show she burns fat
+15|Keeping glucose in range|Draw the balance of insulin and the three counter hormones|Say which hormone rises after a meal, at night and in fear
+15|Hypoglycaemia|Show the three levels and the rule of 15; act the steps with a volunteer|Say the steps for a conscious and an unconscious patient
+15|Diabetes|Show the WHO values; convert two values by dividing by 18|Convert three values and decide which shows diabetes
+10|Break||
+20|Ketones and diabetic ketoacidosis|Draw the path from fat to ketones; show the three criteria of DKA|Explain the deep breathing of Samira with the buffer
+10|Glycated haemoglobin (HbA1c)|Explain the 3-month memory of red cells; name the conditions that make it wrong|Name two patients in whom HbA1c misleads
+5|Measuring glucose at the bedside|Show the meter and the five errors|Name one error that gives a false low result
+15|Class activity: change and decide|Start the pairs; check the units first|Convert and decide for three patients
+5|Check and close|Use self-test questions 2, 4 and 7|Answer alone, then compare with a partner
+#4|A cup of oil and butter to show fats, a printed lipid profile
+10|Opening case: Mr Ibrahim|Read the case; write the four values beside their usual limits|Name his three risk factors that are not in the blood test
+15|Kinds of lipids|Show fatty acids, triglycerides, phospholipids and cholesterol with a food for each|Sort six foods into saturated, unsaturated and trans fats
+15|Digestion, absorption and transport|Follow fat from the plate to the blood with bile and lipase|Explain why a blocked bile duct gives pale, oily stool
+15|Storing and using fat|Show the store and the burning of fatty acids|Say when the body burns most fat
+10|Break||
+15|Cholesterol|Show the lipoprotein drawing; explain LDL and HDL as the delivery truck and the return truck|Explain to a partner why HDL is called good
+10|The lipid profile|Show the values and the fasting rule; read Mr Ibrahim's profile|Read two profiles and name the problem
+10|Lipids and heart disease|Draw the plaque in four steps|Name three changes that lower risk the most
+15|Class activity: three lipid problems|Start the groups; collect one change for each person|Name the lipid problem and the one change that helps most
+5|Check and close|Use self-test questions 3, 5 and 6|Answer alone, then compare with a partner
+#5|Quiz 1 for each student, beans and a cereal to show protein that completes, a MUAC tape and a printed albumin result
+15|Check: Quiz 1|Give out Quiz 1 (chapters 1 to 4). Students write for 12 minutes. Collect the papers, then show the answers|Do Quiz 1 alone|Opening case
+10|Opening case: Asha|Read the case; ask why her weight hides the problem|Say why her feet are swollen
+10|Amino acids|Show essential and non-essential amino acids; rice with lentils|Name two local meals that give complete protein
+5|Digestion and use|Show the uses of amino acids in one drawing|Name three things the body builds from amino acids
+15|Removing nitrogen: the urea cycle|Draw the path from ammonia to urea; explain hepatic encephalopathy|Explain why a patient with liver failure becomes confused
+10|Break||
+10|Nitrogen balance|Show the balance in growth, illness and recovery|Say whether the balance is positive or negative in four people
+15|Protein-energy malnutrition|Compare wasting and nutritional oedema; show the WHO signs|Name the signs of oedematous malnutrition in Asha
+10|Albumin|Explain oncotic pressure with the drawing; show why albumin is a poor test of recent food|Explain the swelling of Asha in two sentences
+15|Class activity: three findings|Start the groups; collect one reason for each finding|Explain each finding with one biochemical reason
+5|Check and close|Use self-test questions 3, 5 and 6|Answer alone, then compare with a partner
+#6|Iodised salt with its label, an orange and a dark green vegetable, a picture card of a goitre and Bitot's spots
+10|Opening case: three patients in one clinic|Read the three short stories|Guess the missing nutrient for each person
+10|Vitamins: two families|Show the table of fat-soluble and water-soluble vitamins|Say which family can become toxic and why
+20|Iron|Show the iron path; explain ferritin and inflammation; show the WHO haemoglobin limits|Give Halimo three pieces of advice about iron in food
+10|Iodine|Show the goitre and the salt label|Explain why iodine matters most in pregnancy
+10|Break||
+5|Zinc|Explain zinc in diarrhoea and say that the dose is national|Name two signs of zinc lack
+10|Vitamin A|Show the signs from night blindness to blindness|Put four signs of vitamin A lack in order
+10|Vitamin D|Explain sun, skin colour and rickets|Name three groups at risk of low vitamin D
+10|Three B vitamins that nurses must know|Show the table; explain thiamine before glucose and folic acid before pregnancy|Say who in your ward is at risk of thiamine lack
+5|Two more|Explain vitamin K at birth and scurvy in long emergencies|Say why every newborn gets vitamin K
+15|Class activity: the clinic and the village|Start the groups; collect one action for the village from each group|Name the deficiency, the sign and one action for each patient
+5|Check and close|Use self-test questions 2, 3 and 6; say that the midterm covers chapters 1 to 6|Answer alone, then compare with a partner
+#7|A pulse oximeter, a picture of a sickle cell, a urine dipstick, a grey-top and a purple-top blood tube
+10|Opening case: Baby Yusuf|Read the case; ask if yellow skin on day 1 is normal|Say what links Yusuf to his sister
+10|Haemoglobin|Show the four chains and the four irons; explain what the oximeter measures|Explain why a very anaemic patient can show 98%
+20|When haemoglobin goes wrong|Compare sickle cell, thalassaemia, G6PD and carbon monoxide|Name what starts a sickle crisis and what to avoid in G6PD deficiency
+15|From haemoglobin to bilirubin|Draw the path in seven steps on the board|Draw the path from memory with a partner
+10|Break||
+10|Three kinds of jaundice|Show the table; urine and stool are the key|Say the colour of urine and stool in each kind
+15|Jaundice in the newborn|Show the danger signs; explain the chart for age in hours; show phototherapy care|Say the five danger signs of newborn jaundice
+10|Taking blood samples that tell the truth|Show the two tubes; explain haemolysis and the drip arm|Name the error behind a high potassium and a low glucose
+15|Class activity: three kinds of jaundice|Start the pairs; collect the type and the sign|Decide the type of jaundice in three cases
+5|Check and close|Use self-test questions 3, 5 and 6; give out the case interpretation assignment|Answer alone, then compare with a partner
+#8|A printed result sheet with urea, creatinine and electrolytes, a urine collection chart, a packet of ORS, a 1-litre bottle
+10|Opening case: Hamza and Mr Samatar|Read the case; write both results side by side|Say which values differ most between the two patients
+20|Water and salts in the body|Draw the two spaces with sodium outside and potassium inside; calculate the osmolality once|Calculate the osmolality for two results
+25|Kidney tests: urea and creatinine|Explain urea and creatinine; show the three KDIGO criteria and the three groups of causes|Decide if three patients have acute kidney injury
+10|Break||
+20|Sodium|Explain that sodium shows water; warn about fast correction|Name the cause of a low sodium in three patients
+25|Potassium|Show the causes and the danger; explain insulin and potassium; read the rules for potassium in drips|Say what you do first for a potassium of 6.8
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+20|Liver tests|Show the table and the two patterns; explain why INR falls late|Decide the pattern for two sets of liver tests
+30|Acid-base: reading a blood gas|Recall the three questions from CHM101; work through two examples; explain the anion gap|Use the three questions on two blood gases
+10|Break||
+20|Three common pictures|Show the table; return to Hamza and Mr Samatar|Explain the bicarbonate of each patient in the opening case
+20|Why oral rehydration solution works|Draw SGLT1 with one glucose and two sodium; add the five parts of ORS on the board|Mix ORS with exactly one litre of water and explain each part
+15|Class activity: two gases and one ward patient|Start the groups; check the anion gap together|Read two blood gases and decide about acute kidney injury
+5|Check and close|Use self-test questions 6, 7 and 8|Answer alone, then compare with a partner
+#9|A calendar of the month of Ramadan or another fast, a tin of F-75 or its picture, a printed phosphate result
+10|Opening case: Mr Abdi and Amina|Read the case; ask what the two patients share|Say what you would ask Mr Abdi before he fasts
+20|From the fed state to starvation|Draw the five stages on a time line|Say which fuel the brain uses at each stage
+20|Religious fasting|Show the IDF-DAR rules for breaking the fast; say that a finger-prick check does not break it|Explain to Mr Abdi, in plain words, when to break his fast
+10|Fasting before surgery|Show the table of hours|Correct the order "nothing by mouth from midnight" for an afternoon operation
+10|Break||
+15|Severe acute malnutrition: an adapted body|Show the table of adaptation and the three phases|Explain why a child with SAM gets low-sodium fluid
+15|Refeeding syndrome|Draw the shift of phosphate, potassium and magnesium into cells; show the NICE criteria|Explain what happened to Amina
+15|Class activity: who is at risk?|Start the groups; collect the criteria for each person|Decide the risk of refeeding syndrome for three people
+5|Check and close|Use self-test questions 3, 6 and 7; say what comes in weeks 13 to 15|Answer alone, then compare with a partner

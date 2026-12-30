@@ -61,6 +61,7 @@ W: Vitamins and minerals|Iron, iodine, zinc, vitamin A and vitamin D; deficiency
 W: Blood chemistry|Haemoglobin, bilirubin and jaundice; newborn jaundice
 W: Kidney and liver tests, fluid and acid-base chemistry|Urea, creatinine and electrolytes; liver enzymes; diarrhoea, vomiting and kidney failure; glucose-sodium transport
 W: Fasting and refeeding|Ramadan, starvation and refeeding risk in severe malnutrition
+L: 2,8
 A: Case interpretation assignment; metabolic pathway poster; two quizzes
 R: Betts JG and others. Anatomy and Physiology 2e, metabolism chapters. OpenStax, free
 R: Ferrier DR. Lippincott Illustrated Reviews: Biochemistry. Wolters Kluwer

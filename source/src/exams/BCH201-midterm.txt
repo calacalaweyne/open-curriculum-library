@@ -1,0 +1,17 @@
+# topic|level|question|correct|wrong|wrong|wrong|reason
+A|R|What does an enzyme do to a reaction?|It lowers the energy needed to start it|It adds energy so the reaction can run|It is used up as the reaction goes on|It changes which products are made|An enzyme makes a reaction faster and is free again at the end.
+A|A|A man's CK is 25 times the upper limit after he was trapped under a wall. Which organ is damaged?|Skeletal muscle|The pancreas and its ducts|The liver cells|The bile ducts and gallbladder|CK leaks from damaged muscle; watch his urine and kidneys.
+A|R|What is Km?|The amount of substrate that gives half the highest speed|The highest speed that the enzyme can reach|The temperature at which the enzyme works best|The pH at which the enzyme stops working|A low Km means that the enzyme holds its substrate tightly.
+B|R|Where does glycolysis take place?|In the cytoplasm|In the mitochondria|In the nucleus|In the cell membrane|Glycolysis needs no oxygen and no mitochondria.
+B|A|A man with septic shock has a lactate of 5.8 mmol/L. What explains it best?|His cells have too little oxygen and use glycolysis alone|His liver makes too much glucose from fat|His kidneys remove too much bicarbonate|His muscles burn ketones instead of glucose|Without enough oxygen, pyruvate becomes lactate.
+B|R|About how much ATP does one glucose give with oxygen?|About 30 to 32|2, the same as without oxygen|About 100 to 120|About 8 to 10|Without oxygen only 2 ATP are made.
+C|A|A fasting plasma glucose is 133 mg/dL. What is it in mmol/L?|7.4|2.4|5.5|11.1|133 ÷ 18 = 7.4 mmol/L.
+C|R|Which hormone lowers blood glucose?|Insulin|Glucagon|Cortisol|Adrenaline|Insulin is the only hormone that lowers glucose.
+C|N|A woman with sickle cell disease has HbA1c 38 mmol/mol, but two fasting glucose values of 7.6 and 8.1 mmol/L. What do you conclude?|The HbA1c is falsely low; she has diabetes|The HbA1c is right; she does not have diabetes|Both tests are wrong and must be repeated in a year|She has hypoglycaemia that needs sugar|Short-lived red cells make HbA1c falsely low.
+D|R|Which lipoprotein takes cholesterol back to the liver?|HDL|LDL|VLDL|Chylomicron|HDL is often called good cholesterol.
+D|A|A man has pale, bulky, oily stools that float. What is most likely?|Fat is not absorbed because bile or lipase is missing|He eats too much fibre and too little fat|His LDL cholesterol is very high|His liver makes too much glycogen|Without bile or lipase, fat stays in the stool.
+E|R|Where is urea made?|In the liver|In the kidney|In the muscle|In the pancreas|The kidney removes urea; the liver makes it from ammonia.
+E|A|A man with a bleeding stomach ulcer has a high urea and a normal creatinine. Why?|Blood in the gut is digested like a protein meal|His kidneys have failed suddenly|His muscles make too much creatinine|He has eaten too little protein for a week|The liver makes more urea from the digested blood.
+E|R|What is the usual range of albumin in adults?|About 35 to 50 g/L|About 3.5 to 5.0 g/L|About 135 to 145 g/L|About 60 to 80 g/L|Use the range of your own laboratory.
+F|R|Which drink is best avoided with a meal rich in iron?|Tea|Orange juice|Water|Lemon juice|Tea blocks iron absorption; vitamin C helps it.
+F|A|A child of 3 cannot find his way in the evening after measles. Which nutrient is likely lacking?|Vitamin A|Vitamin D|Iodine|Thiamine|Night blindness is the first sign of vitamin A lack.

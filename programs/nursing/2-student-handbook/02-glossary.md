@@ -1,6 +1,6 @@
 # Glossary
 
-1856 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+1913 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## A
 
@@ -23,6 +23,7 @@
 | Accountability | Duty to explain and answer for your actions | |
 | Accurate | Close to the true value | |
 | ACE inhibitor | Blocks the enzyme that makes angiotensin II | |
+| Acetyl-CoA | The 2-carbon molecule that enters the citric acid cycle | |
 | Acetylcholine | Chemical that carries the signal from nerve to muscle | |
 | Acid | Substance that gives H⁺ | |
 | Acid-fast | Keeps the red dye after acid-alcohol | |
@@ -82,6 +83,7 @@
 | Alveolus | Air sac, place of gas exchange | |
 | Amastigote | Small form of *Leishmania* inside cells | |
 | Amino acid | Building block of protein | |
+| Ammonia | A toxic product of amino acid breakdown | |
 | Amniotic fluid | Water around the baby | |
 | Ampoule | Small sealed glass container | |
 | Anabolism | Building large molecules | |
@@ -206,6 +208,7 @@
 | Bereavement | The time after a death | |
 | Beta blocker | Blocks adrenaline at the heart | |
 | Beta-lactamase | Bacterial enzyme that cuts penicillins | |
+| Beta-oxidation | Burning of fatty acids in the mitochondria | |
 | Bevel | The slanted opening of the needle | |
 | Bias | A tendency that moves a judgement or result away from the truth | |
 | Bicarbonate | HCO₃⁻, the main base in blood | |
@@ -311,6 +314,7 @@
 | Chief complaint | The main problem, in the patient's own words | |
 | Child marriage | Marriage before the age of 18 | |
 | Choice | Being able to decide between things | |
+| Cholestatic pattern | Liver tests showing blocked bile flow | |
 | Chromosome | Packed thread of DNA | |
 | Chronic | Lasting for a long time | |
 | Chronic infection | Infection that lasts months or years | |
@@ -320,6 +324,7 @@
 | Cirrhosis | Scars that replace the liver | |
 | Citation | The short sign in the text, such as (Lind, 2022) | |
 | Cite | To say exactly where an idea or words come from | |
+| Citric acid cycle | The cycle in the mitochondria that releases CO₂ and fills energy carriers | |
 | Claim | A sentence that says something is true and needs reasons | |
 | Class | Here: the group that a thing belongs to, such as *tool* or *place* | |
 | Clause | A group of words with a subject and a verb | |
@@ -338,6 +343,7 @@
 | Cochlea | Hearing organ in the inner ear | |
 | Code | Letters that stand for a kind of error | |
 | Codon | Three letters for one amino acid | |
+| Coenzyme | A small helper molecule, often made from a vitamin | |
 | Cognitive behavioural therapy | Treatment that works on thoughts, feelings and actions | |
 | Coincidence | Two things happen at the same time without a link | |
 | Cold chain | System that keeps vaccines at the correct temperature | |
@@ -368,6 +374,7 @@
 | Compartment syndrome | Rising pressure in a closed muscle space that cuts blood flow | |
 | Compensation | The body works harder to keep a normal state | |
 | Competency | Ability to use knowledge, skill and attitude safely in real work | |
+| Competitive inhibitor | A molecule that blocks the active site | |
 | Complacency | Feeling safe although there is a danger | |
 | Complaint | Words that say that something is not right | |
 | Complex sentence | (grammar) A main part joined to a part that cannot stand alone | |
@@ -391,6 +398,7 @@
 | Confidence | Trust | |
 | Confidentiality | Protecting a patient's information | |
 | Conjugate vaccine | Capsule sugar joined to a protein | |
+| Conjugated bilirubin | Bilirubin joined in the liver; dissolves in water and goes into bile | |
 | Conjugation | Passing DNA through a tube between two bacteria | |
 | Conjunction | (grammar) A word that joins words or parts of a sentence | |
 | Conjunctiva | Thin, moist layer inside the eyelid | |
@@ -505,6 +513,7 @@
 | Determiner | (grammar) A word before a noun that says which one, whose or how many | |
 | Deworming | Regular worm treatment for a whole group | |
 | Diabetes mellitus | Disease with high blood glucose | |
+| Diabetic ketoacidosis | High glucose, ketones and acid blood together | |
 | Diagnosis | Identification of a health problem | |
 | Dialysis | Cleaning the blood through a membrane | |
 | Diaphragm | Main muscle for breathing in | |
@@ -586,11 +595,14 @@
 | Edit | To look at a text again and make it better | |
 | Effect | What happens because of a cause | |
 | Efflux pump | Pump that throws a medicine out of the cell | |
+| eGFR | Estimated rate at which the kidneys filter blood | |
 | Ejection fraction | Share of the blood pushed out with each beat | |
 | Elder | An older person whom others respect and follow | |
 | Electrocardiogram | A record of the electricity of the heart | |
 | Electrolyte | A charged mineral in body fluid, such as sodium or potassium | |
+| Electrolytes | Salts in the blood, such as sodium, potassium and chloride | |
 | Electron | Light negative particle around the nucleus | |
+| Electron transport chain | Proteins in the mitochondria that use oxygen to make most of the ATP | |
 | Element | Substance with one kind of atom | |
 | Elemental iron | Real amount of iron in a tablet | |
 | Eligibility | Whether a method is safe for this person | |
@@ -664,6 +676,7 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| F-75 and F-100 | Therapeutic milks for the first and later phases of SAM care | |
 | Fact | Something that can be checked and is true | |
 | Factor | One of several things that have an effect | |
 | Faecal-oral route | Germs pass from stool to another person's mouth | |
@@ -672,9 +685,12 @@
 | Fall | Coming down to the floor without intending to | |
 | Falsified | Made to deceive | |
 | Fasting | Time without food or drink | |
+| Fat-soluble vitamin | A vitamin absorbed with fat and stored in the body: A, D, E, K | |
 | Fear circle | Fear, less movement, weakness, more pain | |
+| Fed state | The hours after a meal, when insulin is high and fuel is stored | |
 | Feedback | What you tell a person about his or her work, to help | |
 | Female genital mutilation | Removal of or injury to the external female genitals for non-medical reasons | |
+| Ferritin | The protein that stores iron | |
 | Fertilisation | Joining of egg and sperm | |
 | Fetus | Name from week 9 until birth | |
 | Fever | Raised temperature from a reset thermostat | |
@@ -733,6 +749,7 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | G6PD | Enzyme that protects red cells | |
+| G6PD deficiency | Inherited lack of an enzyme that protects red cells from oxidation | |
 | Gait | The way a person walks | |
 | Gallbladder | Small bag that stores bile | |
 | Gamete | Egg or sperm | |
@@ -754,6 +771,7 @@
 | Genogram | A small drawing of the family and its illnesses | |
 | Genotype | The alleles a person has | |
 | Gestation | Time in the womb | |
+| Gestational diabetes | Diabetes that starts in pregnancy | |
 | GFR | Volume filtered in one minute | |
 | Give up | To stop trying to do something | |
 | Gland | Organ that makes and releases a substance | |
@@ -761,7 +779,10 @@
 | Glaucoma | Pressure damages the nerve of the eye | |
 | Glomerulus | Knot of capillaries that filters | |
 | Glucagon | Hormone that raises blood glucose | |
+| Gluconeogenesis | Making new glucose from lactate, glycerol and amino acids | |
 | Glucose | Main sugar in the blood | |
+| GLUT4 | The glucose door of muscle and fat that needs insulin or exercise | |
+| Glycated haemoglobin (HbA1c) | Haemoglobin with glucose attached; shows the average of 2 to 3 months | |
 | Glycogen | Stored glucose | |
 | Glycolysis | First stage; splits glucose | |
 | Goal | Result we want to reach | |
@@ -788,6 +809,7 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Habit | An action that starts almost by itself | |
+| Haem | The ring with iron in the centre of each globin chain | |
 | Haematocrit | Share of the blood that is red cells | |
 | Haematoma | A collection of blood in the tissue | |
 | Haemoglobin | Protein in red cells that carries oxygen | |
@@ -808,6 +830,7 @@
 | Hazard | Something that may cause harm | |
 | HbA1c | Mean sugar of about 3 months | |
 | HBsAg | Hepatitis B surface antigen; shows infection | |
+| HDL | Lipoprotein that carries cholesterol back to the liver | |
 | Head-to-toe examination | Complete examination of all body systems in a set order | |
 | Header row | First row that names the columns | |
 | Header, footer | Text at the top or bottom of every page | |
@@ -826,7 +849,9 @@
 | Helping verb | (grammar) A verb such as *do, did* or *have* that helps the main verb | |
 | Helpline | A telephone number for people in need | |
 | Henry's law | More pressure, more gas dissolves | |
+| Hepatic encephalopathy | Confusion from toxins such as ammonia in liver failure | |
 | Hepatitis | Inflammation of the liver | |
+| Hepatocellular pattern | Liver tests showing damage to liver cells | |
 | Hepatotoxic | Harms the liver | |
 | Herd immunity threshold | Share that must be immune to stop spread | |
 | Herd protection | Protection of a group when many members are immune | |
@@ -866,6 +891,7 @@
 | Hypoglycaemia | Blood glucose that is too low | |
 | Hypokalaemia | Too little potassium in the blood | |
 | Hyponatraemia | Too little sodium in the blood | |
+| Hypophosphataemia | Low phosphate in the blood | |
 | Hypotension | Blood pressure that is too low | |
 | Hypothermia | Core body temperature below 35 °C | |
 | Hypothesis | Explanation that can be tested | |
@@ -971,13 +997,17 @@
 | Kala-azar | Visceral leishmaniasis | |
 | Kangaroo care | Long skin-to-skin contact for a small baby | |
 | Keloid | Scar that grows beyond the wound | |
+| Kernicterus | Brain damage in a newborn from very high bilirubin | |
 | Ketoacidosis | Dangerous acid state when insulin is missing | |
+| Ketone bodies | Acids made from fat by the liver when insulin is low | |
 | Ketones | Acids made when much fat is burned | |
 | Key point | One of the most important ideas in a talk | |
 | Key word | A word that helps people to find a text | |
 | Keyword | Important word for a search | |
 | Kilocalorie | Unit of energy in food | |
 | Kinship | The net of relatives and the duties that go with it | |
+| Km | The amount of substrate that gives half the highest speed | |
+| Kwashiorkor | Severe malnutrition with swelling (nutritional oedema) | |
 | Kyphosis | Excess outward curve of the upper back | |
 
 ## L
@@ -997,6 +1027,7 @@
 | Lateral reading | Leave the page and see what others say about it | |
 | Laxative | Medicine that helps to pass stool | |
 | Layout | Ready places for title, text and picture | |
+| LDL | Lipoprotein that carries cholesterol to the tissues | |
 | Lead to | To cause | |
 | Leader | The person who guides a group | |
 | Leading zero | The zero before the point: 0.5 | |
@@ -1014,6 +1045,8 @@
 | Linked | Joined together | |
 | Linking word | (language) A word that joins ideas, such as *however* | |
 | Lipid | Fat, oil or related substance | |
+| Lipolysis | Release of fatty acids from stored fat | |
+| Lipoprotein | A package of lipids and proteins that carries fat in the blood | |
 | Listening | Giving attention to words and feelings | |
 | Literal | Exactly as the word says | |
 | Litre, millilitre | Units of volume; 1 L = 1,000 mL | |
@@ -1052,6 +1085,7 @@
 | Malware | Harmful software | |
 | Mania | Too much energy and too little sleep | |
 | MAP | Mean arterial pressure | |
+| Marasmus | Severe malnutrition with wasting | |
 | Margin | The empty space at the side of a page | |
 | Marginalised | Pushed to the edge of society | |
 | Mass | Amount of matter, in grams or kilograms | |
@@ -1071,6 +1105,7 @@
 | Mediator | Chemical messenger of inflammation | |
 | Medical sociology | The study of how life together shapes health and care | |
 | Megabyte, gigabyte | About a million bytes; about a thousand million bytes | |
+| Megaloblastic anaemia | Anaemia with large red cells, from lack of folate or B12 | |
 | Meiosis | Division that makes eggs or sperm | |
 | Melaena | Black, sticky stool from digested blood | |
 | Melanin | Pigment that gives colour and protects from sun | |
@@ -1162,6 +1197,7 @@
 | Nephrotic syndrome | Much protein is lost, severe swelling | |
 | Nephrotoxic | Harms the kidney | |
 | Nervous | A little afraid before something important | |
+| Neural tube defect | A birth defect of the spine or brain, linked to lack of folate | |
 | Neuron | Nerve cell | |
 | Neuropathy | Nerve damage | |
 | Neurotransmitter | Chemical that carries the message across the synapse | |
@@ -1171,8 +1207,10 @@
 | Neutropenia | Too few neutrophils | |
 | Nevertheless | But; in spite of this | |
 | Nicotine | The substance in tobacco that makes people dependent | |
+| Night blindness | Poor vision in dim light, an early sign of vitamin A lack | |
 | Nit | Louse egg glued to a hair | |
 | Nitrate | Opens veins and heart arteries | |
+| Nitrogen balance | Nitrogen taken in compared with nitrogen lost | |
 | Nod | To move the head down and up for *yes* | |
 | Nomadic | Moving through the year with the whole household | |
 | None | Not one of three or more | |
@@ -1205,6 +1243,7 @@
 | Offer | To say that you are ready to help or give | |
 | Ointment | Fatty medicine for the skin | |
 | Oncogene | Gene that pushes division | |
+| Oncotic pressure | The pull of plasma proteins that keeps water in the vessels | |
 | One Health | Joint care for people, animals and environment | |
 | Online form | Page that collects answers | |
 | Open fracture | Broken bone with a wound over it | |
@@ -1234,6 +1273,7 @@
 | ORS | Oral rehydration salts | |
 | Orthopnoea | Cannot breathe when lying flat | |
 | Orthostatic hypotension | A fall in blood pressure on standing | |
+| Osmolality | The concentration of particles in a fluid | |
 | Osmolarity | Number of dissolved particles in one litre | |
 | Osmosis | Movement of water through a membrane toward more dissolved particles | |
 | Osmotic pressure | Pull of dissolved particles on water | |
@@ -1330,6 +1370,8 @@
 | Phenotype | What can be seen or measured | |
 | Phishing | False message that wants secrets, money or a click | |
 | Phlebitis | Inflamed vein | |
+| Phospholipid | A lipid of cell membranes | |
+| Phototherapy | Treatment of newborn jaundice with blue light | |
 | Physiology | Study of how the body works | |
 | Pica | Wish to eat clay, ice or other things | |
 | Pictogram | Picture that warns of a danger | |
@@ -1381,6 +1423,7 @@
 | Potassium-sparing | Keeps potassium in the body | |
 | Power | A number multiplied by itself, such as 10³ | |
 | Pre-eclampsia | High pressure in pregnancy with harm to organs | |
+| Pre-operative fasting | Not eating or drinking before anaesthesia | |
 | Preceptor | A qualified worker who guides students in practice | |
 | Precipitate | Solid that appears in a solution | |
 | Precise | Repeated results close to each other | |
@@ -1463,6 +1506,7 @@
 | Pus | Thick fluid from an infection | |
 | Pyelonephritis | Infection of the kidney | |
 | Pylorus | Gate at the end of the stomach | |
+| Pyruvate | The 3-carbon product of glycolysis | |
 
 ## Q
 
@@ -1509,12 +1553,13 @@
 | Recycle bin, trash | Place where deleted files wait | |
 | Reduce | To make something smaller or less | |
 | Reduction | Gain of electrons | |
+| Reductive adaptation | The slowing of the body in severe malnutrition | |
 | Refeeding | Starting food again after starvation | |
 | Refeeding syndrome | Dangerous shift of salts when feeding begins | |
 | Refer | To send a person to somebody with other skills | |
 | Reference | The full address of a source in the list | |
 | Reference list | The list of all sources at the end of a text | |
-| Reference range | The values of most healthy people | |
+| Reference range | The usual values of a test in healthy people, for one laboratory | |
 | Referral | Sending a patient to another service | |
 | Referral note | Written information that goes with a patient to another service | |
 | Referred pain | Pain felt away from its cause | |
@@ -1590,6 +1635,7 @@
 | Rule | Words that say what you must or must not do | |
 | Run-on | (grammar) Two sentences with nothing between them | |
 | Ruqyah | Reading from the Qur'an over an ill person | |
+| RUTF | Ready-to-use therapeutic food | |
 
 ## S
 
@@ -1603,6 +1649,7 @@
 | Sarcoma | Cancer of connective tissue | |
 | Satisfied | Happy with what you got | |
 | Saturated | Holding as much solute as possible | |
+| Saturated fat | Fat with no double bonds; solid at room temperature | |
 | Saturation | How full of oxygen the haemoglobin is | |
 | SBAR | Situation, background, assessment, recommendation: a way to report | |
 | Scabies | Itching from a mite | |
@@ -1634,6 +1681,7 @@
 | Serial dilution | Repeated dilution by the same factor | |
 | Server | Computer that answers requests | |
 | Sex-linked | Carried on the X chromosome, in most cases | |
+| SGLT1 | Gut transporter that carries glucose with sodium | |
 | Shake test | Test that shows whether a vaccine was frozen | |
 | Share | To use or have something together with others | |
 | Sharp | Here: sudden and large | |
@@ -1649,6 +1697,7 @@
 | Sick day rule | Plan for a day of illness | |
 | Sick role | What society expects from an ill person, and allows | |
 | Sickle cell crisis | Severe pain from blocked vessels | |
+| Sickle cell disease | Inherited disease where HbS makes red cells bend and block vessels | |
 | Sickness | What society makes of it | |
 | Side effect | An unwanted effect of a medicine | |
 | Sign | A finding that others can see or measure | |
@@ -1719,6 +1768,7 @@
 | Status epilepticus | Seizure longer than 5 minutes | |
 | Steady | Slow and regular, without jumps | |
 | Steady level | The level stays about the same between doses | |
+| Steatorrhoea | Pale, oily stool from fat that is not absorbed | |
 | Stem cell | Cell that can make other kinds of cell | |
 | Stenosis | Narrow opening | |
 | Step | One part of a process | |
@@ -1753,6 +1803,7 @@
 | Suction | Taking fluid away with a pump | |
 | Suffix | (language) A word part at the end of a word | |
 | Suggest | To give an idea for somebody to think about | |
+| Suhoor and iftar | The pre-dawn meal and the sunset meal in Ramadan | |
 | Suicide | Ending one's own life | |
 | Sum | The result of adding; also: any calculation | |
 | Sum up | To say the main points again in a few words | |
@@ -1859,6 +1910,7 @@
 | Tranexamic acid | Keeps a clot from being dissolved | |
 | Transcription | Making RNA from DNA | |
 | Transfer | Moving to another ward or hospital | |
+| Transferrin | The protein that carries iron in the blood | |
 | Transfusion | Giving blood or a part of blood into a vein | |
 | Translation | Making protein from RNA | |
 | Transmission | Passing organisms from one place to another | |
@@ -1883,6 +1935,7 @@
 |---|---|---|
 | Ulcer | An open sore on skin or inside the body | |
 | Umbilical cord | Cord with two arteries and one vein | |
+| Unconjugated bilirubin | Bilirubin not yet joined in the liver; does not dissolve in water | |
 | Undetectable | So little virus that the test finds none | |
 | Unfriendly | Not kind | |
 | Unilateral | On one side | |
@@ -1897,6 +1950,8 @@
 | Update | A repair or improvement of software | |
 | Upstream | Near the cause of a problem | |
 | Uraemia | Illness from waste in the blood | |
+| Urea | The harmless form in which nitrogen leaves the body | |
+| Urea cycle | Reactions in the liver that turn ammonia into urea | |
 | Ureter | Tube from kidney to bladder | |
 | Urethra | Tube from the bladder to the outside | |
 | Urgent | That cannot wait | |
@@ -1935,6 +1990,7 @@
 | Visual acuity | Sharpness of vision, written as a fraction such as 6/6 | |
 | Vital signs | Measurements that show essential body functions | |
 | Vitamin K | Antidote for warfarin | |
+| Vmax | The highest speed of an enzyme | |
 | Volume | Space that something takes up | |
 | Voluntary | Without pay, because you want to | |
 | Vote | To choose by raising a hand or on paper | |
@@ -1950,6 +2006,7 @@
 | Water | Essential fluid for all body functions | |
 | Weak | Not strong | |
 | Weakness | Loss of strength | |
+| Wernicke encephalopathy | Confusion and unsteadiness from lack of thiamine | |
 | Wheal | Small pale bubble in the skin | |
 | Wheeze | Whistling sound, mainly when breathing out | |
 | Whereas | But; used to show a contrast | |

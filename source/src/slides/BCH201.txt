@@ -1,0 +1,303 @@
+#1
+= High enzymes in the blood mean damaged cells
+- ALT 180 and AST 310 :: about four and eight times the limit
+- They work inside liver cells
+- They leaked out; they do not attack
+N: Read the case. Ask where ALT and AST normally work, then why they are now in the blood.
+= Blood stays between pH 7.35 and 7.45
+- Buffers act in seconds
+- Lungs act in minutes
+- Kidneys act in hours to days
+N: Recall CHM101 in two sentences only. Ask which line of defence a patient with weak lungs has lost.
+= Four families of molecules @bc01-molecules
+- Carbohydrates :: sugars, building block glucose
+- Lipids :: fats, building block fatty acids
+- Proteins :: building block amino acids
+- Nucleic acids :: building block nucleotides
+N: Ask students to name one food for each family.
+= An enzyme lowers the hill, and is not used up @bc01-enzyme
+- Substrate fits the active site
+- Many need a cofactor or a coenzyme
+- Heat, wrong pH and poisons change the shape
+N: Use the tunnel through the mountain. Ask why a high fever can harm enzymes.
+= All enzymes busy: the curve flattens @bc01-curve
+- Vmax :: the highest speed
+- Km :: substrate for half the speed
+- Low Km :: works well at low amounts
+N: Use the queue at a pharmacy window: more clients do not help once every window is busy.
+= Each organ leaves its own mark @bc01-organs
+- Liver :: ALT, AST, ALP, GGT
+- Pancreas :: amylase, lipase
+- Heart :: troponin
+- Muscle :: CK
+N: Ask which enzyme tells most about a heart attack, and why the laboratory range matters.
+#2
+= Lactate 5.8: cells without enough oxygen
+- Shock gives too little blood flow
+- Cells switch to glycolysis without oxygen
+- Lactate rises and the blood turns acid
+N: Read the case. Do not explain yet; come back to it after section 4.
+= Glucose needs a door into each cell
+- Muscle and fat :: door opened by insulin
+- Brain and red cells :: always open
+- Liver :: in and out by the amount in blood
+N: Ask why a patient with diabetes has high glucose in the blood and hungry muscles.
+= From glucose to pyruvate, with and without oxygen @bc02-path
+- Glycolysis :: in the cytoplasm, no oxygen needed
+- With oxygen :: pyruvate enters the mitochondria
+- Without oxygen :: pyruvate becomes lactate
+N: Draw the fork on the board and point to Mr Kamal again.
+= Sepsis and shock: measure lactate
+- Lactate above 2 mmol/L :: a warning
+- Septic shock :: lactate above 2 after fluids, with pressure kept up by medicines
+- Measure again to see if treatment works
+N: This is Sepsis-3 (2016). Ask what a falling lactate tells after fluids.
+= Glycogen: a short store
+- Liver glycogen :: keeps blood glucose up for about a day
+- Muscle glycogen :: fuel for the muscle only
+- Children run out sooner
+N: Ask why a child who has not eaten since yesterday is drowsy.
+= Oxygen gives about 15 times more ATP @bc02-yield
+- Without oxygen :: 2 ATP for each glucose
+- With oxygen :: about 30 to 32 ATP
+- Cyanide and carbon monoxide stop the chain
+N: Let students calculate 30 ÷ 2. Explain why older books say 36 or 38.
+#3
+= Weight loss, thirst and a fruit smell
+- Glucose cannot enter her cells
+- Fat burns and makes ketones
+- Deep breathing removes acid
+N: Read the case. Ask the three signs that show she burns fat.
+= One hormone lowers glucose, four raise it @bc03-balance
+- Lowers :: insulin
+- Raises :: glucagon, adrenaline, cortisol, growth hormone
+- mmol/L × 18 = mg/dL
+N: Convert 180 mg/dL and 7.0 mmol/L together. Always write the unit.
+= Low glucose: the rule of 15
+- Below 3.9 mmol/L :: alert
+- Below 3.0 mmol/L :: serious
+- Awake :: 15 g fast sugar, measure after 15 minutes
+- Cannot swallow :: glucose by vein or glucagon, as the protocol says
+N: Act the steps with a volunteer. Stress: treat first, confirm later.
+= Diabetes by WHO values
+- Fasting plasma glucose :: 7.0 mmol/L or more
+- Two hours after 75 g glucose :: 11.1 mmol/L or more
+- HbA1c :: 48 mmol/mol or more
+N: Without symptoms, repeat the test on another day before you diagnose.
+= DKA: ketones, acid and dehydration @bc03-ketones
+- Ketones 3.0 mmol/L or more
+- pH below 7.3 or bicarbonate below 18
+- Fluids, insulin and potassium, with close checks
+- Never stop insulin in type 1 diabetes
+N: Criteria from the 2024 consensus report. Ask why potassium must be watched when insulin starts.
+= HbA1c remembers three months, but can mislead
+- Falsely low :: haemolysis, sickle cell, bleeding, pregnancy
+- Falsely high :: iron deficiency, kidney failure
+N: Ask the class to name the patient in the activity whose HbA1c misleads.
+#4
+= Most cholesterol is made in the liver
+- LDL 4.9 and HDL 0.8 in Mr Ibrahim
+- Smoking, desk work, a brother with early heart disease
+N: Read the case. Ask which number is low but should be high.
+= Fat needs bile and lipase
+- Bile breaks drops like soap
+- Lipase splits triglycerides
+- No bile :: pale, oily stool that floats
+N: Ask what happens to vitamins A, D, E and K when fat is not absorbed.
+= Lipoproteins carry fat in watery blood @bc04-lipoproteins
+- Chylomicrons :: fat from food
+- VLDL :: fat from the liver
+- LDL :: brings cholesterol to cells
+- HDL :: takes cholesterol back to the liver
+N: Use the delivery truck and the return truck.
+= Statins block the liver's cholesterol factory @bc04-cholesterol
+- Rate-limiting enzyme :: HMG-CoA reductase
+- The liver then takes more LDL from the blood
+- Familial hypercholesterolaemia :: very high LDL from childhood
+N: Ask about early heart attacks in the family of every patient with a very high LDL.
+= From fatty streak to heart attack
+- LDL enters the vessel wall
+- Foam cells form a plaque
+- A broken plaque makes a clot
+N: Draw the four steps on the board. Ask where a nurse can act in each step.
+#5
+= Swollen feet hide the weight loss
+- Little energy and poor protein
+- Albumin 18 g/L
+- Fluid leaks into the tissues
+N: Read the case. Ask why her mother thinks her weight is not bad.
+= Two plant proteins complete each other
+- Cereals :: low in lysine
+- Beans and lentils :: low in methionine
+- Safe intake :: about 0.83 g of protein for each kg a day
+N: Ask students to name two local meals that give complete protein.
+= The liver turns ammonia into urea @bc05-urea
+- Ammonia is toxic to the brain
+- Urea is safe and leaves in urine
+- Liver failure :: ammonia rises, confusion
+N: Ask why bleeding into the gut raises urea.
+= Nitrogen balance shows build or break
+- Positive :: growth, pregnancy, recovery
+- Negative :: fasting, fever, burns, surgery
+N: Ask the class to sort four patients.
+= Albumin holds water in the vessels @bc05-albumin
+- Usual range about 35 to 50 g/L
+- Low in liver disease, kidney loss, malnutrition and inflammation
+- A poor test of recent food in sick patients
+N: Explain oncotic pressure with the drawing, then return to Asha.
+#6
+= Three patients, three missing nutrients
+- Halimo :: tired, pale, tea with meals
+- Ali :: cannot see in the evening after measles
+- Fatuma :: swelling in the neck, salt without a label
+N: Read the three stories. Let students guess before you teach.
+= Fat-soluble vitamins are stored, and can become toxic @bc06-vitamins
+- A, D, E, K :: need fat and bile, stored for months
+- B group and C :: little store, lack comes fast
+N: Ask which patients cannot absorb fat-soluble vitamins.
+= Iron: absorbed, carried, stored, never actively removed @bc06-iron
+- Vitamin C helps; tea and coffee block
+- Ferritin shows the store
+- Ferritin rises in infection
+N: Ask what to tell Halimo about her tea.
+= Anaemia by WHO limits (2024), g/L
+- Non-pregnant women :: below 120
+- Men :: below 130
+- Pregnancy, first and third trimester :: below 110
+- Children 24 to 59 months :: below 110
+N: Show the full table in the notes. Values change with altitude and smoking.
+= Vitamin A: from night blindness to blindness
+- Night blindness first
+- Bitot's spots
+- Dry cornea, then ulcer :: urgent
+N: Vitamin A in measles by the national protocol.
+= Thiamine before glucose, folic acid before pregnancy
+- Thiamine :: drinkers, long vomiting, refeeding
+- Folate :: neural tube closes in the first four weeks
+- B12 :: nerve damage can become permanent
+N: Do not delay glucose for a patient with low sugar.
+#7
+= Jaundice on day 1 is never normal
+- Yusuf is 18 hours old
+- His sister reacted to fava beans
+- Think of haemolysis
+N: Read the case. Ask what links Yusuf and his sister.
+= One haemoglobin carries four oxygen @bc07-haem
+- Four chains, each with haem and iron
+- Acid, CO₂ and heat release oxygen in tissues
+- The oximeter reads colour, not amount
+N: Ask why a very anaemic patient can show 98%.
+= When haemoglobin goes wrong
+- Sickle cell :: crises from cold, dehydration, infection
+- Thalassaemia :: no iron without proof of lack
+- G6PD :: fava beans and some medicines
+- Carbon monoxide :: the oximeter cannot see it
+N: Ask which medicine for malaria needs a G6PD test first.
+= From haem to bilirubin, liver and stool @bc07-bilirubin
+- Unconjugated :: bound to albumin, not in urine
+- Conjugated in the liver :: goes into bile
+- Stercobilin makes stool brown
+N: Let pairs draw the path from memory.
+= Urine and stool tell the kind of jaundice @bc07-jaundice
+- Before the liver :: urine normal colour
+- In the liver :: ALT and AST very high
+- After the liver :: dark urine, pale stool
+N: Only conjugated bilirubin darkens urine.
+= Newborn jaundice: five danger signs
+- In the first 24 hours
+- Yellow palms and soles
+- Preterm, sick or sleepy baby
+- After 14 days in a term baby
+- Pale stools or dark urine
+N: Use the chart for age in hours. Do not judge by skin colour alone.
+= A wrong sample gives a wrong result
+- Drip arm :: shows the drip fluid
+- Haemolysis :: potassium falsely high
+- Glucose left on the bench :: falsely low, use grey top
+N: Ask what to do with a high potassium in a patient with kidney failure.
+#8
+= Two patients lost fluid in two ways
+- Hamza :: bicarbonate 14, chloride 112
+- Mr Samatar :: bicarbonate 38, chloride 80
+- Both have low potassium
+N: Read the case. Ask which values differ most.
+= Sodium outside, potassium inside @bc08-water
+- Water follows salt
+- Osmolality ≈ 2 × Na + glucose + urea
+- Babies have more water and dry out faster
+N: Calculate 2 × 140 + 5 + 5 together.
+= Urea and creatinine tell different things @bc08-kidney
+- High urea, normal creatinine :: dehydration or gut bleeding
+- Creatinine follows muscle mass
+- Compare with the patient's earlier value
+N: Ask why a creatinine of 90 can be dangerous in a thin old woman.
+= Acute kidney injury (KDIGO, 2012)
+- Creatinine up 26.5 µmol/L or more in 48 hours
+- Creatinine 1.5 times baseline in 7 days
+- Urine below 0.5 mL/kg/hour for 6 hours
+N: First bedside check: is the catheter blocked?
+= Potassium of 6.5 or more is an emergency
+- Kidney failure, crush injury, acidosis, medicines
+- Watch for a haemolysed sample
+- Insulin moves potassium into cells
+N: Never push potassium. Use the rate in the protocol.
+= Liver tests: damage, flow and function @bc08-liver
+- Cell pattern :: ALT and AST very high
+- Bile duct pattern :: ALP and GGT high
+- INR and albumin show function
+N: Ask why a rising INR with a falling ALT is a bad sign.
+= Three questions for a blood gas @bc08-gas
+- pH :: acid or alkaline?
+- CO₂ :: respiratory cause?
+- HCO₃⁻ :: metabolic cause?
+- Anion gap = Na − (Cl + HCO₃)
+N: Work through example 1 in the notes together.
+= Diarrhoea, vomiting, kidney failure @bc08-losses
+- Diarrhoea :: acidosis, normal anion gap
+- Vomiting :: alkalosis, low chloride
+- Kidney failure :: acidosis, high potassium
+N: Return to Hamza and Mr Samatar.
+= Glucose pulls sodium, sodium pulls water @bc08-ors
+- SGLT1 :: one glucose with two sodium
+- Low-osmolarity ORS :: 245 mOsm/L
+- Exactly the water on the packet
+N: Add 75 + 65 + 75 + 20 + 10 on the board.
+#9
+= Two patients, two kinds of fasting
+- Mr Abdi :: insulin and a month of fasting
+- Amina :: weeks of hunger, then full meals
+- Phosphate 0.3 mmol/L
+N: Read the case. Ask what they share.
+= The body changes fuel step by step @bc09-phases
+- Hours :: liver glycogen
+- Days :: new glucose from amino acids
+- Longer :: ketones for the brain
+N: Ask why children become hypoglycaemic sooner.
+= Break the fast (IDF-DAR, 2021)
+- Glucose below 3.9 mmol/L
+- Glucose above 16.7 mmol/L
+- Symptoms or acute illness
+- A finger-prick check does not break the fast
+N: The choice is the patient's. Plan medicines with the doctor before the month.
+= Fasting before surgery: hours, not a night
+- Clear fluids :: 2 hours
+- Breast milk :: 4 hours
+- Light meal :: 6 hours
+N: Follow your hospital's rules. Ask what harm a 14-hour fast does to a child.
+= The child with SAM has slowed down @bc09-adapt
+- Cold and low sugar come easily
+- Sodium in cells, potassium lost
+- A thin heart cannot take fast fluids
+- F-75 first, then F-100 or RUTF
+N: Ask why standard ORS is not given freely.
+= Refeeding: insulin pulls salts into cells @bc09-refeed
+- Phosphate, potassium and magnesium fall
+- Thiamine is used up
+- Sodium and water are kept
+N: Explain what happened to Amina.
+= Who is at risk of refeeding syndrome? (NICE)
+- Body mass index below 16
+- Weight loss over 15% in 3 to 6 months
+- Little or no food for over 10 days
+- Low salts before feeding
+N: Thiamine first, slow start, daily checks of salts and weight.
