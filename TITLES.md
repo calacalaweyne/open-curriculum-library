@@ -1106,13 +1106,13 @@ Universities use different names for the same course. This list has 1766 titles 
 | Materials Development in English Teaching | EGL306 English Tests and Materials | To be written |
 | Materials Science | ENR202 Engineering Materials | To be written |
 | Materials Science and Engineering | ENR202 Engineering Materials | To be written |
-| Maternal and Child Health I | NUR301 Maternal Health Nursing I | Outline ready |
-| Maternal Health Nursing and Midwifery I | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternal and Child Health I | NUR301 Maternal Health Nursing I | Complete |
+| Maternal Health Nursing and Midwifery I | NUR301 Maternal Health Nursing I | Complete |
 | Maternal Health Nursing and Midwifery II | NUR303 Maternal Health Nursing II | Outline ready |
-| Maternal Health Nursing I | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternal Health Nursing I | NUR301 Maternal Health Nursing I | Complete |
 | Maternal Health Nursing II | NUR303 Maternal Health Nursing II | Outline ready |
-| Maternal-Newborn Nursing | NUR301 Maternal Health Nursing I | Outline ready |
-| Maternity Nursing | NUR301 Maternal Health Nursing I | Outline ready |
+| Maternal-Newborn Nursing | NUR301 Maternal Health Nursing I | Complete |
+| Maternity Nursing | NUR301 Maternal Health Nursing I | Complete |
 | Mathematical Analysis I | MAT101 Calculus I | To be written |
 | Mathematical Analysis II | MAT102 Calculus II | To be written |
 | Mathematics | MAT105 College Mathematics | Outline ready |
@@ -1191,7 +1191,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Microeconomics II | ECO201 Intermediate Microeconomics | To be written |
 | Microprocessors | EEE304 Microprocessors and Embedded Systems | To be written |
 | Microprocessors and Embedded Systems | EEE304 Microprocessors and Embedded Systems | To be written |
-| Midwifery I | NUR301 Maternal Health Nursing I | Outline ready |
+| Midwifery I | NUR301 Maternal Health Nursing I | Complete |
 | Midwifery II | NUR303 Maternal Health Nursing II | Outline ready |
 | Midwifery Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Migration and Displacement | SWK307 Migration and Displacement | To be written |
@@ -1271,9 +1271,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | Object-Oriented Design | CSC205 Object-Oriented Design | To be written |
 | Object-Oriented Programming | CSC102 Programming II | To be written |
 | Object-Oriented Programming II | CSC205 Object-Oriented Design | To be written |
-| Obstetric Nursing | NUR301 Maternal Health Nursing I | Outline ready |
+| Obstetric Nursing | NUR301 Maternal Health Nursing I | Complete |
 | Obstetric Nursing II | NUR303 Maternal Health Nursing II | Outline ready |
-| Obstetrics and Gynaecology Nursing | NUR301 Maternal Health Nursing I | Outline ready |
+| Obstetrics and Gynaecology Nursing | NUR301 Maternal Health Nursing I | Complete |
 | Occupational Health | ENV404 Environmental Health | To be written |
 | Oceanography | ENV406 Coastal and Marine Environment | To be written |
 | Older Adult, Rehabilitation and Palliative Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
@@ -1512,7 +1512,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Remote Sensing | ENV301 Geographic Information Systems | To be written |
 | Renewable Energy | EEE402 Renewable Energy Systems | To be written |
 | Renewable Energy Systems | EEE402 Renewable Energy Systems | To be written |
-| Reproductive Health Nursing | NUR301 Maternal Health Nursing I | Outline ready |
+| Reproductive Health Nursing | NUR301 Maternal Health Nursing I | Complete |
 | Reproductive Physiology of Farm Animals | ANS306 Animal Reproduction | To be written |
 | Requirements Analysis | SWE201 Requirements Engineering | To be written |
 | Requirements Engineering | SWE201 Requirements Engineering | To be written |

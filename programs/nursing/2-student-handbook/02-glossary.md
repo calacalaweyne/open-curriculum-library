@@ -1,11 +1,12 @@
 # Glossary
 
-2676 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+2745 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## *
 
 | Term | Meaning | Your language |
 |---|---|---|
+| *'Azl* | Arabic word for withdrawal | |
 | *Helicobacter pylori* | Bacterium in the stomach that can cause ulcers | |
 
 ## 2
@@ -47,6 +48,7 @@
 | Action potential | One electrical nerve signal | |
 | Activated charcoal | Black powder that binds poison | |
 | Active | (grammar) A form in which the subject does the action | |
+| Active phase | From 5 cm to fully open, regular strong contractions | |
 | Active site | Pocket where the substrate fits | |
 | Active surveillance | Searching for cases | |
 | Active transport | Movement against the gradient, using ATP | |
@@ -104,6 +106,7 @@
 | Albumin | Main protein of blood plasma | |
 | Aldosterone | Hormone that keeps salt and water | |
 | Aldrete score | A recovery score of five signs, 0 to 2 each | |
+| Alert value | Value that asks for a check and a plan | |
 | Alignment | Position of text: left, centre, right | |
 | Alkali | Base that dissolves in water | |
 | Alkalosis | Blood pH above 7.45 | |
@@ -162,6 +165,7 @@
 | Antitoxin | Ready-made antibodies against a toxin | |
 | Antivenom | Antibodies against snake venom | |
 | Apex beat | Lowest, most outer point where the heartbeat is felt | |
+| Apgar score | Points for the state at 1 and 5 minutes | |
 | Aphasia | Loss of ability to speak or understand words | |
 | Apical pulse | Heartbeat counted at the apex with a stethoscope | |
 | Apnoea | A pause or stop in breathing | |
@@ -205,6 +209,7 @@
 | Atmosphere | Unit of pressure; also the air around the earth | |
 | Atom | Smallest part of an element | |
 | Atomic number | Number of protons | |
+| Atony | The uterus stays soft | |
 | ATP | Energy carrier of the cell | |
 | Atrial fibrillation | The upper rooms of the heart shake | |
 | Atrium | Upper room of the heart | |
@@ -212,6 +217,7 @@
 | Attach | To send a file together with an email | |
 | Attachment | File that travels with an email | |
 | Attachment (appendix) | Papers at the end: tool, forms, letters | |
+| Attachment (latch) | How the baby holds the breast in the mouth | |
 | Attack rate | The share of people at risk who fall ill in an outbreak | |
 | Attendance | Being present in class | |
 | Attenuated | Weakened so that it no longer causes disease | |
@@ -219,6 +225,7 @@
 | Attributable fraction | The share of the exposed people's cases due to the exposure | |
 | Audience | The people who listen | |
 | Audit | Comparing real practice with an agreed standard | |
+| Augmentation | Medicine or breaking the waters to make labour stronger | |
 | Aura | Lights or blind spots before a migraine | |
 | Auscultation | Listening with a stethoscope | |
 | Author | The person who wrote a text | |
@@ -240,6 +247,7 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Babinski sign | Big toe moves up when the sole is stroked | |
+| Baby blues | Short time of tears in the first days | |
 | Back-translation | Translating back to check the meaning | |
 | Background | What the reader needs to know first | |
 | Backslab | Half cast that leaves room for swelling | |
@@ -248,6 +256,7 @@
 | Bactericidal | Kills bacteria | |
 | Bacteriostatic | Stops bacteria from growing | |
 | Bacterium | Single cell without a nucleus | |
+| Bag and mask | Bag that pushes air through a mask | |
 | Bag technique | Using the nursing bag so that germs do not pass between homes | |
 | Balance | Ability to stay steady | |
 | Balanced equation | Same number of each atom on both sides | |
@@ -295,6 +304,7 @@
 | Biomedicine | The medicine of hospitals, built on natural science | |
 | Biopsy | Small sample of tissue for examination | |
 | Biopsychosocial model | The idea that body, mind and life with others act together | |
+| Birth plan | Decisions for the birth and for an emergency | |
 | Birth preparedness | A plan for birth and emergency, made before labour | |
 | Birth spacing | Planning the time between births for the health of mother and child | |
 | Blanch test | Pressing red skin to see if it becomes pale | |
@@ -323,9 +333,11 @@
 | Brainstorming | Producing many ideas without judging them | |
 | Brainwriting | Writing ideas on paper and passing them on | |
 | Brand name | Name that a company gives | |
+| Braxton Hicks contractions | Irregular practice contractions, usually without pain | |
 | Breach | Care below the expected standard | |
 | Breakthrough pain | Sudden pain between regular doses | |
 | Breast awareness | Knowing how one's own breasts look and feel, and reporting change | |
+| Breast milk substitute | Formula or other food in place of breast milk | |
 | Breast-milk substitute | Any food sold or given to replace breast milk | |
 | Breathing | Movement of air in and out | |
 | Bribe | Money or a favour given to change a decision | |
@@ -364,6 +376,7 @@
 | Capsid | Protein coat of a virus | |
 | Capsule | Slimy coat that hides bacteria from white cells | |
 | Caption | Numbered line of text at a table or figure | |
+| Caput | Swelling of the scalp from pressure in labour | |
 | Carbohydrate counting | Adding up grams of carbohydrate to match insulin | |
 | Carbon monoxide | Poisonous gas from burning with little air | |
 | Carcass | Body of a dead animal | |
@@ -494,6 +507,7 @@
 | Community permission | Agreement of leaders and groups for the nurse to work in the community | |
 | Community study | A close look at how people live and what they think about it | |
 | Community-acquired pneumonia | Lung infection that starts outside hospital | |
+| Companion of choice | Person whom the woman chooses to stay with her | |
 | Comparative | (grammar) The form for two things: *longer, more difficult* | |
 | Compare | To look for what is the same and what is different | |
 | Compared with | When you look at it beside another thing | |
@@ -554,6 +568,7 @@
 | Constant rate | A rate that does not change over the time | |
 | Constipation | Hard or infrequent stool | |
 | Constitution | The highest law of a country | |
+| Contact | Each meeting for care, in the clinic or at home | |
 | Contagious | Able to pass easily from person to person | |
 | Contaminated | Carrying organisms or harmful material | |
 | Continuity of care | Each new contact knows what was done before | |
@@ -566,6 +581,7 @@
 | Contrast | A difference between two things | |
 | Control | Part of a test used for comparison | |
 | Control group | The group without the new thing, used to compare | |
+| Controlled cord traction | Guided, gentle pull on the cord while the uterus is held | |
 | Controlled medicine | The law watches it closely | |
 | Convenience | How easy something is to reach and do | |
 | Convenience sample | Those who are easy to reach | |
@@ -657,6 +673,7 @@
 | Dead space | Air that does not reach the air sacs | |
 | Deadline | The last day or time to finish something | |
 | Deal with | To do something about a problem | |
+| Death review | Meeting that looks for the causes of a death, without blame | |
 | Debate | A structured argument between two sides | |
 | Debridement | Removing dead tissue | |
 | Debt | Money that you must pay back | |
@@ -695,6 +712,7 @@
 | Depression | An illness with low mood or loss of interest | |
 | Dermatome | Skin area served by one spinal nerve | |
 | Dermis | Strong inner layer with vessels, nerves and glands | |
+| Descent | The way of the head downwards, in fifths or station | |
 | Describe | To say what somebody or something is like | |
 | Descriptive epidemiology | Describing a health problem by person, place and time | |
 | Design | The plan of the comparison | |
@@ -726,6 +744,7 @@
 | Digit | One of the signs 0 to 9 | |
 | Dignity | Worth of every person | |
 | Digoxin toxicity | Poisoning by digoxin | |
+| Dilatation | The opening of the cervix, in cm | |
 | Diluent | Liquid for mixing a powder | |
 | Dilute | To make weaker with solvent | |
 | Dioxins | Poisonous chemicals released when plastic burns at low heat | |
@@ -809,6 +828,7 @@
 | Ecosystem | Living things and their surroundings | |
 | Ectopic pregnancy | Pregnancy outside the uterus | |
 | Edit | To look at a text again and make it better | |
+| Effacement | The cervix becomes thin and short | |
 | Effect | What happens because of a cause | |
 | Effect modification | When the effect of an exposure depends on a third factor | |
 | Efflux pump | Pump that throws a medicine out of the cell | |
@@ -823,6 +843,7 @@
 | Element | Substance with one kind of atom | |
 | Elemental iron | Real amount of iron in a tablet | |
 | Eligibility | Whether a method is safe for this person | |
+| Eligibility criteria | WHO list: which method for which illness | |
 | Embolism | Clot that travels and blocks a vessel | |
 | Embryo | Name until the end of week 8 after fertilisation | |
 | Emergence delirium | Confusion and agitation on waking from anaesthesia | |
@@ -841,7 +862,7 @@
 | Endotoxin | Poison in the outer membrane of Gram-negative bacteria | |
 | Enema | Fluid that is put into the rectum | |
 | Energy density | Energy in 1 gram of food as eaten | |
-| Engorgement | Very full, hard breasts in the first days | |
+| Engorgement | Both breasts too full and hard | |
 | Enhanced recovery (ERAS) | A plan of care that helps patients recover faster | |
 | Enteral feeding | Feeding into the gut, by mouth or tube | |
 | Entry | All the facts about one word in a dictionary or notebook | |
@@ -854,6 +875,7 @@
 | Epididymo-orchitis | Infection of the epididymis and testis | |
 | Epidural | Injection outside the dura | |
 | Epilepsy | Seizures that come again | |
+| Episiotomy | Cut into the perineum | |
 | Epistaxis | Nosebleed | |
 | Epithelium | Tissue that covers and lines | |
 | Eponym | A word made from the name of a person | |
@@ -899,6 +921,7 @@
 | Expansion | How much the chest widens when breathing in | |
 | Expectation | What a person thinks will happen | |
 | Expected count | The count expected in a cell if there were no difference | |
+| Expected date of birth | The date 40 weeks after the last period | |
 | Expected number | The mean number over many repeats | |
 | Expected stigma | Fear of bad treatment before it happens | |
 | Experience | What you learned by doing something | |
@@ -959,6 +982,7 @@
 | Fertilisation | Joining of egg and sperm | |
 | Fetus | Name from week 9 until birth | |
 | Fever | Raised temperature from a reset thermostat | |
+| FGM | Female genital mutilation | |
 | Fibre | Plant parts that we cannot digest | |
 | Fibrin | Threads that hold a clot together | |
 | Fibrinolysis | Medicine that dissolves the clot | |
@@ -987,6 +1011,7 @@
 | Fit | To be right for something | |
 | Five whys | Asking why again and again to find a root cause | |
 | Fixed-dose combination | Several medicines in one tablet | |
+| Flashback | A memory that feels as if it happens now | |
 | Flexion | Bending | |
 | Flexion and extension | Bending and straightening | |
 | Flow diagram | A picture of how many were invited, took part and were analysed | |
@@ -1045,6 +1070,7 @@
 | Gantt chart | A chart with a bar for each task over time | |
 | Gap | A place where something is missing | |
 | Gas exchange | Oxygen in, carbon dioxide out | |
+| Gasping | Single deep breaths with long pauses; not breathing | |
 | Gastric | Relating to the stomach | |
 | Gastrostomy | Feeding tube through the abdominal wall into the stomach | |
 | Gate | A picture for the place where pain signals are turned up or down | |
@@ -1063,6 +1089,7 @@
 | Genogram | A small drawing of the family and its illnesses | |
 | Genotype | The alleles a person has | |
 | Gestation | Time in the womb | |
+| Gestational age | Weeks and days since the last period | |
 | Gestational diabetes | Diabetes that starts in pregnancy | |
 | Gestational weight gain | Weight a woman gains during pregnancy | |
 | GFR | Volume filtered in one minute | |
@@ -1202,6 +1229,7 @@
 | Hydrophobia | Fear of water in rabies | |
 | Hygiene | Practices that keep people clean and healthy | |
 | Hypercalcaemia | Too much calcium in the blood | |
+| Hyperemesis | Very strong vomiting of pregnancy with loss of water and weight | |
 | Hyperglycaemia | Blood glucose that is too high | |
 | Hyperkalaemia | Too much potassium in the blood | |
 | Hypernatraemia | Too much sodium in the blood | |
@@ -1307,6 +1335,7 @@
 | Interaction | One medicine or food changes another | |
 | Interleaving | Mixing different kinds of problems in practice | |
 | Intermediate host | Animal where the parasite grows but does not become adult | |
+| Intermittent auscultation | Listening at fixed times | |
 | Internal validity | True for the people in the study | |
 | Internally displaced person | A person who fled but is still in their own country | |
 | Internet | Network that connects the networks of the world | |
@@ -1325,17 +1354,21 @@
 | Intrinsic factor | Protein needed to take up vitamin B12 | |
 | Introduction | The first part, which leads to the main point | |
 | Inverse proportion | One rises, the other falls | |
+| Inversion | The uterus turns inside out | |
 | Invitation | The first words, before consent | |
 | Involuntary treatment | Treatment against the person's will under strict legal rules | |
+| Involution | The uterus becomes small again | |
 | Iodine | Mineral needed for thyroid hormones | |
 | Iodised salt | Salt with iodine added | |
 | Iodized salt | Salt with added iodine | |
 | Ion | Atom or molecule with a charge | |
 | Ionic bond | Attraction between opposite charges | |
+| IPTp | Preventive malaria treatment in pregnancy | |
 | Iron and folic acid | Daily supplement given in pregnancy | |
 | Iron deficiency | Too little iron for making red cells | |
 | Irregular verb | (grammar) A verb that does not take *-ed* in the past | |
 | Ischaemia | Too little blood for the tissue | |
+| Ischial spines | Two bony points in the cavity; station 0 | |
 | Isolation | Separating a person or organism to prevent spread | |
 | Isotonic | Same strength | |
 | Isotope | Same element with another number of neutrons | |
@@ -1384,9 +1417,11 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Label | The words on a box, bottle or packet | |
+| Labour Care Guide | WHO record for labour from 5 cm | |
 | Lactate | Product of glycolysis when oxygen use is too slow | |
 | Lactic acidosis | Dangerous acid in the blood | |
 | Lactulose | Sugar syrup that softens stool and removes ammonia | |
+| LAM | Breastfeeding as a method, with three conditions | |
 | Lancet | Small sharp point for a finger prick | |
 | Laparotomy | An operation that opens the belly | |
 | Larva | Young worm that hatches from the egg | |
@@ -1396,8 +1431,10 @@
 | Larynx | Voice box | |
 | Last known well | The last time the patient was seen normal | |
 | Last menstrual period | First day of the last normal period | |
+| Late deceleration | Slowing that begins after the top of the contraction | |
 | Late evening snack | Small meal at night to shorten the fast in cirrhosis | |
 | Latent infection | Virus hiding silently and waking up later | |
+| Latent phase | Slow beginning, cervix up to 5 cm | |
 | Lateral | Further from the middle line of the body | |
 | Lateral reading | Checking a source by reading what others say about it | |
 | Laxative | Medicine that helps to pass stool | |
@@ -1419,6 +1456,7 @@
 | Leukaemia | Cancer of blood-forming cells | |
 | Levodopa | Becomes dopamine in the brain | |
 | Levothyroxine | Thyroid hormone as a tablet | |
+| Lie, presentation | How the baby lies, and what lies lowest | |
 | Life-sustaining treatment | Treatment that keeps a person alive, such as a ventilator | |
 | Ligament | Joins bone to bone | |
 | Likely | Probable | |
@@ -1437,10 +1475,12 @@
 | Literature review | A text that puts together what is known on a question | |
 | Lithotomy | Lying on the back with the legs raised in stirrups | |
 | Litre, millilitre | Units of volume; 1 L = 1,000 mL | |
+| Live vaccine | Vaccine with a weakened living germ | |
 | Livelihood | The way in which a household gets food and money | |
 | Liver span | Height of the liver measured by percussion | |
 | Loading dose | Larger first dose | |
 | Local anaesthetic | Makes one place numb | |
+| Lochia | Bleeding and discharge after birth | |
 | Lockjaw | Stiff jaw that cannot open, a sign of tetanus | |
 | Log | A list of all changes with reason and name | |
 | Log roll | Turning the body as one unit to keep the spine in line | |
@@ -1488,6 +1528,8 @@
 | Matching | Choosing controls like the cases in chosen factors | |
 | Maternal death | Death during pregnancy or within 42 days after it ends, from causes related to pregnancy or its care | |
 | Maternal mortality ratio | Maternal deaths for each 100,000 live births | |
+| Maternal sepsis | Infection with failing organs in or after pregnancy | |
+| Maternity waiting home | House near the hospital for the last weeks | |
 | Matrix | Material between cells | |
 | Matter | Everything that has mass and takes up space | |
 | Maxim | A short rule that guides many cases | |
@@ -1496,6 +1538,7 @@
 | MCV | Mean size of the red cells | |
 | Mean | The sum divided by the number of values | |
 | Mean, average | Sum divided by the number of values | |
+| Meconium | First stool of the baby | |
 | Medial | Nearer to the middle line of the body | |
 | Median | The middle value when values are put in order | |
 | Mediator | Chemical messenger of inflammation | |
@@ -1575,8 +1618,10 @@
 | Motion | The statement that a debate argues for or against | |
 | Motivational interviewing | A talk in which the person finds own reasons to change | |
 | Mould | Fungus made of threads | |
+| Moulding | Skull bones slide over each other in labour | |
 | Mourning | How a family or a culture shows grief | |
 | Move | Here: a part of a text with one job | |
+| MUAC | Mid-upper arm circumference | |
 | Mucositis | Painful, raw lining of the mouth after treatment | |
 | Mucous membrane | Moist lining of passages open to the outside | |
 | Multi-dose vial policy | WHO rules for keeping opened vials | |
@@ -1682,8 +1727,10 @@
 | Observation | Something that you see, hear, touch or measure | |
 | Observational study | A study in which people choose their own exposure | |
 | Observer | A person who watches and takes notes | |
+| Obstructed labour | The baby cannot pass in spite of strong contractions | |
 | Obstruction | Air cannot leave the lungs well | |
 | Obstructive | The way of the blood is blocked | |
+| Occiput | Back of the head | |
 | Odds | The number with a feature divided by the number without it | |
 | Odds ratio | (a × d) ÷ (b × c) from a two-by-two table | |
 | Oedema | Swelling caused by fluid in the tissues | |
@@ -1824,6 +1871,7 @@
 | Peer educator | A person like the learners who teaches them | |
 | Peer review | Experts check an article before it is printed | |
 | Peer support | Help from somebody who does the same work | |
+| Pelvic inlet, outlet | Upper and lower opening of the bony way | |
 | Pelvis | Ring of bones between trunk and legs | |
 | Penumbra | Brain tissue that can still be saved | |
 | PEP | Medicines after contact with HIV | |
@@ -1837,6 +1885,7 @@
 | Percussion | Tapping to learn whether air, fluid or solid lies under the skin | |
 | Perforation | Hole through the whole wall | |
 | Perfusion | Blood flow through tissue | |
+| Perineum | Tissue between the vagina and the anus | |
 | Peristalsis | Wave that moves food | |
 | Peritoneal dialysis | Cleaning the blood through the lining of the abdomen | |
 | Peritoneum | Membrane that lines the abdomen | |
@@ -1918,6 +1967,8 @@
 | Posterior | Toward the back | |
 | Posterior probability | What we believe after the new evidence | |
 | Postnatal contact | A check of mother and baby after birth | |
+| Postnatal depression | Illness with low mood in the months after birth | |
+| Postnatal period | Birth to six weeks | |
 | Postoperative | After an operation | |
 | Postpartum | After birth | |
 | Postpartum haemorrhage | Heavy bleeding after birth | |
@@ -2010,6 +2061,7 @@
 | Protamine | Antidote for heparin | |
 | Protection of all | Few can be infected, because most are immune | |
 | Protein complementation | Eating cereals with pulses so their proteins complete each other | |
+| Proteinuria | Protein in the urine | |
 | Protocol | An agreed set of steps for a clinical situation | |
 | Protocol deviation | Something was done in another way than planned | |
 | Proton | Positive particle in the nucleus | |
@@ -2026,6 +2078,7 @@
 | Public health nursing | Promoting and protecting the health of whole populations | |
 | Public promise | Many families say together that they stop a practice | |
 | Publisher | The company or office that prints or posts a text | |
+| Puerperal psychosis | Severe confusion after birth; emergency | |
 | Pulmonary embolism | Clot in an artery of the lung | |
 | Pulmonary oedema | Fluid in the air sacs of the lungs | |
 | Pulse | Wave felt in an artery with each heartbeat | |
@@ -2057,6 +2110,7 @@
 | Question word | (grammar) A word such as *who, when* or *why* | |
 | Questionnaire | A list of questions that is always asked in the same way | |
 | Queue | A line of people who wait | |
+| Quick check | Ten-second look for danger in the waiting area | |
 | Quinsy | Pus beside a tonsil | |
 | Quotation | The exact words of a person | |
 | Quotient | The result of dividing | |
@@ -2196,10 +2250,12 @@
 | Reverse | From the end to the beginning; the other way round | |
 | Reverse causation | When the outcome changes the exposure | |
 | Reverse outline | A list of what each paragraph of a finished draft says | |
+| Reversible | Can be stopped, fertility returns | |
 | Review of systems | Short questions about each body system | |
 | Revise | To look again and change ideas and order | |
 | Revision | Improving a text in rounds | |
 | Reward | Something good that follows an action | |
+| Rh negative | Blood without the Rh D sign | |
 | Rheumatic fever | Immune disease after a streptococcal sore throat | |
 | Rheumatic heart disease | Valve damage after rheumatic fever | |
 | Rheumatoid arthritis | Autoimmune disease of the joints | |
@@ -2215,6 +2271,7 @@
 | Risk ratio | The risk in the exposed divided by the risk in the not exposed | |
 | Role | The work that one person has in a group | |
 | Role conflict | Two roles that pull in different directions | |
+| Rooming-in | Mother and baby in one room day and night | |
 | Root | The main part of a word | |
 | Root cause | The deepest cause that can be changed | |
 | Round | Give a number with fewer digits | |
@@ -2270,11 +2327,13 @@
 | Seasonal calendar | A chart of the year that shows rain, work, food, money and illness | |
 | Seasonal change | A pattern that repeats each year | |
 | Second reader | Another lecturer who also reads and marks the report | |
+| Second stage | From fully open to the birth | |
 | Second victim | A health worker who suffers after an error | |
 | Secondary attack rate | The share of contacts who catch the disease from a first case | |
 | Secondary bleeding | Bleeding days later, often from infection | |
 | Secondary citation | Citing a source that you have only read about | |
 | Secondary data | Information that others have already collected | |
+| Secondary haemorrhage | Heavy bleeding from 24 hours to 12 weeks | |
 | Secondary prevention | Finding and treating a disease early | |
 | Secondary prophylaxis | Regular penicillin to prevent new rheumatic fever | |
 | Secretion | Adding from the blood to the urine | |
@@ -2319,6 +2378,7 @@
 | Shingles | Painful band of blisters when the chickenpox virus wakes up | |
 | Shock | Failure of blood flow to supply the tissues | |
 | Shock index | Heart rate ÷ systolic pressure | |
+| Show | Mucus with a little blood | |
 | Shroud | Cloth in which a body is wrapped | |
 | Shunt | Blood passes the lung without oxygen | |
 | Sick day rule | Plan for a day of illness | |
@@ -2351,9 +2411,11 @@
 | Skew | A long tail on one side | |
 | Skewed | Not symmetric; with a long tail on one side | |
 | Skill | Something that you can do well because you learned it | |
+| Skilled attendant | Midwife, nurse or doctor trained to care for birth | |
 | Skim | To read fast for the main idea | |
 | Skin | Outer covering that protects the body | |
 | Skin pinch | Test for lost water | |
+| Skin to skin | Naked baby on the naked chest, covered | |
 | Skin-to-skin contact | Naked baby on the mother's bare chest | |
 | Sleep | Natural rest needed for healing | |
 | Slide | One page of a presentation | |
@@ -2362,6 +2424,7 @@
 | Slough | Soft yellow dead tissue | |
 | Slow thinking (System 2) | Careful, step-by-step thinking | |
 | Slow-release | Gives the medicine off slowly | |
+| Small for dates | Smaller than expected for the weeks | |
 | SMART objective | An exact step that is specific, measurable, achievable, relevant and time-bound | |
 | Snack | Nutritious food eaten between meals | |
 | So that | With the purpose that | |
@@ -2492,7 +2555,7 @@
 | Superstition | A word that hurts; do not use it for the beliefs of a patient | |
 | Supervisor | Qualified person who stands beside the student | |
 | Supine | Lying on the back | |
-| Supplement | A tablet, capsule or syrup of a nutrient | |
+| Supplement | Tablet that adds what food lacks | |
 | Support | Reasons, examples and facts that show that a point is true | |
 | Supporting detail | An example, number, reason or step that explains the idea | |
 | Supportive supervision | Supervision that observes, teaches, supplies and encourages | |
@@ -2508,6 +2571,7 @@
 | Survivor | A person who has lived through violence | |
 | Susceptible host | Person who can become infected | |
 | Suspension | Mixture in which particles sink | |
+| Suture | Soft line between skull bones | |
 | Swab | Cotton stick to collect material | |
 | Swallowing screen | Bedside test by a trained person before food or drink | |
 | Syllable | (language) One beat of a word | |
@@ -2553,6 +2617,7 @@
 | Task word | The word that says what to do, such as *explain* | |
 | TB infection | Infected but well and not infectious | |
 | TB preventive treatment | Medicine that stops TB infection from becoming disease | |
+| Td | Vaccine against tetanus and diphtheria | |
 | Teach-back | Asking a person to explain in their own words | |
 | Temperature | Degree of heat of the body | |
 | Temporality | The cause comes before the effect | |
@@ -2599,6 +2664,7 @@
 | Title | The name of a text | |
 | To dilute | To make weaker by adding liquid | |
 | To double | To become two times as many | |
+| To express | To take milk out by hand or pump | |
 | To solve | To find the number for the letter | |
 | Tokenism | A show of participation without real power to decide | |
 | Tolerance | More is needed for the same effect | |
@@ -2704,6 +2770,8 @@
 | Urgent | That cannot wait | |
 | Urine | Fluid waste made by the kidneys | |
 | Urine retention | Urine stays in a full bladder | |
+| Uterine rupture | Tear of the uterus | |
+| Uterotonic | Medicine that contracts the uterus | |
 | Uterus | Womb | |
 | Uvula | The small piece of flesh at the back of the throat | |
 
@@ -2732,6 +2800,7 @@
 | Ventricle | Lower room of the heart that pumps | |
 | Venturi mask | Mask that gives a fixed percentage of oxygen | |
 | Verb | (grammar) A word that says what someone does or is | |
+| Vernix | White cream on the skin | |
 | Version | One state of a document, with a date | |
 | Version history | List of older forms of a document | |
 | Vertebra | One bone of the spine | |
