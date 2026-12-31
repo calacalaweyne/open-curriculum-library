@@ -204,8 +204,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Chemistry of the Environment | ENV202 Environmental Chemistry | To be written |
 | Child and Adolescent Development | EDU102 Child and Adolescent Development | To be written |
 | Child Development | EDU102 Child and Adolescent Development | To be written |
-| Child Health | NUR302 Child Health Nursing I | Outline ready |
-| Child Health Nursing I | NUR302 Child Health Nursing I | Outline ready |
+| Child Health | NUR302 Child Health Nursing I | Complete |
+| Child Health Nursing I | NUR302 Child Health Nursing I | Complete |
 | Child Health Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Child Protection | SWK302 Child Protection | To be written |
 | Child Protection and Welfare | SWK302 Child Protection | To be written |
@@ -858,7 +858,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Hydrology and Water Management | ENV302 Water Resources Management | To be written |
 | ICU Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
 | IELTS Preparation | ENG115 English Test Preparation | Outline ready |
-| IMCI | NUR302 Child Health Nursing I | Outline ready |
+| IMCI | NUR302 Child Health Nursing I | Complete |
 | Inclusive Education | EDU303 Inclusive Education | To be written |
 | Inclusive Teaching | EDU303 Inclusive Education | To be written |
 | Industrial Attachment | BUS480 Business Internship | To be written |
@@ -886,7 +886,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Instrumentation and Measurement | EEE405 Instrumentation and Measurement | To be written |
 | Insurance | FIN402 Risk Management and Insurance | To be written |
 | Integral Calculus | MAT102 Calculus II | To be written |
-| Integrated Management of Childhood Illness | NUR302 Child Health Nursing I | Outline ready |
+| Integrated Management of Childhood Illness | NUR302 Child Health Nursing I | Complete |
 | Integrated Water Resources Management | ENV302 Water Resources Management | To be written |
 | Integration Seminar | SWK406 Integration Seminar | To be written |
 | Intelligent Systems | CSC306 Artificial Intelligence | To be written |
@@ -1292,9 +1292,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | Organisational Leadership | MGT402 Leadership and Change | To be written |
 | Organisational Theory and Behaviour | MGT202 Organisational Behaviour | To be written |
 | Organizational Behavior | MGT202 Organisational Behaviour | To be written |
-| Paediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
+| Paediatric Nursing | NUR302 Child Health Nursing I | Complete |
 | Paediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
-| Paediatrics I | NUR302 Child Health Nursing I | Outline ready |
+| Paediatrics I | NUR302 Child Health Nursing I | Complete |
 | Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
 | Parasitology | MIC201 Microbiology and Parasitology | Complete |
 | Pastoral Economics | ANS402 Livestock Marketing and Pastoral Economy | To be written |
@@ -1308,7 +1308,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Peace Studies | POL301 Peace and Conflict Studies | To be written |
 | Peacebuilding | POL301 Peace and Conflict Studies | To be written |
 | Pedagogy | EDU202 General Teaching Methods | To be written |
-| Pediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
+| Pediatric Nursing | NUR302 Child Health Nursing I | Complete |
 | Pediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Pedology | AGR201 Soil Science | To be written |
 | Penal Law | LAW203 Criminal Law | To be written |

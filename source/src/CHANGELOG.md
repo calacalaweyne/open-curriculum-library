@@ -37,7 +37,7 @@ The first public release of the Open Curriculum Library.
 - RES301 Research Methods in Nursing has a course outline, lecture notes, slides, lesson plans and assignments, with a complete proposal that grows by one step in each chapter, a literature review, the appraisal of one article, a defence and 48 drawings. One invented study of three students, on preparing oral rehydration salts, runs through all chapters. It teaches research ethics from the history of harm to the information sheet, and ends with quality improvement. No data are collected in this course.
 - RES401 Graduation Project has a course outline, lecture notes, slides, lesson plans and assignments, with 13 short chapters, one for each week, a weekly progress record, a progress review guide in place of the midterm, a completion guide with the defence and the last form, marking guides for the record, the report and the defence, a guide for supervisors and 20 drawings. The three students of RES301 carry out their invented study in it. No data of people are collected before written approval.
 - ENT401 Entrepreneurship and Innovation in Health has a course outline, lecture notes, slides, lesson plans, assignments, practice papers and 46 drawings. One invented nurse service is followed from the first need to the budget, the law, growth and an orderly end. Improvements inside a hospital count the same as a business. Students observe, interview, calculate and pitch; they do not treat patients or take money.
-- The other 16 nursing courses have a course outline.
+- The other 15 nursing courses have a course outline.
 
 **Textbook pictures**
 
