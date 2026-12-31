@@ -39,7 +39,7 @@ Also required, without marks: ten growth assessments, five integrated assessment
 4. **Development:** two findings in each of the four areas, compared with the age.
 5. **Integrated assessment:** danger signs, the four main questions, food, palm, vaccines; classes and colours. For a child of five years or more: the triage table and a full history.
 6. **Explanation:** a table with at least **eight** findings. For each one: the value, the reason in growth or illness, and what would *not* be normal at this age.
-7. **Care:** three nursing problems in order, each with a goal, two actions with reasons, and the result.
+7. **Care:** three nursing problems in order, each with a goal, two actions with reasons, and the result. **For one procedure** (a cannula, a dressing, an injection): two methods you used against fear and pain, and the effect, with a FLACC or faces score before, during and after.
 8. **One calculation** of a medicine, a feed or a fluid from the order, with each step and the name of the function (not the person) who checked.
 9. **Family:** what they fear, what they do well, what they need for home.
 10. **Reflection:** half a page. What did this child teach you?
@@ -56,13 +56,13 @@ Also required, without marks: ten growth assessments, five integrated assessment
 | Growth and development (6) | Measured without error, right class, line read, four areas | Small errors | Wrong age or class |
 | Integrated assessment (5) | All questions asked, right classes and colours | One question or class missing | A danger sign was missed |
 | Findings explained (8) | Eight findings, right reason, right limit for the age | Five to seven right, or limits missing | A list of numbers, or limits of adults |
-| Care and calculation (6) | Right order, reasons, result; each step of the calculation right | Some general; calculation right with gaps | Unsafe action or wrong dose |
+| Care, comfort and calculation (6) | Right order, reasons, result; two methods against fear and pain with their effect; each step of the calculation right | Some general; one method only; calculation right with gaps | Unsafe action or wrong dose |
 | Family, reflection, privacy and sources (2) | Concrete, honest, nobody can be recognised | One gap | Child can be recognised |
 | **Total** | **30** | | |
 
 **Course mark** = mark ÷ 30 × 10.
 
-**Guide for the lecturer.** This task gives the evidence for program outcomes 1 and 3. Look first at the table of findings: a student who uses the limits of an adult has not met the outcome. A case with a wrong dose, or with a danger sign that was not reported, cannot pass that criterion; talk with the student the same week, and make sure that the child is safe.
+**Guide for the lecturer.** This task gives the evidence for program outcomes 1 and 3, and for the course outcome on fear and pain. Look first at the table of findings: a student who uses the limits of an adult has not met the outcome. A case with a wrong dose, or with a danger sign that was not reported, cannot pass that criterion; talk with the student the same week, and make sure that the child is safe.
 
 ## 2. Dose calculation test (5%)
 

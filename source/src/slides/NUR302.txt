@@ -82,16 +82,16 @@ N: Play it with a student as the child. Then play it with a telephone in your ha
 - Doll first :: less fear
 N: Students choose a game for a child with a drip and one for a child in isolation.
 #4
-= Ten seconds, without equipment @ch04-door
-- Behaviour, breathing, colour
-- Two wrong :: call, treat now
-- Quiet is not always better
-N: Show a film for ten seconds and stop. Everybody says the three words aloud.
 = Never lie about a needle
 - Not :: "It does not hurt"
 - But :: "It hurts for a moment"
 - A choice only when there is one
 N: Act one bad and one good sentence for each age.
+= Ten seconds, without equipment @ch04-door
+- Behaviour, breathing, colour
+- Two wrong :: call, treat now
+- Quiet is not always better
+N: Show a film for ten seconds and stop. Everybody says the three words aloud.
 = Four general danger signs
 - Cannot drink or breastfeed
 - Vomits everything
@@ -230,6 +230,11 @@ N: Let students explain it to a grandmother in one sentence.
 - Tastes like tears
 - Throw away after 24 hours
 N: Mix one jug with half of the water, and let the class find the error by reading, not by tasting.
+= Zinc: the number has changed
+- For years :: 20 mg a day
+- WHO, 2024 :: suggests 5 mg
+- You :: follow the national guideline
+N: Read the label of a packet from your pharmacy together.
 = Plan B: weight × 75
 - Jamal, 8 kg :: 600 ml in 4 hours
 - 150 ml each hour
@@ -245,11 +250,6 @@ N: Calculate Li, 7 kg, on the board: 210 ml, then 490 ml.
 - Look at arms and buttocks
 - Malnourished :: no plan C
 N: Stop the class here. Everybody presses the back of the own foot and counts to three.
-= Zinc: the number has changed
-- For years :: 20 mg a day
-- WHO, 2024 :: suggests 5 mg
-- You :: follow the national guideline
-N: Read the label of a packet from your pharmacy together.
 #9
 = The heaviest child can be the hungriest @ph-pitting
 - Press three seconds, both feet
@@ -266,6 +266,11 @@ N: Nobody forces the child. Ask why a child who does not eat has an infection un
 - No sugar store :: feed every 2 hours
 - No fever :: does not prove safety
 N: Students give one nursing rule for each change.
+= Ten steps on one calendar @ch09-tensteps
+- Iron only from week 2
+- F-75 first, food to catch up later
+- Love and play from day 1
+N: Cover the names and let the class rebuild the calendar.
 = The first hour, before the paper
 - Sugar
 - Warmth
@@ -277,11 +282,6 @@ N: Act it with the doll and a clock. The admission form waits.
 - Eyelids, liver, neck veins
 - Stop, call
 N: Read numbers from cards. The class calls "go on" or "stop".
-= Ten steps on one calendar @ch09-tensteps
-- Iron only from week 2
-- F-75 first, food to catch up later
-- Love and play from day 1
-N: Cover the names and let the class rebuild the calendar.
 = F-75: small and through the night
 - Day 1 and 2 :: 11 ml/kg every 2 hours
 - 5.2 kg :: 57, by the table 55 ml
@@ -308,16 +308,16 @@ N: Show the rash of measles beside it, and let students decide within a minute.
 - Back round, neck not bent
 - Watch the face, not the needle
 N: Practise the hold with a doll. Say aloud: colour, breathing, probe.
-= A fit: clock, side, sugar @ph-sideposition
-- Nothing between the teeth
-- 5 minutes :: medicine by order
-- Then count the breathing
-N: Run it with the doll in real time. The five minutes feel long; this is the lesson.
 = Typhoid, week three: hard belly
 - Fever falls suddenly
 - Pulse rises
 - Nothing by mouth, surgeon now
 N: Ask why the family is happy at this moment, and what you say to them.
+= A fit: clock, side, sugar @ph-sideposition
+- Nothing between the teeth
+- 5 minutes :: medicine by order
+- Then count the breathing
+N: Run it with the doll in real time. The five minutes feel long; this is the lesson.
 = Describe a rash in six words
 - Where it began, flat or raised
 - Filled, colour on this skin
@@ -329,16 +329,16 @@ N: One student describes a photograph, the others draw it without seeing it.
 - Never above the adult dose
 - Does it fit this child?
 N: Calculate Sara together. Then show 5 ml of the drops: more than five times too much.
-= A nod is not a check @ch11-check
-- Each person calculates alone
-- Then compare aloud
-- The family is the last check
-N: Act a false check with a planted error. See if the class notices.
 = Zeros kill
 - Write 0.5 mg, not .5 mg
 - Write 5 mg, not 5.0 mg
 - Write "units" and "micrograms" in full
 N: Write both forms badly on the board and let students read them from the last row.
+= A nod is not a check @ch11-check
+- Each person calculates alone
+- Then compare aloud
+- The family is the last check
+N: Act a false check with a planted error. See if the class notices.
 = Upright, into the cheek @ph-oralsyringe
 - Small amounts, wait
 - Never by force or lying

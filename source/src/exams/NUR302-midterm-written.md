@@ -2,7 +2,7 @@
 
 **17.** Calculate and decide. Ayumi was born on 12 March 2025. Today is 5 November 2026. (i) How old is she in completed months? (ii) She does not lie still, so you measure her standing: 79.6 cm. What do you write as length? (iii) Her weight was 8.9 kg at 15 months and 9.0 kg at 17 months; today it is 8.9 kg. Name the pattern of the line, and write one question for her caregiver. (iv) Her MUAC is 123 mm, and there is no oedema. Give the class. (4 marks)
 
-**18.** (i) Name two findings that you can see from the door, before you touch a child, and that make you worry. (ii) Bo, 2 years, 11 kg, was admitted with pneumonia yesterday. Now he breathes 58 times with strong indrawing, his SpO₂ is 86% in air, and he answers only to your voice. Oxygen has just been started. Write the **A** and the **R** of your SBAR call. (4 marks)
+**18.** (i) Name two findings that you can see from the door, before you touch a child, and that make you worry. (ii) Bo, 2 years, 11 kg, was admitted with pneumonia yesterday. Now he breathes 58 times with strong indrawing, his SpO₂ is 86% in air, and he answers only to your voice. Oxygen has just been started. Write the A and the R of your SBAR call. (4 marks)
 
 **19.** Rafael, 2 years, comes from a town without malaria. He has 38.6 °C, a rash from the face down to the legs since yesterday, a cough and clear red eyes. In his mouth are three small sores. He breathes 44 times, has no indrawing, and he drinks. (i) Give two classes with their colours. (ii) A colleague says, "Let him sit in the waiting room until his turn. And his little brother has a cold, so no vaccine for him today." Judge both sentences, each with a reason. (4 marks)
 

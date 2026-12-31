@@ -118,14 +118,16 @@
 #12|National schedule, five vaccine cards, pictures of vial monitors, emergency box, 1 ml syringe, doll
 10|Opening case: Samuel|Read the case|Count the missed chances|Opening case
 20|The schedule, and when to wait|Read one card aloud with the table|Plan today's vaccines for three cards
-15|Cold, and safe|Show monitors: use or throw away|Decide for six vials
-20|Anaphylaxis|Run two minutes with the doll|Calculate the volume for two weights; practise lying down, thigh, call
+10|Cold, and safe|Show monitors: use or throw away|Decide for four vials
+15|Anaphylaxis|Run two minutes with the doll|Calculate the volume for two weights; practise lying down, thigh, call
 15|The parent who doubts|Act Vera with fear in her voice|Answer with a question, then ask permission
-10|Check and close|Ask self-test questions 1, 2 and 6|Write one question that you will ask a parent who doubts|Self-test
+15|Class activity: today's plan|Give the five tasks|Solve in pairs with the schedule|Class activity
+5|Check and close|Ask self-test questions 1 and 6|Write one question that you will ask a parent who doubts|Self-test
 #13|Cloth doll, bandage, cannula without needle, body map, METHOD card, name of a person who can listen
 10|Opening case: Pavel|Say who can listen today; read the case|Name the stage on each of the three days|Opening case
-15|Separation|Draw the three stages|Write two new visiting rules
-20|Prepare a child|Show the day of an operation on the doll|Practise with a partner; use true words
+10|Separation|Draw the three stages|Say what each stage means
+15|Prepare a child|Show the day of an operation on the doll|Practise with a partner; use true words
 25|When someone harms a child|Explain signs and steps calmly; show a body map|Say the three sentences to a child who tells; name the office in your country
 10|Going home, and when a child dies|Show METHOD; read the words for the sister|Say three signs that a family must know by heart
-10|Check and close|Ask self-test questions 1, 4 and 5; name again who can listen|Write one thing that you take to the ward|Self-test
+15|Class activity: five situations|Give one case to each group|Work in groups of four, then present|Class activity
+5|Check and close|Ask self-test questions 4 and 5; name again who can listen|Write one thing that you take to the ward|Self-test
