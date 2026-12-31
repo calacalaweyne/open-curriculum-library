@@ -190,7 +190,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Capstone Project | RES401 Graduation Project | Complete |
 | Capstone Project I | CSC490 Graduation Project I | To be written |
 | Capstone Project II | CSC491 Graduation Project II | To be written |
-| Care of Older People | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Care of Older People | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Case Management | SWK401 Case Management | To be written |
 | Case Management in Social Work | SWK401 Case Management | To be written |
 | Case Work Management | SWK401 Case Management | To be written |
@@ -204,8 +204,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Chemistry of the Environment | ENV202 Environmental Chemistry | To be written |
 | Child and Adolescent Development | EDU102 Child and Adolescent Development | To be written |
 | Child Development | EDU102 Child and Adolescent Development | To be written |
-| Child Health | NUR302 Child Health Nursing I | Complete |
-| Child Health Nursing I | NUR302 Child Health Nursing I | Complete |
+| Child Health | NUR302 Child Health Nursing I | Outline ready |
+| Child Health Nursing I | NUR302 Child Health Nursing I | Outline ready |
 | Child Health Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Child Protection | SWK302 Child Protection | To be written |
 | Child Protection and Welfare | SWK302 Child Protection | To be written |
@@ -265,8 +265,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Commercial Correspondence | BUS110 Business Communication | To be written |
 | Commercial Law | LAW201 Business Law | To be written |
 | Commercial Mathematics | MAT110 Business Mathematics | To be written |
-| Communicable and Non-communicable Diseases | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Communicable and Noncommunicable Diseases | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Communicable and Non-communicable Diseases | EPI304 Communicable and Non-communicable Diseases | Complete |
+| Communicable and Noncommunicable Diseases | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Communicable Disease Control | EPI302 Communicable Diseases | Outline ready |
 | Communicable Disease Epidemiology | EPI301 Epidemiology and Communicable Disease Control | Outline ready |
 | Communicable Diseases | EPI302 Communicable Diseases | Outline ready |
@@ -347,7 +347,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Contract Law | LAW202 Law of Contract | To be written |
 | Control Engineering | EEE306 Control Systems | To be written |
 | Control of Communicable Diseases | EPI302 Communicable Diseases | Outline ready |
-| Control of Diseases | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Control of Diseases | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Control Systems | EEE306 Control Systems | To be written |
 | Conveyancing and Drafting | LAW404 Legal Drafting | To be written |
 | Corporate Accounting I | ACC201 Intermediate Accounting I | To be written |
@@ -446,9 +446,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | Discrete Mathematics | CSC110 Discrete Mathematics | To be written |
 | Discrete Maths | CSC110 Discrete Mathematics | To be written |
 | Discrete Structures | CSC110 Discrete Mathematics | To be written |
-| Disease Control | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Disease Prevention and Control | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Diseases of Public Health Importance | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Disease Control | EPI304 Communicable and Non-communicable Diseases | Complete |
+| Disease Prevention and Control | EPI304 Communicable and Non-communicable Diseases | Complete |
+| Diseases of Public Health Importance | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Dissertation | AGR490 Graduation Project | To be written |
 | Dissertation | BUS490 Graduation Project | To be written |
 | Dissertation | RES401 Graduation Project | Complete |
@@ -761,10 +761,10 @@ Universities use different names for the same course. This list has 1766 titles 
 | Geometry for Teachers | MAT203 Geometry | To be written |
 | Geotechnical Engineering I | CIV302 Soil Mechanics | To be written |
 | Geotechnical Engineering II | CIV401 Foundation Engineering | To be written |
-| Geriatric Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
-| Gerontological Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Geriatric Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
+| Gerontological Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Gerontological Social Work | SWK405 Social Work with Older People | To be written |
-| Gerontology | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Gerontology | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | GIS | ENV301 Geographic Information Systems | To be written |
 | Government Accounting | ACC401 Public Sector Accounting | To be written |
 | Government and Administration | PAD101 Introduction to Public Administration | To be written |
@@ -858,7 +858,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Hydrology and Water Management | ENV302 Water Resources Management | To be written |
 | ICU Nursing | NUR401 Emergency and Critical Care Nursing | Outline ready |
 | IELTS Preparation | ENG115 English Test Preparation | Outline ready |
-| IMCI | NUR302 Child Health Nursing I | Complete |
+| IMCI | NUR302 Child Health Nursing I | Outline ready |
 | Inclusive Education | EDU303 Inclusive Education | To be written |
 | Inclusive Teaching | EDU303 Inclusive Education | To be written |
 | Industrial Attachment | BUS480 Business Internship | To be written |
@@ -886,7 +886,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Instrumentation and Measurement | EEE405 Instrumentation and Measurement | To be written |
 | Insurance | FIN402 Risk Management and Insurance | To be written |
 | Integral Calculus | MAT102 Calculus II | To be written |
-| Integrated Management of Childhood Illness | NUR302 Child Health Nursing I | Complete |
+| Integrated Management of Childhood Illness | NUR302 Child Health Nursing I | Outline ready |
 | Integrated Water Resources Management | ENV302 Water Resources Management | To be written |
 | Integration Seminar | SWK406 Integration Seminar | To be written |
 | Intelligent Systems | CSC306 Artificial Intelligence | To be written |
@@ -1276,7 +1276,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Obstetrics and Gynaecology Nursing | NUR301 Maternal Health Nursing I | Complete |
 | Occupational Health | ENV404 Environmental Health | To be written |
 | Oceanography | ENV406 Coastal and Marine Environment | To be written |
-| Older Adult, Rehabilitation and Palliative Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Older Adult, Rehabilitation and Palliative Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Olericulture and Pomology | AGR303 Horticulture | To be written |
 | Online Marketing | MKT301 Digital Marketing | To be written |
 | Open Channel Hydraulics | CIV303 Hydraulics and Hydrology | To be written |
@@ -1292,10 +1292,10 @@ Universities use different names for the same course. This list has 1766 titles 
 | Organisational Leadership | MGT402 Leadership and Change | To be written |
 | Organisational Theory and Behaviour | MGT202 Organisational Behaviour | To be written |
 | Organizational Behavior | MGT202 Organisational Behaviour | To be written |
-| Paediatric Nursing | NUR302 Child Health Nursing I | Complete |
+| Paediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
 | Paediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
-| Paediatrics I | NUR302 Child Health Nursing I | Complete |
-| Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Paediatrics I | NUR302 Child Health Nursing I | Outline ready |
+| Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Parasitology | MIC201 Microbiology and Parasitology | Complete |
 | Pastoral Economics | ANS402 Livestock Marketing and Pastoral Economy | To be written |
 | Pastoralism | ANS402 Livestock Marketing and Pastoral Economy | To be written |
@@ -1308,7 +1308,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Peace Studies | POL301 Peace and Conflict Studies | To be written |
 | Peacebuilding | POL301 Peace and Conflict Studies | To be written |
 | Pedagogy | EDU202 General Teaching Methods | To be written |
-| Pediatric Nursing | NUR302 Child Health Nursing I | Complete |
+| Pediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
 | Pediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Pedology | AGR201 Soil Science | To be written |
 | Penal Law | LAW203 Criminal Law | To be written |
@@ -1470,7 +1470,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Public Health Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Public Health Nursing I | NUR204 Community Health Nursing I | Complete |
 | Public Health Nursing II | NUR402 Community Health Nursing II | Outline ready |
-| Public Health Problems | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Public Health Problems | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Public International Law | LAW305 International Law | To be written |
 | Public Management | PAD201 Public Sector Management | To be written |
 | Public Personnel Administration | PAD302 Human Resources in Public Service | To be written |
@@ -1503,7 +1503,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Refrigeration and Air Conditioning | MEC401 Refrigeration and Air Conditioning | To be written |
 | Refugee Health | NUR404 Humanitarian and Disaster Nursing | Outline ready |
 | Refugee Studies | SWK307 Migration and Displacement | To be written |
-| Rehabilitation Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Rehabilitation Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Reinforced Concrete | CIV304 Reinforced Concrete Design | To be written |
 | Reinforced Concrete Design | CIV304 Reinforced Concrete Design | To be written |
 | Reliability Engineering | MEC403 Maintenance Engineering | To be written |

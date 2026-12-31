@@ -141,28 +141,28 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | 2. Measuring disease | EPI201 Epidemiology, chapter 3: Measuring frequency | Yes | Attack rate and case fatality |
 | 4. Screening and surveillance | EPI201 Epidemiology, chapter 12: Screening | Yes | Surveillance from EPI201 Surveillance and outbreak investigation |
 | 5. Outbreak investigation | EPI201 Epidemiology, chapter 13: Surveillance and outbreak investigation | Yes | Ten steps in order |
-| 6. Cholera and other diarrhoeal disease | EPI304 Communicable and Non-communicable Diseases, chapter 3: Diseases from water and food | Not yet | One full week for cholera |
-| 10. HIV, hepatitis and sexually transmitted infections | EPI304 Communicable and Non-communicable Diseases, chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Not yet | Nothing new |
-| 11. Neglected and animal-related diseases | EPI304 Communicable and Non-communicable Diseases, chapter 5: Diseases from insects and animals | Not yet | Schistosomiasis |
-| 13. Non-communicable disease epidemiology | EPI304 Communicable and Non-communicable Diseases, chapter 8: Risk factors of non-communicable disease | Not yet | Burden in numbers |
+| 6. Cholera and other diarrhoeal disease | EPI304 Communicable and Non-communicable Diseases, chapter 3: Diseases from water and food | Yes | One full week for cholera |
+| 10. HIV, hepatitis and sexually transmitted infections | EPI304 Communicable and Non-communicable Diseases, chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Yes | Nothing new |
+| 11. Neglected and animal-related diseases | EPI304 Communicable and Non-communicable Diseases, chapter 5: Diseases from insects and animals | Yes | Schistosomiasis |
+| 13. Non-communicable disease epidemiology | EPI304 Communicable and Non-communicable Diseases, chapter 8: Risk factors of non-communicable disease | Yes | Burden in numbers |
 
 ## EPI302 Communicable Diseases
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 1. Principles of communicable disease | EPI304 Communicable and Non-communicable Diseases, chapter 2: How infections spread and are stopped | Not yet | Reservoir, carrier and herd immunity |
-| 3. Diarrhoeal disease and cholera | EPI304 Communicable and Non-communicable Diseases, chapter 3: Diseases from water and food | Not yet | Treatment points; one full week for cholera |
-| 11. HIV and sexually transmitted infections | EPI304 Communicable and Non-communicable Diseases, chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Not yet | Partners; lifelong treatment |
+| 1. Principles of communicable disease | EPI304 Communicable and Non-communicable Diseases, chapter 2: How infections spread and are stopped | Yes | Reservoir, carrier and herd immunity |
+| 3. Diarrhoeal disease and cholera | EPI304 Communicable and Non-communicable Diseases, chapter 3: Diseases from water and food | Yes | Treatment points; one full week for cholera |
+| 11. HIV and sexually transmitted infections | EPI304 Communicable and Non-communicable Diseases, chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Yes | Partners; lifelong treatment |
 
 ## EPI303 Non-communicable Diseases
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 2. Shared risk factors | EPI304 Communicable and Non-communicable Diseases, chapter 8: Risk factors of non-communicable disease | Not yet | Risk surveys; body measures |
-| 4. High blood pressure | EPI304 Communicable and Non-communicable Diseases, chapter 9: Blood pressure, heart disease and stroke | Not yet | Long-term treatment and follow-up |
-| 6. Diabetes | EPI304 Communicable and Non-communicable Diseases, chapter 10: Diabetes | Not yet | Eyes and kidneys; low glucose |
-| 7. Chronic respiratory disease | EPI304 Communicable and Non-communicable Diseases, chapter 11: Asthma, chronic lung disease and cancer | Not yet | Smoke at home and at work |
-| 10. Mental health and neurological conditions | EPI304 Communicable and Non-communicable Diseases, chapter 12: Mental health, epilepsy and injury | Not yet | Anxiety and dementia |
+| 2. Shared risk factors | EPI304 Communicable and Non-communicable Diseases, chapter 8: Risk factors of non-communicable disease | Yes | Risk surveys; body measures |
+| 4. High blood pressure | EPI304 Communicable and Non-communicable Diseases, chapter 9: Blood pressure, heart disease and stroke | Yes | Long-term treatment and follow-up |
+| 6. Diabetes | EPI304 Communicable and Non-communicable Diseases, chapter 10: Diabetes | Yes | Eyes and kidneys; low glucose |
+| 7. Chronic respiratory disease | EPI304 Communicable and Non-communicable Diseases, chapter 11: Asthma, chronic lung disease and cancer | Yes | Smoke at home and at work |
+| 10. Mental health and neurological conditions | EPI304 Communicable and Non-communicable Diseases, chapter 12: Mental health, epilepsy and injury | Yes | Anxiety and dementia |
 
 ## EPI304 Communicable and Non-communicable Diseases
 
@@ -203,7 +203,7 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 5. Long-term illness in the community | EPI304 Communicable and Non-communicable Diseases, chapter 13: One health centre for all | Not yet | Home visits; registers |
+| 5. Long-term illness in the community | EPI304 Communicable and Non-communicable Diseases, chapter 13: One health centre for all | Yes | Home visits; registers |
 
 ## PAT201 Pathophysiology
 

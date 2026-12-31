@@ -71,7 +71,7 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 5. Long-term illness in the community | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 13: One health centre for all | Home visits; registers |
+| 5. Long-term illness in the community | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 13: One health centre for all (ready) | Home visits; registers |
 
 ## Assessment
 

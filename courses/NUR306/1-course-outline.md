@@ -33,12 +33,12 @@ The course has 9 chapters. The schedule fits a 15-week semester, with a midterm 
 
 | Week | Chapter | Topic | Content |
 |---|---|---|---|
-| 1–2 | 1 | Ageing and assessment of older people | Normal change; attitudes; respect for elders and hidden neglect; function; memory; medicines; family; home |
-| 3 | 2 | Falls and frailty | Risk; prevention; bone health |
-| 4 | 3 | Confusion and dementia | Delirium as an emergency; communication; safety |
-| 5 | 4 | Continence, skin and nutrition | Practical care; pressure injury; dignity |
-| 6 | 5 | Medicines in later life | Many medicines; side effects; simplification |
-| 7 | 6 | Rehabilitation, disability and inclusion | Goals; positioning; exercises; stroke and spinal injury; models; rights; assistive devices; community rehabilitation |
+| 1 | 1 | Ageing and assessment of older people | Normal change; attitudes; respect for elders and hidden neglect; function; memory; medicines; family; home |
+| 2 | 2 | Falls and frailty | Risk; prevention; bone health |
+| 3 | 3 | Confusion and dementia | Delirium as an emergency; communication; safety |
+| 4 | 4 | Continence, skin and nutrition | Practical care; pressure injury; dignity |
+| 5 | 5 | Medicines in later life | Many medicines; side effects; simplification |
+| 6–7 | 6 | Rehabilitation, disability and inclusion | Goals; positioning; exercises; stroke and spinal injury; models; rights; assistive devices; community rehabilitation |
 | 8 | – | Midterm | Review and midterm examination; feedback on progress |
 | 9–10 | 7 | Palliative care, pain and symptom relief | Principles; who needs it; common myths; pain assessment; opioid safety; breathlessness; nausea; wounds |
 | 11 | 8 | Communication in serious illness | Truth, hope and family requests for silence; decisions |

@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-34 courses are complete, 32 have an outline, and 338 are still to be written.
+35 courses are complete, 31 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -42,10 +42,10 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Complete |
 | 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Complete |
 | 5 | EPI201 | Epidemiology | 2 (2-0-0) | Complete |
-| 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Outline ready |
+| 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Complete |
 | 5 | NUR301 | Maternal Health Nursing I | 6 (3-1-2) | Complete |
-| 5 | NUR302 | Child Health Nursing I | 5 (3-0-2) | Complete |
-| 5 | NUR306 | Older Adult, Rehabilitation and Palliative Nursing | 2 (2-0-0) | Outline ready |
+| 5 | NUR302 | Child Health Nursing I | 5 (3-0-2) | Outline ready |
+| 5 | NUR306 | Older Adult, Rehabilitation and Palliative Nursing | 2 (2-0-0) | Complete |
 | 6 | ETH301 | Nursing Ethics and Health Law | 2 (2-0-0) | Complete |
 | 6 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready |
 | 6 | RES301 | Research Methods in Nursing | 3 (3-0-0) | Complete |

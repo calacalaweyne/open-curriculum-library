@@ -76,11 +76,11 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 2. Shared risk factors | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 8: Risk factors of non-communicable disease | Risk surveys; body measures |
-| 4. High blood pressure | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 9: Blood pressure, heart disease and stroke | Long-term treatment and follow-up |
-| 6. Diabetes | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 10: Diabetes | Eyes and kidneys; low glucose |
-| 7. Chronic respiratory disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 11: Asthma, chronic lung disease and cancer | Smoke at home and at work |
-| 10. Mental health and neurological conditions | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 12: Mental health, epilepsy and injury | Anxiety and dementia |
+| 2. Shared risk factors | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 8: Risk factors of non-communicable disease (ready) | Risk surveys; body measures |
+| 4. High blood pressure | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 9: Blood pressure, heart disease and stroke (ready) | Long-term treatment and follow-up |
+| 6. Diabetes | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 10: Diabetes (ready) | Eyes and kidneys; low glucose |
+| 7. Chronic respiratory disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 11: Asthma, chronic lung disease and cancer (ready) | Smoke at home and at work |
+| 10. Mental health and neurological conditions | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 12: Mental health, epilepsy and injury (ready) | Anxiety and dementia |
 
 ## Assessment
 
