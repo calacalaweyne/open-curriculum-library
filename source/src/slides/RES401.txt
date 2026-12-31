@@ -1,0 +1,261 @@
+#1
+= Five papers, or no data @gp01-gate
+- Not even a pilot test
+- A yes on the telephone is not enough
+- Agree on a last date and a second plan
+N: Each group lays its papers on the table. What is here, what is missing?
+= One leads, a second one knows it @gp01-team
+- One page, signed by all
+- Fixed day and hour each week
+- Order of the names is agreed today
+N: Groups fill in who leads and who knows each part.
+= Your supervisor asks, you do the work
+- Send your text two days before
+- Bring one or two clear questions
+- Write the decisions down, both sign
+N: Play a bad meeting and a good meeting, one minute each.
+= Writing begins in week 1 @gp01-weeks
+- Two sentences each day
+- Mark holidays and examinations now
+- Which week is the most dangerous one?
+N: Students mark their own 15 weeks.
+#2
+= A pilot test is the whole study in small @gp02-pilot
+- About ten people, with consent
+- They are not in the results
+- Watch the face, look at the clock
+N: Ask what the group learned about the question on schooling.
+= New question, other people, more risk: ask again
+- Clearer word :: record, supervisor signs
+- New question :: committee first
+- Not sure? Ask
+N: Read six changes. Students hold up a green or a red card.
+= Train everybody, also yourselves
+- Consent, tool, practice, secrecy, danger
+- Do not say which result you hope for
+N: Ask why a helper should not know what you hope to find.
+= Two people, one pair of hands @gp02-agree
+- Same in 7 of 10 :: make a clearer rule
+- Aim :: at least 9 of 10 on each step
+N: Then start the class activity with washing hands.
+#3
+= The first two minutes decide
+- Name, aim, time, "You may say no"
+- "Tell me in your own words"
+- A no is a complete answer
+N: Say the invitation once badly and once well.
+= Three parts of a day @gp03-day
+- Invited = took part + said no
+- Take the next one on the list, not the friendly one
+N: Ask what can be prepared the evening before.
+= Twenty seconds save a sheet
+- Number, no name
+- Every box filled, easy to read
+- Then show the right way, as promised
+N: Give out one filled sheet with three errors.
+= Names here, answers there
+- Two locked places
+- No pictures, no chat groups
+- The key stays with the supervisor
+N: Ask what a lost telephone could tell a stranger.
+= The person comes before the study
+- Very ill child :: stop, bring the child to the nurse
+- Violence or wish to die :: stay, call the named person
+N: Each group says the name and number that stand in its plan.
+#4
+= Three days below the plan: act @gp04-count
+- More days, more trained helpers
+- Never people who do not fit
+- 212 honest sheets are better than 270 invented ones
+N: Ask what the group could have done on day 5.
+= Quality falls slowly
+- Look at five sheets each day
+- Watch each collector once
+- Compare the collectors
+N: Ask who should look: the one who filled in the sheet, or another person?
+= A sign is not a proof
+- Too fast, too perfect, no refusals
+- Supervisor first, not the group chat
+- Compare with forms and register
+N: Come back to Omar's 22 sheets. Real, but not chosen by chance.
+= Half a page each day
+- What was difficult, who said no, what was decided
+- No names
+- In week 10 it becomes your discussion
+N: Students write five lines about today.
+= Close it in order
+- Count, compare, lock, sign
+- Keep spoiled sheets
+- Say thank you, and name the day of the result
+N: Go through the list for the group's own study.
+#5
+= Let the file help you
+- Limits :: 311 is refused
+- Lists :: 0, 1, 9
+- Enter in blocks of 25, then stand up
+N: Show data validation in a spreadsheet, or draw it on the board.
+= Two files, one paper @gp05-enter
+- 53 of 4,416 cells :: 1.2%
+- The paper decides, not the feeling
+- Little time? At least every tenth sheet twice
+N: Calculate the share for the students' own numbers.
+= Count, look, compare, write
+- Impossible :: repair from the paper, or missing
+- Rare :: stays in
+- Each change stands in the log
+N: What do we do with a school time of 45 years?
+= Freeze the clean file
+- Read only, date, two signatures
+- Analyse only a copy
+- A later error :: repair, log, calculate all again
+N: Let one group show its folder.
+#6
+= Who are they? Then: what is different?
+- Follow your plan line by line
+- Keep a diary of the analysis
+- A program also calculates nonsense
+N: Ask who the 276 people are, before any test.
+= Show who is missing @gp06-flow
+- Invited, said no and why, took part
+- Those who said no may be different
+N: Students draw the flow of their own study.
+= Table 1 stands alone
+- Number and percentage, and of how many
+- Few people :: no decimals
+- Say what is missing
+N: Then start the class activity with the bad table.
+= The weakest step is what helps the clinic @gp06-steps
+- 151 of 276 make no error :: 54.7%
+- 95% interval :: 48.8 to 60.6%
+- Calculate it twice
+N: Calculate the interval once on the board.
+#7
+= How much comes before p
+- 24.4 points, interval 12.8 to 36.1
+- p does not say how large or how important
+N: Ask what p < 0.001 does not tell us.
+= Is schooling behind it? @gp07-layers
+- Smaller inside the layers, but still there
+- Fewer people in a layer :: less sure
+- "Was linked with", not "caused"
+N: Let the class say in one sentence what they see.
+= No difference is a result
+- Give the difference and the interval
+- Small study :: cannot exclude
+- Never "almost significant"
+N: Repair three sentences on the board.
+= Words explain the numbers
+- Theme as a sentence, quotation, number
+- Keep the voice that does not fit
+N: Which quotation explains the weakest step?
+#8
+= Objectives are your headings @gp08-order
+- Three to five tables and figures
+- Additional findings carry this name
+N: Students write their headings now.
+= Table, figure or sentence?
+- One or two numbers :: sentence
+- Exact values :: table
+- Pattern or time :: figure
+N: Read eight results. The class decides.
+= Say what one sees, not what stands there
+- Message, number, detail, exception
+- Weak :: "Table 2 shows the results"
+N: Improve one sentence of a student with permission.
+= "Only" is an opinion
+- Results :: what we found
+- Discussion :: what it may mean
+N: Then start the repair activity.
+#9
+= Begin with the answer @gp09-hourglass
+- Main finding, other studies, reasons, limits, meaning
+- No new results here
+N: Each student says the main finding in one sentence.
+= Different result? Look at the methods first
+- They asked, we observed
+- Other people, definition, time
+- Do not hide the study that does not fit
+N: Compare study A and the study of the group.
+= Three or four limits, each with a direction @gp09-limits
+- What, which way, how much?
+- Name the strengths too
+N: Ask in which direction being watched pulls the result.
+= Who does what on Monday?
+- Each piece of advice has its finding
+- "More research is needed" says nothing
+N: Come back to the last paragraph of the opening case.
+#10
+= Write what you did @gp10-tense
+- Read your weekly records
+- Name each change and its reason
+N: Ask if it is bad that the plan was changed.
+= Two pages of introduction
+- Problem, known, gap, aim
+- Repeat the search for the last year
+- Never bend the objectives to the results
+N: Students mark the four parts in their proposal.
+= The test of the stranger
+- STROBE :: 22 points, page beside each one
+- COREQ :: for interviews
+- Could a nurse in another town repeat it?
+N: Give one methods section to another group for five minutes.
+#11
+= Most people read only this @gp11-abstract
+- It stands alone
+- Write it last
+- Main result with its interval
+N: Read the model aloud. Students mark the four parts.
+= Open every source once more
+- In the text and in the list
+- Does it exist? Does it say this?
+- A tool can invent references
+N: One reads aloud, the other ticks the list.
+= Equal words are not yet guilt @gp11-words
+- List of references :: normal
+- Several lines from one source :: write it again, cite
+- There is no magic percentage
+N: Come back to the 31% of the opening case.
+= Thank you, who did what, who paid
+- No names of participants
+- Tools used, and for what
+N: Students write their last page now.
+#12
+= First large, then small @gp12-rounds
+- One question in each round
+- Four different days
+N: Then start the class activity with the paragraph on pain.
+= Ten numbers, checked everywhere
+- File, abstract, results, discussion, slides
+- 54.7, 55.1 or "nearly 60"?
+- One person holds the file at the end
+N: Groups begin their own table of numbers.
+= Answer every comment
+- Done, and on which page
+- Not done, and why
+- A comment is about the text, not about you
+N: Show a list of answers from an earlier year without names.
+= One day before the deadline
+- Opens on another computer
+- All have signed
+- No names, no signed forms, no raw data
+N: Repeat the date and the way to hand in.
+#13
+= One slide, one message @gp13-slides
+- "About half prepare it correctly"
+- Everybody speaks
+- Two large sheets if the power fails
+N: Students change three titles into messages.
+= Listen, one sentence, one reason
+- Name weak points first
+- "We do not know. We could find it out by ..."
+N: Ask each group one difficult question.
+= Give it back @gp13-share
+- Caregivers, health centre, university, committee
+- Bad news first in private
+- About the system, not about a person
+N: One group tells the result to a mother in 20 seconds.
+= Close the study
+- Destroy the list of names on the promised date
+- Delete copies on telephones and in chats
+- Final note to the committee
+N: Fill in the last form together.
