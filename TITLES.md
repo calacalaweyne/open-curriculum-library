@@ -190,7 +190,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Capstone Project | RES401 Graduation Project | Complete |
 | Capstone Project I | CSC490 Graduation Project I | To be written |
 | Capstone Project II | CSC491 Graduation Project II | To be written |
-| Care of Older People | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Care of Older People | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Case Management | SWK401 Case Management | To be written |
 | Case Management in Social Work | SWK401 Case Management | To be written |
 | Case Work Management | SWK401 Case Management | To be written |
@@ -761,10 +761,10 @@ Universities use different names for the same course. This list has 1766 titles 
 | Geometry for Teachers | MAT203 Geometry | To be written |
 | Geotechnical Engineering I | CIV302 Soil Mechanics | To be written |
 | Geotechnical Engineering II | CIV401 Foundation Engineering | To be written |
-| Geriatric Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
-| Gerontological Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Geriatric Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
+| Gerontological Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Gerontological Social Work | SWK405 Social Work with Older People | To be written |
-| Gerontology | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Gerontology | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | GIS | ENV301 Geographic Information Systems | To be written |
 | Government Accounting | ACC401 Public Sector Accounting | To be written |
 | Government and Administration | PAD101 Introduction to Public Administration | To be written |
@@ -1276,7 +1276,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Obstetrics and Gynaecology Nursing | NUR301 Maternal Health Nursing I | Complete |
 | Occupational Health | ENV404 Environmental Health | To be written |
 | Oceanography | ENV406 Coastal and Marine Environment | To be written |
-| Older Adult, Rehabilitation and Palliative Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Older Adult, Rehabilitation and Palliative Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Olericulture and Pomology | AGR303 Horticulture | To be written |
 | Online Marketing | MKT301 Digital Marketing | To be written |
 | Open Channel Hydraulics | CIV303 Hydraulics and Hydrology | To be written |
@@ -1295,7 +1295,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Paediatric Nursing | NUR302 Child Health Nursing I | Outline ready |
 | Paediatric Nursing II | NUR304 Child Health Nursing II | Outline ready |
 | Paediatrics I | NUR302 Child Health Nursing I | Outline ready |
-| Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Palliative Care | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Parasitology | MIC201 Microbiology and Parasitology | Complete |
 | Pastoral Economics | ANS402 Livestock Marketing and Pastoral Economy | To be written |
 | Pastoralism | ANS402 Livestock Marketing and Pastoral Economy | To be written |
@@ -1503,7 +1503,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Refrigeration and Air Conditioning | MEC401 Refrigeration and Air Conditioning | To be written |
 | Refugee Health | NUR404 Humanitarian and Disaster Nursing | Outline ready |
 | Refugee Studies | SWK307 Migration and Displacement | To be written |
-| Rehabilitation Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
+| Rehabilitation Nursing | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Complete |
 | Reinforced Concrete | CIV304 Reinforced Concrete Design | To be written |
 | Reinforced Concrete Design | CIV304 Reinforced Concrete Design | To be written |
 | Reliability Engineering | MEC403 Maintenance Engineering | To be written |
