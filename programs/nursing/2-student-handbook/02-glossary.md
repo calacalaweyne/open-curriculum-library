@@ -1,6 +1,6 @@
 # Glossary
 
-2810 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+2803 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## *
 
@@ -23,6 +23,7 @@
 | Abdomen | The belly | |
 | Abduction | Movement away from the midline | |
 | Abduction and adduction | Moving away from and toward the middle | |
+| Ability to pay | What a person can give without losing basic needs | |
 | Abortion storm | Many animals lose their young at the same time | |
 | Abscess | A collection of pus in a tissue | |
 | Absolute address | Stays the same, with $ signs | |
@@ -44,9 +45,8 @@
 | Acidosis | Blood pH below 7.35 | |
 | Acknowledgement | The thank you at the end | |
 | ACT | Combination with an artemisinin | |
-| Action plan | Written plan of what to do when symptoms get worse | |
+| Action plan | A table of tasks with a lead, helpers, dates, resources and a measure | |
 | Action potential | One electrical nerve signal | |
-| Action threshold | Level of cases at which full response starts | |
 | Activated charcoal | Black powder that binds poison | |
 | Active | (grammar) A form in which the subject does the action | |
 | Active phase | From 5 cm to fully open, regular strong contractions | |
@@ -83,6 +83,7 @@
 | Adverb | (grammar) A word that says how, when, where, how often or how much | |
 | Adverse event | Harm that happens during health care | |
 | Advertisement | A text that offers a job or a thing | |
+| Advertising | Paid messages about a service or product | |
 | Advice | Words that say what is a good idea; there is no plural | |
 | Advocacy | Speaking for people's health needs with the people, to those who can change things | |
 | Advocate | Person who speaks up for another | |
@@ -107,7 +108,6 @@
 | Albumin | Main protein of blood plasma | |
 | Aldosterone | Hormone that keeps salt and water | |
 | Aldrete score | A recovery score of five signs, 0 to 2 each | |
-| Alert threshold | Level of cases at which you report and investigate | |
 | Alert value | Value that asks for a check and a plan | |
 | Alignment | Position of text: left, centre, right | |
 | Alkali | Base that dissolves in water | |
@@ -204,7 +204,6 @@
 | Assent | The agreement of a child who cannot yet give legal consent | |
 | Assessment | Collecting information about a person | |
 | Asset | A strength that the community can build on | |
-| Assisted partner notification | Health worker helps tell partners and offers them testing, with consent | |
 | Association | A statistical link between exposure and outcome | |
 | Assumption | Something taken as true without checking | |
 | Atelectasis | Closed alveoli | |
@@ -228,7 +227,6 @@
 | Attributable fraction | The share of the exposed people's cases due to the exposure | |
 | Audience | The people who listen | |
 | Audit | Comparing real practice with an agreed standard | |
-| AUDIT-C | The first three AUDIT questions, to find risky drinking | |
 | Augmentation | Medicine or breaking the waters to make labour stronger | |
 | Aura | Lights or blind spots before a migraine | |
 | Auscultation | Listening with a stethoscope | |
@@ -288,7 +286,6 @@
 | Benzodiazepine | Group of medicines that stop a seizure; can slow breathing | |
 | Bereaved | Having lost somebody by death | |
 | Bereavement | The time after a death | |
-| Best buys | Measures that WHO judges cheap and effective against NCDs | |
 | Best interests | What is best for this person as a whole | |
 | Beta blocker | Blocks adrenaline at the heart | |
 | Beta-carotene | Orange plant pigment that the body turns into vitamin A | |
@@ -309,7 +306,6 @@
 | Biomedicine | The medicine of hospitals, built on natural science | |
 | Biopsy | Small sample of tissue for examination | |
 | Biopsychosocial model | The idea that body, mind and life with others act together | |
-| Birth dose | Hepatitis B vaccine given within 24 hours of birth | |
 | Birth plan | Decisions for the birth and for an emergency | |
 | Birth preparedness | A plan for birth and emergency, made before labour | |
 | Birth spacing | Planning the time between births for the health of mother and child | |
@@ -327,6 +323,7 @@
 | Bond | Force that holds atoms together | |
 | Bone marrow | Soft tissue inside bone that makes blood cells or stores fat | |
 | Bone setter | A healer who treats broken bones and joints | |
+| Bonus | Extra pay for a result | |
 | Booster | Later dose that renews the memory | |
 | Border | Here: the point where the data stop | |
 | Bowel obstruction | Blocked bowel | |
@@ -341,6 +338,7 @@
 | Brand name | Name that a company gives | |
 | Braxton Hicks contractions | Irregular practice contractions, usually without pain | |
 | Breach | Care below the expected standard | |
+| Break-even point | The number at which income and costs are equal | |
 | Breakthrough pain | Sudden pain between regular doses | |
 | Breast awareness | Knowing how one's own breasts look and feel, and reporting change | |
 | Breast milk substitute | Formula or other food in place of breast milk | |
@@ -361,6 +359,7 @@
 | Burn shock | Low blood volume from plasma leaking after a large burn | |
 | Burnout | Three signs after long stress at work: no energy, distance, feeling less able | |
 | Burrow | Tunnel of the scabies mite in the skin | |
+| Business model | How a service creates value, delivers it and pays its costs | |
 | By chance | Without a plan, as when you throw a coin | |
 | By heart | From memory, word for word | |
 | Byte | Eight bits; space for one simple letter | |
@@ -391,7 +390,6 @@
 | Cardiac output | Blood pumped in one minute | |
 | Cardiac rehabilitation | Guided exercise and teaching after a heart attack | |
 | Cardiogenic | Caused by the heart | |
-| Cardiovascular disease | Disease of the heart and blood vessels | |
 | Careful language | Words that make a claim as strong as its evidence | |
 | Carer | A person who gives regular unpaid help, often a relative | |
 | Carrier | Healthy person with one recessive allele | |
@@ -400,6 +398,7 @@
 | Case definition | Clear rules for who counts as a case | |
 | Case fatality rate | The share of people with a disease who die of it | |
 | Case-control study | A study that starts from people with and without a disease and looks back at exposure | |
+| Cash flow | Money coming in and going out, by month | |
 | Catabolism | Breaking down large molecules | |
 | Catalyst | Speeds up a reaction and is not used up | |
 | Cataract | Cloudy lens | |
@@ -422,13 +421,14 @@
 | Cerebrospinal fluid | Clear fluid around brain and cord | |
 | Cerebrum | Largest part of the brain | |
 | Certain | Completely sure | |
+| Certificate | An official paper that says that something is true | |
 | Cervix | Lower narrow end of the uterus | |
-| Chain of infection | The six links through which an agent spreads | |
 | Chaining | Fixing a person with mental illness with chains or ropes | |
 | Chairperson | The person who leads a meeting | |
 | Chance | Luck | |
 | Chancre | Painless sore of early syphilis | |
 | Change your mind | To have a new opinion | |
+| Channel | The way in which people hear of a service and reach it | |
 | Chaperone | Second person who protects patient and staff | |
 | Charcot foot | Broken, changing bones in a foot without feeling | |
 | Chart | Picture of numbers | |
@@ -448,7 +448,6 @@
 | Chronic infection | Infection that lasts months or years | |
 | Chronic kidney disease | Damage for more than 3 months | |
 | Chronic pain | Pain longer than three months | |
-| Chronic respiratory disease | A long-lasting disease of the airways or lungs | |
 | Chronic suppurative otitis media | Pus through a hole in the eardrum for more than 2 weeks | |
 | Chyme | Mixed food that leaves the stomach | |
 | Circulating nurse | Non-sterile nurse who supplies, counts and records | |
@@ -489,7 +488,6 @@
 | Coercion | Forcing or threatening a person into a decision | |
 | Cognitive behavioural therapy | Treatment that works on thoughts, feelings and actions | |
 | Cognitive bias | A common, predictable error in thinking | |
-| Cohort | People who started care in the same period, followed together | |
 | Cohort study | A study that follows exposed and unexposed people forward to the outcome | |
 | Coincidence | Two things happen at the same time without a link | |
 | Cold chain | System that keeps vaccines at the correct temperature | |
@@ -504,13 +502,11 @@
 | Column | A line of a table from top to bottom | |
 | Coma | Deep unconsciousness | |
 | Combination | A way to choose items when the order does not matter | |
-| Combination prevention | Several prevention methods offered together | |
 | Combination therapy | Several medicines at the same time | |
 | Combining form | A root with its combining vowel, such as *cardi/o* | |
 | Combining vowel | A vowel, usually *o*, that joins two word parts | |
 | Comma | (language) The mark , that separates parts of a sentence | |
 | Common knowledge | A fact that most readers already know | |
-| Communicable disease | Disease from an agent that can pass to another person | |
 | Community | Group sharing a place or identity | |
 | Community assessment | Planned study of a community's health, strengths and problems, with its members | |
 | Community diagnosis | A statement of the main health problems and strengths of a community | |
@@ -581,20 +577,20 @@
 | Constipation | Hard or infrequent stool | |
 | Constitution | The highest law of a country | |
 | Contact | Each meeting for care, in the clinic or at home | |
-| Contact tracing | Finding and following up people exposed to a case | |
 | Contagious | Able to pass easily from person to person | |
 | Contaminated | Carrying organisms or harmful material | |
 | Continuity of care | Each new contact knows what was done before | |
 | Continuous bladder irrigation | Fluid that runs through the bladder to wash out blood | |
 | Continuum of care | One line of care from before pregnancy to childhood | |
 | Contraception | Preventing pregnancy | |
+| Contract | A written agreement that the law protects | |
 | Contraction | Muscle pulls and becomes shorter | |
 | Contracture | Joint fixed by shortened tissue | |
 | Contraindication | A reason why a treatment should not be used | |
 | Contrast | A difference between two things | |
+| Contribution | Price minus variable cost | |
 | Control | Part of a test used for comparison | |
 | Control group | The group without the new thing, used to compare | |
-| Control rate | Share of registered people with a recent reading below target | |
 | Controlled cord traction | Guided, gentle pull on the cord while the uterus is held | |
 | Controlled medicine | The law watches it closely | |
 | Convenience | How easy something is to reach and do | |
@@ -618,11 +614,10 @@
 | Correlation coefficient | A number from −1 to +1 for the strength of a straight-line relationship | |
 | Corticosteroid | Hormone medicine against inflammation | |
 | Cortisol | Hormone that helps the body in stress | |
-| Cough hygiene | Covering coughs and cleaning hands | |
 | Counter-argument | A point against a claim | |
 | Counter-referral | The note and plan sent back from the hospital to the health centre | |
 | Covalent bond | Shared pair of electrons | |
-| Coverage | Share of eligible people who received a service | |
+| Coverage | The share of people who need a service and received it | |
 | Crackles | Short clicking or bubbling added sounds | |
 | Cramp | Sudden painful contraction | |
 | Cranial nerve | Nerve that leaves the brain directly | |
@@ -633,8 +628,8 @@
 | Crepitus | Crackling felt or heard when a joint or broken bone moves | |
 | Criminal law | Law about acts against society, with punishment | |
 | Criterion | A measure used to judge options | |
+| Criterion (plural: criteria) | A point by which you judge | |
 | Critical appraisal | Judging how far a study can be trusted | |
-| Critical phase | Time when dengue fever falls and fluid may leak from the vessels | |
 | Critical result | Result that needs action at once | |
 | Critical thinking | Careful thinking about what to believe and what to do | |
 | Critical times | Moments when hands must be washed with soap | |
@@ -644,6 +639,7 @@
 | Cross-multiply | Multiply over the corners: a × d = b × c | |
 | Cross-reference | Link in the text that follows a number | |
 | Cross-sectional study | A study that measures exposure and outcome at one time | |
+| Cross-subsidy | Those who can pay help to carry the cost of those who cannot | |
 | Crowding | Too many people for the space of a home | |
 | CRP | Blood protein that rises in inflammation | |
 | Crude death rate | All deaths in a year for each 1,000 people | |
@@ -677,7 +673,7 @@
 |---|---|---|
 | Dalton's law | Partial pressures add up to the total | |
 | DALY | One lost year of healthy life | |
-| Danger sign | Sign that needs urgent care and referral | |
+| Danger sign | Sign that needs action at once | |
 | Data | Facts and numbers that were collected | |
 | Data breach | Loss or leak of private information | |
 | Data cleaning | Finding and repairing errors, with a record | |
@@ -737,7 +733,6 @@
 | Determiner | (grammar) A word before a noun that says which one, whose or how many | |
 | Devil's advocate | A person who argues against a plan on purpose | |
 | Deworming | Regular worm treatment for a whole group | |
-| Diabetes | Long-term raised blood glucose | |
 | Diabetes mellitus | Disease with high blood glucose | |
 | Diabetic ketoacidosis | High glucose, ketones and acid blood together | |
 | Diagnosis | Identification of a health problem | |
@@ -797,7 +792,7 @@
 | Dose range | Lowest to highest safe dose | |
 | Dose-response | More exposure gives more disease | |
 | Double | To become or make twice as large | |
-| Double burden | Many infections and many NCDs in the same population | |
+| Double burden | Undernutrition and overweight in the same community or home | |
 | Double burden of malnutrition | Undernutrition and overweight in the same place or person | |
 | Double entry | Two people enter the same data and compare | |
 | Doubt | The feeling that something may not be true | |
@@ -813,6 +808,7 @@
 | Droplet spread | Larger drops that fall within about 1 metre | |
 | Drought | Long time without enough rain | |
 | Dry mopping | Cleaning pus from the ear canal with a dry wick | |
+| Dual practice | Working in the public and the private sector at the same time | |
 | Dummy table | A result table with empty cells | |
 | Duplicate | The same medicine or group twice | |
 | Duration | How long a case lasts | |
@@ -835,7 +831,6 @@
 |---|---|---|
 | Eardrum | Thin wall between outer and middle ear | |
 | Early mobilisation | Getting the patient out of bed and walking soon after surgery | |
-| Early warning and response | Finding, checking and acting on health threats early | |
 | Early warning score | Total that shows risk of deterioration | |
 | Early warning sign | A change that suggests danger before collapse | |
 | Eating disorder | A serious illness with food, weight and fear | |
@@ -862,7 +857,6 @@
 | Elemental iron | Real amount of iron in a tablet | |
 | Eligibility | Whether a method is safe for this person | |
 | Eligibility criteria | WHO list: which method for which illness | |
-| Elimination | Ending local spread in one area | |
 | Embolism | Clot that travels and blocks a vessel | |
 | Embryo | Name until the end of week 8 after fertilisation | |
 | Emergence delirium | Confusion and agitation on waking from anaesthesia | |
@@ -884,6 +878,7 @@
 | Engorgement | Both breasts too full and hard | |
 | Enhanced recovery (ERAS) | A plan of care that helps patients recover faster | |
 | Enteral feeding | Feeding into the gut, by mouth or tube | |
+| Entrepreneur | A person who starts and runs a new service or business | |
 | Entry | All the facts about one word in a dictionary or notebook | |
 | Envelope | Fatty outer layer of some viruses | |
 | Enzyme | Protein that speeds up one reaction | |
@@ -901,7 +896,6 @@
 | Equation | A sentence with = : both sides are equal | |
 | Equipoise | Real uncertainty about which treatment is better | |
 | Equity | Fair opportunity for health according to need | |
-| Eradication | Ending the agent in the whole world | |
 | Errand | A small task for which you have to go somewhere | |
 | Error log | A list of your own errors and repairs | |
 | Error rate | The share of cells that are wrong | |
@@ -925,7 +919,6 @@
 | Euthanasia | Ending a life on purpose to end suffering | |
 | Evaporation | Loss of heat when water dries | |
 | Event | Something that happens | |
-| Event-based surveillance | Reports of unusual events from any source | |
 | Evidence | Facts that show a reason is true | |
 | Evidence-based practice | Using best research, clinical skill and patient preference together | |
 | Evisceration | Organs coming out through an opened wound | |
@@ -953,7 +946,6 @@
 | Exploitation | Using a person's weakness for one's own gain | |
 | Exponent | The small raised number: how often | |
 | Exposure | Something that may change the risk of disease | |
-| Exposure category | Grade I, II or III of an animal contact, which decides the care | |
 | Extended family | Several generations or related families together | |
 | Extension | Straightening | |
 | External validity | True for other people and places | |
@@ -973,7 +965,6 @@
 | Factor | One of several things that have an effect | |
 | Factorial | The product of all whole numbers from 1 to n | |
 | Faecal-oral route | Germs pass from stool to another person's mouth | |
-| Faecal-oral spread | Germs pass from stool to another person's mouth | |
 | Faint | Short loss of consciousness from low blood flow to the brain | |
 | Fair | The same and right for everybody | |
 | Fall | Coming down to the floor without intending to | |
@@ -984,15 +975,15 @@
 | False positive | A person without the condition whose test is positive | |
 | Falsification | Changing or hiding data | |
 | Falsified | Made to deceive | |
+| Falsified medicine | A medicine that lies about what it is, what is in it or where it comes from | |
 | Family APGAR | A five-question screen of how a person sees the family's function | |
 | Family life cycle | Stages through which many families pass, each with its own needs | |
 | Family MUAC | Carers measure their own children's arm circumference | |
 | Fasciotomy | Operation that opens a compartment to release pressure | |
-| FAST | Face, Arm, Speech, Time: stroke signs | |
 | Fast sugar | Sugar that enters the blood in minutes | |
 | Fast thinking (System 1) | Automatic, quick thinking without effort | |
 | Fasting | Time without food or drink | |
-| Fasting plasma glucose | Glucose in blood after at least 8 hours without food | |
+| Fasting plasma glucose | Glucose in the blood after at least 8 hours without food | |
 | Fat embolism | Fat from a broken bone blocking small vessels in lungs, brain and skin | |
 | Fat-soluble vitamin | A vitamin absorbed with fat and stored in the body: A, D, E, K | |
 | Favouritism | Better treatment because of a relationship | |
@@ -1033,9 +1024,8 @@
 | Fishbone diagram | A drawing of groups of causes of a problem | |
 | Fistula | An abnormal passage between two body parts | |
 | Fit | To be right for something | |
-| Five A's | Ask, advise, assess, assist, arrange: brief advice on tobacco | |
-| Five R's | Relevance, risks, rewards, roadblocks, repetition | |
 | Five whys | Asking why again and again to find a root cause | |
+| Fixed cost | The same each month | |
 | Fixed-dose combination | Several medicines in one tablet | |
 | Flashback | A memory that feels as if it happens now | |
 | Flexion | Bending | |
@@ -1058,7 +1048,6 @@
 | Food-specific attack rate | The attack rate among people who ate a certain food | |
 | Foodborne disease | Illness from germs or poisons in food | |
 | Foot drop | Foot that stays pointed down | |
-| Foot ulcer | An open wound on the foot that does not heal | |
 | Foramen ovale | Opening between the atria before birth | |
 | Forbidden | Not allowed | |
 | Forgetting curve | The fast, then slower, loss of what we learned | |
@@ -1143,6 +1132,7 @@
 | Grade | How abnormal the cells look | |
 | Gradient | Difference between two places | |
 | Gram, milligram, microgram | Units of mass; each is 1,000 times smaller than the one before | |
+| Grant | Money given for a purpose, not paid back | |
 | Granulation | New red tissue that fills a wound | |
 | Granuloma | Wall of cells around something that stays | |
 | Graph | A picture of numbers | |
@@ -1154,6 +1144,7 @@
 | Grief | Feelings after a loss | |
 | Group agreement | A signed page about how the group works | |
 | Groupthink | Agreeing in a group at the cost of a good decision | |
+| Growth | Becoming larger or reaching more people | |
 | Growth chart | A card with lines that show how children grow | |
 | Growth monitoring and promotion | Regular weighing with a talk and one action | |
 | Growth plate | Cartilage where a child's bone grows | |
@@ -1200,6 +1191,7 @@
 | Healer | A person who treats people in a traditional way | |
 | Health | Well-being of body, mind and social life | |
 | Health centre | Facility giving primary care | |
+| Health claim | A sentence that says that something is good for health | |
 | Health education | Planned chances to learn that help people act for their health | |
 | Health history | The patient's story of health and illness, taken in a set order | |
 | Health inequity | A difference that is unnecessary, avoidable and unfair | |
@@ -1244,8 +1236,7 @@
 | Host community | The people who live where the displaced arrive | |
 | Hotspot | A phone that shares its connection | |
 | Household | People who live and eat together | |
-| Household air pollution | Smoke from cooking or heating with polluting fuels in the home | |
-| Household contact | A person who shares the home of a person with TB | |
+| Household air pollution | Smoke from burning fuels inside the home | |
 | Household water treatment | Making water safe at home by boiling, chlorine, sun or filter | |
 | Human error | A slip that nobody wanted | |
 | Humidifier | Bottle that makes the gas moist | |
@@ -1261,7 +1252,6 @@
 | Hyperglycaemia | Blood glucose that is too high | |
 | Hyperkalaemia | Too much potassium in the blood | |
 | Hypernatraemia | Too much sodium in the blood | |
-| Hyperosmolar state | Very high glucose and dehydration, with few ketones | |
 | Hyperplasia | More cells | |
 | Hypersensitivity | Immune answer that harms | |
 | Hypertension | Blood pressure that stays too high | |
@@ -1316,6 +1306,7 @@
 | Incident report | A factual report about an event, for learning and safety | |
 | Include | To make somebody part of the group | |
 | Inclusion criteria | Rules for what is taken in | |
+| Income, revenue | All money that comes in for the service | |
 | Incontinence | Loss of control of urine or stool | |
 | Increase | To become or make larger; a larger amount | |
 | Incubation period | Time between infection and first symptoms | |
@@ -1325,20 +1316,18 @@
 | Independent trials | Trials whose results do not affect each other | |
 | Independent variable | What may make the difference | |
 | Indication | The reason for a medicine | |
+| Indicator | A number that shows how well something goes | |
 | Indirect cost | What is lost through a visit, for example a day's pay | |
 | Individual consent | The free agreement of each person to what the nurse does | |
-| Indoor residual spraying | Insecticide sprayed on inside walls by trained teams | |
+| Indoor residual spraying | Spraying insecticide on inside walls | |
 | Induction | Reasoning from cases to a general idea | |
 | Infant mortality rate | Deaths before age one for each 1,000 live births | |
 | Infarction | Tissue that died because blood was missing | |
 | Infection | Harm caused by organisms growing in the body | |
-| Infectious period | Time when a person can pass the agent on | |
-| Infectious respiratory particles | Tiny drops and particles that carry germs from the breath | |
 | Infibulation | FGM type 3, with a narrowed opening | |
 | Infiltration | Fluid runs into the tissue | |
 | Inflammation | Body response to injury, with redness, heat, swelling and pain | |
 | Inflammatory bowel disease | Long-term inflammation of the bowel: Crohn's disease or ulcerative colitis | |
-| Influenza-like illness | Fever of 38 °C or more and cough, within 10 days | |
 | Infodemic | A flood of true and false information in an emergency | |
 | Informal payment | Unofficial payment for a service | |
 | Informal settlement | A part of a town without a plan or secure rights | |
@@ -1352,26 +1341,28 @@
 | Inhibitor | Substance that slows or stops an enzyme | |
 | Injection site | Place for the injection | |
 | Innate immunity | Defence from birth, fast, no memory | |
+| Innovation | A new or better way that people really use | |
 | Input | Information that goes in | |
 | INR | Test for the effect of warfarin | |
-| Insecticide-treated net | Bed net that kills or repels mosquitoes | |
+| Insecticide-treated net | Bed net treated with insecticide that kills mosquitoes | |
 | Inspection | Looking closely | |
+| Instalment | One part of a payment | |
 | Instruction | Words that tell you what to do | |
 | Instrument | A tool that measures or shows something, or makes music | |
 | Insulin | Hormone that lowers blood glucose | |
 | Insulin resistance | Cells do not answer well to insulin | |
-| Integrated care | Care for several conditions in one visit and one record | |
+| Insurance | Many pay a little so that one who has bad luck gets help | |
 | Integration | Working together as one | |
 | Intellectual humility | Knowing the limits of what you know | |
 | Intention | The plan to do something | |
 | Intention-to-treat analysis | Analysing everyone in the group they were randomised to | |
 | Interaction | One medicine or food changes another | |
+| Interest | Money paid for borrowing money | |
 | Interleaving | Mixing different kinds of problems in practice | |
 | Intermediate host | Animal where the parasite grows but does not become adult | |
 | Intermittent auscultation | Listening at fixed times | |
 | Internal validity | True for the people in the study | |
 | Internally displaced person | A person who fled but is still in their own country | |
-| International Health Regulations | Binding rules for countries on detecting and reporting health threats | |
 | Internet | Network that connects the networks of the world | |
 | Interpreter | A person who carries spoken words into another language | |
 | Interquartile range | The distance between the lower and upper quartile | |
@@ -1384,6 +1375,7 @@
 | Intramuscular | Into a muscle | |
 | Intraocular lens | Plastic lens put in the eye in cataract surgery | |
 | Intraosseous | Into the bone | |
+| Intrapreneur | An employee who builds something new inside an organisation | |
 | Intravenous | Into a vein | |
 | Intrinsic factor | Protein needed to take up vitamin B12 | |
 | Introduction | The first part, which leads to the main point | |
@@ -1427,7 +1419,7 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
-| Kala-azar | Visceral leishmaniasis: long fever, large spleen | |
+| Kala-azar | Visceral leishmaniasis | |
 | Kangaroo care | Long skin-to-skin contact for a small baby | |
 | Kangaroo mother care | Skin-to-skin care and breastfeeding of a small baby | |
 | Keloid | Scar that grows beyond the wound | |
@@ -1435,11 +1427,13 @@
 | Ketoacidosis | Dangerous acid state when insulin is missing | |
 | Ketone bodies | Acids made from fat by the liver when insulin is low | |
 | Ketones | Acids made when much fat is burned | |
+| Key activity | Something that the service must do very well | |
 | Key informant | A person who knows much about the community because of their work or place | |
 | Key point | One of the most important ideas in a talk | |
 | Key word | A word that helps people to find a text | |
 | Key words | Words with which others find the report | |
 | Keyword | Important word for a search | |
+| Kickback | Secret or improper payment for sending patients or orders | |
 | Kilocalorie | Unit of energy in food | |
 | Kinship | The net of relatives and the duties that go with it | |
 | Km | The amount of substrate that gives half the highest speed | |
@@ -1463,7 +1457,7 @@
 | Laryngeal mask | An airway device that sits above the voice box | |
 | Laryngospasm | Sudden closing of the vocal cords | |
 | Larynx | Voice box | |
-| Last known well | The last time the person was seen without signs | |
+| Last known well | The last time the patient was seen normal | |
 | Last menstrual period | First day of the last normal period | |
 | Late deceleration | Slowing that begins after the top of the contraction | |
 | Late evening snack | Small meal at night to shorten the fast in cirrhosis | |
@@ -1490,6 +1484,9 @@
 | Leukaemia | Cancer of blood-forming cells | |
 | Levodopa | Becomes dopamine in the brain | |
 | Levothyroxine | Thyroid hormone as a tablet | |
+| Liability | Being responsible by law for harm or debts | |
+| Liability insurance | Pays when you have to pay for harm to others | |
+| Licence | Official permission to do something | |
 | Lie, presentation | How the baby lies, and what lies lowest | |
 | Life-sustaining treatment | Treatment that keeps a person alive, such as a ventilator | |
 | Ligament | Joins bone to bone | |
@@ -1525,8 +1522,7 @@
 | Look up | Find a value in another table | |
 | Loss | Something or somebody dear is gone | |
 | Loss to follow-up | People who leave a study before the end | |
-| Lost to follow-up | TB treatment stopped for 2 months or more in a row | |
-| Low-osmolarity ORS | WHO oral rehydration salts with less salt and sugar | |
+| Low-cost innovation | A better way with only what is needed | |
 | Lower chest wall indrawing | The lower chest goes in when the child breathes in | |
 | Lupus | Autoimmune disease of many organs | |
 | Lymph | Tissue water on its way back to the blood | |
@@ -1556,6 +1552,7 @@
 | Margin | The empty space at the side of a page | |
 | Margin of error | How far the result may be from the truth by chance | |
 | Marginalised | Pushed to the edge of society | |
+| Marketing | All that helps the right people to know, understand and trust a service | |
 | Mass | Amount of matter, in grams or kilograms | |
 | Mast cell | Cell in tissue that holds histamine | |
 | Master slide | The pattern that all the slides follow | |
@@ -1579,6 +1576,7 @@
 | Median | The middle value when values are put in order | |
 | Mediator | Chemical messenger of inflammation | |
 | Medical complication | Illness that makes care at home unsafe | |
+| Medical device | An instrument, machine or material used on a patient | |
 | Medical sociology | The study of how life together shapes health and care | |
 | Medicalisation | A harmful practice done by health workers | |
 | Megabyte, gigabyte | About a million bytes; about a thousand million bytes | |
@@ -1598,13 +1596,11 @@
 | Merozoite | Form that enters red cells | |
 | Message | The one thing that people should remember | |
 | Metabolic acidosis | Too much acid that the lungs did not cause | |
-| Metabolic risk factor | A body change, such as high blood pressure, that risk factors cause | |
 | Metabolism | Chemical processes that keep the body alive | |
 | Metaplasia | One kind of cell replaces another | |
 | Metastasis | Spread of cancer to another place | |
 | Methanol | Poisonous alcohol with one carbon atom | |
 | Method | How a study was done | |
-| mhGAP | WHO programme that trains non-specialists in mental health care | |
 | Micelle | Ball of soap molecules around a drop of fat | |
 | Micronutrient | A vitamin or mineral needed in very small amounts | |
 | Micronutrient powder | Vitamin and mineral powder sprinkled on a child's food | |
@@ -1629,7 +1625,7 @@
 | Misclassification | Putting a person in the wrong group | |
 | Misconduct | Serious dishonest behaviour in research | |
 | Misinformation | Wrong information shared by someone who believes it | |
-| Missed opportunity | A visit where a due vaccine was not given | |
+| Missed opportunity | A visit at which a due dose was not given | |
 | Missing data | Answers that are not there | |
 | Mistreatment | Physical, verbal or other abuse, or neglect, in care | |
 | Mitochondrion | Makes most of the cell's ATP | |
@@ -1665,7 +1661,7 @@
 | Multi-dose vial policy | WHO rules for keeping opened vials | |
 | Multi-factor authentication | Sign in with two different kinds of proof | |
 | Multimodal analgesia | Several pain treatments together, to use fewer opioids | |
-| Multimorbidity | Living with two or more conditions | |
+| Multimorbidity | Two or more long-term illnesses in one person | |
 | Multisectoral action | Work by health together with water, education, farming and other sectors | |
 | Murmur | Extra blowing sound | |
 | Muscle relaxant | Medicine that stops all muscles | |
@@ -1732,7 +1728,6 @@
 | Nod | To move the head down and up for *yes* | |
 | Nomadic | Moving through the year with the whole household | |
 | Nominal group technique | Ideas written alone, shared in turn, then ranked | |
-| Non-communicable disease | Disease that does not pass between people, usually long-lasting | |
 | Non-haem iron | Iron from plants and fortified flour; absorbed less | |
 | None | Not one of three or more | |
 | Norm | A rule for behaviour, often not written | |
@@ -1799,7 +1794,7 @@
 | Opposite step | The step that goes back: − for +, ÷ for × | |
 | Option | One possible choice | |
 | Oral | By mouth | |
-| Oral glucose tolerance test | Glucose measured after drinking 75 g of glucose | |
+| Oral glucose tolerance test | Glucose measured 2 hours after drinking 75 g of glucose | |
 | Oral rehydration point | Community place where people get ORS early | |
 | Oral rehydration solution | Exact mixture of glucose, salts and water to drink | |
 | Oral syringe | A syringe for medicine by mouth, without a needle | |
@@ -1883,8 +1878,9 @@
 | Partial pressure | Part of the pressure that one gas gives | |
 | Participant | A person in a study | |
 | Participant observation | Looking while taking part | |
+| Partner | A person or organisation that works with you and also gains | |
 | Partner notification | Informing partners of a person with an infection, with support | |
-| Partnership | Community and health team plan and decide together | |
+| Partnership | Two or more people who own and run something together | |
 | Passive | (grammar) A form in which the subject receives the action | |
 | Passive surveillance | Routine reporting by health facilities | |
 | Passkey | A sign-in with your device and not with a password | |
@@ -1938,7 +1934,6 @@
 | Phantom limb pain | Pain felt in the part that was removed | |
 | Phantom pain | Pain in a body part that is gone | |
 | Pharmacovigilance | Collecting reports of harm from medicines | |
-| PHEIC | Public health emergency of international concern | |
 | Phenotype | What can be seen or measured | |
 | Phishing | False message that wants secrets, money or a click | |
 | Phlebitis | Inflamed vein | |
@@ -1949,9 +1944,11 @@
 | Physiology | Study of how the body works | |
 | Pica | Wish to eat clay, ice or other things | |
 | Pictogram | Picture that warns of a danger | |
+| Pilot | A small trial of a service under real conditions | |
 | Pilot test | A small trial run before the real study | |
 | Pin site | Place where a metal pin enters the skin and bone | |
 | Pinhole test | Looking through a small hole to see whether glasses would help | |
+| Pitch | A short talk to win support for an idea | |
 | Pitting | A dent stays after pressure | |
 | Pituitary | Small gland under the brain that controls others | |
 | Place value | What a digit is worth in its place | |
@@ -1961,7 +1958,6 @@
 | Plain English | Easy words that most people understand | |
 | Plain language | Language that the reader or listener understands the first time | |
 | Plan | Organised set of actions | |
-| Plan A, B, C | WHO plans for no, some and severe dehydration | |
 | Plan C | Fast intravenous rehydration for severe dehydration | |
 | Plan of a text | The order of the parts in a text | |
 | Plaque | Raised area in the wall of an artery | |
@@ -2003,7 +1999,7 @@
 | Possible | That can happen or can be true | |
 | Post | Here: a job in an organisation | |
 | Post-dural puncture headache | Headache after a spinal or epidural, better lying flat | |
-| Post-exposure prophylaxis | Wound washing, vaccine and, if needed, immunoglobulin after an exposure | |
+| Post-exposure prophylaxis | Medicine after contact with HIV to prevent infection | |
 | Post-exposure prophylaxis (PEP) | Medicines that prevent infection after exposure | |
 | Posterior | Toward the back | |
 | Posterior probability | What we believe after the new evidence | |
@@ -2043,19 +2039,16 @@
 | Press | To push hard on something | |
 | Pressure | Force of particles on a surface | |
 | Pressure injury | Skin and tissue damage from pressure | |
-| Presumptive TB | A person with symptoms who needs a TB test | |
 | Preterm | Born before 37 weeks | |
 | Prevalence | Number or share of people with a condition at a given time | |
 | Prevalence ratio | Prevalence in the exposed divided by prevalence in the unexposed | |
 | Preventer | Calms inflammation, taken each day | |
 | Prevention | Action that stops disease or limits harm | |
 | Prevention paradox | Many people at small risk may give more cases than a few at high risk | |
-| Preventive chemotherapy | Treating a whole group without testing each person | |
 | Preview | To look at the title and headings before you read | |
 | Primary care | The first-contact clinical service | |
 | Primary health care | First, continuing and community-based care for all | |
 | Primary prevention | Stopping a disease from starting | |
-| Primordial prevention | Stopping risk factors from appearing | |
 | Print preview | View of the page before printing | |
 | Prion | Wrongly folded protein that causes brain disease | |
 | Prior probability | What we believe before the new evidence | |
@@ -2068,7 +2061,7 @@
 | Probability sampling | Everybody has a known chance to be chosen | |
 | Probable | Likely, but not certain | |
 | Probably | Almost certainly, but not completely | |
-| Problem statement | A short text that shows why the study is needed | |
+| Problem statement | One sentence that names who needs what, and what stands in the way | |
 | Problem-focused | Aims to change the situation | |
 | Procedure | A planned action on the body, such as a blood test | |
 | Process | Steps that lead to a result | |
@@ -2080,6 +2073,7 @@
 | Product, concentrate | The strong liquid that you start with | |
 | Profession | Work with long training, own knowledge, ethics and legal permission | |
 | Professional boundary | The line between helping a person and using the person's trust | |
+| Profit, surplus | What is left when all costs are paid | |
 | Progestogen | Hormone in all hormonal methods | |
 | Prognosis | Expected course and result of a disease | |
 | Progress record | A short weekly note of work, problems and next steps | |
@@ -2110,12 +2104,13 @@
 | Protocol deviation | Something was done in another way than planned | |
 | Proton | Positive particle in the nucleus | |
 | Proton pump inhibitor | Strong acid-lowering medicine, name ends in *-prazole* | |
+| Prototype | A simple first version that answers one question | |
 | Protozoon | Single-celled organism with a nucleus | |
 | Prove | To show that something is certainly true | |
 | Proximal | Nearer to where a limb joins the trunk | |
 | PSA | Blood test for a protein made by the prostate | |
 | Pseudomembrane | Grey layer of dead cells in diphtheria | |
-| Psychological first aid | Humane, practical support after a crisis: look, listen, link | |
+| Psychological first aid | First human help after a hard event | |
 | Psychological safety | Feeling safe to speak up without fear of shame | |
 | Psychosis | Voices or false ideas, lost contact with reality | |
 | Puberty | Time when the body becomes able to reproduce | |
@@ -2145,6 +2140,7 @@
 |---|---|---|
 | Quadrant | One of four parts of the abdomen | |
 | Qualitative | With words and meanings | |
+| Quality | Care that is safe, works, and respects the person | |
 | Quality improvement | Making care better here, in small tested steps | |
 | Quantitative | With numbers | |
 | Quantity | How much or how many | |
@@ -2175,7 +2171,6 @@
 | Ransomware | Malware that locks files and asks for money | |
 | Rapid diagnostic test (RDT) | Strip that finds parasite proteins in blood | |
 | Rapid molecular test | Quick test that finds the DNA of TB and rifampicin resistance | |
-| Rapid response team | Trained team that goes quickly to investigate and control an outbreak | |
 | Rate | How much in a certain time | |
 | Rate (λ) | The average number of events in the time or space | |
 | Rate of change | How fast something becomes more or less | |
@@ -2186,11 +2181,13 @@
 | Reactant | Substance at the start of a reaction | |
 | Reactionary bleeding | Bleeding in the first hours after an operation | |
 | Read-back | The listener repeats a message, so that a mistake can be found | |
+| Real cost for the patient | Fee, transport, lost pay and other costs together | |
 | Reason | A statement given to support a claim | |
 | Rebound tenderness | More pain when the pressing hand is released | |
 | Rebuttal | An answer to an objection | |
 | Recall bias | Cases and controls remembering exposure differently | |
 | Recall practice | Bringing information out of memory by effort | |
+| Receipt | A paper or message that shows that something was paid | |
 | Receptor | Place on a cell where a chemical fits | |
 | Recessive | Shows only with two copies | |
 | Reckless act | Taking a known and serious risk without good reason | |
@@ -2226,10 +2223,11 @@
 | Refusal | A capable person's decision not to have a treatment | |
 | Refuse | To say no | |
 | Register | Book where each ampoule is written down | |
+| Registration | Being written into an official list | |
 | Regression line | The line that predicts one variable from another | |
 | Regression to the mean | Extreme values are less extreme the next time | |
 | Regulation | Legal control of who may practise | |
-| Regulator | The body that registers professionals and protects the public | |
+| Regulator | The body that controls a profession or service | |
 | Regurgitation | Blood flows back through a valve | |
 | Rehabilitation | Helping a person to regain function and take part in life | |
 | Rehearsal | Practice of a talk before the real one | |
@@ -2255,6 +2253,7 @@
 | Report | A clear account of what happened | |
 | Reporting guide | A list of what a report must contain | |
 | Reporting verb | A verb that says what another writer does, such as *argue* | |
+| Reputation | What people think and say about you | |
 | Request | Words that ask somebody to do something | |
 | Required | Necessary because of a rule | |
 | Research | A planned way to answer a question that others can check | |
@@ -2262,14 +2261,15 @@
 | Research ethics committee | An independent group that checks studies before they begin | |
 | Research priority | A question that is important to answer first | |
 | Research question | The one question that the study answers | |
-| Reserve | Extra time or money for surprises | |
-| Reservoir | Where the agent lives and multiplies | |
+| Reserve | Money kept for bad times | |
+| Reservoir | Place where an organism lives and multiplies | |
 | Residual confounding | Confounding left after adjustment | |
 | Residual limb (stump) | The part of the limb left after amputation | |
 | Resilience | Staying able to live, or coming back to it, in hard times | |
 | Resistance | How hard it is for blood to pass | |
 | Resistant | The medicine no longer works | |
 | ReSoMal | Low-sodium rehydration solution for malnourished children | |
+| Resource | Something that the service must have | |
 | Respect | Treating a person as valuable | |
 | Respectful maternity care | Care with dignity, privacy, information and without violence | |
 | Respectively | In the same order | |
@@ -2311,8 +2311,6 @@
 | Ringworm | Fungus in the skin | |
 | Rise | To go up; an upward change | |
 | Risk | Likelihood multiplied by impact | |
-| Risk chart | A table that gives the risk from a few measurements | |
-| Risk communication | Sharing information and listening, so people can protect themselves | |
 | Risk difference | The risk in the exposed minus the risk in the unexposed | |
 | Risk factor | Makes a disease more likely | |
 | Risk ratio | The risk in the exposed divided by the risk in the not exposed | |
@@ -2339,7 +2337,6 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | S1 and S2 | The first and second normal heart sounds | |
-| Safe and dignified burial | Burial that prevents infection and respects faith and family | |
 | Safe storage | Covered container with a narrow neck or tap | |
 | Safety | Freedom from avoidable harm | |
 | Safety box | Hard box for used needles and syringes | |
@@ -2363,7 +2360,7 @@
 | Sciatic nerve | Large nerve through the buttock to the leg | |
 | Scientific notation | A number from 1 to below 10, × a power of ten | |
 | Scoliosis | Sideways curve of the spine | |
-| Scope of practice | What a professional is allowed to do | |
+| Scope of practice | What a professional may do by law, training and role | |
 | Scoring matrix | A table in which each problem gets points for each criterion | |
 | Screening | Testing well people to find a disease early | |
 | Screening question | A short question that shows who needs a fuller check | |
@@ -2377,23 +2374,22 @@
 | Second reader | Another lecturer who also reads and marks the report | |
 | Second stage | From fully open to the birth | |
 | Second victim | A health worker who suffers after an error | |
-| Second-hand smoke | Smoke breathed by people near a person who smokes | |
 | Secondary attack rate | The share of contacts who catch the disease from a first case | |
 | Secondary bleeding | Bleeding days later, often from infection | |
 | Secondary citation | Citing a source that you have only read about | |
 | Secondary data | Information that others have already collected | |
 | Secondary haemorrhage | Heavy bleeding from 24 hours to 12 weeks | |
 | Secondary prevention | Finding and treating a disease early | |
-| Secondary prophylaxis | Regular medicine to stop a disease coming back | |
+| Secondary prophylaxis | Regular penicillin to prevent new rheumatic fever | |
 | Secretion | Adding from the blood to the urine | |
 | Secretions | Fluid from the mouth and airways | |
 | Secular trend | A change over years or decades | |
 | Sedation | Sleepiness caused by a medicine | |
+| Segment | A group with a similar need that can be reached in a similar way | |
 | Seizure | Sudden uncontrolled electrical activity in the brain | |
 | Selection | Medicine kills the sensitive, the resistant stay | |
 | Selection bias | Bias from the way people enter or stay in a study | |
 | Selective toxicity | Harms the microbe more than our cells | |
-| Self-care | What the person does each day to stay well | |
 | Self-efficacy | Trust that I can do a certain thing | |
 | Self-explanation | Explaining each step of a solution to yourself | |
 | Self-harm | Hurting oneself on purpose | |
@@ -2412,7 +2408,7 @@
 | Server | Computer that answers requests | |
 | Service coverage index | A score from 0 to 100 that shows how many people get essential services | |
 | Service ladder | Steps from no service to a safely managed one | |
-| Setting | The place where care is given: home, school, workplace and others | |
+| Setting | The place, people and conditions in which something happens | |
 | Severe acute malnutrition | MUAC below 11.5 cm, weight-for-height below −3 z, or oedema of both feet | |
 | Sex-linked | Carried on the X chromosome, in most cases | |
 | SGLT1 | Gut transporter that carries glucose with sodium | |
@@ -2440,7 +2436,6 @@
 | Side effect | An unwanted effect of a medicine | |
 | SIFT | Stop, investigate the source, find better coverage, trace | |
 | Sign | A finding that others can see or measure | |
-| Signal | Raw information that may point to a health threat | |
 | Signal word | (language) A word that shows the next step in a talk or text | |
 | Signature | Your name, written by hand | |
 | Significant | In statistics: probably not only chance | |
@@ -2483,6 +2478,7 @@
 | Social contact | Meeting a person who lives with the illness, as equals | |
 | Social determinants of health | The conditions of life that shape health | |
 | Social engineering | Cheating a person to get in | |
+| Social enterprise | An organisation that earns money to solve a social problem | |
 | Social gradient | Worse health at each step down in income or education | |
 | Social institution | A lasting way in which a society does something important | |
 | Social norm | What people around me do and expect | |
@@ -2531,13 +2527,14 @@
 | Stage | How far the cancer has gone | |
 | Standard | A measure used to check the quality of something | |
 | Standard deviation | A measure of the usual distance from the mean | |
-| Standard drink | A drink with a set amount of alcohol, about 10 g in AUDIT | |
 | Standard error | The SD of a statistic over many samples | |
 | Standard normal | The normal distribution with mean 0 and SD 1 | |
 | Standard population | The population used to standardise rates | |
+| Standard, SOP | A short written way to do an important thing every time | |
 | Standardisation | Adjusting rates so that populations of different ages can be compared | |
 | Standardised mortality ratio | Observed deaths divided by expected deaths | |
 | Staple food | The cheap, filling food eaten every day | |
+| Start-up cost | Paid once at the beginning | |
 | Starvation | Long time without enough food | |
 | Statin | Lowers cholesterol | |
 | Statistic | A value calculated from a sample | |
@@ -2564,6 +2561,7 @@
 | Stock-out | A medicine or supply that has run out | |
 | Stoma | An opening that a surgeon makes to the skin | |
 | Stool | Solid waste from the bowel | |
+| Stop rule | A rule, written before, that says when to stop | |
 | Storage | Long-term place for files and programs | |
 | Storm | Very bad weather with strong wind and rain | |
 | Strangulation | Trapped bowel that loses its blood supply | |
@@ -2622,8 +2620,8 @@
 | Survey | A study that asks many people the same questions | |
 | Survivor | A person who has lived through violence | |
 | Susceptible host | Person who can become infected | |
-| Suspected cholera case | Acute watery diarrhoea that fits the national definition | |
 | Suspension | Mixture in which particles sink | |
+| Sustainable | Able to go on for a long time | |
 | Suture | Soft line between skull bones | |
 | Swab | Cotton stick to collect material | |
 | Swallowing screen | Bedside test by a trained person before food or drink | |
@@ -2635,7 +2633,7 @@
 | Synapse | Place where a signal passes to the next cell | |
 | Synchronise | Keep the files on two devices the same | |
 | Syndrome | A group of signs and symptoms that occur together | |
-| Syndromic management | Treatment chosen by signs, without a laboratory test | |
+| Syndromic management | Treatment chosen by signs, without a test | |
 | Synovial fluid | Slippery fluid inside a joint | |
 | Synthesis | A text that joins several sources around one idea | |
 | Systematic error (bias) | Error that pushes the result one way | |
@@ -2660,6 +2658,7 @@
 | Tachypnoea | Fast breathing | |
 | TACO | Breathlessness from too much fluid during a transfusion | |
 | Tactile fremitus | Vibration felt on the chest when the patient speaks | |
+| Takaful | A mutual form of insurance with a common fund | |
 | Taken together | When we look at all of them at the same time | |
 | Taper | Lower the dose step by step | |
 | Tardive dyskinesia | Late movements of face and tongue | |
@@ -2667,10 +2666,9 @@
 | Target cell | Cell that has the receptor for a hormone | |
 | Target population | Everybody whom you want to speak about | |
 | Target range | The SpO₂ range written on the oxygen prescription | |
-| Task sharing | Trained staff with shorter training take on defined tasks | |
 | Task word | The word that says what to do, such as *explain* | |
 | TB infection | Infected but well and not infectious | |
-| TB preventive treatment | Medicines that stop TB infection from becoming disease | |
+| TB preventive treatment | Medicine that stops TB infection from becoming disease | |
 | Td | Vaccine against tetanus and diphtheria | |
 | Teach-back | Asking a person to explain in their own words | |
 | Temperature | Degree of heat of the body | |
@@ -2684,8 +2682,8 @@
 | Teratogen | Something that can harm development | |
 | Term | A word with an exact meaning in one field | |
 | Tertiary prevention | Limiting the harm of a disease already present | |
-| Test before treat | Confirm malaria with a test before giving malaria medicine | |
 | Testicular torsion | Twisting of a testicle that cuts its blood supply | |
+| Testimonial | A story of a customer or patient used as proof | |
 | Testis | Organ that makes sperm and testosterone | |
 | Tetanus | Infection from soil or dung that causes severe cramps | |
 | Thematic analysis | Finding and describing themes in texts | |
@@ -2720,6 +2718,8 @@
 | To dilute | To make weaker by adding liquid | |
 | To double | To become two times as many | |
 | To express | To take milk out by hand or pump | |
+| To measure | To find out with a number | |
+| To scale up | To bring something to many more people or places | |
 | To solve | To find the number for the letter | |
 | Tokenism | A show of participation without real power to decide | |
 | Tolerance | More is needed for the same effect | |
@@ -2728,7 +2728,6 @@
 | Topic sentence | The sentence that says the idea of a paragraph | |
 | Topical | Put on the skin or a surface | |
 | Total body surface area (TBSA) | The whole skin of the body, as 100% | |
-| Total cardiovascular risk | Chance of heart attack or stroke in 10 years | |
 | Total institution | A place where people live under one rule, cut off from the world | |
 | Total probability | Adding the paths that lead to an event | |
 | Tourniquet | A tight band used to stop severe bleeding from a limb | |
@@ -2737,7 +2736,6 @@
 | Trace element | Element needed in a very small amount | |
 | Trachea | Windpipe | |
 | Trachoma | Repeated chlamydia infection that scars the lid | |
-| Tracing | Finding a person who missed a visit, to bring them back | |
 | Tracked changes | Changes that stay visible until they are accepted | |
 | Traction | A steady pull on a limb by weights | |
 | Trader | A person who buys and sells things | |
@@ -2753,15 +2751,11 @@
 | Transfer letter | A note that goes with a patient to the next facility | |
 | Transferrin | The protein that carries iron in the blood | |
 | Transfusion | Giving blood or a part of blood into a vein | |
-| Transient ischaemic attack | Stroke signs that go away; a warning | |
 | Transient ischaemic attack (TIA) | Stroke signs that go away; a warning | |
 | Translation | Making protein from RNA | |
 | Transmission | Passing organisms from one place to another | |
 | Transparency | Rules and reasons that everybody can see | |
 | Trauma | Serious injury, or lasting distress after a terrible event | |
-| Treatment gap | People who need care but do not receive it | |
-| Treatment success | TB cured plus treatment completed | |
-| Treatment supporter | Person who helps a patient take every dose | |
 | Tree diagram | A drawing of events one after another, with a probability on each branch | |
 | Trend | Direction of change over time | |
 | Triage | Sorting patients by urgency | |
@@ -2769,10 +2763,8 @@
 | Trial without catheter | Removing the catheter to see if the man can pass urine | |
 | Triangulation | Checking one finding in two or more sources | |
 | Trichiasis | Eyelashes that turn in and rub the eye | |
-| Trigger | Something that starts symptoms in a person with asthma | |
 | Triglyceride | Fat: glycerol with three fatty acids | |
 | Trimester | One of three parts of pregnancy | |
-| Triple elimination | Ending mother-to-child spread of HIV, syphilis and hepatitis B | |
 | Trismus | The mouth cannot open wide | |
 | Trophozoite | Active feeding form of a protozoon | |
 | Troponin | Protein in the blood that shows damaged heart muscle | |
@@ -2833,6 +2825,7 @@
 | Urgent | That cannot wait | |
 | Urine | Fluid waste made by the kidneys | |
 | Urine retention | Urine stays in a full bladder | |
+| User | The person who receives the service | |
 | Uterine rupture | Tear of the uterus | |
 | Uterotonic | Medicine that contracts the uterus | |
 | Uterus | Womb | |
@@ -2849,13 +2842,13 @@
 | Vagus nerve | Long nerve to heart, lungs and gut | |
 | Valid | The claim must be true if the reasons are true | |
 | Validate | To say that you believe and that the feelings are right | |
-| Validated device | A blood pressure machine tested for accuracy | |
 | Validity | Measures what it should, in a fair way | |
 | Validity of a tool | It measures the right thing | |
-| Value | What people hold to be good and important | |
+| Value | What gets better for the person | |
 | Valve | Door that lets blood pass one way | |
 | Vapour | Gas that comes from a liquid | |
 | Variable | Something that can change in a test | |
+| Variable cost | Comes with each visit or product | |
 | Varices | Wide, thin veins that can burst | |
 | Vector | A living carrier of disease, such as a mosquito | |
 | Vein | A vessel that carries blood toward the heart | |
@@ -2897,7 +2890,6 @@
 | Waist-to-height ratio | Waist ÷ height; 0.5 or more means raised risk | |
 | Warm handover | Going with a person to the next helper | |
 | Warning | Words that tell you about a danger | |
-| Warning signs | Signs that dengue may become severe | |
 | WASH | Water, sanitation and hygiene | |
 | Waste | Material to be discarded | |
 | Wasting | Low weight for height, usually caused by recent severe weight loss or illness | |
@@ -2917,6 +2909,7 @@
 | Whole | The amount that is 100% | |
 | Whole number | A number without a fraction: 0, 1, 2, 3 ... | |
 | Whose | Of which person | |
+| Willingness to pay | What a person would give for something | |
 | Window period | Time after infection before a test turns positive | |
 | Withdrawal | Illness after sudden stopping | |
 | Withdrawing | Stopping a treatment | |
@@ -2941,7 +2934,7 @@
 | Term | Meaning | Your language |
 |---|---|---|
 | Z-score | Distance from the average child on a growth chart | |
-| Zero-dose child | A child who has received no vaccine | |
+| Zero-dose child | Child without even the first DTP dose | |
 | Zinc | Mineral that repairs the gut wall | |
 | Zone of inhibition | Clear ring without growth around a disc | |
 | Zoonosis | A disease that can pass between animals and people | |

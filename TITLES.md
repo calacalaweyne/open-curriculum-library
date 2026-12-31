@@ -612,9 +612,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | English Vocabulary | ENG104 Reading and Vocabulary | Outline ready |
 | Entrepreneurship | ENT301 Entrepreneurship and Innovation | To be written |
 | Entrepreneurship and Innovation | ENT301 Entrepreneurship and Innovation | To be written |
-| Entrepreneurship and Innovation in Health | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
+| Entrepreneurship and Innovation in Health | ENT401 Entrepreneurship and Innovation in Health | Complete |
 | Entrepreneurship Development | ENT301 Entrepreneurship and Innovation | To be written |
-| Entrepreneurship for Nurses | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
+| Entrepreneurship for Nurses | ENT401 Entrepreneurship and Innovation in Health | Complete |
 | Environmental Analysis | ENV202 Environmental Chemistry | To be written |
 | Environmental and Occupational Health | ENV404 Environmental Health | To be written |
 | Environmental Assessment | ENV401 Environmental Impact Assessment | To be written |
@@ -797,8 +797,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Health Education | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Education and Clinical Teaching | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Education and Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
-| Health Entrepreneurship | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
-| Health Innovation | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
+| Health Entrepreneurship | ENT401 Entrepreneurship and Innovation in Health | Complete |
+| Health Innovation | ENT401 Entrepreneurship and Innovation in Health | Complete |
 | Health Law | ETH301 Nursing Ethics and Health Law | Complete |
 | Health Mathematics | MAT103 Mathematics for Health Sciences | Complete |
 | Health Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
