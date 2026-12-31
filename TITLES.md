@@ -95,7 +95,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Applied Linguistics | EGL305 Second Language Learning | To be written |
 | Applied Mathematics for Health | MAT103 Mathematics for Health Sciences | Complete |
 | Applied Mechanics | ENR201 Statics | To be written |
-| Applied Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
+| Applied Nutrition | NUT201 Nutrition and Dietetics | Complete |
 | Applied Thermal Engineering | MEC304 Applied Thermodynamics | To be written |
 | Applied Thermodynamics | MEC304 Applied Thermodynamics | To be written |
 | Aquaculture | ANS405 Fisheries and Aquaculture | To be written |
@@ -249,7 +249,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Clinical Internship for Health Professions | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Microbiology | MIC201 Microbiology and Parasitology | Complete |
 | Clinical Nursing Skills | NUR102 Fundamentals of Nursing II | Complete |
-| Clinical Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
+| Clinical Nutrition | NUT201 Nutrition and Dietetics | Complete |
 | Clinical Pathophysiology | PAT201 Pathophysiology | Complete |
 | Clinical Pharmacology I | PHA201 Pharmacology I | Complete |
 | Clinical Pharmacology II | PHA202 Pharmacology II | Complete |
@@ -418,7 +418,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Development Planning and Administration | PAD304 Development Planning | To be written |
 | Developmental Psychology | EDU102 Child and Adolescent Development | To be written |
 | DevOps | SWE402 Deployment and Operations | To be written |
-| Diet Therapy | NUT201 Nutrition and Dietetics | Outline ready |
+| Diet Therapy | NUT201 Nutrition and Dietetics | Complete |
 | Differential Calculus | MAT101 Calculus I | To be written |
 | Differential Equations | MAT202 Differential Equations | To be written |
 | Digital Electronics | EEE203 Digital Logic Design | To be written |
@@ -837,7 +837,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Human Body Structure and Function I | ANA101 Anatomy and Physiology I | Complete |
 | Human Body Structure and Function II | ANA102 Anatomy and Physiology II | Complete |
 | Human Growth and Development | EDU102 Child and Adolescent Development | To be written |
-| Human Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
+| Human Nutrition | NUT201 Nutrition and Dietetics | Complete |
 | Human Physiology | ANA102 Anatomy and Physiology II | Complete |
 | Human Resource Management | HRM201 Human Resource Management | To be written |
 | Human Resources | HRM201 Human Resource Management | To be written |
@@ -1263,10 +1263,10 @@ Universities use different names for the same course. This list has 1766 titles 
 | Nursing Research | RES301 Research Methods in Nursing | Complete |
 | Nursing Research Project | RES401 Graduation Project | Complete |
 | Nursing Thesis | RES401 Graduation Project | Complete |
-| Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
-| Nutrition and Dietetics | NUT201 Nutrition and Dietetics | Outline ready |
-| Nutrition and Health | NUT201 Nutrition and Dietetics | Outline ready |
-| Nutrition for Nurses | NUT201 Nutrition and Dietetics | Outline ready |
+| Nutrition | NUT201 Nutrition and Dietetics | Complete |
+| Nutrition and Dietetics | NUT201 Nutrition and Dietetics | Complete |
+| Nutrition and Health | NUT201 Nutrition and Dietetics | Complete |
+| Nutrition for Nurses | NUT201 Nutrition and Dietetics | Complete |
 | Object-Oriented Analysis and Design | CSC205 Object-Oriented Design | To be written |
 | Object-Oriented Design | CSC205 Object-Oriented Design | To be written |
 | Object-Oriented Programming | CSC102 Programming II | To be written |
