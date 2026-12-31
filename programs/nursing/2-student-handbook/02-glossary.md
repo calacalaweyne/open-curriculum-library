@@ -1,6 +1,6 @@
 # Glossary
 
-2565 terms from the nursing program, in plain English. Write the word your patients use in the last column.
+2602 terms from the nursing program, in plain English. Write the word your patients use in the last column.
 
 ## *
 
@@ -35,6 +35,7 @@
 | Acid | Substance that gives H⁺ | |
 | Acid-fast | Keeps the red dye after acid-alcohol | |
 | Acidosis | Blood pH below 7.35 | |
+| Acknowledgement | The thank you at the end | |
 | ACT | Combination with an artemisinin | |
 | Action plan | A table of tasks with a lead, helpers, dates, resources and a measure | |
 | Action potential | One electrical nerve signal | |
@@ -55,6 +56,7 @@
 | ACVPU | Alert, Confusion, Voice, Pain, Unresponsive: a short scale of consciousness | |
 | Adaptive immunity | Defence that learns and remembers | |
 | Addiction | Disease of use without control | |
+| Additional finding | A result that was not planned | |
 | Address | Letter and number of a cell | |
 | Adduction | Movement toward the midline | |
 | Adherence | Following a treatment plan that the person has agreed to | |
@@ -85,6 +87,7 @@
 | Agranulocytosis | Almost no white cells against bacteria | |
 | Agree | To have the same opinion | |
 | Agreement | (grammar) The verb has the form that fits the subject | |
+| Agreement between observers | The share of cases in which two people mark the same | |
 | Aim | What somebody wants to reach | |
 | Airborne precautions | Extra steps against organisms that stay in the air | |
 | Airborne spread | Tiny particles that float and travel far | |
@@ -106,6 +109,7 @@
 | Although | (language) A word that joins a surprise to the main part | |
 | Alveolus | Air sac, place of gas exchange | |
 | Amastigote | Small form of *Leishmania* inside cells | |
+| Amendment | A change of the plan that needs a new approval | |
 | Amino acid | Building block of protein | |
 | Ammonia | A toxic product of amino acid breakdown | |
 | Amniotic fluid | Water around the baby | |
@@ -162,6 +166,7 @@
 | Apply for | To ask for a job or a place in a formal way | |
 | Appointment | A fixed time to meet somebody, such as a doctor | |
 | Appraisal | Judging a situation | |
+| Approval | Written yes of the ethics committee | |
 | Approximately | About, not exactly | |
 | Approximation | A simpler calculation that gives nearly the same answer | |
 | Argue | To give reasons for an opinion | |
@@ -418,6 +423,7 @@
 | Class | Here: the group that a thing belongs to, such as *tool* or *place* | |
 | Clause | A group of words with a subject and a verb | |
 | Clean data | Find and repair errors before calculating | |
+| Clean file | The checked file that is no longer changed | |
 | Clean fuel | Fuel that makes little smoke, such as gas or electricity | |
 | Cleaning | Removing dirt and organisms | |
 | Clear fluid | A drink you can see through, without milk or pulp | |
@@ -429,6 +435,7 @@
 | Closed question | A question with a short answer, such as yes or no | |
 | Closed system | Catheter and bag that are not opened | |
 | Closing | The last part of a talk or letter | |
+| Closing a study | Ending it in order: data, papers, committee | |
 | Clot | Blood that has become thick or solid | |
 | Cloud | Computers of another organisation that you use through the internet | |
 | Clubbing | Round fingertips with loss of the angle at the nail | |
@@ -553,6 +560,7 @@
 | Coping | What people think and do to manage a heavy situation | |
 | Copyright | Right of the maker to decide about a work | |
 | Core ward check | A short check of breathing, circulation, abdomen and consciousness | |
+| COREQ | Reporting guide for interviews and focus groups | |
 | Cornea | Clear front window of the eye | |
 | Corneal opacity | Cloud on the clear front of the eye | |
 | Coronary artery | Artery that feeds the heart muscle | |
@@ -621,7 +629,9 @@
 | Data | Facts and numbers that were collected | |
 | Data breach | Loss or leak of private information | |
 | Data cleaning | Finding and repairing errors, with a record | |
+| Data collector | A person who asks, observes or measures for the study | |
 | Data protection | Protection of stored personal information | |
+| Data validation | Limits in a file that refuse impossible values | |
 | Data validity | Rule for what may be typed | |
 | Database | An ordered collection of articles that can be searched | |
 | Dead space | Air that does not reach the air sacs | |
@@ -634,6 +644,7 @@
 | Decimal point | The point in 0.5 | |
 | Decision | What you choose after thinking | |
 | Decision table | A table that scores options by weighted criteria | |
+| Declaration | A signed page: this is our own work | |
 | Decomposer | Living thing that breaks down dead material | |
 | Decrease | To become or make smaller; a smaller amount | |
 | Deduction | Reasoning from a general rule to a case | |
@@ -686,6 +697,7 @@
 | DIC | Clotting and bleeding at the same time | |
 | Differ | To be or to say something different | |
 | Difference | What makes one thing not the same as others | |
+| Difference in points | One percentage minus another | |
 | Differential count | Share of each kind among 100 white cells | |
 | Differentiation | How a cell becomes specialised | |
 | Diffusion | Spreading from high to low concentration | |
@@ -711,6 +723,7 @@
 | Disinfection | Killing most organisms on an object, though not always spores | |
 | Disinformation | Wrong information spread on purpose | |
 | Dislocation | Bone out of its joint | |
+| Dissemination | Bringing the result to those who can use it | |
 | Distal | Further from where a limb joins the trunk | |
 | Distension | Swelling of the abdomen | |
 | Distraction | Turning attention to something else | |
@@ -823,6 +836,7 @@
 | Equity | Fair opportunity for health according to need | |
 | Errand | A small task for which you have to go somewhere | |
 | Error log | A list of your own errors and repairs | |
+| Error rate | The share of cells that are wrong | |
 | Erythema | Redness of the skin | |
 | Escalate | Call for more senior help | |
 | Escalation | Calling a more senior person when the response is not enough | |
@@ -921,6 +935,7 @@
 | Fibrin | Threads that hold a clot together | |
 | Fibrinolysis | Medicine that dissolves the clot | |
 | Fibrosis | Repair by scar tissue | |
+| Field diary | Daily notes about what happened | |
 | Field notes | Notes about place, mood and events | |
 | Fight or flight | The fast answer of the body to danger | |
 | Figure | Here: a chart, picture or map in a text | |
@@ -944,6 +959,7 @@
 | Fixed-dose combination | Several medicines in one tablet | |
 | Flexion | Bending | |
 | Flexion and extension | Bending and straightening | |
+| Flow diagram | A picture of how many were invited, took part and were analysed | |
 | Fluid balance | In minus out | |
 | Fluid overload | Too much fluid in the body | |
 | Flush | Rinse the line | |
@@ -1043,6 +1059,7 @@
 | Greeting | Words at the start, such as *Dear* or *Hello* | |
 | Grey literature | Reports and theses that are not in journals | |
 | Grief | Feelings after a loss | |
+| Group agreement | A signed page about how the group works | |
 | Groupthink | Agreeing in a group at the cost of a good decision | |
 | Growth chart | A card with lines that show how children grow | |
 | Growth monitoring and promotion | Regular weighing with a talk and one action | |
@@ -1188,6 +1205,7 @@
 | Impetigo | Crusted skin infection of children | |
 | Implant | Small stick under the skin | |
 | Implantation | Settling of the blastocyst in the uterus | |
+| Implication | What the result means for practice | |
 | Improved source | Water source protected from stools by its design | |
 | In contrast | Different from what was said before | |
 | In favour | Supporting an idea | |
@@ -1265,6 +1283,7 @@
 | Intrinsic factor | Protein needed to take up vitamin B12 | |
 | Introduction | The first part, which leads to the main point | |
 | Inverse proportion | One rises, the other falls | |
+| Invitation | The first words, before consent | |
 | Involuntary treatment | Treatment against the person's will under strict legal rules | |
 | Iodine | Mineral needed for thyroid hormones | |
 | Ion | Atom or molecule with a charge | |
@@ -1307,6 +1326,7 @@
 | Key informant | A person who knows much about the community because of their work or place | |
 | Key point | One of the most important ideas in a talk | |
 | Key word | A word that helps people to find a text | |
+| Key words | Words with which others find the report | |
 | Keyword | Important word for a search | |
 | Kilocalorie | Unit of energy in food | |
 | Kinship | The net of relatives and the duties that go with it | |
@@ -1335,6 +1355,7 @@
 | Lateral | Further from the middle line of the body | |
 | Lateral reading | Checking a source by reading what others say about it | |
 | Laxative | Medicine that helps to pass stool | |
+| Layer (stratum) | A group of people who are similar in one factor | |
 | Layout | Ready places for title, text and picture | |
 | LDL | Lipoprotein that carries cholesterol to the tissues | |
 | Lead to | To cause | |
@@ -1355,6 +1376,7 @@
 | Ligament | Joins bone to bone | |
 | Likely | Probable | |
 | Limit | Here: a border that makes a topic smaller | |
+| Limit (limitation) | Something in the study that makes the result less sure | |
 | Line chart | A chart with a line that shows change over time | |
 | Line list | A table with one row for each case | |
 | Link | Two things that go together | |
@@ -1373,6 +1395,7 @@
 | Loading dose | Larger first dose | |
 | Local anaesthetic | Makes one place numb | |
 | Lockjaw | Stiff jaw that cannot open, a sign of tetanus | |
+| Log | A list of all changes with reason and name | |
 | Log roll | Turning the body as one unit to keep the spine in line | |
 | Logarithm (log) | The exponent that ten needs | |
 | Long-term | For weeks, months or years | |
@@ -1686,6 +1709,7 @@
 
 | Term | Meaning | Your language |
 |---|---|---|
+| p value | How rare such data would be if there were no difference | |
 | p-value | The probability of data as extreme as ours if the null hypothesis were true | |
 | Pacemaker | Place that starts each beat | |
 | Page break | Command that starts a new page | |
@@ -1811,6 +1835,7 @@
 | Poison centre | Service that gives advice on poisoning | |
 | Poisson distribution | The distribution of the number of rare, independent events in a fixed time or space | |
 | Polar | With a slightly positive and a slightly negative side | |
+| Policy brief | One or two pages for people who decide | |
 | Polite | Showing respect | |
 | Polypharmacy | Many medicines at the same time | |
 | PONV | Nausea and vomiting after an operation | |
@@ -1900,6 +1925,7 @@
 | Professional boundary | The line between helping a person and using the person's trust | |
 | Progestogen | Hormone in all hormonal methods | |
 | Prognosis | Expected course and result of a disease | |
+| Progress record | A short weekly note of work, problems and next steps | |
 | Prokaryote | Cell without a nucleus, such as a bacterium | |
 | Prokaryotic | Without a nucleus | |
 | Prolactin | Hormone that makes milk | |
@@ -1922,6 +1948,7 @@
 | Protamine | Antidote for heparin | |
 | Protection of all | Few can be infected, because most are immune | |
 | Protocol | An agreed set of steps for a clinical situation | |
+| Protocol deviation | Something was done in another way than planned | |
 | Proton | Positive particle in the nucleus | |
 | Proton pump inhibitor | Strong acid-lowering medicine, name ends in *-prazole* | |
 | Protozoon | Single-celled organism with a nucleus | |
@@ -2064,6 +2091,7 @@
 | Replacement | A thing that takes the place of another | |
 | Reply | To answer; an answer | |
 | Report | A clear account of what happened | |
+| Reporting guide | A list of what a report must contain | |
 | Reporting verb | A verb that says what another writer does, such as *argue* | |
 | Request | Words that ask somebody to do something | |
 | Required | Necessary because of a rule | |
@@ -2105,6 +2133,7 @@
 | Reverse outline | A list of what each paragraph of a finished draft says | |
 | Review of systems | Short questions about each body system | |
 | Revise | To look again and change ideas and order | |
+| Revision | Improving a text in rounds | |
 | Reward | Something good that follows an action | |
 | Rheumatic fever | Immune disease after a streptococcal sore throat | |
 | Rheumatic heart disease | Valve damage after rheumatic fever | |
@@ -2175,9 +2204,11 @@
 | Search strategy | The complete plan of words, databases and limits | |
 | Seasonal calendar | A chart of the year that shows rain, work, food, money and illness | |
 | Seasonal change | A pattern that repeats each year | |
+| Second reader | Another lecturer who also reads and marks the report | |
 | Second victim | A health worker who suffers after an error | |
 | Secondary attack rate | The share of contacts who catch the disease from a first case | |
 | Secondary bleeding | Bleeding days later, often from infection | |
+| Secondary citation | Citing a source that you have only read about | |
 | Secondary data | Information that others have already collected | |
 | Secondary prevention | Finding and treating a disease early | |
 | Secondary prophylaxis | Regular penicillin to prevent new rheumatic fever | |
@@ -2240,6 +2271,7 @@
 | Silent | Here: written but not spoken, as the *e* in *use* | |
 | Silent chest | Very little air movement heard in a severe asthma attack | |
 | Similarity check | A program that finds equal pieces of text | |
+| Similarity report | A list of equal pieces of text in other sources | |
 | Similarly | In nearly the same way | |
 | Simple sentence | (grammar) A sentence with one main part | |
 | Simplify | Write a fraction with smaller numbers | |
@@ -2359,6 +2391,7 @@
 | Stressor | What presses on a person | |
 | Stretch marks | Stripes in the skin | |
 | Stridor | Harsh sound from the throat or windpipe | |
+| STROBE | Reporting guide for studies that only watch | |
 | Stroke | Sudden loss of brain function from a blocked or burst vessel | |
 | Stroke volume | Blood pushed out in one beat | |
 | Structure | The way in which parts are put together | |
@@ -2428,7 +2461,9 @@
 | t distribution | A distribution like the normal, but wider, used for small samples | |
 | t-test | A test to compare means | |
 | Table | Facts in rows and columns | |
+| Table 1 | The table that describes the sample | |
 | Table of contents | List of the headings with their pages | |
+| Table of the day | The count of invited, yes, no and sheets | |
 | Tablet | A small, hard piece of medicine that you swallow | |
 | Taboo | Something that must not be done or said | |
 | Tachycardia | A faster heartbeat than expected, above 100 a minute in most adults | |
@@ -2620,6 +2655,7 @@
 | Ventricle | Lower room of the heart that pumps | |
 | Venturi mask | Mask that gives a fixed percentage of oxygen | |
 | Verb | (grammar) A word that says what someone does or is | |
+| Version | One state of a document, with a date | |
 | Version history | List of older forms of a document | |
 | Vertebra | One bone of the spine | |
 | Vesicant | Medicine that causes blisters and tissue death if it leaks | |
@@ -2672,6 +2708,7 @@
 | Withdrawal | Illness after sudden stopping | |
 | Withdrawing | Stopping a treatment | |
 | Withholding | Not starting a treatment | |
+| Witness | A person who sees that consent was real, and signs | |
 | Word class | (language) The kind of word: noun, verb, adjective, adverb and others | |
 | Word family | (language) Words that grow from one base | |
 | Word limit | The largest number of words that is allowed | |

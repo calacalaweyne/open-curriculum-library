@@ -187,7 +187,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Capstone Design I | ENR490 Graduation Project I | To be written |
 | Capstone Design II | ENR491 Graduation Project II | To be written |
 | Capstone Project | BUS490 Graduation Project | To be written |
-| Capstone Project | RES401 Graduation Project | Outline ready |
+| Capstone Project | RES401 Graduation Project | Complete |
 | Capstone Project I | CSC490 Graduation Project I | To be written |
 | Capstone Project II | CSC491 Graduation Project II | To be written |
 | Care of Older People | NUR306 Older Adult, Rehabilitation and Palliative Nursing | Outline ready |
@@ -451,7 +451,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Diseases of Public Health Importance | EPI304 Communicable and Non-communicable Diseases | Outline ready |
 | Dissertation | AGR490 Graduation Project | To be written |
 | Dissertation | BUS490 Graduation Project | To be written |
-| Dissertation | RES401 Graduation Project | Outline ready |
+| Dissertation | RES401 Graduation Project | Complete |
 | Dissertation | SSC490 Graduation Project | To be written |
 | Distributed Systems | CSC403 Cloud and Distributed Systems | To be written |
 | District Nursing | NUR402 Community Health Nursing II | Outline ready |
@@ -774,7 +774,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Graduation Project | AGR490 Graduation Project | To be written |
 | Graduation Project | BUS490 Graduation Project | To be written |
 | Graduation Project | EDU490 Graduation Project | To be written |
-| Graduation Project | RES401 Graduation Project | Outline ready |
+| Graduation Project | RES401 Graduation Project | Complete |
 | Graduation Project | SSC490 Graduation Project | To be written |
 | Graduation Project I | CSC490 Graduation Project I | To be written |
 | Graduation Project I | ENR490 Graduation Project I | To be written |
@@ -1261,8 +1261,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Nursing Practicum | NUR407 Nursing Internship | Outline ready |
 | Nursing Procedures | NUR102 Fundamentals of Nursing II | Complete |
 | Nursing Research | RES301 Research Methods in Nursing | Complete |
-| Nursing Research Project | RES401 Graduation Project | Outline ready |
-| Nursing Thesis | RES401 Graduation Project | Outline ready |
+| Nursing Research Project | RES401 Graduation Project | Complete |
+| Nursing Thesis | RES401 Graduation Project | Complete |
 | Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
 | Nutrition and Dietetics | NUT201 Nutrition and Dietetics | Outline ready |
 | Nutrition and Health | NUT201 Nutrition and Dietetics | Outline ready |
@@ -1520,7 +1520,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Research Methodology in Nursing | RES301 Research Methods in Nursing | Complete |
 | Research Methods | RES300 Research Methods | To be written |
 | Research Methods in Nursing | RES301 Research Methods in Nursing | Complete |
-| Research Project | RES401 Graduation Project | Outline ready |
+| Research Project | RES401 Graduation Project | Complete |
 | Research Project in Agriculture | AGR490 Graduation Project | To be written |
 | Research Project in Social Sciences | SSC490 Graduation Project | To be written |
 | Research Skills | RES300 Research Methods | To be written |
@@ -1560,7 +1560,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Senior Project | AGR490 Graduation Project | To be written |
 | Senior Project I | CSC490 Graduation Project I | To be written |
 | Senior Project II | CSC491 Graduation Project II | To be written |
-| Senior Research Project | RES401 Graduation Project | Outline ready |
+| Senior Research Project | RES401 Graduation Project | Complete |
 | Server Administration | INT301 Systems Administration | To be written |
 | Sharia Law | LAW206 Introduction to Islamic Law | To be written |
 | Sheep and Goat Husbandry | ANS301 Cattle, Sheep and Goat Production | To be written |

@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-29 courses are complete, 37 have an outline, and 338 are still to be written.
+30 courses are complete, 36 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -59,7 +59,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 7 | NUR404 | Humanitarian and Disaster Nursing | 3 (2-1-0) | Outline ready |
 | 7 | NUR406 | Health Education and Clinical Teaching | 2 (2-0-0) | Outline ready |
 | 8 | ISL101 | Islamic Studies and Ethics | 2 (2-0-0) | Outline ready |
-| 8 | RES401 | Graduation Project | 3 (1-2-0) | Outline ready |
+| 8 | RES401 | Graduation Project | 3 (1-2-0) | Complete |
 | 8 | NUR407 | Nursing Internship | 10 (0-0-10) | Outline ready |
 
 Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition and Dietetics.
