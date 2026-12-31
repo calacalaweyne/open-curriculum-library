@@ -1,0 +1,49 @@
+{
+ "mins": [
+  90,
+  90
+ ],
+ "mins_by": {
+  "10": [
+   90
+  ],
+  "11": [
+   90
+  ]
+ },
+ "sess": "Skills session",
+ "labname": "skills laboratory manual",
+ "labmin": 120,
+ "labmin_by": {
+  "8": 180
+ },
+ "lesson": "One plan for each chapter. Each covers two classes of 90 minutes in one week. If you teach all three hours on one day, take a break of 15 minutes between the classes. Chapters 10 and 11 share a week, with one class of 90 minutes each: teach the opening case, the main parts and the activity in class, and students read the rest in the lecture notes. Chapters 1, 3, 9, 12 and 13 touch violence, loss, cutting, faith and family. Say this at the beginning, allow students to step out, and name a person who can listen. Students start in the antenatal clinic after skills session 4, and in the labour ward only after the entry check on models at the end of session 9.",
+ "labhead": [
+  "This manual contains the 13 skills sessions of the course. Twelve last two hours, and session 8, the birth, lasts three hours: 27 hours in all. Three more hours in week 14 or 15 are for the practical examination. In the week with chapters 10 and 11 one of the two sessions is held; the other sessions move on by one week, and the last one is in week 14.",
+  "",
+  "**No student enters the antenatal clinic before session 4 is passed, and no student enters the labour ward before the entry check at the end of session 9 is passed.** The rules of the clinical handbook apply.",
+  "",
+  "## Laboratory rules",
+  "",
+  "1. Come on time, in a clean uniform, with closed shoes, short nails and no rings. No food, no telephone.",
+  "2. **Speak to the model as you would speak to a woman.** Name, consent, cover. A model that is treated like a thing trains bad habits.",
+  "3. Intimate skills are practised **only on models**. Blood pressure, pulse and positions may be practised on a partner who agrees and who may stop at any time.",
+  "4. Talk about pregnancy, loss, violence, cutting and birth can touch your own life. You may step out without a reason. The instructor names a person who can listen.",
+  "5. What a partner tells stays in the room. Tell the instructor in private if you are pregnant or have pain, before you lift, kneel or push.",
+  "6. Male and female students learn the same skills, and both practise asking for a chaperone.",
+  "7. Gloves, apron and eye protection for each birth on the model, as if the blood were real. A real placenta is used only with the permission of the mother and the hospital, with gloves, and goes back or to safe disposal.",
+  "8. Training ampoules are marked FOR TRAINING. Real medicines do not enter the laboratory.",
+  "9. Clean and dry models, bags and masks after use, and make the emergency box complete again.",
+  "10. Report each cut, splash or broken item at once.",
+  "",
+  "## How you are assessed",
+  "",
+  "| Part | What you do | Mark |",
+  "|---|---|---|",
+  "| Attendance and reports | At least 90% of the sessions; 13 short reports signed | Required |",
+  "| First antenatal contact (Skills 4.1 and 4.2) | Session 4; all critical steps | Required before the antenatal clinic |",
+  "| Entry check: birth, third stage and first breath (Skills 8.1, 8.2 and 9.2) | End of session 9; all critical steps on models | Required before the labour ward |",
+  "| Practical examination | Three stations in week 14 or 15 | 10% of the course |",
+  ""
+ ]
+}
