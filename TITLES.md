@@ -125,7 +125,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Basic Engineering Skills | ENR104 Workshop Practice | To be written |
 | Basic English | ENG091 General English I | Outline ready |
 | Basic English Grammar | EGL101 English Grammar in Use | To be written |
-| Basic Epidemiology | EPI201 Epidemiology | Outline ready |
+| Basic Epidemiology | EPI201 Epidemiology | Complete |
 | Basic Mathematics | MAT100 Algebra and Trigonometry | To be written |
 | Basic Mathematics | MAT105 College Mathematics | Outline ready |
 | Basic Nursing | NUR101 Fundamentals of Nursing I | Complete |
@@ -242,7 +242,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Clinical Assessment | NUR201 Health Assessment | Complete |
 | Clinical Attachment | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Biochemistry for Nurses | BCH201 Biochemistry | Complete |
-| Clinical Epidemiology | EPI201 Epidemiology | Outline ready |
+| Clinical Epidemiology | EPI201 Epidemiology | Complete |
 | Clinical Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Clinical Internship | NUR407 Nursing Internship | Outline ready |
 | Clinical Internship | NUR480 Nursing Internship Year | Outline ready |
@@ -633,8 +633,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Environmental Science | ENV101 Introduction to Environmental Science | To be written |
 | Environmental Science for Teachers | SCE401 Earth and Environmental Science | To be written |
 | Environmental Studies | ENV101 Introduction to Environmental Science | To be written |
-| Epidemiological Methods | EPI201 Epidemiology | Outline ready |
-| Epidemiology | EPI201 Epidemiology | Outline ready |
+| Epidemiological Methods | EPI201 Epidemiology | Complete |
+| Epidemiology | EPI201 Epidemiology | Complete |
 | Epidemiology and Communicable Disease Control | EPI301 Epidemiology and Communicable Disease Control | Outline ready |
 | Epidemiology and Communicable Diseases | EPI301 Epidemiology and Communicable Disease Control | Outline ready |
 | Epidemiology and Disease Control | EPI301 Epidemiology and Communicable Disease Control | Outline ready |
@@ -670,7 +670,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Field Crop Production | AGR202 Principles of Crop Production | To be written |
 | Field Education I | SWK380 Field Practice I | To be written |
 | Field Education II | SWK480 Field Practice II | To be written |
-| Field Epidemiology | EPI201 Epidemiology | Outline ready |
+| Field Epidemiology | EPI201 Epidemiology | Complete |
 | Field Practice I | SWK380 Field Practice I | To be written |
 | Field Practice II | SWK480 Field Practice II | To be written |
 | Field Practicum I | SWK380 Field Practice I | To be written |
@@ -738,7 +738,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | General Chemistry | CHM110 General Chemistry | To be written |
 | General English I | ENG091 General English I | Outline ready |
 | General English II | ENG092 General English II | Outline ready |
-| General Epidemiology | EPI201 Epidemiology | Outline ready |
+| General Epidemiology | EPI201 Epidemiology | Complete |
 | General Linguistics | EGL301 Introduction to Linguistics | To be written |
 | General Mathematics | MAT100 Algebra and Trigonometry | To be written |
 | General Mathematics | MAT105 College Mathematics | Outline ready |
@@ -940,7 +940,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Introduction to English Literature | EGL203 Introduction to Literature | To be written |
 | Introduction to Environmental Science | ENV101 Introduction to Environmental Science | To be written |
 | Introduction to Environmental Studies | ENV101 Introduction to Environmental Science | To be written |
-| Introduction to Epidemiology | EPI201 Epidemiology | Outline ready |
+| Introduction to Epidemiology | EPI201 Epidemiology | Complete |
 | Introduction to Ethics | ETH100 Faith, Ethics and Society | To be written |
 | Introduction to Finance | FIN201 Financial Management | To be written |
 | Introduction to International Relations | POL202 International Relations | To be written |
@@ -1390,7 +1390,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Principles of Ecology | ENV201 Ecology | To be written |
 | Principles of Economics I | ECO101 Microeconomics | To be written |
 | Principles of Economics II | ECO102 Macroeconomics | To be written |
-| Principles of Epidemiology | EPI201 Epidemiology | Outline ready |
+| Principles of Epidemiology | EPI201 Epidemiology | Complete |
 | Principles of Finance | FIN201 Financial Management | To be written |
 | Principles of Heat Transfer | MEC303 Heat Transfer | To be written |
 | Principles of Insurance | FIN402 Risk Management and Insurance | To be written |

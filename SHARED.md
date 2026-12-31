@@ -138,9 +138,9 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 
 | Chapter here | Take it from | Ready | Add or change |
 |---|---|---|---|
-| 2. Measuring disease | EPI201 Epidemiology, chapter 3: Measuring frequency | Not yet | Attack rate and case fatality |
-| 4. Screening and surveillance | EPI201 Epidemiology, chapter 12: Screening | Not yet | Surveillance from EPI201 Surveillance and outbreak investigation |
-| 5. Outbreak investigation | EPI201 Epidemiology, chapter 13: Surveillance and outbreak investigation | Not yet | Ten steps in order |
+| 2. Measuring disease | EPI201 Epidemiology, chapter 3: Measuring frequency | Yes | Attack rate and case fatality |
+| 4. Screening and surveillance | EPI201 Epidemiology, chapter 12: Screening | Yes | Surveillance from EPI201 Surveillance and outbreak investigation |
+| 5. Outbreak investigation | EPI201 Epidemiology, chapter 13: Surveillance and outbreak investigation | Yes | Ten steps in order |
 | 6. Cholera and other diarrhoeal disease | EPI304 Communicable and Non-communicable Diseases, chapter 3: Diseases from water and food | Not yet | One full week for cholera |
 | 10. HIV, hepatitis and sexually transmitted infections | EPI304 Communicable and Non-communicable Diseases, chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Not yet | Nothing new |
 | 11. Neglected and animal-related diseases | EPI304 Communicable and Non-communicable Diseases, chapter 5: Diseases from insects and animals | Not yet | Schistosomiasis |
@@ -172,7 +172,7 @@ The list is made from `source/src/shared.txt`. The build checks every course cod
 | 4. Diseases through the air | MIC201 Microbiology and Parasitology, chapter 6: Respiratory infections | Yes | Contacts; ventilation; reporting |
 | 5. Diseases from insects and animals | MIC201 Microbiology and Parasitology, chapter 12: Animal-related and emerging infections | Yes | Nets, vector control and animal bites |
 | 6. HIV, hepatitis B and C, and sexually transmitted infections | MIC201 Microbiology and Parasitology, chapter 8: Blood-borne and sexually transmitted infections | Yes | Treatment support; stigma |
-| 7. Outbreaks | EPI201 Epidemiology, chapter 13: Surveillance and outbreak investigation | Not yet | The role of the health worker; talking with the community |
+| 7. Outbreaks | EPI201 Epidemiology, chapter 13: Surveillance and outbreak investigation | Yes | The role of the health worker; talking with the community |
 
 ## MAT105 College Mathematics
 

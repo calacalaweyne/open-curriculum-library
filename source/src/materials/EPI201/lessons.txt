@@ -1,0 +1,140 @@
+#1|The opening case printed for each group, a large copy of the cholera map drawn by the lecturer, the course calendar and marking guides
+10|Opening case: children with diarrhoea|Read the case; ask what the nurse can do beyond treating each child|Write one question a doctor treating one child might not ask
+15|What epidemiology is|Write the four questions on the board; ask for one health event that students counted this month|Match four district questions to the four questions of epidemiology
+15|A short history|Tell the story of the Broad Street pump with the map; show the two water companies|Say what Snow compared, and why the houses in the same streets made it fair
+10|Uses of epidemiology|Show the table; ask which use their last ward or clinic needed most|Name one use for a problem in your home area
+10|Break||
+15|Thinking about populations|Explain "sick individuals and sick populations" with salt; draw the prevention paradox|Explain the paradox to a partner in two sentences
+20|Levels of prevention|Sort ten actions with the class into the five levels|Give the level of prevention for six actions
+5|The language of epidemiology|Show the table of words; ask for the difference between endemic and epidemic|Write one example of an endemic and an epidemic disease
+15|Class activity: the diarrhoea case|Collect the questions and the actions at each level|Do the three tasks in groups of three
+5|Check and close|Use self-test questions 3 and 5; show the calendar and give out exercise sheet 1|Answer alone, then compare with a partner
+#2|Paper circles for drawing pies, coloured pens, the chain of infection drawn on six cards
+10|Opening case: typhoid in the village|Read the case; ask whether a cause must make everyone ill|Vote yes or no, then give a reason
+15|Agent, host and environment|Draw the triad for typhoid; add a vector and a vehicle|Draw the triad for cholera
+10|The web of causes|Draw the web for low birth weight; mark proximal and distal causes|Add one more distal cause to the web
+20|Component causes|Draw three pies for tuberculosis; show which slice is in every pie|Say which slice is necessary, and what removing one slice does
+10|Break||
+15|The natural history of disease|Draw the four stages for cervical cancer; place the periods of an infection on a line|Place prevention, screening and treatment on the line
+10|The iceberg of disease|Draw the iceberg for polio; ask what a facility count misses|Say why one case of paralytic polio is an emergency
+10|The chain of infection|Lay out the six cards; ask how to break each link|Name one way to break each link for measles
+15|Class activity: three diseases|Collect one triad, one pie and one action from each group|Do the three tasks in groups of three
+5|Check and close|Use self-test questions 2 and 3; collect exercise sheet 1|Answer alone, then compare with a partner
+#3|The worked examples on a large sheet, simple calculators, a ruler for the person-time drawing
+10|Opening case: two reports on blood pressure|Read the two reports; ask whether they measure the same thing|Say which report you need to plan medicines
+10|Ratio, proportion and rate|Show the three with one example each|Sort five numbers into ratio, proportion and rate
+10|Prevalence|Calculate the point and period prevalence on the board|Calculate the prevalence of head lice in a school
+15|Incidence|Calculate the malaria risk; show why the population at risk leaves out existing cases|Calculate a cumulative incidence with its time
+10|Break||
+20|Incidence rate and person-time|Draw the five health workers on a time line; add the person-years|Calculate the rate for 400 factory workers
+10|Attack rates|Calculate the wedding attack rate and the secondary attack rate for measles|Compare the two secondary attack rates
+10|Prevalence, incidence and duration|Draw the bath; show what antiretroviral therapy does|Say what a cure does to the bath
+5|Choosing the measure|Read the table together|Choose the measure for three questions
+15|Class activity: diabetes in women|Collect the answers; check the denominator of question 2|Do the four tasks in groups of three
+5|Check and close|Use self-test questions 3 and 4; give out exercise sheet 2|Answer alone, then compare with a partner
+#4|The two-district table on a large sheet, simple calculators
+10|Opening case: districts A and B|Read the crude rates; ask where they would send the team|Choose a district, then say what you need to know
+10|Crude and specific rates|Calculate one crude and one age-specific rate|Calculate the rate for people aged 50 and over
+15|Measures for mothers and children|Show the table of denominators; calculate the IMR and MMR for 1,800 births|Calculate the neonatal rate and the MMR for 12,000 births
+10|The case fatality rate|Calculate the CFR for cholera; explain the cautions|Say why an early CFR can be wrong
+10|Break||
+25|Standardisation by age|Fill the table of expected deaths step by step; then calculate the SMR|Standardise district B with a partner
+15|Measuring disability and healthy life|Work through the YLL, YLD and DALY example|Say why DALYs show depression better than deaths do
+15|Class activity: two hospitals|Collect the standardised rates; ask what they tell the newspaper|Do the four tasks in groups of three
+10|Check and close|Use self-test questions 2 and 5; collect exercise sheet 2|Answer alone, then compare with a partner
+#5|A large map of an invented district, coloured stickers, the malaria table printed, simple calculators
+10|Opening case: tuberculosis in town and mountains|Read the counts; ask which area has the bigger problem|Calculate the two rates
+10|Descriptive epidemiology|Write person, place and time on the board with variables under each|Add two variables to each column
+15|Person|Show a table of rates by age and sex; explain the social gradient|Say which person variable changes almost every disease
+15|Place|Put stickers on the map; show why a spot map needs the population|Say what a migrant study can show
+10|Break||
+15|Time|Draw the four patterns of time on the board|Name the pattern for four examples
+15|Real change or artefact?|Show the table of artefacts; work through the syphilis example|Name the artefact in three short stories
+10|From description to hypothesis|Write the goitre hypothesis with its four parts|Write one hypothesis with its four parts
+15|Class activity: malaria in two years|Collect the explanations; ask which number would decide|Do the three tasks in groups of three
+5|Check and close|Use self-test questions 2 and 6; tell students that Quiz 1 is at the start of the next class|Answer alone, then compare with a partner
+#6|Quiz 1 papers, the two-by-two table drawn on a large sheet, simple calculators
+20|Check: Quiz 1|Give out Quiz 1 (chapters 3 to 5). Students write for 15 minutes. Collect, then show the answers|Do Quiz 1 alone
+10|Opening case: smoking and cough|Read the case; ask what "triples" compares|Say whether a survey can show what came first
+10|The family of study designs|Draw the tree of designs; ask which design gives the exposure|Place five studies on the tree
+10|The cross-sectional study|Show the four steps and two real survey programs|Name one survey that your country has done
+10|Break||
+20|Analysing a cross-sectional study|Fill the table for smoking and cough; calculate the PR and the POR|Calculate the PR and POR for cooking fires
+10|Strengths and weaknesses|Explain reverse causation with the smokers who stopped|Give one example of reverse causation
+10|The ecological study|Show the televisions example; explain the ecological fallacy|Say why a country link may not hold for a person
+5|Choosing a design|Read the table together|Choose a design for two questions
+10|Class activity: worms and wells|Collect the tables; check the POR|Do the four tasks in groups of three
+5|Check and close|Use self-test questions 2 and 5; give out exercise sheet 3|Answer alone, then compare with a partner
+#7|The liver cancer table on a large sheet, simple calculators, the practice midterm paper for homework
+10|Opening case: a rare liver cancer|Read the case; ask what the team can compare|Say what the team cannot calculate, and why
+10|The design|Draw the design going back from cases and controls|Explain to a partner how this differs from a survey
+15|Choosing cases and controls|Show the table of sources of controls; ask which they would choose|Choose controls for a study of burns
+20|The odds ratio|Calculate the OR for the opening case; explain the rare disease rule|Calculate an OR from a new table
+10|Break||
+15|The confidence interval of the odds ratio|Work through the four steps on the board|Read the interval aloud in a plain sentence
+10|Matching|Fill the table of matched pairs; calculate the matched OR|Calculate the matched OR for 18 and 6 pairs
+10|Strengths and weaknesses|Explain recall bias with the mothers' example|Give two ways to reduce recall bias
+15|Class activity: burns and open fires|Collect the ORs and intervals|Do the three tasks in groups of three
+5|Check and close|Use self-test questions 3 and 4; collect exercise sheet 3; give out the practice midterm|Answer alone, then compare with a partner
+#8|The quarry table on a large sheet, simple calculators
+10|Opening case: the stone quarry|Read the case; ask what the study can measure|Say how this study differs from a case-control study
+10|The design|Draw the cohort going forward; show prospective and historical|Say which kind the opening case is
+20|Analysing a cohort: risks|Calculate R₁, R₀, the RR and the RD on the board|Calculate the RR and RD for bed nets
+10|The confidence interval of the relative risk|Show the four steps; compare with the OR|Read the interval in a plain sentence
+10|Break||
+10|Rates and the rate ratio|Calculate the rate ratio for smokers|Say when you use a rate ratio, not a risk ratio
+20|Impact: how much could be prevented?|Calculate the AF and the PAF for two levels of exposure|Calculate the PAF when 5% are exposed
+10|Strengths and weaknesses|Explain loss to follow-up and the healthy worker effect|Name one way to keep losses low
+15|Class activity: heavy work in pregnancy|Collect the RR, RD, AF and PAF; check the confounders|Do the four tasks in groups of three
+5|Check and close|Use self-test questions 2 and 5; give out exercise sheet 4 and the outbreak report|Answer alone, then compare with a partner
+#9|A coin for each pair, sealed envelopes with random allocations, simple calculators
+10|Opening case: a vaccine for diarrhoea|Read the case; ask why parents who ask for a vaccine may differ|Say why a coin is fairer
+10|What a trial is|Show the six steps and PICO|Write the PICO for a trial of a new dressing
+15|Randomisation|Allocate 20 students with coins; show concealment with envelopes|Say what can go wrong without concealment
+10|Blinding and placebo|Show the table of who is blinded; discuss when a placebo is fair|Say who can be blinded in a trial of a food supplement
+10|Break||
+20|Measuring the effect|Calculate RR, RRR, ARR, NNT and vaccine efficacy on the board|Calculate the NNT for a stroke trial
+10|Analysis by intention to treat|Show the table of the two analyses|Say how to analyse a patient who stopped the treatment
+10|Kinds of trials|Show cluster trials and the four phases|Name a good unit for a trial of health education
+5|Ethics of trials|Read the six rules|Say why trials are registered before they start
+15|Class activity: the food supplement trial|Collect the results; check the NNT|Do the three tasks in groups of three
+5|Check and close|Use self-test questions 3 and 4; collect exercise sheet 4|Answer alone, then compare with a partner
+#10|The alcohol table in two layers on a large sheet, simple calculators
+10|Opening case: alcohol and lung cancer|Read the headline; ask how smoking could make alcohol look guilty|Say how you would check
+10|Three questions before a cause|Write chance, bias and confounding on the board|Say which one a larger study reduces
+10|Chance|Show the two studies with the same OR; read the intervals|Say why "no significant link" is not "no link"
+15|Selection bias|Show the table of kinds; ask for one example from their wards|Name the selection bias in two short stories
+10|Information bias|Show the kinds and the two kinds of misclassification|Say which way non-differential misclassification pushes the OR
+10|Break||
+20|Confounding|Fill the two layers on the board; calculate the stratum ORs and the MH OR|Check the MH OR with a partner
+10|Effect modification|Show asbestos and smoking; compare with confounding|Say whether two stratum ORs of 1.2 and 4.0 mean confounding or effect modification
+5|Controlling confounding|Read the table of methods|Name the only method that controls unknown confounders
+15|Class activity: coffee and heart attacks|Collect the answers; check the three conditions|Do the four tasks in groups of three
+5|Check and close|Use self-test questions 5 and 6; give out exercise sheet 5|Answer alone, then compare with a partner
+#11|The table of viewpoints printed, the chosen study for the critique
+5|Opening case: breakfast and school|Read the case; ask what would convince them|Name one reason other than breakfast
+5|Association and cause|Explain the difference with one example|Say what to rule out first
+20|The Bradford Hill viewpoints|Work through the nine viewpoints with smoking|Say which viewpoint is essential, and why
+10|The strength of evidence|Show the pyramid; say why it is a guide, not a law|Say why there are no trials of smoking
+10|Class activity: roads and asthma|Collect the judgements of the four viewpoints|Do the task in pairs
+10|Check and close|Show the eight questions of section 4; give out the study critique|Use self-test question 2, then read section 4 at home
+#12|A large table for the screening example, simple calculators
+5|Opening case: a test for every cancer|Read the offer; ask what they would want to know|Name one person who could be harmed
+5|Screening and diagnosis|Explain the difference and the preclinical phase|Say what a positive screening test means
+10|When is a screening program justified?|Check the opening case against the principles|Name three principles the offer fails
+15|Yield and predictive value|Fill the table for 10,000 adults; show the effect of serial testing|Calculate the PPV for 1,000 people
+10|Biases in judging screening|Draw lead time on a line; explain overdiagnosis|Say why survival time cannot show that screening works
+10|Class activity: blood pressure at markets|Collect the three principles and one harm|Do the two tasks in pairs
+5|Check and close|Collect exercise sheet 5; tell students that harms and evaluation, section 6, are for reading at home|Use self-test question 3
+#13|The wedding food table on a large sheet, graph paper, simple calculators
+10|Opening case: vomiting after a wedding|Read the case; ask what to do in the first hour|List the first three actions
+10|What surveillance is|Show the types of surveillance and the IHR rule|Name the type for three examples
+10|The flow of data|Draw the flow from health post to nation and back; show the case definitions of measles|Say what happens when nobody sends feedback
+5|Qualities of a good system|Show the table of qualities|Name two qualities your district could check
+10|Is it an outbreak?|Calculate mean + 2 SD for the eight weeks|Say whether 22 cases is above the threshold
+10|Break||
+15|Ten steps of an outbreak investigation|Put the ten steps on cards in the wrong order; the class sorts them|Write a case definition for the wedding
+15|The epidemic curve|Draw the three shapes; count back from the peak|Name the shape for three curves
+15|Testing a hypothesis: food-specific attack rates|Fill the food table; calculate the RRs|Say which food is the source, with two reasons
+15|Class activity: timing the wedding outbreak|Collect the control measures and the messages|Do the four tasks in groups of three
+5|Check and close|Use self-test questions 5 and 7; remind students of the outbreak report due date|Answer alone, then compare with a partner
