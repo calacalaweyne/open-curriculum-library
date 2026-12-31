@@ -1,7 +1,8 @@
 2|-|Mark it like this
 6|-|Test for malaria
 8|-|1. More fluid
-9|-|See section 6
+9|T|Step 3. Dehydration, slowly
+9|-|See section 7
 10|-|Nursing
 11|-|Drops
 11|-|Safety
