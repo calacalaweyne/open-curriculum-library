@@ -265,8 +265,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Commercial Correspondence | BUS110 Business Communication | To be written |
 | Commercial Law | LAW201 Business Law | To be written |
 | Commercial Mathematics | MAT110 Business Mathematics | To be written |
-| Communicable and Non-communicable Diseases | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Communicable and Noncommunicable Diseases | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Communicable and Non-communicable Diseases | EPI304 Communicable and Non-communicable Diseases | Complete |
+| Communicable and Noncommunicable Diseases | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Communicable Disease Control | EPI302 Communicable Diseases | Outline ready |
 | Communicable Disease Epidemiology | EPI301 Epidemiology and Communicable Disease Control | Outline ready |
 | Communicable Diseases | EPI302 Communicable Diseases | Outline ready |
@@ -347,7 +347,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Contract Law | LAW202 Law of Contract | To be written |
 | Control Engineering | EEE306 Control Systems | To be written |
 | Control of Communicable Diseases | EPI302 Communicable Diseases | Outline ready |
-| Control of Diseases | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Control of Diseases | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Control Systems | EEE306 Control Systems | To be written |
 | Conveyancing and Drafting | LAW404 Legal Drafting | To be written |
 | Corporate Accounting I | ACC201 Intermediate Accounting I | To be written |
@@ -446,9 +446,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | Discrete Mathematics | CSC110 Discrete Mathematics | To be written |
 | Discrete Maths | CSC110 Discrete Mathematics | To be written |
 | Discrete Structures | CSC110 Discrete Mathematics | To be written |
-| Disease Control | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Disease Prevention and Control | EPI304 Communicable and Non-communicable Diseases | Outline ready |
-| Diseases of Public Health Importance | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Disease Control | EPI304 Communicable and Non-communicable Diseases | Complete |
+| Disease Prevention and Control | EPI304 Communicable and Non-communicable Diseases | Complete |
+| Diseases of Public Health Importance | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Dissertation | AGR490 Graduation Project | To be written |
 | Dissertation | BUS490 Graduation Project | To be written |
 | Dissertation | RES401 Graduation Project | Complete |
@@ -1470,7 +1470,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Public Health Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Public Health Nursing I | NUR204 Community Health Nursing I | Complete |
 | Public Health Nursing II | NUR402 Community Health Nursing II | Outline ready |
-| Public Health Problems | EPI304 Communicable and Non-communicable Diseases | Outline ready |
+| Public Health Problems | EPI304 Communicable and Non-communicable Diseases | Complete |
 | Public International Law | LAW305 International Law | To be written |
 | Public Management | PAD201 Public Sector Management | To be written |
 | Public Personnel Administration | PAD302 Human Resources in Public Service | To be written |

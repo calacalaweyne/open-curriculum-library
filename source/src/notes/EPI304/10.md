@@ -151,7 +151,7 @@ Loss of feeling and poor blood flow let a small wound grow without pain. Most am
 
 **Why it matters:** a **large baby**, a difficult birth with injury, **pre-eclampsia** and caesarean section; and for the newborn, **low glucose** and breathing problems. The mother has a higher risk of **diabetes later in life** (WHO, 2013).
 
-**When to test:** many programs test with a 75 g glucose test at **24 to 28 weeks**, and earlier in women at high risk (ADA, 2025). Follow your national antenatal guideline. *Mrs. Iyer* is 26 weeks with a sister who had diabetes in pregnancy: arrange the test this week.
+**When to test:** many programs test with a 75 g glucose test at **24 to 28 weeks**, and earlier in women at high risk (ADA, 2025). Follow your national antenatal guideline. *Deepa Iyer* is 26 weeks with a sister who had diabetes in pregnancy: arrange the test this week.
 
 **Care:** food and activity first; medicines or insulin by the team when needed; glucose checks; birth planned in a facility that can care for the newborn's glucose. **After birth:** encourage breastfeeding; test for diabetes **4 to 12 weeks after birth**, and then **every 1 to 3 years for life** (ADA, 2025). Write this in the mother's card and the register: it is often forgotten.
 
