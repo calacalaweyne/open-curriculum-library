@@ -76,9 +76,9 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 
 | Chapter here | Take it from | Add or change |
 |---|---|---|
-| 1. Principles of communicable disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 2: How infections spread and are stopped | Reservoir, carrier and herd immunity |
-| 3. Diarrhoeal disease and cholera | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 3: Diseases from water and food | Treatment points; one full week for cholera |
-| 11. HIV and sexually transmitted infections | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Partners; lifelong treatment |
+| 1. Principles of communicable disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 2: How infections spread and are stopped (ready) | Reservoir, carrier and herd immunity |
+| 3. Diarrhoeal disease and cholera | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 3: Diseases from water and food (ready) | Treatment points; one full week for cholera |
+| 11. HIV and sexually transmitted infections | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 6: HIV, hepatitis B and C, and sexually transmitted infections (ready) | Partners; lifelong treatment |
 
 ## Assessment
 

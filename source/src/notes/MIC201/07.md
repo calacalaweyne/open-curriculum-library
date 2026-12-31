@@ -121,7 +121,7 @@ Both viruses infect the **liver** and pass by the faecal-oral route. The liver c
 | Spread | Water, food, hands, close contact | Mostly **polluted drinking water**; some types from undercooked meat |
 | Who becomes ill | Children under 6 rarely have signs; adults more often; older people more severely | About 3.3 million of 20 million infections each year cause illness |
 | Special danger | Older age | **Late pregnancy**: up to 20–25% of women infected in the last three months may die |
-| Vaccine | Inactivated, from 1 year of age | One, licensed in one country |
+| Vaccine | Inactivated, from 1 year of age | Licensed in China and a few other countries (WHO, 2026) |
 
 An IgM antibody test in blood confirms both. No medicine kills them: give rest, food, fluids and **no alcohol**. **Mrs. Nguyen** may have hepatitis E: refer her **today**, because liver failure in pregnancy can come fast. Hepatitis B and C follow in chapter 8.
 

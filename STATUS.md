@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-33 courses are complete, 33 have an outline, and 338 are still to be written.
+35 courses are complete, 31 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -42,7 +42,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Complete |
 | 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Complete |
 | 5 | EPI201 | Epidemiology | 2 (2-0-0) | Complete |
-| 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Outline ready |
+| 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Complete |
 | 5 | NUR301 | Maternal Health Nursing I | 6 (3-1-2) | Complete |
 | 5 | NUR302 | Child Health Nursing I | 5 (3-0-2) | Outline ready |
 | 5 | NUR306 | Older Adult, Rehabilitation and Palliative Nursing | 2 (2-0-0) | Complete |
@@ -52,7 +52,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 6 | NUR303 | Maternal Health Nursing II | 5 (2-1-2) | Outline ready |
 | 6 | NUR304 | Child Health Nursing II | 4 (2-0-2) | Outline ready |
 | 6 | NUR305 | Mental Health Nursing | 5 (3-0-2) | Outline ready |
-| 7 | ENT401 | Entrepreneurship and Innovation in Health | 3 (3-0-0) | Outline ready |
+| 7 | ENT401 | Entrepreneurship and Innovation in Health | 3 (3-0-0) | Complete |
 | 7 | NUR401 | Emergency and Critical Care Nursing | 5 (2-1-2) | Outline ready |
 | 7 | NUR402 | Community Health Nursing II | 5 (2-0-3) | Outline ready |
 | 7 | NUR403 | Nursing Leadership and Management | 3 (2-0-1) | Outline ready |

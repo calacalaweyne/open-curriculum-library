@@ -1,0 +1,442 @@
+#1
+= Infections spread; long-lasting diseases build up slowly @dc01-compare
+- Communicable :: one agent that passes on
+- Non-communicable :: many risks, slow, often lifelong
+- Tetanus :: infectious, but not communicable
+- Injuries are a third group
+N: Read the four people of the opening case. Students sort each problem into a group and say why.
+= NCDs now cause three in four deaths
+- 45 million NCD deaths in 2023 :: 74%
+- 18 million died before age 70
+- 73% in low- and middle-income countries
+- TB still: 10.6 million ill in 2025
+N: Ask students which disease they see most in their placement. Show that both groups fill the same clinic.
+= The two groups meet in one person
+- Diabetes raises the risk of TB
+- HPV and hepatitis B cause cancer
+- HIV on treatment :: more heart disease
+- Tobacco and smoke cause both groups
+N: Return to Mr. Montoya: cough, high blood pressure, check glucose. One visit can find three diseases.
+= Prevent at four levels, for both groups @dc01-levels
+- Primordial :: stop risk factors appearing
+- Primary :: stop disease starting
+- Secondary :: find early, treat early
+- Tertiary :: limit harm and disability
+N: Give five actions on cards. Groups place each card under a level, then explain one choice.
+= The nurse teaches, detects, records, follows up and refers
+- Ask every adult about cough
+- Measure every adult's blood pressure
+- Report notifiable diseases; keep registers
+- One person, one record
+N: Ask what each person in the opening case needs before going home. Write one action per role on the board.
+#2
+= Break the link that is easiest for this disease @dc02-chain
+- Measles :: lives only in people; vaccinate
+- Cholera :: lives in water too; WASH always
+- TB :: find and treat cases; ventilate
+- Rabies :: lives in animals; work with vets
+N: Groups take one disease and mark the cheapest link to break, then compare answers.
+= Measles spreads four days before the rash @dc02-periods
+- Incubation :: 7–14 days
+- Infectious :: 4 days before to 4 after rash
+- Vaccine within 72 hours protects contacts
+- Isolate the sick; watch the exposed
+N: Work out Fatou's infectious days together and list who was exposed: family, funeral, waiting room.
+= Find fever with rash, cough and diarrhoea at the door
+- Cough :: mask, airy seat, fast track
+- Fever and rash :: separate; immune staff only
+- Watery diarrhoea :: separate area, ORS now
+- Fever with bleeding :: do not touch; call
+N: Role-play triage with five cards. Ask what would happen if Fatou sat in the waiting room for two hours.
+= Check the vaccination card at every visit
+- 13.5 million zero-dose children in 2025
+- Measles: 84% first dose, 77% second
+- Outbreaks start in pockets of the unvaccinated
+- No refusal for a lost card or a cold
+N: Ask students when they last saw a card checked at a visit for another illness.
+= Report a suspected case today, not next week
+- Use the national case definition
+- Do not wait for the laboratory
+- IHR: four diseases always notified to WHO
+- Never share names on social media
+N: Students fill a mock immediate report for Fatou and say what they tell her mother about it.
+#3
+= One route, five diseases, the same barriers @dc03-incubation
+- Stool to mouth :: fingers, water, flies, soil, food
+- Toilets, safe water, soap, safe food
+- Cholera :: source in the last days
+- Hepatitis E :: source weeks ago
+N: Read the opening case. Ask which person is in danger within hours and which within weeks.
+= Classify, then rehydrate by plan A, B or C @dc03-plans
+- Plan A :: extra fluid after each stool
+- Plan B :: ORS 75 mL/kg in 4 hours
+- Plan C :: Ringer's lactate 100 mL/kg
+- Zinc 10–14 days for children
+N: Calculate Inés's ORS together (900 mL, about 225 mL each hour), then a child of 9 kg.
+= One suspected cholera case is an alert
+- No outbreak :: 2 years or more, severe dehydration
+- Outbreak :: any acute watery diarrhoea
+- Rehydrate first, report the same day
+- Target :: fewer than 1 in 100 die
+N: Students calculate the case fatality rate for 160 cases and 4 deaths (2.5%) and give reasons.
+= Fever for a week may be typhoid
+- Blood culture, not Widal alone
+- Hard, painful belly :: refer at once
+- Sick people do not cook for others
+- Conjugate vaccine :: one dose from 6 months
+N: Ask what a food seller with typhoid should do, and how the nurse explains it without shame.
+= Jaundice in late pregnancy: refer today
+- Hepatitis E :: up to 20–25% of women may die
+- Half of outbreaks happen in camps
+- A cluster of jaundice is an alert
+- Safe water above all
+N: Plan Mrs. Sok's referral and the visit to the camp's water point.
+= Deworm whole groups, then stop reinfection
+- 20% or more infected :: once a year
+- More than 50% :: twice a year
+- Shoes, toilets, handwashing
+- Coverage :: treated ÷ eligible × 100
+N: Calculate coverage for 512 of 640 pupils (80%). Ask how Tafadzwa's school can stop reinfection.
+#4
+= Ask every adult the four TB questions
+- Cough, fever, night sweats, weight loss
+- Any symptom :: rapid molecular test
+- 2.2 million people with TB missed in 2025
+- Cough of 2 weeks alone finds 42%
+N: Ask students what share of adults they saw last week were asked about TB symptoms.
+= Support every dose, without blame
+- Daily combination for 4 to 6 months
+- Agree on a treatment supporter
+- Report yellow eyes, rash, vision changes
+- Trace a missed dose the same week
+N: Role-play a kind talk with a man who missed five days. Students list the barriers they hear.
+= Check the household first: children under 5 lead @dc04-contacts
+- List every contact by age
+- Symptoms :: test, and treat TB
+- No TB disease :: preventive treatment
+- Only 26% of contacts got it in 2025
+N: Rank Mr. Haile's family in order of priority and give a reason for each.
+= Count the breathing for a full minute
+- 2–12 months :: 50 or more is fast
+- 12 months–5 years :: 40 or more
+- Fast breathing or indrawing :: pneumonia, amoxicillin
+- Danger sign or stridor :: refer urgently
+N: Classify Leilani together. Ask what would change her plan to referral.
+= Protect the high-risk from influenza and COVID-19
+- Influenza :: vaccine yearly for high-risk groups
+- Antiviral early for high-risk people
+- COVID-19 vaccine :: 75+, 60+ with illness
+- Antibiotics do not treat viruses
+N: Plan Mrs. Ivanova's care and what she should return for.
+= Let the air cross the room @dc04-air
+- Open windows on opposite walls
+- Wait outside under a shade
+- Coughing patients near the open window
+- Air flows from nurse to patient
+N: Students sketch their placement's waiting area and mark one change.
+#5
+= Every disease here has a link you can break @dc05-routes
+- Vector :: insect that carries the germ
+- Reservoir :: animal that keeps the germ
+- Break the link, stop the disease
+N: Ask the class which of the five diseases they have seen in placement, and which link is easiest to break in their area.
+= Test every fever before you treat for malaria @dc05-fever
+- Danger sign :: first treatment, refer now
+- Positive :: ACT by national guideline
+- Negative :: look for another cause
+- 287 million cases, 634,000 deaths (2025)
+N: Sort fever cards with the class. Ask why a negative test protects the patient, not only the medicine store.
+= Nets, spraying, medicines and vaccines work together
+- Nets every night, children first
+- Spraying of inside walls
+- Preventive medicines for high-risk groups
+- RTS,S or R21 :: four doses from 5 months
+N: Hang a net in class. Ask what to say to a family that keeps the net in the garden.
+= In dengue, danger comes as the fever falls @dc05-dengue
+- Critical phase :: 24 to 48 hours
+- Warning signs :: refer at once
+- Paracetamol, fluids; no ibuprofen or aspirin
+- Empty water containers every week
+N: Ask what Astrid does for Kiran. Answer: refer now, because he has warning signs after the fever fell.
+= Wash every bite for 15 minutes, then vaccinate today
+- Category I :: wash only
+- Category II :: wash, vaccine at once
+- Category III :: wash, vaccine, immunoglobulin
+- Never wait to watch the dog
+N: Time 15 minutes on the clock while students classify exposure cards. Then calculate 70% of 400 dogs.
+= Boil milk and report every cluster
+- Brucellosis :: raw milk, animal births
+- Leishmaniasis :: long fever, large spleen
+- Report clusters, deaths and rabid animals
+N: Ask who else Astrid calls about Ubah's goats. Answer: the veterinary service.
+#6
+= Most people with these infections feel well
+- HIV :: 41.0 million living, 1.2 million new (2025)
+- Hepatitis B :: 240 million; only 27% know
+- Hepatitis C :: 47 million; curable
+- Over 1 million curable STIs a day
+N: Ask why "most feel well" means the clinic must offer tests, not wait for illness.
+= Offer several ways to prevent, not one
+- Condoms every time
+- PrEP :: before exposure; PEP :: within 72 hours
+- Undetectable :: no sexual spread
+- Hepatitis B birth dose within 24 hours
+N: Match people at risk to methods. Ask which method fits a person who cannot negotiate condoms.
+= Test with consent, in private, and confirm
+- Rapid test or self-test, same day
+- Confirm by the national algorithm
+- Repeat after 28 days if risk was recent
+- Assisted partner notification is voluntary
+N: Role-play consent. Ask what to do first when a person fears violence from a partner.
+= The biggest gaps are testing and staying on treatment @dc06-cascade
+- 95 × 95 × 95 = 86% of all suppressed
+- 2025 :: 88, 89, 95 = 74% suppressed
+- Trace missed visits kindly and privately
+N: Work the district example. Then ask what Kwaku says first when Emeka returns.
+= One antenatal visit protects the baby from three infections @dc06-triple
+- Test for HIV, syphilis and hepatitis B
+- ART at once; syphilis treated the same day
+- Birth dose within 24 hours
+- Target :: 95% tested and treated
+N: Calculate coverage: 372 of 400 women tested is 93%. Is it enough?
+= Respect brings people back to care
+- Same precautions for every patient
+- Results only to the person
+- Say "person living with HIV"
+N: Sort phrase cards into stigmatising and respectful. Ask how a separate queue can tell everyone a diagnosis.
+#7
+= A signal becomes an alert only after it is checked @dc07-signal
+- Signal :: raw report, not yet checked
+- Triage, verify, assess risk
+- Alert :: verified, act now
+- 7-1-7 :: detect, notify, respond
+N: Sort report cards into signal, alert or not a health event. Ask what Javier does first with Esi's call.
+= Above the alert line, report today @dc07-threshold
+- Baseline :: mean of the last 3 weeks
+- Alert :: 1.5 times the baseline (emergencies)
+- One case :: cholera, measles, polio, haemorrhagic fever
+- Use your national thresholds
+N: Work the example: 20, 24 and 22 give 22; alert 33; 41 is above. Then the class works 12, 15, 18 and 25.
+= Phone the district the same day
+- What, where, when, who
+- What you did, what you need
+- Then the written form
+- Names only to those who need them
+N: Students give Javier's report in pairs. Ask what must never go on social media.
+= Two yes answers mean WHO must be told
+- Serious? Unusual?
+- International spread? Travel or trade limits?
+- Notify within 24 hours of assessment
+- New since 2025 :: pandemic emergency
+N: Apply the four questions to Esi's event and to one case of SARS. Explain that the nurse's call starts the chain.
+= Tell the truth early, with trusted voices
+- Say what is known and not known
+- Same message from many voices
+- Give an action people can take
+- Listen to rumours; never mock or blame
+N: Answer rumour cards. Ask why mocking a rumour makes it stronger.
+= A burial can be safe and dignified
+- Meet the family first, without protective clothing
+- Faith leaders plan and pray
+- Dry ablution and shrouding
+- Family throws the first soil
+N: Ask how Javier speaks with Mamadou's family. Discuss local funeral customs with respect.
+#8
+= Five risk factors cause most NCD deaths @dc08-chain
+- NCDs :: 74% of deaths in 2023
+- Tobacco, alcohol, food, inactivity, polluted air
+- They raise pressure, glucose, weight, fats
+- High pressure :: 25% of NCD deaths
+N: Point along the arrows. Ask which risk factors Mr. Huamán, Mrs. Khanyile and Bishal carry, and which one they could change first.
+= Ask every adult about tobacco, every visit
+- Ask, advise, assess, assist, arrange
+- Brief advice :: 30 seconds to 3 minutes
+- Follow up in the first week
+- Counselling plus medicine doubles success
+N: Two students role-play the five A's with Mr. Huamán in three minutes. The class times it.
+= Not ready to stop? Use the five R's
+- Relevance, risks, rewards
+- Roadblocks, repetition
+- Keep the door open
+N: Ask for one R question that fits a minibus driver. Stress that a person who is not ready still gets help.
+= Score the AUDIT-C in one minute @dc08-auditc
+- One drink :: about 10 g alcohol
+- Men 4 or more :: positive
+- Women 3 or more :: positive
+- Weekend drinking can be risky
+N: Calculate Mr. Huamán's score together (8). Then calculate the grams in one bottle of local beer.
+= Smoke in the kitchen harms women and children
+- 2.1 billion cook with polluting fuels
+- 2.9 million deaths in 2021
+- Cook outside or open the door
+- Keep children away from the fire
+N: Ask which fuels families use in your area and what each change would cost.
+= Laws and prices protect everyone
+- Tobacco :: MPOWER
+- Alcohol :: SAFER
+- All NCDs :: 28 best buys
+- Smoke-free clinics start with us
+N: Ask the class which of these measures they see in their town, and what a nurse can do for one of them.
+#9
+= Only 23 of 100 have their pressure controlled @dc09-cascade
+- 1.4 billion adults have hypertension
+- 44 of 100 diagnosed and treated
+- 23 of 100 controlled
+- No symptoms, but stroke and heart attack
+N: Ask which gap the three people of the case show: Mr. Ochieng not known, Mrs. Villalobos not controlled.
+= Measure every adult, confirm on another day @dc09-bpflow
+- Validated device, right cuff, rest
+- 2 or 3 readings, average last two
+- 140/90 on two days :: hypertension
+- Danger signs :: emergency transport
+N: Measure a volunteer correctly in front of the class, then classify the three readings of the class activity.
+= The risk chart shows the whole picture
+- Age, sex, smoking, pressure, BMI
+- Risk of heart attack or stroke in 10 years
+- Red band :: medicines, statin, every 3 months
+- Use it to motivate, not frighten
+N: Explain how stopping smoking moves a person to a lower band. Ask for one sentence that motivates Mr. Ochieng.
+= Chest pain: stop effort and call transport
+- Centre of chest, arm, jaw, back
+- Women :: breathlessness, nausea, back pain
+- Sit down, aspirin by protocol
+- Note the time, send a note
+N: Role-play: a man with chest pain at the market. The class says each action in order.
+= Stroke: think FAST and note the time
+- Face, Arm, Speech, Time
+- Last known well :: write it down
+- Glucose check, nothing by mouth
+- No aspirin before a scan
+N: Read Mr. Sultani's case again. Students give Rahel's first four actions.
+= A register and full shelves keep pressure down
+- Monthly visits until controlled, then 3 to 6
+- Trace every missed visit
+- Control rate :: last reading below 140/90
+- Never let medicines run out
+N: Calculate a control rate from a register page on the board. Discuss what happened to Mrs. Villalobos.
+#10
+= Four in ten people with diabetes do not know it
+- WHO :: 830 million adults, 2022
+- IDF :: 589 million aged 20 to 79
+- 252 million undiagnosed (IDF, 2025)
+- Blindness, kidney failure, amputation
+N: Ask why the two numbers differ (ages, years, methods). Stress that both show many people not found.
+= Test people with signs and adults over 40 @dc10-test
+- Signs :: fasting or random glucose
+- 40 or more and BMI 25 or more :: fasting
+- Fasting 7.0 mmol/L or more :: diabetes
+- No signs? Repeat on another day
+N: Decide with the class whether Mrs. Gutiérrez is tested, with which test, and what a value of 7.4 means.
+= The person does the care; we teach and supply
+- Food, activity, medicines every day
+- Feet daily, signs of low glucose
+- HbA1c 7.0% or less for most
+- Every visit :: pressure, weight, feet
+N: Ask students to list what is checked each visit, each year and every 2 years.
+= Low glucose: sugar if they can swallow @dc10-lowhigh
+- 3.9 mmol/L or less :: treat
+- 15 to 20 g fast sugar, recheck
+- Cannot swallow :: nothing by mouth
+- Very high with vomiting :: refer now
+N: Role-play Mariam's phone call to Mr. Tembo's wife. The class checks each instruction.
+= Look at the feet at every visit @tb-footulcer
+- Shoes and socks off, every visit
+- Never barefoot, check the shoes
+- Blister or cut :: come the same day
+N: Pairs teach foot care to each other with teach-back.
+= Test pregnant women and test again after birth
+- GDM :: fasting 5.1 to 6.9
+- 1 hour 10.0 or more
+- 2 hours 8.5 to 11.0
+- After birth :: 4 to 12 weeks, then every 1 to 3 years
+N: Classify Mrs. Iyer's result together, then ask where the after-birth test is written so that it is not forgotten.
+#11
+= Smoke at home causes much lung disease @dc11-home
+- Asthma :: 363 million people, 442,000 deaths (2023)
+- COPD :: 3.4 million deaths, third cause (2023)
+- Home smoke :: 23% of adult COPD deaths in poorer countries
+- Change what the family can afford
+N: Ask students which cards fit Rukia's home. Each student names one change, without blame.
+= A long cough with a negative TB test needs a next look
+- Wheeze that comes and goes :: think asthma
+- Slow breathlessness, phlegm, smoke :: think COPD
+- New reliever every month :: poor control
+- Refer for spirometry where it exists
+N: Read Mr. Ayele's story again. Ask what the nurse asks after the negative tests.
+= Words only, blue lips or a silent chest: refer now
+- Sit up, stay, reliever by spacer
+- Oxygen if available, recount breathing
+- Never give a sleeping medicine
+N: Give two short attack stories. Students say refer now or not, and the first three actions.
+= Watch the inhaler at every visit @tb-spacer
+- Reliever opens; preventer calms
+- No reliever alone in asthma
+- A 500 mL bottle makes a spacer
+- Action plan and register
+N: Make a bottle spacer in front of the class. Two students show and teach back the steps.
+= Cancer found early can often be cured
+- Lasting signs: lump, bleeding, sore, cough
+- Children: fever, headache, bone pain
+- Know, test, treat without delay
+N: Students list the warning signs from memory. Ask what makes people come late.
+= Vaccines and screening prevent cancer along life @dc11-life
+- Hepatitis B at birth; HPV at 9 to 14
+- HPV test from 30; with HIV from 25
+- Targets :: 90-70-90 by 2030
+N: Point along the line. Ask when Mrs. Malee should have been screened, and what is done today.
+= Palliative care belongs in the home too
+- Only 14% who need it receive it
+- Oral morphine by plan, with a laxative
+- Support the carer, respect faith
+N: Role-play the talk with Grandmother Halina's family about fear of morphine.
+#12
+= Most people with mental illness or epilepsy get no care @dc12-gap
+- Mental disorders :: 1 in 7 people (2023)
+- Depression :: about 1 in 3 get care
+- Epilepsy :: up to 70% could be seizure-free
+- The gap begins with not asking
+N: Ask students who in their village has epilepsy or a mental illness and where they get care, without names.
+= Look, listen, link after a loss
+- mhGAP :: priority conditions for primary care
+- Essential care :: private, respectful, consent, follow up
+- Refer at once if harm is possible
+N: Read Mrs. Kavitha's words again. Pairs practise the three actions of psychological first aid.
+= Ask about suicide in clear words, then stay
+- Asking does not give the idea
+- Lock away pesticides and medicines
+- LIVE LIFE :: means, media, life skills, follow-up
+N: One student asks Mrs. Kavitha the question while another watches the words. Discuss what to do after a yes.
+= Time the seizure, roll to the side, nothing in the mouth
+- Help if over 5 minutes or no waking
+- Daily medicine, register, seizure diary
+- Epilepsy is not contagious
+N: Show the first aid on a volunteer lying on a mat. Ask what Aylin says to the crowd.
+= Most injuries can be prevented @dc12-injury
+- Helmet, seat belt, slower speed
+- Cover wells and tanks; day care
+- Cool running water for 20 minutes
+- Balance exercise and safe homes
+N: Groups take one panel each and name one action for their own community.
+#13
+= Infections and long-term diseases meet in one person @dc13-meet
+- Diabetes :: 2 to 3 times the TB risk
+- HIV :: 12 times TB, 6 times cervical cancer
+- Shared causes :: tobacco, alcohol, undernutrition
+N: Ask what was missed for Mr. Antwi and Ms. Mwale. Students link each person to one line of the figure.
+= Check both ways at every visit
+- TB clinic :: glucose, HIV, blood pressure
+- HIV clinic :: blood pressure, TB symptoms, cervix
+- NCD clinic :: ask about cough and weight
+- One date, one queue, one record
+N: Groups redesign the week of the health centre so that no person must come three times.
+= A cohort counts everyone who started @dc13-cohort
+- Control rate :: below 140/90 ÷ all started
+- TB success :: cured plus completed
+- Lost :: stopped 2 months or more
+N: Calculate the control rate for 40 people together on the board, then the TB success for 30.
+= Trace missed visits every week, with respect
+- Agree how to contact at registration
+- Call first, then a home visit
+- Never tell neighbours the diagnosis
+- Task sharing needs protocols and supervision
+N: Role-play a phone call to a person who missed two visits. Ask what the community health worker does next.

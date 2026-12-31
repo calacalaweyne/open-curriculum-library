@@ -79,10 +79,10 @@ Do not write these chapters from the beginning. Copy the chapter from the other 
 | 2. Measuring disease | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 3: Measuring frequency (ready) | Attack rate and case fatality |
 | 4. Screening and surveillance | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 12: Screening (ready) | Surveillance from EPI201 Surveillance and outbreak investigation |
 | 5. Outbreak investigation | [EPI201 Epidemiology](../../courses/EPI201/1-course-outline.md), chapter 13: Surveillance and outbreak investigation (ready) | Ten steps in order |
-| 6. Cholera and other diarrhoeal disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 3: Diseases from water and food | One full week for cholera |
-| 10. HIV, hepatitis and sexually transmitted infections | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 6: HIV, hepatitis B and C, and sexually transmitted infections | Nothing new |
-| 11. Neglected and animal-related diseases | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 5: Diseases from insects and animals | Schistosomiasis |
-| 13. Non-communicable disease epidemiology | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 8: Risk factors of non-communicable disease | Burden in numbers |
+| 6. Cholera and other diarrhoeal disease | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 3: Diseases from water and food (ready) | One full week for cholera |
+| 10. HIV, hepatitis and sexually transmitted infections | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 6: HIV, hepatitis B and C, and sexually transmitted infections (ready) | Nothing new |
+| 11. Neglected and animal-related diseases | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 5: Diseases from insects and animals (ready) | Schistosomiasis |
+| 13. Non-communicable disease epidemiology | [EPI304 Communicable and Non-communicable Diseases](../../courses/EPI304/1-course-outline.md), chapter 8: Risk factors of non-communicable disease (ready) | Burden in numbers |
 
 ## Assessment
 
