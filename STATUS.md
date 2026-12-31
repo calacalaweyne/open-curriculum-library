@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-27 courses are complete, 39 have an outline, and 338 are still to be written.
+29 courses are complete, 37 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -46,9 +46,9 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 5 | NUR301 | Maternal Health Nursing I | 6 (3-1-2) | Outline ready |
 | 5 | NUR302 | Child Health Nursing I | 5 (3-0-2) | Outline ready |
 | 5 | NUR306 | Older Adult, Rehabilitation and Palliative Nursing | 2 (2-0-0) | Outline ready |
-| 6 | ETH301 | Nursing Ethics and Health Law | 2 (2-0-0) | Outline ready |
+| 6 | ETH301 | Nursing Ethics and Health Law | 2 (2-0-0) | Complete |
 | 6 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready |
-| 6 | RES301 | Research Methods in Nursing | 3 (3-0-0) | Outline ready |
+| 6 | RES301 | Research Methods in Nursing | 3 (3-0-0) | Complete |
 | 6 | NUR303 | Maternal Health Nursing II | 5 (2-1-2) | Outline ready |
 | 6 | NUR304 | Child Health Nursing II | 4 (2-0-2) | Outline ready |
 | 6 | NUR305 | Mental Health Nursing | 5 (3-0-2) | Outline ready |

@@ -1,0 +1,291 @@
+#1
+= Experience asks the question, research answers it @rm01-know
+- Tradition, authority, own experience, trying out
+- Research is planned, and others can check it
+- Most good questions begin with "I wonder"
+N: Give out sentences from the ward. Students say where each one comes from.
+= A good idea can kill
+- Fast fluid for very sick children seemed obvious
+- With the bolus :: more than 10 of 100 died
+- Without it :: 7 of 100 died
+N: Ask first who would give the fluid. Then show the numbers of the FEAST trial, 2011.
+= Three parts of a good decision @rm01-ebp
+- Best evidence
+- Skill and experience
+- The patient's wishes and situation
+N: Take one circle away and ask what happens.
+= The question decides the kind of study @rm01-types
+- How many? :: numbers
+- Why? What is it like? :: words
+- Does it work? :: a comparison
+N: Show eight titles. Students say numbers, words or both.
+= The ladder is for "Does it work?" @rm01-ladder
+- Not for "What is it like?"
+- A bad trial can be worse than a good cohort
+- No evidence does not mean that it does not work
+N: Let students put six studies on the ladder.
+#2
+= Narrow the topic until you can answer it @rm02-funnel
+- Topic, part, people, place, question
+- A question that a small group can answer in weeks
+- No "should", no blame, no hidden answer
+N: Narrow one topic aloud with the class.
+= Give your question a frame @rm02-pico
+- PICO :: does an action help?
+- PEO :: is there a link?
+- PICo :: what is the experience?
+N: One example for each frame, then students write their own.
+= Four parts of a problem statement @rm02-problem
+- What should be, and what is
+- The gap
+- Who will use the answer
+N: Students mark the four parts in the model with four colours.
+= One thread from question to conclusion @rm02-thread
+- Every objective needs a variable, an item and a table
+- Use :: measure, describe, compare
+- Avoid :: know, understand, prove
+N: Hang the thread up with paper strips. Take one bead away.
+= Look for the third factor @rm02-confounder
+- A confounder is linked with both
+- What you do not measure, you cannot check later
+- Define each word so that it can be measured
+N: Schooling may explain both the demonstration and the correct mixture.
+#3
+= Use at least two databases @rm03-places
+- PubMed is free, and often shows only the summary
+- Ask the library for Research4Life
+- Cochrane :: systematic reviews
+N: Show the databases that your library really has.
+= OR makes it wider, AND makes it narrower @rm03-blocks
+- Words with the same meaning :: OR, in brackets
+- Between the parts of the question :: AND
+- mother* finds mothers and motherhood
+N: Build three blocks on the board. Change them and watch the number.
+= A search that nobody can repeat is not a search @rm03-flow
+- Write date, database, words, limits, numbers
+- Decide the rules before you look
+- Show what you left out, and why
+N: Fill in the record for one search together.
+= Open every reference yourself @rm03-zotero
+- Save it at once, and check the entry
+- An AI tool can invent perfect references
+- thinkchecksubmit.org helps against false journals
+N: Show how to save one article in a reference manager.
+= Read down the columns, not across
+- List :: one article after another
+- Synthesis :: what they show together
+- The gap comes out of the comparison
+N: Change four sentences of a list into two sentences of synthesis.
+#4
+= The methods decide if you can trust it @rm04-map
+- Round 1, 5 minutes :: summary, question, main table
+- Round 2, 30 minutes :: methods and results
+- Round 3 :: the discussion
+N: Give out an article. Keep the time for the first round.
+= Three questions for every study @rm04-three
+- Is it valid?
+- How large and how sure is the result?
+- Does it help here?
+N: If the first answer is no, you can stop.
+= Three other explanations @rm04-other
+- Chance :: luck, helped by more people
+- Bias :: an error in the plan
+- Confounding :: a third factor
+N: Ask which of the three more people would repair. Only chance.
+= "Halves the risk": from how many to how many?
+- 2 instead of 4 of 1,000 is also half
+- Look for the confidence interval
+- Look at who left the study
+N: Change relative numbers into numbers of 1,000 people.
+= Ask the same questions of studies that you like
+- Use a checklist, and write the page
+- "Not clear" is an honest answer
+- No study is perfect :: how much weight can it carry?
+N: Then start the class activity on ginger tea.
+#5
+= The question chooses the design @rm05-tree
+- How many now? :: cross-sectional
+- What came before? :: case-control
+- What happens later? :: cohort
+N: Read eight questions. Students hold up the number of the design.
+= Photograph, looking back, film @rm05-time
+- Cross-sectional :: we do not know what came first
+- Case-control :: good for rare conditions
+- Cohort :: clear order, but long
+N: Draw the arrow of time for each design.
+= Three tools of a fair experiment @rm05-rct
+- A comparison group
+- Groups made by chance
+- Blinding, if it is possible
+N: Make two groups with coins and look at who is in them.
+= Before and after can mislead @rm05-before
+- Extreme values move to the middle by themselves
+- Seasons, campaigns and observers change things too
+- Repair :: a comparison group, measured at the same times
+N: Come back to the opening case. The effect is about 4, not 12.
+= Defend your design in three sentences
+- Why it fits the question
+- Why it is possible and safe
+- What it cannot show
+N: Groups say their three sentences aloud to another group.
+#6
+= Numbers count, words explain @rm06-two
+- Words when you do not know the answers before
+- No percentages from ten interviews
+- It has its own rules, and it is not easier
+N: Read ten questions. Numbers, words or both?
+= Choose the way that is safe for the person @rm06-ways
+- Interview :: private stories
+- Focus group :: shared opinions, no secrets
+- Observation :: what people do
+N: Give one topic to each corner of the room.
+= Open the door, then go deeper @rm06-funnel
+- "Tell me about the last time ..."
+- "Can you give me an example?"
+- Count to five in the silence
+N: Repair two weak questions together.
+= Four signs of trust @rm06-trust
+- Credibility and transferability
+- Dependability and confirmability
+- You are the instrument :: write a diary
+N: Ask what each sign means in the ORS study.
+#7
+= Who is not on your list? @rm07-pop
+- Target, accessible, list, sample
+- A wrong list gives a wrong result
+- Write the limit in the report
+N: Ask who is missing in the register of the clinic.
+= Chance is fair, convenience is quick @rm07-ways
+- Every third name, with a random start
+- Near and easy people are different people
+- Purposive samples are for words
+N: Take three samples from one list and compare them.
+= From 385 to 270 to 300 @rm07-size
+- Formula, small population, people who say no
+- p = 0.5 if you know nothing
+- Always round up
+N: Calculate step by step. Let the class estimate first.
+= One question, one thing, one clear time @rm07-items
+- No "always", "often" or "properly"
+- No hint which answer is good
+- No gap and no overlap between boxes
+N: Repair question 7 of the opening case.
+= Same meaning, not same words @rm07-translate
+- Forward, back, compare, try out
+- Ask :: "What does this question mean to you?"
+- Note all changes
+N: Translate one question and back in groups.
+= Reliable is not yet valid @rm07-target
+- Scales that always show 2 kg too much
+- Two observers practise until they agree
+- A pilot test with similar people
+N: Let the class mark the ORS checklist while one student mixes.
+#8
+= Research is not treatment
+- Care is for this patient, research for later ones
+- Say it clearly to the person
+- Care stays the same after a no
+N: Play a patient who thinks that the study is his treatment.
+= Rules were written after great harm @rm08-history
+- Nuremberg, Tuskegee, Willowbrook, Kano
+- Respected people did these things
+- Nobody judges the own study alone
+N: Tell the stories calmly. Students may leave the room.
+= Three principles @rm08-belmont
+- Respect for persons
+- Beneficence
+- Justice
+N: Which principle was broken in each story?
+= Ten answers in simple words @rm08-sheet
+- A child of twelve must understand it
+- "Tell me in your own words what we will do"
+- A leader's yes does not replace the person's yes
+N: Students rewrite three sentences of a difficult sheet.
+= No approval, no data @rm08-path
+- Not even a pilot test
+- Never afterwards
+- Plan 4 to 12 weeks
+N: Show the real form and dates of your committee.
+= Honest numbers, also when they are small @rm08-honest
+- Never invent, hide or copy
+- "We got 212 and not 300" is a good sentence
+- Agree on the authors on the first day
+N: Ask what a friend should do who sees invented questionnaires.
+#9
+= From paper to answer @rm09-flow
+- Number, not name
+- Check before the person leaves
+- Never work in the original file
+N: Follow one sheet on its way through the study.
+= Look at the paper, do not guess @rm09-clean
+- Impossible, contradiction, double, empty
+- Write each change in a log
+- A strange value that is possible stays in
+N: What do we do with age 311?
+= Write the plan before you see the data @rm09-plan
+- One line for each objective
+- One main outcome
+- Draw the empty table now
+N: 20 tests without any real effect: about one is significant by luck.
+= One table, three sentences @rm09-result
+- Size, certainty, limit
+- 64.8% against 40.4% :: 24.4 points
+- And one sentence that everybody understands
+N: Students write the sentence for the head nurse.
+= A theme says something @rm09-themes
+- Topic :: water
+- Theme :: "I do not have the things that I need"
+- Show it with a quotation and a number
+N: Give out eight quotations and scissors.
+#10
+= You already have most of it @rm10-parts
+- Three readers :: supervisor, committee, you
+- 3,000 to 4,000 words
+- The summary comes last
+N: Give out a proposal of an earlier year without names. Find its parts.
+= The methods are a recipe
+- A stranger could do your study with it
+- Who does what, where, when, with what?
+- Write in the future
+N: Students rewrite three of their own sentences.
+= Begin at the end @rm10-gantt
+- Count back from the defence
+- Nothing before approval
+- Add a quarter more time
+N: 300 caregivers, 15 a day, 3 days a week: 7 weeks.
+= Find the empty cell @rm10-check
+- Objective, variable, item, analysis, table
+- An item without an objective is deleted
+- Exchange with another group
+N: Then start the class activity with the plan of group C.
+= The panel is not an enemy @rm10-panel
+- Listen, answer in one sentence, give one reason
+- "I do not know, and this is how we find out"
+- A hard question now saves a week later
+N: Ask three questions of a panel. Students answer in three steps.
+#11
+= Three relatives @rm11-three
+- Research :: what is true?
+- Audit :: do we do what we should?
+- Improvement :: how do we get better here?
+N: Read nine plans. Students decide, and say who must be asked.
+= Look for the system, not for the guilty person @rm11-fish
+- Go and see
+- Ask five times "why"
+- Begin with the largest cause
+N: Do it with a problem of the class.
+= An aim has a number and a date
+- "By 30 June, at least 80% ..."
+- Outcome, process and balancing measures
+- A few numbers each week
+N: Repair two weak aims.
+= Begin tiny: one nurse, one day, five patients @rm11-pdsa
+- Write what you expect
+- Failing is learning if somebody writes it down
+- Then the next round
+N: Plan a test for tomorrow.
+= One good week is not a sign @rm11-run
+- Shift :: six or more points on one side of the median
+- Trend :: five or more going up or down
+- Write the changes on the chart
+N: Draw the ten Mondays point by point.

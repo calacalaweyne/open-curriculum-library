@@ -1,0 +1,132 @@
+#1|Two sheets with the results of the fluid trial and the skin-to-skin trial, cards with ways of knowing
+10|Opening case|Read the case; ask who is right and how one could find out|Vote, then give one reason
+25|What research is|Give out sentences from the ward; ask where each one comes from|Sort the sentences into the five ways of knowing
+25|Good ideas can kill|Ask the class first: who would give the fluid? Then show the numbers|Guess, look at the table, and say what surprised you
+20|Three parts of a good decision|Draw the three circles; take one part away and ask what happens|Give an example for a decision with one missing part
+10|Check and close|Use self-test questions 1 and 2|Answer alone, then compare with a partner
+--
+20|Types of research|Show eight short titles|Say numbers, words or both; watching or changing
+20|The ladder of evidence|Build the ladder; ask where the ladder is the wrong tool|Put six kinds of study on the ladder
+20|Your task: how do we know?|Start the class activity in groups of three|Name the way of knowing and a fair check|Class activity
+20|Your proposal, step 1|Go from group to group; form groups of two or three|Write three sentences with "I wonder" and give marks
+10|Check and close|Use self-test questions 4, 5 and 6|Hand in the best sentence of your group (participation check 1)
+#2|Paper strips for the golden thread, large sheets, topics from the health service
+10|Opening case|Write the three topics on the board|Say what is missing in each one
+25|From topic to question|Narrow one topic aloud with the class|Narrow your own topic in four steps
+30|PICO, PEO and PICo|Do one example for each frame|Write one question with each frame
+15|FINER|Test the question of Lina, Samuel and Hawa|Test the question of another group
+10|Check and close|Use self-test questions 1 and 2|Answer alone, then compare with a partner
+--
+20|The problem statement|Read the model; ask for its four parts|Mark the four parts with four colours
+20|Objectives, variables and definitions|Hang up the golden thread with paper strips|Define "correct", "late" and "clean" so that they can be measured
+20|Your task: repair four questions|Start the class activity in pairs|Repair the questions and name the frame|Class activity
+20|Your proposal, step 2|Go from group to group; stop objectives with "to prove"|Write the question and the objectives
+10|Check and close|Use self-test questions 4, 5 and 6|Hand in the question with its frame (participation check 2)
+#3|Computers or telephones with internet, or printed result pages; a librarian as a guest if possible
+10|Opening case|Read the case; ask who has seen an invented reference|Say what you would do first
+20|Where to look|Show the databases that your library really has|Try to open one article in two ways
+40|Build the search|Build the three blocks on the board; change the search and watch the number|Build your own blocks, search, write down the number
+10|Subject headings and snowball|Show one heading and "Cited by"|Find one more article from one that you have
+10|Check and close|Use self-test questions 1, 2 and 4|Answer alone; look for two more words at home
+--
+20|Write the search down|Show the record and the flow|Fill in the record for your search
+15|Journals that cheat, and references|Show an e-mail of a predatory journal and a reference manager|Name three warning signs; save one article
+20|From articles to a review|Show the matrix; read down the columns|Change four sentences of a list into two sentences of synthesis
+25|Your task: a complete search|Start the class activity in project groups|Write, exchange, look for two errors|Class activity
+10|Check and close|Give out assignment 1; use self-test questions 5 and 6|Hand in the search record (participation check 3)
+#4|One short free article for each student, checklists of one page
+10|Opening case|Read the headline first and the numbers later|Find other explanations
+20|The map of an article|Give out the article; keep the time for the first round of 5 minutes|Find question, people, main result
+35|Chance, bias and confounding|Tell one story for each; ask which one more people would repair|Say which of the three it is in eight examples
+15|The results|Change "half the risk" into numbers of 1,000|Do the same with two more examples
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+30|Checklists|Do the first two questions together with the article|Answer the others in pairs, with the page
+15|When the summary promises too much|Read sentences aloud|Repair the sentence
+25|Your task: ginger tea|Start the class activity in groups of four|Answer the five questions and give a weight|Class activity
+10|Your proposal, step 4|Help each group to choose its two articles|Write the names of the two articles
+10|Check and close|Give out assignment 2; use self-test questions 4 to 6; say that Quiz 1 is in the next class|Answer alone, then compare with a partner
+#5|Quiz 1 for each student, coins, a table of random numbers
+20|Quiz 1|Give out Quiz 1 (chapters 1 to 4). Students write for 15 minutes. Collect the papers, then show the answers|Do Quiz 1 alone
+10|Opening case|Read the case; do not give the answer yet|Say whether the colleague can be right
+35|Three studies that watch|Draw the arrow of time for each design|Draw the same question as photograph, looking back and film
+15|Which design?|Read eight questions|Hold up the number of the design
+10|Check and close|Use self-test questions 1 and 2|Answer alone, then compare with a partner
+--
+20|The fair experiment|Make two groups with coins; look at who is in them|Compare the groups: age, height, glasses
+20|Why before and after misleads|Come back to the opening case; go through the six reasons|Give one example of your own for two reasons
+20|Your task: name the design|Start the class activity in pairs|Design, danger, improvement|Class activity
+20|Your proposal, step 5|Go from group to group; ask "Why this one?"|Write and say three sentences that defend your design
+10|Check and close|Use self-test questions 4, 5 and 6|Answer alone, then compare with a partner
+#6|Telephones or a recorder, one page of an invented interview
+10|Opening case|Read the case; ask why the box did not find it|Say what ten conversations cannot tell us
+20|Numbers or words?|Read ten questions|Say numbers, words or both
+25|Three ways to collect|Give one topic to each corner of the room|Choose a way, and name one danger
+25|The interview guide|Show the funnel; repair two questions together|Repair three more, write four open questions
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+15|Holding the interview|Show a bad interview of two minutes with a colleague|Name five errors
+25|Your task: three rounds|Start the class activity in groups of three; keep the time|Ask, answer, observe; then change|Class activity
+20|Can we trust the findings?|Explain the four signs with the ORS study|Write for each sign what your group would do
+20|Your proposal, step 6|Go from group to group; ask what they expect to hear|Write the open question and the own role
+10|Check and close|Use self-test questions 4, 5 and 6; collect assignment 1|Answer alone; hand in the literature review
+#7|Calculators, a list with 90 names, a bag with numbers, water, bottles and one ORS packet for each group
+10|Opening case|Read the case; ask whom each way misses|Name the missing people
+25|Ways to choose|Take three samples from one list of 90 names|Compare the samples
+35|How many?|Calculate step by step on the board; let the class estimate first|Calculate two more sizes with corrections
+10|What if only 100 are possible?|Ask for honest sentences|Write the sentence for the report
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+20|Watch, do not only ask|Let one student prepare ORS; the others mark the checklist|Compare your marks; make a rule for doubtful cases
+20|Good questions and the local language|Read weak questions; ask for a word that cannot be translated|Repair; translate one question and back
+25|Your task: calculate and repair|Start the class activity|Part 1 alone, part 2 in pairs|Class activity
+15|Your proposal, step 7|Go from group to group; delete items without an objective|Write the sample and the first ten items
+10|Check and close|Use self-test questions 4 to 6; give the topics of the midterm|Answer alone, then compare with a partner
+#8|The form of the national ethics committee, an information sheet that is too difficult, support card
+10|Opening case|Read the box and the case|Find five problems; choose the most dangerous one
+10|Care and research|Play a patient who thinks that the study is his treatment|Explain the difference to him in two sentences
+30|Why there are rules, and three principles|Tell the four stories calmly; ask who was silent|Say which principle was broken in each story
+30|Consent for research|Give out the difficult sheet|Write three of its sentences so that a child of twelve understands
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+20|People who need more protection, and data|Read five situations|Name the danger and the protection
+20|Approval and honesty|Show the real form and the dates; explain the four conditions for authors|Decide who is an author in three cases
+25|Your task: you are the committee|Start the class activity|Approve, send back or refuse five studies|Class activity
+15|Your proposal, step 8|Go from group to group|Write the information sheet and read it aloud to another group
+10|Check and close|Use self-test questions 4, 5 and 6|Answer alone; take the sheet home to somebody who does not study
+#9|A file or printed sheet with 20 lines and errors, scissors, coloured pens, eight quotations
+10|Opening case|Show the five cells for age and "correct"|Say what you would do with 311
+30|From paper to a clean file|Write the codebook together; show double entry|Find the errors in 20 lines; write the log
+25|The analysis plan|Fill in the line for objective 1; explain fishing with 20 coins|Write the lines for two of your own objectives
+15|Dummy tables|Draw one empty table|Draw the main table of your study
+10|Check and close|Use self-test questions 1 to 4|Answer alone, then compare with a partner
+--
+20|From table to sentence|Show the table; ask for the sentence for a journal and for the head nurse|Write both sentences
+25|Analysing words|Give out eight quotations and scissors|Code, order, find two themes
+25|Your task: clean and code|Start the class activity in pairs|Part 1 and part 2|Class activity
+10|Your proposal, step 9|Go from group to group|Finish codebook and plan
+10|Check and close|Use self-test questions 5 and 6; collect assignment 2|Hand in the appraisal, and one dummy table (participation check 4)
+#10|Calendar with holidays, sheets with five columns, one proposal of an earlier year without names
+10|Opening case|Read the case; ask what the panel wants to see first|Name one error in each group
+25|A promise and a map|Show the parts and the words; give out the proposal of an earlier year|Find the parts; give marks with the guide
+30|The methods: a recipe|Read a weak sentence and a strong one|Rewrite three sentences of your own methods
+15|The budget and the risks|Calculate the example; ask what is missing|List the costs of your study
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+25|The timetable|Begin at the end; mark holidays and approval|Draw your chart; calculate the days of collection
+25|Your task: the plan of group C|Start the class activity in project groups|Five columns, five weak points, two new sentences|Class activity
+20|The defence|Show slide 2 badly and well; ask three questions of a panel|Answer in three steps
+10|Your proposal, step 10|Go from group to group; draw the order of the defences|Write a list of what is still missing
+10|Check and close|Use self-test questions 4, 5 and 6; repeat the date for assignment 3|Answer alone, then compare with a partner
+#11|Large paper for fishbones, a run chart without a line, sticky notes
+10|Opening case|Read the case; ask what could change by Monday|Name one change without money
+20|Three relatives|Read nine plans|Say research, audit or improvement, and who must be asked
+30|Look before you repair|Ask five times "why" with a problem of the class|Draw a fishbone; choose the largest cause
+20|Three questions|Repair two weak aims|Write an aim and three measures
+10|Check and close|Use self-test questions 1, 2 and 3|Answer alone, then compare with a partner
+--
+20|Small steps|Tell round 1; ask for round 2|Plan a test for tomorrow, and write what you expect
+15|The run chart|Draw the ten Mondays point by point; ask after each one|Say when it is more than chance
+25|Your task: tablets come late|Start the class activity in groups of four|Why, fishbone, aim, test|Class activity
+20|Your proposal, step 11|Collect assignment 3; answer the last questions on the defence|Write the use of the results; hand in the proposal
+10|Check and close|Use self-test questions 4 to 6; repeat the order of the defences|Answer alone, then compare with a partner

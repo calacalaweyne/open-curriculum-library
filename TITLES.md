@@ -145,7 +145,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Biochemistry for Nurses | BCH201 Biochemistry | Complete |
 | Biodiversity | ENV304 Biodiversity and Conservation | To be written |
 | Biodiversity and Conservation | ENV304 Biodiversity and Conservation | To be written |
-| Bioethics | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Bioethics | ETH301 Nursing Ethics and Health Law | Complete |
 | Biological Chemistry | BCH201 Biochemistry | Complete |
 | Biology for Nurses | BIO101 General Biology for Health Sciences | Complete |
 | Biology I | BIO110 General Biology | To be written |
@@ -649,7 +649,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Euclidean Geometry | MAT203 Geometry | To be written |
 | Evidence | LAW303 Law of Evidence | To be written |
 | Evidence Law | LAW303 Law of Evidence | To be written |
-| Evidence-Based Practice | RES301 Research Methods in Nursing | Outline ready |
+| Evidence-Based Practice | RES301 Research Methods in Nursing | Complete |
 | Extension and Farmer Education | AGR305 Extension and Farmer Education | To be written |
 | Extensive Reading | ENG104 Reading and Vocabulary | Outline ready |
 | Faith, Ethics and Society | ETH100 Faith, Ethics and Society | To be written |
@@ -799,11 +799,11 @@ Universities use different names for the same course. This list has 1766 titles 
 | Health Education and Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Entrepreneurship | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
 | Health Innovation | ENT401 Entrepreneurship and Innovation in Health | Outline ready |
-| Health Law | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Health Law | ETH301 Nursing Ethics and Health Law | Complete |
 | Health Mathematics | MAT103 Mathematics for Health Sciences | Complete |
 | Health Promotion | NUR406 Health Education and Clinical Teaching | Outline ready |
 | Health Psychology | PSY201 Health Psychology | Complete |
-| Health Research Methods | RES301 Research Methods in Nursing | Outline ready |
+| Health Research Methods | RES301 Research Methods in Nursing | Complete |
 | Health Sciences Internship | HSC480 Clinical Internship for Health Professions | Outline ready |
 | Health Services Management | NUR403 Nursing Leadership and Management | Outline ready |
 | Health Statistics | STA301 Mathematics and Biostatistics | Outline ready |
@@ -954,7 +954,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Introduction to Management | MGT101 Principles of Management | To be written |
 | Introduction to Marketing | MKT201 Principles of Marketing | To be written |
 | Introduction to Nursing | NUR101 Fundamentals of Nursing I | Complete |
-| Introduction to Nursing Research | RES301 Research Methods in Nursing | Outline ready |
+| Introduction to Nursing Research | RES301 Research Methods in Nursing | Complete |
 | Introduction to Pathology | PAT201 Pathophysiology | Complete |
 | Introduction to Pharmacology | PHA201 Pharmacology I | Complete |
 | Introduction to Physics | PHY101 Physics I | To be written |
@@ -1156,8 +1156,8 @@ Universities use different names for the same course. This list has 1766 titles 
 | Medical Biochemistry | BCH201 Biochemistry | Complete |
 | Medical Chemistry | CHM101 Chemistry for Health Sciences | Complete |
 | Medical English | ENG110 English for Health Professions | Outline ready |
-| Medical Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
-| Medical Law | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Medical Ethics | ETH301 Nursing Ethics and Health Law | Complete |
+| Medical Law | ETH301 Nursing Ethics and Health Law | Complete |
 | Medical Mathematics | MAT103 Mathematics for Health Sciences | Complete |
 | Medical Microbiology | MIC201 Microbiology and Parasitology | Complete |
 | Medical Nursing | NUR202 Adult Health Nursing I | Complete |
@@ -1249,18 +1249,18 @@ Universities use different names for the same course. This list has 1766 titles 
 | Nursing Assessment | NUR201 Health Assessment | Complete |
 | Nursing Clinical Internship | NUR407 Nursing Internship | Outline ready |
 | Nursing Education | NUR406 Health Education and Clinical Teaching | Outline ready |
-| Nursing Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
-| Nursing Ethics and Health Law | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Nursing Ethics | ETH301 Nursing Ethics and Health Law | Complete |
+| Nursing Ethics and Health Law | ETH301 Nursing Ethics and Health Law | Complete |
 | Nursing in Crisis | NUR404 Humanitarian and Disaster Nursing | Outline ready |
 | Nursing Internship | NUR407 Nursing Internship | Outline ready |
 | Nursing Internship Year | NUR480 Nursing Internship Year | Outline ready |
-| Nursing Law and Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Nursing Law and Ethics | ETH301 Nursing Ethics and Health Law | Complete |
 | Nursing Leadership | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Leadership and Management | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Management | NUR403 Nursing Leadership and Management | Outline ready |
 | Nursing Practicum | NUR407 Nursing Internship | Outline ready |
 | Nursing Procedures | NUR102 Fundamentals of Nursing II | Complete |
-| Nursing Research | RES301 Research Methods in Nursing | Outline ready |
+| Nursing Research | RES301 Research Methods in Nursing | Complete |
 | Nursing Research Project | RES401 Graduation Project | Outline ready |
 | Nursing Thesis | RES401 Graduation Project | Outline ready |
 | Nutrition | NUT201 Nutrition and Dietetics | Outline ready |
@@ -1426,7 +1426,7 @@ Universities use different names for the same course. This list has 1766 titles 
 | Professional Ethics for Engineers | ENR401 Professional Practice and Safety | To be written |
 | Professional Ethics for Lawyers | LAW403 Legal Ethics | To be written |
 | Professional Issues in Computing | CSC410 Professional Practice in Computing | To be written |
-| Professional Nursing Ethics | ETH301 Nursing Ethics and Health Law | Outline ready |
+| Professional Nursing Ethics | ETH301 Nursing Ethics and Health Law | Complete |
 | Professional Practice and Safety | ENR401 Professional Practice and Safety | To be written |
 | Professional Practice in Computing | CSC410 Professional Practice in Computing | To be written |
 | Professional Responsibility | LAW403 Legal Ethics | To be written |
@@ -1517,9 +1517,9 @@ Universities use different names for the same course. This list has 1766 titles 
 | Requirements Analysis | SWE201 Requirements Engineering | To be written |
 | Requirements Engineering | SWE201 Requirements Engineering | To be written |
 | Research Methodology | RES300 Research Methods | To be written |
-| Research Methodology in Nursing | RES301 Research Methods in Nursing | Outline ready |
+| Research Methodology in Nursing | RES301 Research Methods in Nursing | Complete |
 | Research Methods | RES300 Research Methods | To be written |
-| Research Methods in Nursing | RES301 Research Methods in Nursing | Outline ready |
+| Research Methods in Nursing | RES301 Research Methods in Nursing | Complete |
 | Research Project | RES401 Graduation Project | Outline ready |
 | Research Project in Agriculture | AGR490 Graduation Project | To be written |
 | Research Project in Social Sciences | SSC490 Graduation Project | To be written |
