@@ -306,9 +306,7 @@ Work in groups of four.
 
 Answers: **1.** Communicable: malaria, cholera, HIV infection (long-lasting with treatment). Non-communicable: stroke, COPD, cervical cancer (caused by HPV). Tetanus is infectious but not communicable.
 
-**2.** For example: primary, handwashing and safe water for Karim, and avoiding smoke for Mrs.
-
-Karam; secondary, early ORS when diarrhoea starts and checking her asthma control at each visit; tertiary, zinc and feeding during and after the illness, and a regular controller inhaler so that attacks do not damage her life.
+**2.** For example: primary, handwashing and safe water for Karim, and avoiding smoke for Noor Karam; secondary, early ORS when diarrhoea starts and checking her asthma control at each visit; tertiary, zinc and feeding during and after the illness, and a regular controller inhaler so that attacks do not damage her life.
 
 #### Class activity: answers (2 of 2)
 
@@ -3722,7 +3720,7 @@ Hyperglycaemia (raised glucose) first found in pregnancy is either diabetes in p
 
 The mother has a higher risk of **diabetes later in life** (WHO, 2013).
 
-**When to test:** many programs test with a 75 g glucose test at **24 to 28 weeks**, and earlier in women at high risk (ADA, 2025). Follow your national antenatal guideline. Mrs.
+**When to test:** many programs test with a 75 g glucose test at **24 to 28 weeks**, and earlier in women at high risk (ADA, 2025). Follow your national antenatal guideline.
 
 #### Diabetes in pregnancy (3 of 3)
 
@@ -4351,9 +4349,9 @@ WHO's LIVE LIFE approach has four key interventions (WHO, 2026):
 
 #### Suicide: ask, stay, connect, follow up (3 of 3)
 
-The nurse advises families to **lock away pesticides and medicines**, contacts a person in the days after self-harm, and never spreads details of a death. Mrs.
+The nurse advises families to **lock away pesticides and medicines**, contacts a person in the days after self-harm, and never spreads details of a death.
 
-Kavitha's words are a warning: Aylin asks her today, stays, and brings Mr. Mutua.
+Kavitha Raman's words are a warning: Aylin asks her today, stays, and brings Mr. Mutua.
 
 ### Section 4. Epilepsy in the community
 

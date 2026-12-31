@@ -79,7 +79,7 @@ WHO's **LIVE LIFE** approach has four key interventions (WHO, 2026):
 3. **Foster social and emotional life skills** in adolescents.
 4. **Identify, assess, manage and follow up early** anyone affected by suicidal behaviour.
 
-The nurse advises families to **lock away pesticides and medicines**, contacts a person in the days after self-harm, and never spreads details of a death. Mrs. Kavitha's words are a warning: Aylin asks her today, stays, and brings Mr. Mutua.
+The nurse advises families to **lock away pesticides and medicines**, contacts a person in the days after self-harm, and never spreads details of a death. Kavitha Raman's words are a warning: Aylin asks her today, stays, and brings Mr. Mutua.
 
 ## 4. Epilepsy in the community
 
