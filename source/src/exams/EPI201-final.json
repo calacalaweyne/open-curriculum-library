@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":35,"A":40,"N":25},"seed":2022,
+"top":[["A","Uses, causes and natural history","1–2",5,5,0],["B","Measuring frequency, death and disability","3–4",6,5,0],["C","Description, cross-sectional and case-control studies","5–7",6,6,0],["D","Cohort studies","8",5,6,0],["E","Trials","9",5,6,0],["F","Chance, bias, confounding and cause","10–11",7,6,10],["G","Screening, surveillance and outbreaks","12–13",6,6,10]],
+"wr":{"41":["A",{"R":3,"A":2}],"42":["B",{"R":2,"A":2,"N":1}],"43":["C",{"R":2,"A":3,"N":1}],"44":["D",{"R":3,"A":2,"N":1}],"45":["E",{"R":2,"A":3,"N":1}],"46":["F",{"R":3,"A":2,"N":1}],"47":["G",{"R":2,"A":3,"N":1}]},"cases":{"48":{"A":4,"N":6},"49":{"A":3,"N":7}},
+"note":"The paper follows the balance for Year 2: remember and explain 35 marks, apply 40 marks, analyse and decide 25 marks."}

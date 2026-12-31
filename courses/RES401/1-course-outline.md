@@ -38,25 +38,27 @@ The method course comes before the project.
 | EDU304 Action Research for Teachers | 3 | Future teachers who study their own classroom |
 | **RES401 Graduation Project** (this course) | 3 | The nursing research project |
 
-## Schedule
+## Chapters and weekly schedule
 
-| Week | Focus | Content |
-|---|---|---|
-| 1 | Project start | Supervisor agreement; timetable; approval check; roles |
-| 2 | Tool testing | Pilot; revision; training of data collectors |
-| 3 | Data collection I | Consent; daily quality check; safe storage |
-| 4 | Data collection II | Problem solving; supervision; field diary |
-| 5 | Data entry | Codebook; double entry; cleaning |
-| 6 | Analysis I | Description of sample; tables |
-| 7 | Analysis II | Main findings; tests or themes |
-| 8 | Progress review | Meeting with supervisor and second reader; data quality check |
-| 9 | Results chapter | Tables and figures; text without repetition |
-| 10 | Discussion chapter | Meaning; comparison with other studies; limits |
-| 11 | Introduction and methods | Updating the proposal into the report |
-| 12 | Abstract and references | Style; accuracy; similarity check |
-| 13 | Final report | Supervisor feedback; revision; submission |
-| 14 | Defence | Presentation; questions; sharing results with the study site |
-| 15 | Completion | Corrections, final submission and safe storage or destruction of data |
+The course has 13 short chapters, one for each week of the project. Each week has one hour of class, four hours of project work and a meeting with the supervisor. There is no midterm and no written final.
+
+| Week | Chapter | Focus | Content |
+|---|---|---|---|
+| 1 | 1 | Project start | Supervisor agreement; timetable; approval check; roles |
+| 2 | 2 | Tool testing | Pilot; revision; training of data collectors |
+| 3 | 3 | Data collection I | Consent; daily quality check; safe storage |
+| 4 | 4 | Data collection II | Problem solving; supervision; field diary |
+| 5 | 5 | Data entry | Codebook; double entry; cleaning |
+| 6 | 6 | Analysis I | Description of sample; tables |
+| 7 | 7 | Analysis II | Main findings; tests or themes |
+| 8 | – | Progress review | Meeting with supervisor and second reader; data quality check |
+| 9 | 8 | Results chapter | Tables and figures; text without repetition |
+| 10 | 9 | Discussion chapter | Meaning; comparison with other studies; limits |
+| 11 | 10 | Introduction and methods | Updating the proposal into the report |
+| 12 | 11 | Abstract and references | Style; accuracy; similarity check |
+| 13 | 12 | Final report | Supervisor feedback; revision; submission |
+| 14 | 13 | Defence | Presentation; questions; sharing results with the study site |
+| 15 | – | Completion | Corrections, final submission and safe storage or destruction of data |
 
 ## Laboratory and practical work
 

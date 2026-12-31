@@ -177,6 +177,8 @@ ph-ors|PHA202-4|Oral rehydration salts|Read on the packet how much water it need
 tb-pregnant|PHA202-5|Mother and child|What is in the blood of the mother mostly reaches the child through the placenta|Blausen 0747 Pregnancy.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
 tb-pill|PHA202-6|Pills for one month|One tablet each day|Birth Control Pills.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-iud|PHA202-6|An IUD in the uterus|The strings hang through the cervix, so she can feel that it is in place|Blausen 0585 IUD.png|Blausen Medical Communications (BruceBlaus)|CC BY 3.0
+ph-implant|PHA202-6|An implant|About 4 cm long and as thin as a match. It lies under the skin of the upper arm|Implanon 04.jpg|Vera de Kok|CC BY-SA 4.0
+tb-condom|PHA202-6|A condom|Unrolled and rolled|Male Condom.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-tubes|PHA202-6|Closing the tubes|Blue: the tubes are cut or closed, so egg and sperm cannot meet. Green and purple show other operations|Fallopian Tube Surgical Procedures.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-serotonin|PHA202-7|The ways of serotonin|It comes from a small place in the brainstem and reaches almost the whole brain|Serotonin (Illustration).png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 tb-gaba|PHA202-7|Where benzodiazepines act|They sit beside alcohol on the same brake of the nerve cell. Together they can stop breathing|Cell GABA Receptor.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
@@ -232,5 +234,3 @@ tb-sidelying|NUR301-11|Lying on the side|Mother and baby face each other. She ca
 tb-express|NUR301-11|Milk by hand|The hand holds the breast like a C. Press back to the chest, then together. Move around the breast|Breastfeeding - Expressing Milk.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 ph-colostrum|NUR301-11|Colostrum and later milk|Left: colostrum, yellow and thick. Right: milk some days later. Both are right|Colostrum vs breastmilk.jpg|Tonicthebrown|CC BY 3.0
 tb-fgmtypes|NUR301-12|Without FGM, and types 1, 2 and 3|A teaching drawing. Type 3 leaves only a small opening. Type 4, all other harm, is not shown|FGC Types.svg|Kaylima and others|Public domain
-ph-implant|NUR301-13|An implant with its inserter|The small rod lies under the skin of the upper arm. A trained person puts it in and takes it out|Implanon 03.jpg|Vera de Kok|CC BY-SA 4.0
-tb-condom|NUR301-13|How to put on a condom|Hold the tip, and unroll it down to the base|Condom Application.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0

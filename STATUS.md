@@ -2,7 +2,7 @@
 
 This list is made by the build. Do not edit it by hand.
 
-26 courses are complete, 40 have an outline, and 338 are still to be written.
+31 courses are complete, 35 have an outline, and 338 are still to be written.
 
 To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, because later courses build on earlier ones.
 
@@ -40,15 +40,15 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 4 | NUR204 | Community Health Nursing I | 4 (2-0-2) | Complete |
 | 4 | ENG202 | English Language IV | 2 (2-0-0) | Complete |
 | 4 | STA201 | Probability and Biostatistics | 2 (2-0-0) | Complete |
-| 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Outline ready |
-| 5 | EPI201 | Epidemiology | 2 (2-0-0) | Outline ready |
+| 5 | NUT201 | Nutrition and Dietetics | 3 (3-0-0) | Complete |
+| 5 | EPI201 | Epidemiology | 2 (2-0-0) | Complete |
 | 5 | EPI304 | Communicable and Non-communicable Diseases | 3 (3-0-0) | Outline ready |
 | 5 | NUR301 | Maternal Health Nursing I | 6 (3-1-2) | Outline ready |
 | 5 | NUR302 | Child Health Nursing I | 5 (3-0-2) | Outline ready |
 | 5 | NUR306 | Older Adult, Rehabilitation and Palliative Nursing | 2 (2-0-0) | Outline ready |
-| 6 | ETH301 | Nursing Ethics and Health Law | 2 (2-0-0) | Outline ready |
+| 6 | ETH301 | Nursing Ethics and Health Law | 2 (2-0-0) | Complete |
 | 6 | HIS301 | National History, Society and Citizenship | 2 (2-0-0) | Outline ready |
-| 6 | RES301 | Research Methods in Nursing | 3 (3-0-0) | Outline ready |
+| 6 | RES301 | Research Methods in Nursing | 3 (3-0-0) | Complete |
 | 6 | NUR303 | Maternal Health Nursing II | 5 (2-1-2) | Outline ready |
 | 6 | NUR304 | Child Health Nursing II | 4 (2-0-2) | Outline ready |
 | 6 | NUR305 | Mental Health Nursing | 5 (3-0-2) | Outline ready |
@@ -59,7 +59,7 @@ To build a course, follow `source/HOW-TO-BUILD.md`. Work in semester order, beca
 | 7 | NUR404 | Humanitarian and Disaster Nursing | 3 (2-1-0) | Outline ready |
 | 7 | NUR406 | Health Education and Clinical Teaching | 2 (2-0-0) | Outline ready |
 | 8 | ISL101 | Islamic Studies and Ethics | 2 (2-0-0) | Outline ready |
-| 8 | RES401 | Graduation Project | 3 (1-2-0) | Outline ready |
+| 8 | RES401 | Graduation Project | 3 (1-2-0) | Complete |
 | 8 | NUR407 | Nursing Internship | 10 (0-0-10) | Outline ready |
 
 Planned later: Midwifery, Public Health, Medical Laboratory Science, Nutrition and Dietetics.

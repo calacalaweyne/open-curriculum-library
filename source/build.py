@@ -102,7 +102,7 @@ def scheme(c):
     if c['tlc'][1]: return [('Quizzes and participation', 10), ('Assignments', 10), ('Midterm examination', 20), ('Laboratory and practical assessment', 20), ('Final examination', 40)]
     return [('Quizzes and participation', 15), ('Assignments and case studies', 25), ('Midterm examination', 20), ('Final examination', 40)]
 
-PAIR = {'NUR102': (1, 10), 'NUR202': (6, 13), 'NUR203': (1, 12), 'ANA102': (8,), 'NUR301': (10,), 'NUR302': (12,), 'NUR305': (12,), 'NUR401': (11,), 'PAT201': (11,)}   # first chapter of a shared week, chosen by topic
+PAIR = {'NUR102': (1, 10), 'NUT201': (11,), 'NUR202': (6, 13), 'NUR203': (1, 12), 'ANA102': (8,), 'NUR301': (10,), 'NUR302': (12,), 'NUR305': (12,), 'NUR401': (11,), 'PAT201': (11,)}   # first chapter of a shared week, chosen by topic
 def schedule(c):
     """Weeks for the chapters: midterm in week 8, presentations and quizzes in weeks 13 to 14, review in week 15."""
     W = [w.split('|') for w in c['W']]; n = len(W); nd = S/'notes'/c['code']
@@ -179,7 +179,10 @@ def course_md(c):
             for a, n in ps: hrs[a.lower()] = hrs.get(a.lower(), 0) + int(n)
         assert hrs == {a.strip(): int(n) for a, n in re.findall(r'(?:: |, | and )([a-z ]+?) (\d+)(?=[, ]|$)', c['C'])}, (hrs, c['C'])
         m[-6:] = ['## Schedule', '', 'Each week has 30 clinical hours, so the 15 weeks give 450 hours.', '', '| Week | Rotation | Content | Hours |', '|---|---|---|---|'] + [f'| {i} | {a} | {b} | {h} |' for i, (a, b, h) in enumerate(rows, 1)] + ['']
-    elif nochap: m[-6:] = ['## Schedule', '', '| Week | Focus | Content |', '|---|---|---|']; m += [f'| {i} | {a} | {b} |' for i, (a, b) in enumerate(rows, 1)] + ['']
+    elif nochap:                                 # the project course: one chapter for each week, a progress review in place of the midterm
+        k = 0; m[-6:] = ['## Chapters and weekly schedule', '', f'The course has {len(c["W"])} short chapters, one for each week of the project. Each week has one hour of class, four hours of project work and a meeting with the supervisor. There is no midterm and no written final.', '', '| Week | Chapter | Focus | Content |', '|---|---|---|---|']
+        for i, (a, b) in enumerate(rows, 1): ch = '–' if i in (8, 15) else (k := k+1); m.append(f'| {i} | {ch} | {a} | {b} |')
+        m.append('')
     else:
         sc, pair = schedule(c); m += [f'| {" | ".join(r)} |' for r in sc] + ['']
         if pair: m += ['In a week with two chapters, teach the case, the main activity and the check of each chapter in class. Students read the rest in the lecture notes.' + (' Hold one laboratory session that week and move the other to the next week. The last session is in week 14, so no practice is lost.' if l else ''), '']
@@ -299,7 +302,7 @@ for c in C + EX:
     t = course_md(c); d = REPO/'courses'/c['code']; d.mkdir(); (d/'1-course-outline.md').write_text(filelinks(t, '../../')); allmd.extend([plainlinks(t)] if c in C else [])
     nd = S/'notes'/c['code']; weeks = sorted(nd.glob('*.md'), key=lambda p: (int(p.stem[:2]), len(p.stem))) if nd.exists() else []
     site(c['code'].lower(), c['name'], t, kind='course', code=c['code'], sem=c['sem'], cr=c['cr'], cat=c['cat'], prog=c['prog'], weeks=len(weeks))
-    index[-1]['n'] = 0 if c['code'] in ('NUR407', 'RES401') or c['I'] else len(c['W']); index[-1]['about'] = c['D']
+    index[-1]['n'] = 0 if c['code'] == 'NUR407' or c['I'] else len(c['W']); index[-1]['about'] = c['D']
     notes = []
     for w in weeks:
         kd = w.stem.split('-')[-1]; t = paper(w.read_text(), c['code'], kd) if (S/f'exams/{c["code"]}-{kd}.json').exists() else exam(w.read_text(), c['code']); n = w.stem.split('-')[1] if '-' in w.stem else str(int(w.stem)); (d/'2-lecture-notes').mkdir(exist_ok=True); (d/'2-lecture-notes'/(w.name if '-' in w.stem else f'chapter-{w.name}')).write_text(figs(t, '../../../img/')); notes.append(t)

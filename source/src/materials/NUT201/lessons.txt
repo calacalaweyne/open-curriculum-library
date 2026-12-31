@@ -1,0 +1,132 @@
+#1|Ten food group cards, local food packets or pictures, market price list, IPC phase chart
+10|Opening case: three people in a dry season|Read the three stories; stop before any answer|Sort the three into problems of getting food and kind of food
+25|Food, nutrients and health; the double burden|Show the WHO healthy diet limits; ask for local examples|Name one food in their area that gives energy but few vitamins
+30|Local diets and culture; food beliefs|Show the belief table; ask for beliefs from their area|Sort six beliefs as helpful, harmless or harmful and plan one answer
+25|Food groups and dietary diversity|Show the ten groups diagram; count one recall on the board|Take a 24-hour recall from a partner and count the groups
+--
+25|Food security and its four pillars|Show the pillars diagram and the SOFI 2026 figures|Give one local example of failure for each pillar
+20|Drought, conflict and food crises|Walk through the drought chain and the IPC phases|Place Jabari's family on the chain and say what comes next
+15|The nurse's role in food, culture and health|Model listen, praise, advise, check with Mrs. Njoroge|Practise the four steps in pairs
+20|Class activity: pillars, income and a food belief|Start the groups; walk between them|Solve the three tasks and role-play the aunt|Class activity
+10|Check and close|Ask self-test questions 2 and 4|Write one cheap food from each of three groups they often miss
+#2|Calculators, three food labels, cups and spoons, a thin and a thick porridge or their pictures, local price list
+10|Opening case: three people at harvest|Read the three stories|Guess who lacks energy, protein or both
+25|Energy in food: kcal per gram of carbohydrate, protein, fat and alcohol|Show the energy diagram; work the fried snack label|Calculate the energy and fat percentage of two labels
+30|Energy and protein requirements: BMR and PAL|Calculate Mrs. Musa's need on the board|Calculate the need of a classmate's chosen person
+25|Carbohydrate and free sugars|Work Mr. Mehta's soda|Read a drink label and count the teaspoons of sugar
+--
+25|Fat: kinds, local sources and limits|Sort local fats on the board|Calculate the 30% fat limit for 2,000 kcal
+20|Protein: local sources, combinations and cost|Show the protein table and the price example|Find the cost of 10 g protein from three local foods
+15|Energy density and the nurse's role in energy and protein|Show the porridge diagram; model counselling|Plan one household-measure change for Mrs. Musa
+20|Class activity: three calculations|Walk between the pairs; check working|Solve the three tasks and explain the porridge answer|Class activity
+10|Check and close|Ask self-test questions 2 and 5|Write one meal that combines a cereal and a pulse
+#3|Pictures or samples of local iron and vitamin A foods, a packet of iodised salt and loose salt, a 250 mL cup, a fluid chart
+10|Opening case: three people in a hot month|Read the three stories|Name one free change for each person
+20|Micronutrients and hidden hunger|Show the WHO figures; recall BCH201 signs|Say which groups in their area are most at risk
+30|Iron: food, helpers and blockers|Show the sources diagram; plan a meal on the board|Plan an iron-rich meal for under a set price from the local price list
+30|Vitamin A|Sort retinol and beta-carotene foods|List three orange or green foods in season and how to cook them with oil
+--
+20|Iodine, zinc and vitamin D; three ways to prevent deficiency|Show salt packets; calculate a family's monthly salt|Sort examples into food, fortification and supplements
+30|Water: needs, dehydration and safe water|Show the water diagram; calculate cups|Calculate daily drinks for three people and name the signs of dehydration
+10|The nurse's role in micronutrients and water|Model counselling Mrs. Otieno|Practise teach-back in pairs
+20|Class activity: meal, salt, water and Mr. Mori|Walk between the groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 2 and 5|Write one cheap food for iron and one for vitamin A
+#4|WHO weight-for-height field tables for boys and girls, MUAC tapes, calculator, cups, bowls and spoons, a doll for the oedema check
+10|Opening case: three people, one clinic|Read the case; ask who is in most danger|Rank the three and give a reason
+20|The ABCD of nutritional assessment|Show the diagram; give one finding for each part|Sort ten findings into A, B, C and D
+35|Children: z-scores and the WHO tables|Read Malik's row on the WHO table|Classify five children with the tables
+15|Nutritional oedema: check and grade|Show the 3-second press on a doll and the three grades|Grade four children from short descriptions
+10|Check|Give three short situations|Students decide: severe, moderate or normal
+--
+10|Opening: Mr. Pillai and Ms. Mohapi|Return to the case; ask what one weight hides|Say what each measurement misses
+25|Adults: BMI, MUAC, weight loss and MUST|Work Mr. Pillai's MUST score on the board|Score two more patients in pairs
+20|Laboratory tests, clinical signs and the 24-hour recall|Show the signs table; model a five-pass recall|Take a recall in pairs with household measures
+10|The nurse's role in nutritional assessment|Go through screen, assess, explain, refer and record|Say which results need referral today
+15|Class activity: classify and score|Walk between the groups|Solve the three tasks|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one finding they will always record
+#5|Market price list, calculator, cups and food models, WHO 2024 haemoglobin table, cards with food beliefs
+10|Opening case: three women in the clinic|Read the case; ask who worries them most|Choose one woman and say what to praise first
+30|What pregnancy needs: energy, protein and nutrients|Show the trimester table and the lentil example|Plan and price an extra snack in pairs
+25|Weight gain in pregnancy|Calculate Ms. Nguyen's BMI and range on the board|Find the gain range for four women
+15|Supplements: what WHO recommends|Go through the WHO table|Sort eight items into recommended, context-specific and not recommended
+10|Check|Give three short situations|Students decide what the nurse advises
+--
+25|Anaemia in pregnancy and the iron-rich meal|Classify Ms. Garba by trimester; show the meal diagram|Classify five haemoglobin values and build one meal
+20|Food beliefs, common complaints and fasting|Model sorting a belief and a respectful reply|Sort six belief cards and plan a fasting day
+15|The breastfeeding mother and the nurse's role in nutrition|Give the extra needs; go through the clinic table|List what they check at every contact
+20|Class activity: four women, four tasks|Walk between the groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one belief they will discuss in their placement
+#6|Baby doll, breast model, small cups, a labelled storage card, the ten steps poster, WHO 2016 HIV and infant feeding summary
+10|Opening case: three mothers|Read the case; ask what each mother believes|Say what may change each plan
+25|Why breastfeeding comes first|Explain colostrum and prelacteal feeds|Write two kind sentences for a grandmother
+20|The Ten Steps to Successful Breastfeeding|Show the diagram; ask about their wards|Mark the steps their placement follows
+25|Position, attachment and suckling|Show good and poor attachment with a doll|Name the signs in four described feeds
+10|Check|Give three short situations|Students decide: good attachment or not
+--
+25|Is the baby getting enough? Common problems|Go through the signs and the problems table|Advise on five breast problems
+25|Expressing and storing breast milk, and cup feeding|Demonstrate hand expression and cup feeding|Practise on a breast model; calculate storage times
+15|HIV and special situations; the nurse's role in infant feeding|Give the WHO 2016 advice and safe formula steps|Role play Ms. Ncube's visit in pairs
+15|Class activity: three mothers, three tasks|Walk between the groups|Solve the three tasks|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one thing they will check at every feed they watch
+#7|250 mL cup, bowls of thin and thick porridge, spoon, food group picture cards, growth cards
+10|Opening case: three carers in the child clinic|Read the three stories|Name one good practice and one change for each child
+25|Why food starts at 6 months and the child who is not breastfed|Explain the energy gap with the three ages|Answer Ms. Warsame in two sentences
+35|How often, how much and how thick|Show the cup, the spoon test and the table|Measure amounts on the cup and work out Xiaoyu's daily food in mL
+20|Check|Give three children of different ages|Students say meals, amount and texture for each
+--
+30|Variety: the eight food groups and foods to avoid|Sort picture cards into the eight groups|Score Fiifi's day and plan one change to reach 5 of 8
+20|Feeding during and after illness, and the school-age child|Explain illness feeding and school needs|List what to sell at a school gate instead of soda
+15|The nurse's role in feeding young children|Model one counselling talk|Count praise, advice and teach-back in the model
+15|Class activity: four feeding problems|Walk between pairs|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Write one feeding message for a family they know
+#8|MUAC tapes, weight-for-length table, growth charts, calculator, picture cards of causes
+10|Opening case: screening under the tree|Read the three children|Decide who is undernourished and what Ms. Huanca did well
+35|Forms of undernutrition and how we name them|Show the table and solve the 75 cm boy|Classify four children from their z-scores and MUAC
+25|How many children are affected|Show the JME 2025 numbers and 2030 targets|Calculate shares and compare with their placement area
+20|Check|Give four short cards|Students name the form and its severity
+--
+30|Why children become undernourished: the UNICEF framework and the cycle|Draw the three levels and the cycle|Place picture cards of causes on the levels
+25|Community screening and moderate wasting|Demonstrate MUAC, the oedema test and family MUAC|Measure in pairs and sort children into green, yellow and red pathways
+15|Preventing undernutrition and the nurse's role|Link each action to its chapter|Plan one prevention action for a village
+10|Class activity: classify and calculate|Walk between groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 1, 2 and 4|Write one sentence to a mother whose child is yellow
+#9|MUAC tapes, an empty RUTF packet, thermometer, weighing scale, SAM chart, pictures of oedema, calculator
+10|Opening case: night on the children's ward|Read the three situations|Decide who can go home and what is wrong with the colleague's plan
+25|What severe acute malnutrition is and grading oedema|Show the criteria and pictures of feet|Grade oedema in five pictures
+25|The first assessment: complications and the appetite test|Demonstrate the appetite test with the packet|Role-play the test and decide inpatient or outpatient care
+20|Outpatient care and counselling the family|Explain RUTF, antibiotics and follow-up|Write three counselling messages for Bakary's family
+10|Check|Give three short situations|Students choose the place of care
+--
+35|Inpatient care: the ten steps and the emergencies of the first 48 hours|Use the ten-step figure and the table|Plan the first hour for Nyabol and calculate stop limits for rehydration
+20|Recovery, leaving treatment and preventing relapse|Explain transition, weight gain and exit criteria|Calculate weight gain in g/kg each day for two children
+10|Nursing care of the child with SAM|Show a SAM chart|List what they record each day and what they report at once
+15|Class activity: grade, place, watch and weigh|Walk between groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 3, 5 and 6|Write one sentence of praise for a mother on the ward
+#10|Tape measure, calculator, empty soda bottle and stock cube packet with labels, sugar and a teaspoon, paper plates, coloured pens
+10|Opening case: Mrs. Saida and Mr. Ernesto|Read the case and ask what to ask first|Name one question and one change for each person
+30|Weight, central fat and risk: BMI, waist and waist-to-height ratio|Measure a volunteer's waist; calculate Mrs. Saida's numbers on the board|Measure each other's waist in pairs, with consent, and calculate the ratio
+35|Sugar, salt and oil: labels and WHO limits|Spoon out 23 teaspoons beside the soda bottle; read the stock cube label|Convert three labels into teaspoons and grams of salt
+15|Check|Give three short situations: a child's BMI, a salt substitute in kidney disease, a waist of 90 cm|Students decide and explain
+--
+20|Portion size and the plate with local staple foods|Draw the plate method on the board|Draw a plate of their own region's foods on a paper plate
+15|Physical activity: WHO 2020 and diabetes|Show the table and ask how Mr. Ernesto reaches 150 minutes|Plan a week of activity for Mr. Ernesto
+20|Meal planning and religious fasts|Show the fasting day and compute the 1,800 kcal split|Plan suhoor and iftar in pairs with local foods
+10|The nurse's role in counselling with respect|Model a talk: listen, praise, advise a little, check|Role play one small step in pairs
+15|Class activity: three calculations|Walk between the groups|Solve the tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write the one small step they would agree with Mrs. Saida
+#11|Calculator, bananas and an apple (or pictures), a potato and a bowl of water, an empty cola bottle, a nasogastric tube and pH paper
+6|Opening case: three ward patients|Read the case and ask which advice may harm|Name the danger for each patient
+25|Kidney and liver disease: protein, salt, potassium and phosphate|Show the protein figure; sort the fruit into high and low potassium|Calculate Mr. Rostami's and Mrs. Santos's protein in pairs
+18|Diarrhoea and surgery: keep feeding and fast for a short time|Ask what mothers in their area do during diarrhoea|Write three feeding rules for a mother and the fasting times before surgery
+18|Tube feeding and refeeding risk|Show the feeding flow chart and the tube with pH paper|Decide the route and the first-day energy for Mr. Sherpa
+8|The nurse's role in diet in illness: screen, watch the tray, record|Show a food intake chart|Fill one line of the chart for a patient
+10|Class activity: three calculations|Walk between the groups|Solve the tasks in pairs|Class activity
+5|Check and close|Ask self-test questions 2, 4 and 5|Write one wrong food belief they will correct on the ward
+#12|Calculator, a kitchen thermometer, a handful of good and mouldy-looking grain (or pictures), packets of salt, flour and oil with labels, the market table printed
+6|Opening case: the market and the camp|Read the case and ask which practices could make people ill|Name one risk at the market and one in the camp
+22|Five keys and storing food at home|Show the five keys figure and the thermometer|Sort grain pictures into safe and mouldy; state the times and temperatures
+17|Market hygiene: what to look for at a stall|Show the market table|Fill the table for the goat meat stall in groups
+20|Fortification and emergency rations|Pass round packets; calculate the maize line of the ration on the board|Find the fortification logo; check the protein and fat share of the ration
+10|The nurse's role in food safety and nutrition programs|Describe an outbreak after a wedding meal|List the first three steps of the nurse
+10|Class activity: a ration and a market|Walk between the groups|Calculate the ration and name the market risks in pairs|Class activity
+5|Check and close|Ask self-test questions 2, 4 and 5|Write one food safety message for their own family

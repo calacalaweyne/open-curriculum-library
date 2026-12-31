@@ -1,0 +1,4 @@
+{"mc":40,"short":40,"case":20,"levels":{"R":30,"A":40,"N":30},"seed":2015,
+"top":[["A","Food, culture, energy and macronutrients","1–2",6,6,1],["B","Micronutrients, water and nutritional assessment","3–4",6,6,1],["C","Pregnancy, breastfeeding and infant feeding","5–6",6,6,2],["D","Complementary feeding and undernutrition","7–8",6,6,3],["E","Severe acute malnutrition","9",6,5,4],["F","Overweight, heart disease and diabetes","10",5,5,5],["G","Diet in illness, food safety and programmes","11–12",5,6,4]],
+"wr":{"41":["A",{"R":2,"A":2,"N":2}],"42":["B",{"R":2,"A":2,"N":2}],"43":["C",{"R":2,"A":2,"N":2}],"44":["D",{"R":2,"A":2,"N":2}],"45":["E",{"R":1,"A":2,"N":2}],"46":["F",{"R":1,"A":2,"N":2}],"47":["G",{"R":2,"A":2,"N":2}]},"cases":{"48":{"R":2,"A":5,"N":3},"49":{"R":2,"A":5,"N":3}},
+"note":"The paper follows the balance for Year 3: remember and explain 30 marks, apply 40 marks, analyse and decide 30 marks."}

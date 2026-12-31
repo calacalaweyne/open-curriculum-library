@@ -1,0 +1,4 @@
+{"mc":16,"short":16,"case":8,"levels":{"R":12,"A":16,"N":12},"seed":2701,
+"top":[["A","Food, culture and health","1",2,0,2],["B","Energy, carbohydrate, fat and protein","2",2,4,0],["C","Vitamins, minerals and water","3",3,0,2],["D","Nutritional assessment","4",2,4,0],["E","Pregnancy and breastfeeding","5",2,4,0],["F","Infant feeding","6",2,4,0],["G","Complementary feeding and childhood","7",3,0,4]],
+"wr":{"17":["B",{"A":4}],"18":["D",{"R":2,"A":2}],"19":["E",{"R":2,"N":2}],"20":["F",{"R":2,"N":2}]},"cases":{"21":{"A":4,"N":4}},
+"note":"The paper follows the balance for Year 3: remember and explain 12 marks, apply 16 marks, analyse and decide 12 marks."}
