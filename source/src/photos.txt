@@ -234,3 +234,30 @@ tb-sidelying|NUR301-11|Lying on the side|Mother and baby face each other. She ca
 tb-express|NUR301-11|Milk by hand|The hand holds the breast like a C. Press back to the chest, then together. Move around the breast|Breastfeeding - Expressing Milk.png|Blausen Medical Communications (BruceBlaus)|CC BY-SA 4.0
 ph-colostrum|NUR301-11|Colostrum and later milk|Left: colostrum, yellow and thick. Right: milk some days later. Both are right|Colostrum vs breastmilk.jpg|Tonicthebrown|CC BY 3.0
 tb-fgmtypes|NUR301-12|Without FGM, and types 1, 2 and 3|A teaching drawing. Type 3 leaves only a small opening. Type 4, all other harm, is not shown|FGC Types.svg|Kaylima and others|Public domain
+ph-villagescale|NUR302-1|Weighing a baby in the village|Two health volunteers in Indonesia weigh a baby. The baby sits safely in the cloth under a hanging scale|Monitoring baby's weight (17580931861).jpg|USAID Indonesia|Public domain
+ph-babyscale|NUR302-2|A scale for babies|The baby lies in the curved tray. The display must show zero before you begin|Balanza pediátrica.jpg|Navazob|CC BY 4.0
+ph-blocks|NUR302-3|Three blocks tell you much|A child of about 18 months builds a tower with three blocks|A pile of alphabet wooden blocks.jpg|Bobjgalindo|CC BY 4.0
+ph-fingerprobe|NUR302-4|A pulse oximeter|The probe on the finger shows oxygen and pulse. Small children need a smaller probe, often on the toe|Pulse oximeter on a finger.jpg|Jakub T. Jankiewicz|CC BY-SA 4.0
+ph-skinpinch|NUR302-5|The skin pinch|Two fingers lift a fold of skin, here on the hand of an adult. In a child pinch the skin of the belly|SkinTurgorExamination.jpg|DRobert|CC BY-SA 4.0
+ph-malariatest|NUR302-6|A rapid test for malaria|The lines are read beside C (control) and T (test). Without a line at C the test does not count|Dispositif de test de dépistage rapide résultat positif pour le paludisme(malaria) 01.jpg|Adoscam|CC BY-SA 4.0
+ph-measlesrash|NUR302-6|The rash of measles|Flat and slightly raised spots flow together on the back of an adult with light skin|Back of female with measles Wellcome L0032962.jpg|Wellcome Collection|CC BY 4.0
+ph-koplik|NUR302-6|Koplik spots|Small white dots on red ground inside the cheek, early in measles|Koplik spots, measles 6111 lores.jpg|CDC|Public domain
+tb-otitis|NUR302-6|Infection of the middle ear|Fluid and inflammation behind the eardrum. The narrow tube to the throat cannot drain it|Otitis Media.png|BruceBlaus|CC BY-SA 4.0
+ph-croupxray|NUR302-7|Croup on an X-ray|The arrow shows the narrow place under the voice box. The air column looks like the tower of a church|Croup steeple sign.jpg|Frank Gaillard|CC BY-SA 3.0
+tb-asthmatube|NUR302-7|What happens in asthma|Left the normal air tube. Right the attack: tight muscle, thick wall, mucus|Asthma attack-illustration NIH.jpg|US National Heart, Lung, and Blood Institute|Public domain
+tb-childprongs|NUR302-7|Oxygen by nasal prongs|Two short tubes lie in the nostrils, and the hose runs behind the ears|Nasal Cannula (Child).png|BruceBlaus|CC BY-SA 4.0
+tb-infantchoke|NUR302-7|Help for a choking baby|Left: five blows on the back, head low. Right: five thrusts on the chest|Heimlich Infant.png|BruceBlaus|CC BY-SA 4.0
+tb-childchoke|NUR302-7|Help for a choking child|Behind an adult you stand, behind a child you kneel. One fist lies above the navel, the other hand on it|Heimlich Adult & Child.png|BruceBlaus|CC BY-SA 4.0
+tb-infantcpr|NUR302-7|Chest compressions on a baby|Two fingers on the lower half of the breastbone, the other hand on the forehead|CPR Infant Chest Compression.png|BruceBlaus|CC BY-SA 4.0
+ph-bitot|NUR302-9|The eye without vitamin A|The white of the eye is dry and wrinkled, with a foamy patch beside the iris (Bitot spot)|Bitot.jpg|CDC, Nutrition Program|Public domain
+ph-rutf|NUR302-9|Ready-to-use therapeutic food|One packet contains 500 kcal. It is a medicine for one child|Plumpy'nut - from Flickr 2874479122.jpg|mastermaq|CC BY-SA 2.0
+tb-ngway|NUR302-9|The way of a stomach tube|Through the nose, down the throat into the stomach. In a small child the way is much shorter|Nasogastric Intubation.png|BruceBlaus|CC BY-SA 4.0
+ph-meningorash|NUR302-10|Spots that do not fade|Star-shaped bleeding in the skin of the hand of a person with meningococcal disease|Типовий висип на кисті при менінгококцемії.jpg|Hlei AI, Shkurba AV|Public domain
+tb-lumbar|NUR302-10|Lumbar puncture|Lying on the side or sitting: the back is round, and the needle goes between two vertebrae low in the back|Blausen 0617 LumbarPuncture.png|BruceBlaus|CC BY 3.0
+ph-newborntap|NUR302-10|Holding a baby for a lumbar puncture|One person holds the baby at shoulders and legs. The other works with sterile gloves|New born spinal tap.JPG|Bobjgalindo|CC BY-SA 4.0
+ph-chickenpox|NUR302-10|A blister of chickenpox|A clear blister on a red ground, a few millimetres wide|Chickenpox blister-(closeup).jpg|Zeimusu|CC BY-SA 3.0
+ph-oralsyringe|NUR302-11|Medicine by oral syringe|The syringe is placed at the lips. Give small amounts into the cheek and wait|Child receives liquid medicine from a syringe closeup.jpg|Shixart1985|CC BY 2.0
+ph-iochild|NUR302-11|A needle in the bone|The needle sits in the shin below the knee. The leg is held gently and the needle is well fixed|Intraosseous infusion, pediatric.jpg|tim kubacki|CC BY 2.0
+ph-teddyinjection|NUR302-13|First the bear, then the child|A child gives an injection to a teddy bear with a syringe without a needle|Child administers an injection to a teddy bear during imaginative play at home in the afternoon.jpg|Shixart1985|CC BY 2.0
+ph-sideposition|NUR302-10|The side position|A course in first aid. The person lies on the side with the head on the arm, so that spit and vomit run out|Восстановительная поза, шаг 3.jpg|Anastasiya Lvova|CC BY-SA 4.0
+ph-bednetchild|NUR302-10|A net over the bed|A net treated with insecticide is hung over the sleeping place. Tuck it under the mattress|Bednets in the Philippines (10677090943).jpg|Department of Foreign Affairs and Trade, Australia|CC BY 2.0
