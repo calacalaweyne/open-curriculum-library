@@ -102,7 +102,7 @@ def scheme(c):
     if c['tlc'][1]: return [('Quizzes and participation', 10), ('Assignments', 10), ('Midterm examination', 20), ('Laboratory and practical assessment', 20), ('Final examination', 40)]
     return [('Quizzes and participation', 15), ('Assignments and case studies', 25), ('Midterm examination', 20), ('Final examination', 40)]
 
-PAIR = {'NUR102': (1, 10), 'NUT201': (11,), 'NUR202': (6, 13), 'NUR203': (1, 12), 'ANA102': (8,), 'NUR301': (10,), 'NUR302': (12,), 'NUR305': (12,), 'NUR401': (11,), 'PAT201': (11,)}   # first chapter of a shared week, chosen by topic
+PAIR = {'NUR102': (1, 10), 'NUT201': (11,), 'EPI304': (12,), 'NUR202': (6, 13), 'NUR203': (1, 12), 'ANA102': (8,), 'NUR301': (10,), 'NUR302': (12,), 'NUR305': (12,), 'NUR401': (11,), 'PAT201': (11,)}   # first chapter of a shared week, chosen by topic
 def schedule(c):
     """Weeks for the chapters: midterm in week 8, presentations and quizzes in weeks 13 to 14, review in week 15."""
     W = [w.split('|') for w in c['W']]; n = len(W); nd = S/'notes'/c['code']

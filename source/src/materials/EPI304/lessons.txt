@@ -1,0 +1,147 @@
+#1|Blood pressure cuff, glucose meter, a TB register page, an immunisation card, prevention cards, WHO NCD figures on a poster
+10|Opening case: four people on Monday morning|Read the four situations|Sort each problem into communicable or non-communicable
+30|Two groups of disease: definitions and comparison|Build the comparison table with the class, using the figure|Give one disease for each row and explain tetanus
+35|The double burden and why the groups meet in one person|Show the WHO figures and the links between infection and NCD|In pairs, draw one link between an infection and an NCD and present it
+15|Check|Give three short situations: a child with measles, a man with a stroke, a woman with cervical cancer|Students name the group and one way it could have been prevented
+--
+30|Levels of prevention for both groups|Explain the four levels with the figure|Place ten action cards under the levels in groups
+15|What controls each group: control, elimination, eradication and NCD targets|Explain the terms and the 2030 targets|Give one example of each term from their own region
+20|The roles of the nurse and the health team|Show the registers and tools of a health centre|List the roles that the nurse plays for each person in the case
+15|Class activity: groups, levels and links|Walk between groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 1, 4 and 6|Write one action they will take in placement for both groups
+#2|Masks and a respirator, a vaccination card, the national list of notifiable diseases, a blank case report form, triage cards, a calendar
+10|Opening case: fever and rash in the waiting room|Read the case and ask what to do in ten minutes|List the first three actions in pairs
+30|The chain of infection as a plan|Use the chain figure and the table of three diseases|In groups, mark the cheapest link to break for one disease and present
+35|Time: incubation, infectious period, isolation, quarantine and contacts|Draw the measles timeline on the board|Calculate Fatou's infectious days and list her contacts with protective actions
+15|Check|Give three situations: a cholera contact, a TB household, a child exposed to measles|Students say isolate, watch or protect, and how
+--
+25|Precautions in the health centre: find them at the door and protect the staff|Demonstrate a mask on a patient and a respirator check|Role-play triage of five arrivals with cards
+20|Vaccination: coverage, pockets and missed opportunities|Show WHO coverage figures and a card with a missed dose|Find the missed doses on three sample cards
+20|Notification: national list, case definitions and the International Health Regulations|Show the national list and the reporting form|Fill an immediate report for Fatou
+15|Class activity: days, contacts, chain and cluster|Walk between groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one sentence explaining a report to a family
+#3|ORS packets, a measuring jug and cup, a weighing scale, the cholera case definition, a reporting form, a deworming class list, calculators
+10|Opening case: four patients after the floods|Read the case|Rank the four patients and say who is reported today
+20|One route, many diseases: the comparison table and incubation|Show the incubation figure|Match five short stories to the five diseases
+40|Rehydration in the health centre: plans A, B and C|Demonstrate mixing ORS and classify two children|Calculate plan B for three weights and practise teaching plan A in pairs
+20|Check|Give three short situations of dehydration|Students classify and choose the plan
+--
+25|Cholera: suspected case, first response and case fatality rate|Show the case definitions and the reporting form|Fill a report for Mr. Qureshi and calculate a case fatality rate
+15|Typhoid: the long fever|Explain when to think of typhoid and when to refer|Write advice for a food seller with typhoid
+15|Hepatitis A and E: clusters of jaundice and pregnancy|Show the table and the referral steps|Plan Mrs. Sok's referral in pairs
+10|Worms from the soil: deworming and prevention|Show the thresholds and a class list|Calculate deworming coverage for one school
+15|Class activity: ORS, CFR, jaundice and deworming|Walk between groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 5|Write one message on safe water for a school
+#4|Medical masks and a respirator, a sputum container, a TB treatment card and contact form, a watch with a second hand, a video of a breathing child, a sketch of a waiting room
+10|Opening case: one room, one window|Read the case|Name the most urgent contact and say whether Leilani needs referral
+35|Tuberculosis: numbers, finding people and supporting treatment|Show the WHO figures and the four questions; show a treatment card|Practise the four questions in pairs and fill a treatment card
+30|Tuberculosis contacts: the household comes first|Use the contact flow chart|Rank Mr. Haile's household and fill a contact form
+15|Check|Give three short situations: a cough of 5 days in a person with HIV, a missed dose, a contact aged 4|Students decide the action
+--
+25|Pneumonia in children: count, classify and treat|Show a video of a breathing child and count together|Count and classify three children from videos or cards
+20|Influenza, COVID-19 and measles in the community|Explain high-risk groups, vaccines and surveillance definitions|Plan Mrs. Ivanova's care and a measles contact list
+20|Air and smoke: ventilation and cough hygiene|Show the ventilation figure|Sketch a waiting room and mark the airflow and seats
+15|Class activity: contacts, breathing and missed doses|Walk between groups|Solve the three tasks|Class activity
+10|Check and close|Ask self-test questions 1, 3 and 5|Write one change to make the placement's waiting area safer
+#5|Malaria rapid test training kit or photographs of results, an insecticide-treated net, an empty water drum or tyre picture, a clock with a second hand, a model arm or limb, exposure cards, the health centre's bite and malaria registers (blank copies)
+10|Opening case: four patients in the rains|Read the four stories of Rukayya, Kiran, Thiago and Ubah|Decide who is in danger today and what each needs first
+15|Insects, animals and people: five routes|Show the routes figure and ask for local examples|Name the link that breaks each chain for their own area
+35|Malaria: test before treat and the prevention package|Walk through the fever flow chart; show a net and how to hang it|Sort six fever cards into severe, positive and negative, and say the action for each
+20|Dengue: the course and the critical phase|Draw the fever line and shade the critical phase|List the warning signs from memory and write the message for Kiran's family
+10|Check|Give three short situations: fever with convulsions, fever with negative test, fever that fell yesterday with vomiting|Students decide test, treat or refer
+--
+15|Leishmaniasis: long fever with a large spleen|Explain the forms and who is at risk|Say which patient from the case needs an rK39 test and why
+25|Rabies: wound washing, exposure categories and the same-day vaccine|Demonstrate washing on a model for 15 minutes by the clock while explaining the categories|Classify eight exposure cards as I, II or III and say the care
+15|Brucellosis: raw milk and animal births|Ask how milk is used at home in their area|Write two respectful messages on boiling milk and gloves at animal births
+10|The nurse's role in diseases from insects and animals|Show the bite and malaria registers|Name what they would record and report today from the case
+15|Class activity: fever, phase, category and dogs|Walk between groups|Solve the four tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Write one sentence they would say to Thiago
+#6|Training HIV and syphilis rapid test kit or photographs of results, condoms and a penis model, a blank antenatal register page, a calculator, cards with stigmatising and respectful phrases
+10|Opening case: the Tuesday clinic|Read the stories of Paloma, Emeka and Samira|Say what each needs today and how fear put each at risk
+20|Silent infections with shared routes: the numbers|Show the table of burden and the 2030 goals|Pick the number that surprises them most and say why
+30|Combination prevention|Show a condom on a model and explain PrEP, PEP, hepatitis B vaccine and safe injections|Match eight people at risk to the prevention method that fits each
+20|Testing: the door to care|Role-play pre-test counselling and reading a dual rapid test from photographs|Practise asking for consent in private and reading four results
+10|Check|Give three short situations: a negative test one week after a risk, a reactive test, a baby of 3 months|Students say the next step
+--
+25|Treatment and staying in care: treat all and the 95-95-95 cascade|Use the cascade figure and work the example on the board|Calculate the cascade for a district and name the biggest gap
+20|Adherence support, hepatitis C cure and STI care with partners|Role-play welcoming Emeka back|In pairs, practise the first words to a person who missed refills
+20|Mother to child: triple elimination|Use the triple elimination grid and a blank antenatal register|Fill the register for three women and calculate testing coverage
+15|Class activity: cascade, birth dose and welcome back|Walk between groups|Solve the three tasks|Class activity
+10|Check and close|Ask self-test questions 1, 5 and 6; sort the stigma phrase cards|Write one respectful sentence to replace a stigmatising one
+#7|A phone or a phone drawing, blank line list and case report forms, the national list of notifiable diseases, a copy of four weeks of an outpatient register, a calculator, rumour cards, flip chart and markers
+10|Opening case: a death in the fishing quarter|Read Esi's call to Javier|Decide whether it is a signal or an alert and list the first three actions
+25|Early warning: from a signal to an alert|Use the signal figure; explain indicator-based and event-based surveillance and 7-1-7|Sort eight reports into signal, verified alert or not a health event
+30|Alert and action thresholds|Work the camp example with the threshold chart|Calculate a baseline and alert level from a copied register, in pairs
+15|Reporting: what to say on the phone|Model a 2-minute phone report|Practise the report in pairs with the what, where, when, who, action headings
+10|Check|Give three short situations: one measles case, a rumour on the radio, 30 diarrhoea cases against a baseline of 15|Students say signal or alert and the next step
+--
+20|The International Health Regulations (2005) and the 2024 amendments|Explain the four questions of the decision instrument and the four always-notifiable diseases|Apply the four questions to two events
+25|The response: the health centre and the rapid response team|Walk through the first hour and the team's tasks|Plan the first hour for Javier on a flip chart: space, staff, supplies, line list
+20|Talking with the community and safe and dignified burials|Explain the RCCE principles and the burial protocol|Answer three rumour cards respectfully, and plan a talk with a grieving family
+15|Class activity: thresholds, report and IHR|Walk between groups|Solve the three tasks|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 4|Write one sentence for the town radio with an action people can take
+#8|Blood pressure cuff, tape measure, AUDIT-C cards, empty beer bottle and spirits bottle with labels, picture of a wood fire in a kitchen, calculator
+10|Opening case: health day in the market|Read the three people|Name the first risk to ask about for each person
+20|Why risk factors matter: four diseases, five risk factors|Show the chain figure and the WHO numbers|Place each person of the case on the chain
+35|Tobacco: the five A's and the five R's|Demonstrate brief advice in three minutes|Role-play the five A's and the five R's in pairs and time them
+15|Alcohol: asking everyone and the standard drink|Read the labels of the two bottles|Calculate the grams of alcohol in each bottle
+10|Check|Give three short situations|Students say what the nurse asks or advises first
+--
+25|Screening with the AUDIT-C and the brief intervention|Score Mr. Huamán on the board, then show the AUDIT zones|Score each other's invented cases in pairs and give feedback in five steps
+20|Food, activity and polluted air in the home|Show the kitchen picture and the salt and activity limits|Agree one change with Mrs. Khanyile and with Bishal in a role play
+20|From one person to the population, and the nurse's role in reducing risk factors|Explain MPOWER, SAFER and the best buys, then the register|Write one risk-factor line in a register for Mr. Huamán
+15|Class activity: score, count, ask and clean the air|Walk between groups|Solve the four tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 2, 3 and 5|Write one question to ask every adult at every visit
+#9|Validated blood pressure device with standard and large cuffs, tape measure, WHO risk chart for the region, a page of a hypertension register, FAST poster, calculator
+10|Opening case: three people at the health centre|Read the case|Say who needs help now and which gap each person shows
+20|A silent killer we can control: the numbers and the care cascade|Show the cascade figure|Count the gaps for 100 people in their own town
+30|Find raised blood pressure: who, where, correct measurement and confirmation|Demonstrate measurement on a volunteer and show the flow chart|Measure each other in pairs with full technique and classify the readings
+20|Total risk: the WHO risk chart|Show the chart for the region|Find the band for two invented people and decide the follow-up
+10|Check|Give three short readings with and without symptoms|Students decide: advice, confirm or emergency
+--
+30|Warning signs and first actions: heart attack and stroke|Act out a market emergency and show FAST|Role-play the first actions for chest pain and for stroke, then teach FAST to a "family"
+20|Long-term care in the health centre: protocol, register, tracing and the control rate|Show a register page and the WHO 2021 rules|Calculate the control rate and list ways to trace people who missed visits
+15|Rheumatic heart disease and the nurse's role in blood pressure, heart disease and stroke|Explain sore throat treatment and injections every 3 to 4 weeks|Plan a reminder system for injections
+15|Class activity: classify, count, call and follow up|Walk between groups|Solve the four tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 3, 5 and 6|Write the FAST letters and one sentence for a family
+#10|Glucose meter with strips and lancets, sharps box, urine ketone strips, a sweet drink and sugar packets with labels, monofilament or picture of a foot check, a page of the register, calculator
+10|Opening case: a home-visit day|Read the three people|Decide who is tested and what Mr. Tembo's wife must do now
+15|A growing problem, often hidden: WHO and IDF numbers|Compare the two sources in a table|Explain in one sentence why the numbers differ
+30|Find diabetes early: who to test and the diagnostic values|Show the testing figure and demonstrate a capillary test|Classify five results in mmol/L and mg/dL and decide who needs a second test
+25|Self-care and follow-up: what the person learns and the checks|Show the table of checks and the register|Plan the next year of visits for one person
+10|Check|Give three short situations|Students decide: test, repeat or refer
+--
+30|Emergencies at home and at the health post: low and very high glucose|Show the figure and count the grams of sugar on two labels|Role-play a phone call for low glucose and decide when to refer
+15|Feet: look at every visit|Show the foot ulcer picture and the foot check|Teach daily foot care in pairs with teach-back
+20|Diabetes in pregnancy and the nurse's role in diabetes care|Show the WHO 2013 criteria|Classify two glucose tests in pregnancy and plan the test after birth
+15|Class activity: test, classify, act and prepare|Walk between groups|Solve the four tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 6|Write one message for a family about low glucose
+#11|Placebo inhaler, 500 mL plastic bottle and scissors, peak flow meter if available, pictures of a kitchen with a cooking fire, flip chart, calculator
+10|Opening case: Monday at the health centre|Read the four stories|Decide who needs action today and who needs referral
+25|Asthma and COPD: burden, causes and triggers in the home|Compare the two diseases in a table and show the home figure|Find the triggers in Rukia's home and choose one change each
+25|Finding asthma and COPD and knowing the danger signs|Explain the control questions and the refer-now signs|Sort six short stories into "refer now" and "follow up"
+20|Inhalers, spacers and follow-up|Make a bottle spacer and show the steps|Practise the steps in pairs with teach-back
+10|Check|Give three short situations: a shared inhaler, a silent chest, a cough after a negative TB test|Students decide and explain
+--
+25|Cancer: early signs and early diagnosis|Show the three steps and the childhood signs|List the warning signs and the causes of delay in their area
+20|Preventing cancer: vaccines and screening|Use the life figure and the 90-70-90 targets|Plan screening for Mrs. Malee and calculate a coverage example
+15|Palliative care in the community|Explain the WHO principles and the home visit|Role-play the family talk about morphine
+5|The nurse's role in chronic lung disease and cancer|Summarise prevent, detect, refer, follow up|Name one task for their next placement
+15|Class activity: four people, four plans|Walk between groups|Solve the four tasks in groups of three|Class activity
+10|Check and close|Ask self-test questions 3, 5 and 6|Write one sentence to tell a family that cancer found early can be cured
+#12|Mat or blanket for first aid practice, flip chart, pictures of a covered well and a helmet, cards with short stories
+6|Opening case: an outreach day by the river|Read the three situations|Name the first action for Foday and the question for Mrs. Kavitha
+24|The treatment gap, mhGAP priority conditions, psychological first aid and suicide|Show the gap figure and the mhGAP table; model the suicide question|Practise look, listen, link and the suicide question in pairs
+18|Epilepsy in the community: first aid, follow-up and stigma|Demonstrate seizure first aid on a volunteer|Practise in threes and correct the myths of the crowd
+16|Preventing injury: roads, drowning, burns and falls|Use the injury figure|Each group plans one prevention action for its own community
+6|The nurse's role in mental health, epilepsy and injury|Summarise prevent, detect, first help, refer, follow up|Name one task for the next placement
+10|Class activity: Foday, Mrs. Kavitha and the toddler|Walk round the pairs|Solve the three tasks in pairs|Class activity
+10|Check and close|Ask self-test questions 3, 4 and 5|Write the words they will use to ask about suicide
+#13|A sample register page, calculator, flip chart, cards with clinic schedules, glucose meter and blood pressure cuff to show
+6|Opening case: three rooms, one patient|Read the case|Say what was missed and why
+20|When infections and long-term diseases meet, and one visit with more than one check|Show the figure and the check table|Redesign the clinic week in groups
+22|Registers and cohort reporting|Fill a sample register line and work the control rate and TB success on the board|Calculate two cohort results in pairs
+18|Follow-up, tracing, home visits and task sharing|Model a respectful phone call and show the team table|Role-play the call and assign tasks to team members
+4|The nurse's role in one health centre for all|Link to next week's health education sessions|Name one disease of each group for their session
+10|Class activity: Mr. Antwi, Ms. Mwale and the 14 missing people|Walk round the pairs|Solve the three tasks in pairs|Class activity
+10|Check and close|Ask self-test questions 2, 4 and 5|Write one change they would make in their own health centre

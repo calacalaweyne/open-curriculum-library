@@ -1,0 +1,39 @@
+### Section B. Short answers (16 marks)
+
+**17.** Calculate, and show the way. (i) Pedro, 16 kg, has some dehydration. How much ORS does he need in 4 hours by plan B, and about how much each hour? (ii) In one month a cholera treatment centre saw 420 cases, and 3 people died. Calculate the case fatality rate, and compare it with the WHO target. (iii) On a deworming day a school treated 585 of its 750 pupils. Calculate the coverage, and say whether it meets the WHO level. (iv) Mr. Ali Hassan, 60 kg, has severe dehydration from cholera. By plan C, how much Ringer's lactate does he receive in the first 30 minutes, and how much in all over 3 hours? (4 marks)
+
+**18.** (i) Name the four symptoms that the nurse asks every adult about, whatever the reason for the visit, to find tuberculosis. (ii) Mrs. Fatima Yusuf, 38, has taken TB treatment for two months and has missed six days of medicine this week. A colleague says, "She does not care. Write her as lost and close her file." Judge this sentence, and say what you do. (4 marks)
+
+**19.** (i) Name two warning signs of severe dengue. (ii) Yesterday a dog bit Mr. Ravi Kumar on the hand, through the skin, and the bite bled. He rinsed it for a few seconds. "The dog belongs to my neighbour and looks healthy, so I will wait," he says. Give the exposure category and the care he needs today, in order. (iii) His village has about 1,250 dogs. How many must be vaccinated to reach the level that WHO says stops rabies spreading? (4 marks)
+
+**20.** (i) What do the three numbers of the 95-95-95 targets mean? (ii) A district has 12,000 people living with HIV: 10,200 know their status, 9,500 take ART, and 8,900 have a suppressed viral load. Calculate the three percentages. (iii) Decide where the biggest gap is, and give two actions a health centre can take to close it. (4 marks)
+
+### Section C. Case (8 marks)
+
+**21.** On a Wednesday morning, community health worker Mr. Samuel Owusu phones Nurse Leila Ahmadi at a health centre that serves a settlement of displaced families. "Four children in Block C have had fever and a rash for two days, with cough and red eyes. A baby in the same block died last night after a fever with a rash." The settlement has had no measles this year. An hour later Mrs. Amina Abdi brings her daughter Hodan, 3, who has had fever, cough and red eyes for four days. A rash started behind her ears this morning. Hodan's card shows no measles vaccine. Hodan's brother Abdirahman, 9 months, has had no measles vaccine either. The settlement register lists 480 children aged 12 to 59 months, and 312 of them have two recorded doses of measles vaccine.
+
+(a) Is Mr. Owusu's call a signal or an alert? Give the four steps that turn a signal into an alert, and decide how many suspected cases are enough to report measles here. (2 marks)  
+(b) Does Hodan fit the suspected measles case definition? Give the reason, and say from which day to which day she can pass measles on. (2 marks)  
+(c) What can protect Abdirahman, and by when? Then calculate the measles coverage with two doses in the settlement, and explain what it means for the spread. (2 marks)  
+(d) In the afternoon people say that "the rash comes from the new water pump", and two families now keep sick children inside. Decide how you answer, and what you share, and what you never share, when you report. (2 marks)
+
+## Marking guide
+
+{{KEY}}
+
+### Section B
+
+**17.** One mark each. (i) 16 × 75 = **1,200 mL in 4 hours**, about **300 mL each hour**, by cup and spoon; reassess after 4 hours. (ii) 3 ÷ 420 × 100 = **0.71%**: below the target of fewer than 1 in 100, so care in the centre works well; keep looking for deaths at home. (iii) 585 ÷ 750 × 100 = **78%**: it meets the WHO level of at least 75%. (iv) 30 × 60 = **1,800 mL in the first 30 minutes**, then 70 × 60 = 4,200 mL in 2.5 hours: **6,000 mL in all** (100 mL per kg), with ORS as soon as he can drink, by the hospital's protocol. Half a mark for the right way with a wrong result.
+
+**18.** (i) **Cough, fever, night sweats and weight loss**: half a mark each (2). (ii) The sentence is wrong and harmful: it blames her, and closing the file leaves her ill and able to spread TB and resistance (1). Trace her the same week, kindly and privately; ask what made it hard (transport, work, side effects, stigma, alcohol); agree a supporter or another way to take the doses; check side effects; record it and tell the supervisor by the programme's rules (1).
+
+**19.** (i) One mark for each, up to two: belly pain or tenderness; vomiting that does not stop; fluid in the belly or chest; bleeding gums or nose; lethargy or restlessness; a large liver; a rising haematocrit with falling platelets. (ii) **Category III** (a bite through the skin) (half a mark). Wash again with soap and running water for at least 15 minutes, then an iodine antiseptic if available; start **rabies vaccine today** and give **rabies immunoglobulin** (or monoclonal antibodies); check tetanus; do not close the wound tightly; report the bite and the dog to the surveillance person and the veterinary service. Explain that waiting is never safe (half a mark for wash, vaccine and immunoglobulin in order). (iii) 0.70 × 1,250 = **875 dogs** at least (1).
+
+**20.** (i) 95% of people with HIV know their status; 95% of them take treatment; 95% of those on treatment have a suppressed viral load (1, all three needed). (ii) 10,200 ÷ 12,000 = **85%**; 9,500 ÷ 10,200 = **93%**; 8,900 ÷ 9,500 = **94%** (1; half a mark for two right). (iii) The biggest gap is **testing**: 85% against 95% (1). Two actions, for example: offer an HIV test with consent at every antenatal, STI and TB visit; offer self-tests; assisted partner notification with consent; outreach testing in the community; test the children of parents with HIV (1). Only 8,900 ÷ 12,000 = 74% of all people with HIV are suppressed.
+
+### Section C
+
+**21.** (a) A **signal**: raw information not yet checked (half a mark). The four steps: **triage, verification, risk assessment, then alert and response** (half a mark). Measles is targeted for elimination, so **one suspected case** is an alert; four children with fever and rash and a death need a phone call to the district **today**, not a weekly form (1).  
+(b) **Yes:** fever and rash with cough and red eyes (half a mark for the definition and half a mark for applying it to Hodan). She is infectious from **4 days before the rash to 4 days after it**: from **Saturday** to the next **Sunday** (1). Separate her from the waiting room at once, with staff who are immune to measles.  
+(c) Measles vaccine within **72 hours** of the exposure, or immunoglobulin within **6 days** if vaccine cannot be given, by the national guideline; then watch him for fever and rash for up to 14 days (1). Coverage: 312 ÷ 480 × 100 = **65%**, far below the **95%** with two doses needed for herd protection, so measles can spread fast in the settlement. Report the gap and ask the district about vaccinating every child in the age group (1).  
+(d) Do not mock or argue: ask what people have heard and why, and say what is known and not known: "Measles passes through the air from sick people; it does not come from water. Vaccine protects children; bring any child with fever and rash, and we will care for them" (half a mark). Give the message through trusted voices (community health workers, religious and community leaders) and the same words on the radio; write the rumour in the rumour log for the district; visit the two families with Mr. Owusu, without blame (half a mark). Report the numbers, ages, block, dates of onset, the death and what was done, through the official channel only, and share names only with those who need them for the response; **never** put names or photographs on social media or tell neighbours who is ill (1).
